@@ -1,0 +1,651 @@
+{
+  "wave": "wave115",
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "noise_model": "target prob 1-eps; each other state of that node eps/(q_i-1)",
+  "mixed_radix_support": "native: Substrate(marginals=..., alphabet=[...]) accepts heterogeneous alphabets; analyze and actual.account work; macro.complexes is binary-only",
+  "macro_probe": {
+    "232": "ValueError: the substrate must be binary; got alphabet sizes (2, 3, 2)",
+    "323": "ValueError: the substrate must be binary; got alphabet sizes (3, 2, 3)",
+    "333": "ValueError: the substrate must be binary; got alphabet sizes (3, 3, 3)"
+  },
+  "actual_share_convention": "alpha of each causal link split equally among mechanism nodes",
+  "rows": [
+    {
+      "regime": "222",
+      "alphabets": [
+        2,
+        2,
+        2
+      ],
+      "architecture": "AND",
+      "n_states": 8,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.166,
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "E_pi_n_D": 3.155,
+      "E_pi_n_R": 4.81,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735,
+      "macro_supported": true,
+      "elapsed_s": 0.82,
+      "E_pi_phi_macro": 0.049805,
+      "mass_TRUE_MACRO": 0.16375
+    },
+    {
+      "regime": "222",
+      "alphabets": [
+        2,
+        2,
+        2
+      ],
+      "architecture": "MAJ",
+      "n_states": 8,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.3174,
+      "E_pi_phi_s": 0.0555,
+      "E_pi_Phi": 13.60165,
+      "E_pi_n_D": 5.215,
+      "E_pi_n_R": 43.93,
+      "actual_total_alpha": 7.13086,
+      "actual_share_W": 0.2537,
+      "actual_share_S": 0.4925,
+      "actual_share_C": 0.2537,
+      "macro_supported": true,
+      "elapsed_s": 0.99,
+      "E_pi_phi_macro": 0.086372,
+      "mass_TRUE_MACRO": 0.095
+    },
+    {
+      "regime": "222",
+      "alphabets": [
+        2,
+        2,
+        2
+      ],
+      "architecture": "XOR",
+      "n_states": 8,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 1.6431,
+      "E_pi_phi_s": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "E_pi_n_D": 1.905,
+      "E_pi_n_R": 1.7805,
+      "actual_total_alpha": 5.34138,
+      "actual_share_W": 0.253,
+      "actual_share_S": 0.4941,
+      "actual_share_C": 0.253,
+      "macro_supported": true,
+      "elapsed_s": 0.52,
+      "E_pi_phi_macro": 0.351718,
+      "mass_TRUE_MACRO": 0.905
+    },
+    {
+      "regime": "222",
+      "alphabets": [
+        2,
+        2,
+        2
+      ],
+      "architecture": "W_AND_NOT_C",
+      "n_states": 8,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 1.4034,
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.233037,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.8665,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2827,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2304,
+      "macro_supported": true,
+      "elapsed_s": 0.67,
+      "E_pi_phi_macro": 0.228423,
+      "mass_TRUE_MACRO": 0.9525
+    },
+    {
+      "regime": "232",
+      "alphabets": [
+        2,
+        3,
+        2
+      ],
+      "architecture": "sum_threshold_asym",
+      "n_states": 12,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 3.2275,
+      "E_pi_phi_s": 0.205678,
+      "E_pi_Phi": 5.154227,
+      "E_pi_n_D": 3.0535,
+      "E_pi_n_R": 5.215,
+      "actual_total_alpha": 6.70975,
+      "actual_share_W": 0.2825,
+      "actual_share_S": 0.435,
+      "actual_share_C": 0.2825,
+      "macro_supported": false,
+      "elapsed_s": 0.67
+    },
+    {
+      "regime": "232",
+      "alphabets": [
+        2,
+        3,
+        2
+      ],
+      "architecture": "sum_threshold_sym",
+      "n_states": 12,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.2517,
+      "E_pi_phi_s": 0.187087,
+      "E_pi_Phi": 5.588175,
+      "E_pi_n_D": 3.715,
+      "E_pi_n_R": 7.335,
+      "actual_total_alpha": 6.91148,
+      "actual_share_W": 0.2806,
+      "actual_share_S": 0.4389,
+      "actual_share_C": 0.2806,
+      "macro_supported": false,
+      "elapsed_s": 0.64
+    },
+    {
+      "regime": "232",
+      "alphabets": [
+        2,
+        3,
+        2
+      ],
+      "architecture": "sum_threshold_strict",
+      "n_states": 12,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.2517,
+      "E_pi_phi_s": 0.187087,
+      "E_pi_Phi": 5.588175,
+      "E_pi_n_D": 3.715,
+      "E_pi_n_R": 7.335,
+      "actual_total_alpha": 6.91148,
+      "actual_share_W": 0.2806,
+      "actual_share_S": 0.4389,
+      "actual_share_C": 0.2806,
+      "macro_supported": false,
+      "elapsed_s": 0.61
+    },
+    {
+      "regime": "232",
+      "alphabets": [
+        2,
+        3,
+        2
+      ],
+      "architecture": "asymmetric_score",
+      "n_states": 12,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.6631,
+      "E_pi_phi_s": 0.100865,
+      "E_pi_Phi": 2.993075,
+      "E_pi_n_D": 2.9378,
+      "E_pi_n_R": 2.9009,
+      "actual_total_alpha": 6.55134,
+      "actual_share_W": 0.2564,
+      "actual_share_S": 0.4341,
+      "actual_share_C": 0.3095,
+      "macro_supported": false,
+      "elapsed_s": 0.52
+    },
+    {
+      "regime": "232",
+      "alphabets": [
+        2,
+        3,
+        2
+      ],
+      "architecture": "parity_rich",
+      "n_states": 12,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.033,
+      "E_pi_phi_s": 0.191271,
+      "E_pi_Phi": 4.758231,
+      "E_pi_n_D": 3.715,
+      "E_pi_n_R": 6.9015,
+      "actual_total_alpha": 6.73659,
+      "actual_share_W": 0.2812,
+      "actual_share_S": 0.4377,
+      "actual_share_C": 0.2812,
+      "macro_supported": false,
+      "elapsed_s": 0.61
+    },
+    {
+      "regime": "323",
+      "alphabets": [
+        3,
+        2,
+        3
+      ],
+      "architecture": "threshold_bottleneck",
+      "n_states": 18,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.4847,
+      "E_pi_phi_s": 0.036834,
+      "E_pi_Phi": 3.843903,
+      "E_pi_n_D": 3.0147,
+      "E_pi_n_R": 4.8731,
+      "actual_total_alpha": 5.87933,
+      "actual_share_W": 0.2758,
+      "actual_share_S": 0.4484,
+      "actual_share_C": 0.2758,
+      "macro_supported": false,
+      "elapsed_s": 1.03
+    },
+    {
+      "regime": "323",
+      "alphabets": [
+        3,
+        2,
+        3
+      ],
+      "architecture": "parity_bottleneck",
+      "n_states": 18,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 1.5387,
+      "E_pi_phi_s": 0.142574,
+      "E_pi_Phi": 2.707339,
+      "E_pi_n_D": 3.7569,
+      "E_pi_n_R": 7.0196,
+      "actual_total_alpha": 5.43435,
+      "actual_share_W": 0.2615,
+      "actual_share_S": 0.4769,
+      "actual_share_C": 0.2615,
+      "macro_supported": false,
+      "elapsed_s": 1.1
+    },
+    {
+      "regime": "323",
+      "alphabets": [
+        3,
+        2,
+        3
+      ],
+      "architecture": "veto_bottleneck",
+      "n_states": 18,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 1.5351,
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.387868,
+      "E_pi_n_D": 1.9994,
+      "E_pi_n_R": 1.7732,
+      "actual_total_alpha": 4.92556,
+      "actual_share_W": 0.2881,
+      "actual_share_S": 0.4934,
+      "actual_share_C": 0.2185,
+      "macro_supported": false,
+      "elapsed_s": 1.09
+    },
+    {
+      "regime": "333",
+      "alphabets": [
+        3,
+        3,
+        3
+      ],
+      "architecture": "mod3_sum",
+      "n_states": 27,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 3.7232,
+      "E_pi_phi_s": 0.200634,
+      "E_pi_Phi": 2.473962,
+      "E_pi_n_D": 1.9037,
+      "E_pi_n_R": 1.3013,
+      "actual_total_alpha": 8.67747,
+      "actual_share_W": 0.2519,
+      "actual_share_S": 0.4963,
+      "actual_share_C": 0.2519,
+      "macro_supported": false,
+      "elapsed_s": 2.25
+    },
+    {
+      "regime": "333",
+      "alphabets": [
+        3,
+        3,
+        3
+      ],
+      "architecture": "avg_floor",
+      "n_states": 27,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 3.4829,
+      "E_pi_phi_s": 0.159767,
+      "E_pi_Phi": 5.72848,
+      "E_pi_n_D": 3.7816,
+      "E_pi_n_R": 7.3517,
+      "actual_total_alpha": 9.02453,
+      "actual_share_W": 0.2684,
+      "actual_share_S": 0.4631,
+      "actual_share_C": 0.2684,
+      "macro_supported": false,
+      "elapsed_s": 2.19
+    },
+    {
+      "regime": "333",
+      "alphabets": [
+        3,
+        3,
+        3
+      ],
+      "architecture": "max_consensus",
+      "n_states": 27,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 3.34,
+      "E_pi_phi_s": 0.031859,
+      "E_pi_Phi": 6.100963,
+      "E_pi_n_D": 3.1924,
+      "E_pi_n_R": 5.2507,
+      "actual_total_alpha": 9.07511,
+      "actual_share_W": 0.274,
+      "actual_share_S": 0.452,
+      "actual_share_C": 0.274,
+      "macro_supported": false,
+      "elapsed_s": 2.06
+    },
+    {
+      "regime": "333",
+      "alphabets": [
+        3,
+        3,
+        3
+      ],
+      "architecture": "veto_diff",
+      "n_states": 27,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "H_pi_bits": 2.0561,
+      "E_pi_phi_s": 0.17274,
+      "E_pi_Phi": 3.325326,
+      "E_pi_n_D": 1.9037,
+      "E_pi_n_R": 1.7771,
+      "actual_total_alpha": 8.67747,
+      "actual_share_W": 0.2519,
+      "actual_share_S": 0.4963,
+      "actual_share_C": 0.2519,
+      "macro_supported": false,
+      "elapsed_s": 2.28
+    }
+  ],
+  "issues": [],
+  "fig61_path": "/workspace/foundations-pyphi-sprint/results/figures/fig61_channel_bandwidth_asymmetry.png",
+  "total_elapsed_s": 18.1
+}
