@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_guardrails_and_refusal_modes",
+   "title": "Algorithmic Guardrails and Refusal Modes",
+   "finding": "Wave 145, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. q runs over 0.0, 0.1, 0.25, 0.5, 0.75, 1.0. TM is stationary strict `TRUE_MACRO` mass in percent. `α_H = α_W + α_C`",
+   "path": "foundations/algorithmic_guardrails_and_refusal_modes",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
