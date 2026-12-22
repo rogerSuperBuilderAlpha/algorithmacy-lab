@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_reward_hacking_and_goodhart_proxy_drift_in_triads",
+   "title": "AI Reward Hacking and Goodhart Proxy Drift in Triads",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (W, S, C). 90 systems: 3 Goodhart / reward-hacking regimes × g ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0} × 5 gates, each evaluated with the minimal cm and again with cm = ones. Sequential execution (within the 2-worker cap) with per-system checkpoints",
+   "path": "foundations/ai_reward_hacking_and_goodhart_proxy_drift_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
