@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_memory_and_persistence",
+   "title": "Algorithmic Memory, Self-Loops & Stateful Mediators (IIT 4.0 2026)",
+   "finding": "Algorithmic Memory, Self-Loops & Stateful Mediators (IIT 4.0 2026)",
+   "path": "foundations/algorithmic_memory_and_persistence",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
