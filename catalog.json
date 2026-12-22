@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_protocol_and_norm_codification",
+   "title": "Explicit Human Protocols, Constitutional Rules and Peer Norms vs Algorithmic Mediation (W, S, C)",
+   "finding": "Wave 151. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 regimes x 5 S gates x r in {0, 0.1, 0.25, 0.5, 0.75, 1.0}). Max stationary residual 1.7e-15. No exceptions, warnings or non-finite values. At r = 0 all three regimes are identical (pure algorithmic mediation), as designed",
+   "path": "foundations/human_protocol_and_norm_codification",
    "reproduce": [],
    "runtime": "unregistered"
   },
