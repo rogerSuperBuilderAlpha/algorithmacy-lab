@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "explainable_ai_transparency_and_rationale_channels",
+   "title": "Explainable-AI Transparency and Rationale Channels (W, S, R, C)",
+   "finding": "results/fig111_explainable_ai_transparency_and_rationale_channels.png: 3 x 5 panels (rows = regimes), columns E_pi[phi_s], a_S + a_R and a_H, a_S and a_R, {W, C} and full complex mass, and stacked complex decompositions",
+   "path": "foundations/explainable_ai_transparency_and_rationale_channels",
    "reproduce": [],
    "runtime": "unregistered"
   },
