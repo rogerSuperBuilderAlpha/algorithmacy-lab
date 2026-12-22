@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "intermittent_connectivity_and_offline_human_sabbaticals_in_triads",
+   "title": "Intermittent Connectivity and Offline Human Sabbaticals in Triads (W, S, C)",
+   "finding": "Wave 185. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps on all nodes, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x outage fraction q in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is q",
+   "path": "foundations/intermittent_connectivity_and_offline_human_sabbaticals_in_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
