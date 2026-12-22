@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "formalism_invariance",
+   "title": "Cross-Formalism & Distance-Metric Invariance of Triadic Coordination Results (PyPhi 2.0 `main` `929093f0`, $\\varepsilon = 0.05$)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, $\\varepsilon = 0.05$. All reported runs finished with 0 issues: no crashes, no non-finite or negative values, and no ineffective config overrides",
+   "path": "foundations/formalism_invariance",
    "reproduce": [],
    "runtime": "unregistered"
   },
