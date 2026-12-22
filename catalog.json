@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "interaction_cadence_and_polling_rate",
+   "title": "Interaction Cadence, Batch vs Real-Time Polling and the Continuous-Time Lazy-Chain Limit (W, S, C)",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 90 systems. Max stationary residual 1.5e-15 (8.3e-16 at f = 0.05). No exceptions, warnings or NaNs. At f = 1 the three regimes are identical, as designed",
+   "path": "foundations/interaction_cadence_and_polling_rate",
    "reproduce": [],
    "runtime": "unregistered"
   },
