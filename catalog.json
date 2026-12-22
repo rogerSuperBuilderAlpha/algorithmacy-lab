@@ -18231,6 +18231,15 @@
   },
   {
    "kind": "foundations",
+   "id": "temporal_vs_spatial_coarse_graining",
+   "title": "Spatial vs. Temporal Coarse-Graining Duality ($P^\\tau$, $\\tau \\in \\{1..5\\}$)",
+   "finding": "We evaluate pure temporal coarse-graining ($\\mathbb{E}_\\pi[\\varphi_s^{\\mathrm{micro}}(\\tau)]$), joint spatiotemporal macro emergence ($\\mathbb{E}_\\pi[\\varphi_s^{\\mathrm{macro}}(\\tau)]$, $\\pi_{\\mathrm{TM}}(\\tau)$), full CES structure ($\\mathbb{E}_\\pi[\\Phi(\\tau)]$, mean $|D(\\tau)|$), and conditional-independence breakdown ($\\Delta_{\\mathrm{CI}}(\\tau) = \\max_{i,j}|P^\\tau_{ij} -…",
+   "path": "foundations/temporal_vs_spatial_coarse_graining",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "tractatus",
    "title": "Tractatus, in Lean 4",
    "finding": "A finite Tractarian ontology compiles in Lean 4 with no stubs. Joint negation is functionally complete, each elementary proposition in the model has probability 1/2, and the sayable propositions are exactly the bipolar ones",
