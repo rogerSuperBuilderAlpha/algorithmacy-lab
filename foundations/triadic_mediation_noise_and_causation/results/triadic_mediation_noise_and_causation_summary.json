@@ -1,0 +1,78 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "verified_source_artifacts": {
+    "wave12a_asymmetric_noise": "wave12a_18_triads_asymmetric_noise.json",
+    "wave48_o1_over_eps": "wave48a_stationary_noise_sweep.json"
+  },
+  "asymmetric_mediator_noise_fingerprint": {
+    "n_triads": 18,
+    "max_mediator_amplification_ratio": 3.02,
+    "degenerate_cyclic_min_ratio": 0.54,
+    "protocol": "hub_eps=0.15 vs leaf_eps=0.01"
+  },
+  "stationary_3era_resolution": {
+    "single_state_rho_2023_vs_2026": 0.0738,
+    "single_state_rho_30_vs_2026": -0.0402,
+    "stationary_rho_2023_vs_2026_active18": 0.9896,
+    "stationary_rho_2023_vs_2026_all25": 0.9961,
+    "stationary_rho_30_vs_2026_active18": 0.7327,
+    "stationary_rho_30_vs_2026_all25": 0.8367
+  },
+  "o1_over_eps_mediation_separation": {
+    "ats_over_gig_2026": {
+      "0.005": 37.94,
+      "0.01": 19.2,
+      "0.02": 9.83,
+      "0.05": 4.23,
+      "0.10": 2.4,
+      "0.20": 1.06
+    },
+    "ats_over_gig_2023": {
+      "0.005": 12.88,
+      "0.05": 1.69
+    }
+  },
+  "actual_causation_orthogonality": {
+    "n_transitions": 1456,
+    "rho_sum_alpha_vs_phi_s_2026_all25": 0.0698,
+    "rho_sum_alpha_vs_phi_s_2023_all25": 0.0468,
+    "rho_causal_nexus_vs_phi_s_2026_all25": 0.1589,
+    "ats_sum_alpha": 5.4429,
+    "gig_sum_alpha": 4.6297,
+    "ats_over_gig_sum_alpha": 1.1756
+  },
+  "stationary_big_phi_25forms": {
+    "rho_big_phi_vs_phi_s_2026_all25": 0.994,
+    "rho_big_phi_vs_phi_s_2026_active16": 0.9767,
+    "rho_big_phi_vs_actual_causation_all25": 0.0343,
+    "ats_triad_mediator": {
+      "E_Phi": 0.68319,
+      "D": 0.2823,
+      "R": 0.4009,
+      "R_share": 0.587
+    },
+    "gig_false_dyad": {
+      "E_Phi": 0.2012,
+      "D": 0.1191,
+      "R": 0.0821,
+      "R_share": 0.408
+    },
+    "ats_over_gig_big_phi": 3.3956
+  },
+  "mediator_bandwidth_relational_crossover_n3": {
+    "kS_2_lossy": {
+      "R_share": 0.587
+    },
+    "kS_3_lossy": {
+      "R_share": 0.566
+    },
+    "kS_4_lossless": {
+      "D_share": 0.522,
+      "R_share": 0.478,
+      "abs_D": 4.0,
+      "abs_R": 6.0
+    },
+    "bandwidth_big_phi_multiplier": 11.85
+  }
+}

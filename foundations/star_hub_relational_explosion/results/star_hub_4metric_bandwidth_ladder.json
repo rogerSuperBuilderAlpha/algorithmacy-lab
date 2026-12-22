@@ -1,0 +1,65 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "p0": 0.85,
+  "rows": [
+    {
+      "kH": 2,
+      "alphabet": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "e_phi_s": 0.01222,
+      "e_big_phi": 1.9127,
+      "pct_r": 84.2,
+      "peak_m_in": 0.0324,
+      "e_sum_alpha": 7.53206
+    },
+    {
+      "kH": 3,
+      "alphabet": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "e_phi_s": 0.03693,
+      "e_big_phi": 5.3695,
+      "pct_r": 86.6,
+      "peak_m_in": 0.0,
+      "e_sum_alpha": 9.01578
+    },
+    {
+      "kH": 4,
+      "alphabet": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "e_phi_s": 0.20607,
+      "e_big_phi": 10.6143,
+      "pct_r": 79.3,
+      "peak_m_in": 0.32748,
+      "e_sum_alpha": 10.00172
+    },
+    {
+      "kH": 8,
+      "alphabet": [
+        8,
+        2,
+        2,
+        2
+      ],
+      "e_phi_s": 0.296,
+      "e_big_phi": 49.0257,
+      "pct_r": 83.82,
+      "peak_m_in": 0.0,
+      "e_sum_alpha": 18.05494
+    }
+  ],
+  "bipartite_parity_law": "Universal [+, 0, +, 0] across tau=1..4 for kH in {2,3,4,8}; 3.07x odd-lag resonance on kH=8 at tau=3."
+}

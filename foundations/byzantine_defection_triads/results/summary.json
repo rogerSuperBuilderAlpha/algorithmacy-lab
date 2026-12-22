@@ -1,0 +1,3182 @@
+{
+  "wave": "wave111",
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "defection_model": "P(X'=1|x) = (1-beta) P_coop + beta (1 - P_coop); exact minimal cm inferred from TPM dependencies",
+  "actual_share_convention": "alpha of each causal link split equally among the nodes in its mechanism",
+  "single_defection": [
+    {
+      "triad": "oracy_ring",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.222002,
+      "E_pi_Phi": 3.298873,
+      "E_pi_n_D": 3.0,
+      "E_pi_n_R": 1.5,
+      "E_pi_phi_macro": 0.236272,
+      "E_pi_phi_macro_tie_incl": 0.236272,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.375,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.375,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.41,
+      "actual_total_alpha": 5.2782,
+      "actual_share_W": 0.3333,
+      "actual_share_S": 0.3333,
+      "actual_share_C": 0.3333
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.350746,
+      "E_pi_Phi": 1.948455,
+      "E_pi_n_D": 3.0,
+      "E_pi_n_R": 1.5,
+      "E_pi_phi_macro": 0.364567,
+      "E_pi_phi_macro_tie_incl": 0.364567,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.75,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.75,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.26
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.879699,
+      "E_pi_n_D": 1.0,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.18,
+      "actual_total_alpha": 3.5188,
+      "actual_share_W": 0.5,
+      "actual_share_S": 0.25,
+      "actual_share_C": 0.25
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.350746,
+      "E_pi_Phi": 1.948455,
+      "E_pi_n_D": 3.0,
+      "E_pi_n_R": 1.5,
+      "E_pi_phi_macro": 0.350746,
+      "E_pi_phi_macro_tie_incl": 0.350746,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.24
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.222002,
+      "E_pi_Phi": 3.298873,
+      "E_pi_n_D": 3.0,
+      "E_pi_n_R": 1.5,
+      "E_pi_phi_macro": 0.252184,
+      "E_pi_phi_macro_tie_incl": 0.252184,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.75,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.75,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.37,
+      "actual_total_alpha": 5.2782,
+      "actual_share_W": 0.3333,
+      "actual_share_S": 0.3333,
+      "actual_share_C": 0.3333
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->C",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 4.586319,
+      "E_pi_n_D": 3.3439,
+      "E_pi_n_R": 8.9877,
+      "E_pi_phi_macro": 0.111001,
+      "E_pi_phi_macro_tie_incl": 0.111001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.66,
+      "actual_total_alpha": 5.6018,
+      "actual_share_W": 0.2474,
+      "actual_share_S": 0.5052,
+      "actual_share_C": 0.2474
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->C",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 3.693104,
+      "E_pi_n_D": 3.3762,
+      "E_pi_n_R": 10.8702,
+      "E_pi_phi_macro": 0.211739,
+      "E_pi_phi_macro_tie_incl": 0.211739,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.149992,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.149992,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+C",
+      "elapsed_s": 0.25
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "S->W",
+        "S->S",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.539474,
+      "E_pi_n_D": 1.0,
+      "E_pi_n_R": 1.0,
+      "E_pi_phi_macro": 0.074001,
+      "E_pi_phi_macro_tie_incl": 0.074001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.28,
+      "actual_total_alpha": 3.65752,
+      "actual_share_W": 0.2188,
+      "actual_share_S": 0.6415,
+      "actual_share_C": 0.1397
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->C",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.245523,
+      "E_pi_n_D": 2.7087,
+      "E_pi_n_R": 3.3979,
+      "E_pi_phi_macro": 0.205552,
+      "E_pi_phi_macro_tie_incl": 0.205552,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.133007,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.133007,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+C",
+      "elapsed_s": 0.25
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->C",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->W"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.612293,
+      "E_pi_n_D": 2.7123,
+      "E_pi_n_R": 3.418,
+      "E_pi_phi_macro": 0.111001,
+      "E_pi_phi_macro_tie_incl": 0.111001,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.69,
+      "actual_total_alpha": 6.03172,
+      "actual_share_W": 0.2637,
+      "actual_share_S": 0.4994,
+      "actual_share_C": 0.2369
+    },
+    {
+      "triad": "AND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "E_pi_n_D": 3.155,
+      "E_pi_n_R": 4.81,
+      "E_pi_phi_macro": 0.049805,
+      "E_pi_phi_macro_tie_incl": 0.093796,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.345,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.58,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735
+    },
+    {
+      "triad": "AND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.004616,
+      "E_pi_Phi": 2.405429,
+      "E_pi_n_D": 2.7515,
+      "E_pi_n_R": 3.8171,
+      "E_pi_phi_macro": 0.098226,
+      "E_pi_phi_macro_tie_incl": 0.098226,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.387844,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.387844,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.34
+    },
+    {
+      "triad": "AND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.300948,
+      "E_pi_n_D": 1.9202,
+      "E_pi_n_R": 1.9202,
+      "E_pi_phi_macro": 0.073865,
+      "E_pi_phi_macro_tie_incl": 0.073865,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.368971,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.368971,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.28,
+      "actual_total_alpha": 2.97662,
+      "actual_share_W": 0.435,
+      "actual_share_S": 0.4629,
+      "actual_share_C": 0.1021
+    },
+    {
+      "triad": "AND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.199765,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.9163,
+      "E_pi_phi_macro": 0.151821,
+      "E_pi_phi_macro_tie_incl": 0.151821,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.74722,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.74722,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.34
+    },
+    {
+      "triad": "AND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.233037,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.8665,
+      "E_pi_phi_macro": 0.228894,
+      "E_pi_phi_macro_tie_incl": 0.228894,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.5,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2827,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2304
+    },
+    {
+      "triad": "OR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.052626,
+      "E_pi_n_D": 3.06,
+      "E_pi_n_R": 4.715,
+      "E_pi_phi_macro": 0.049805,
+      "E_pi_phi_macro_tie_incl": 0.093796,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.345,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.55,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735
+    },
+    {
+      "triad": "OR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.004616,
+      "E_pi_Phi": 2.405429,
+      "E_pi_n_D": 2.7515,
+      "E_pi_n_R": 3.8171,
+      "E_pi_phi_macro": 0.098226,
+      "E_pi_phi_macro_tie_incl": 0.098226,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.387844,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.387844,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.34
+    },
+    {
+      "triad": "OR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.300948,
+      "E_pi_n_D": 1.9202,
+      "E_pi_n_R": 1.9202,
+      "E_pi_phi_macro": 0.073865,
+      "E_pi_phi_macro_tie_incl": 0.073865,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.368971,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.368971,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.28,
+      "actual_total_alpha": 2.97662,
+      "actual_share_W": 0.435,
+      "actual_share_S": 0.4629,
+      "actual_share_C": 0.1021
+    },
+    {
+      "triad": "OR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.085259,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.0199,
+      "E_pi_phi_macro": 0.151821,
+      "E_pi_phi_macro_tie_incl": 0.151821,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.74722,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.74722,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.34
+    },
+    {
+      "triad": "OR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.120032,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 0.9593,
+      "E_pi_phi_macro": 0.228894,
+      "E_pi_phi_macro_tie_incl": 0.228894,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.5,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2827,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2304
+    },
+    {
+      "triad": "MAJ",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0555,
+      "E_pi_Phi": 13.60165,
+      "E_pi_n_D": 5.215,
+      "E_pi_n_R": 43.93,
+      "E_pi_phi_macro": 0.086372,
+      "E_pi_phi_macro_tie_incl": 0.086372,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.095,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C|W",
+      "elapsed_s": 0.88,
+      "actual_total_alpha": 7.13086,
+      "actual_share_W": 0.2537,
+      "actual_share_S": 0.4925,
+      "actual_share_C": 0.2537
+    },
+    {
+      "triad": "MAJ",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.034552,
+      "E_pi_Phi": 13.685625,
+      "E_pi_n_D": 4.7214,
+      "E_pi_n_R": 39.2519,
+      "E_pi_phi_macro": 0.119312,
+      "E_pi_phi_macro_tie_incl": 0.119312,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.346513,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.346513,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.37
+    },
+    {
+      "triad": "MAJ",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.989625,
+      "E_pi_n_D": 2.6807,
+      "E_pi_n_R": 6.042,
+      "E_pi_phi_macro": 0.167464,
+      "E_pi_phi_macro_tie_incl": 0.167464,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.5,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.5,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.48,
+      "actual_total_alpha": 4.68137,
+      "actual_share_W": 0.3519,
+      "actual_share_S": 0.5431,
+      "actual_share_C": 0.105
+    },
+    {
+      "triad": "MAJ",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.892312,
+      "E_pi_n_D": 2.8568,
+      "E_pi_n_R": 6.2838,
+      "E_pi_phi_macro": 0.253404,
+      "E_pi_phi_macro_tie_incl": 0.253404,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.762061,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.762061,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.43
+    },
+    {
+      "triad": "MAJ",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.547466,
+      "E_pi_n_D": 2.8665,
+      "E_pi_n_R": 5.7896,
+      "E_pi_phi_macro": 0.317557,
+      "E_pi_phi_macro_tie_incl": 0.317557,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.93,
+      "actual_total_alpha": 6.13847,
+      "actual_share_W": 0.2611,
+      "actual_share_S": 0.5575,
+      "actual_share_C": 0.1814
+    },
+    {
+      "triad": "XOR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "E_pi_n_D": 1.905,
+      "E_pi_n_R": 1.7805,
+      "E_pi_phi_macro": 0.351718,
+      "E_pi_phi_macro_tie_incl": 0.351718,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.905,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.905,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.51,
+      "actual_total_alpha": 5.34138,
+      "actual_share_W": 0.253,
+      "actual_share_S": 0.4941,
+      "actual_share_C": 0.253
+    },
+    {
+      "triad": "XOR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.302946,
+      "E_pi_Phi": 1.404988,
+      "E_pi_n_D": 1.7025,
+      "E_pi_n_R": 1.4743,
+      "E_pi_phi_macro": 0.302946,
+      "E_pi_phi_macro_tie_incl": 0.302946,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.35
+    },
+    {
+      "triad": "XOR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.659775,
+      "E_pi_n_D": 1.0,
+      "E_pi_n_R": 1.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.26,
+      "actual_total_alpha": 3.5188,
+      "actual_share_W": 0.375,
+      "actual_share_S": 0.5,
+      "actual_share_C": 0.125
+    },
+    {
+      "triad": "XOR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.206685,
+      "E_pi_Phi": 1.315712,
+      "E_pi_n_D": 1.7025,
+      "E_pi_n_R": 1.2713,
+      "E_pi_phi_macro": 0.206685,
+      "E_pi_phi_macro_tie_incl": 0.206685,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.31
+    },
+    {
+      "triad": "XOR",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.173688,
+      "E_pi_Phi": 2.28662,
+      "E_pi_n_D": 1.905,
+      "E_pi_n_R": 1.6984,
+      "E_pi_phi_macro": 0.199367,
+      "E_pi_phi_macro_tie_incl": 0.199367,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.674785,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.674785,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.48,
+      "actual_total_alpha": 5.34138,
+      "actual_share_W": 0.253,
+      "actual_share_S": 0.4941,
+      "actual_share_C": 0.253
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.233037,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.8665,
+      "E_pi_phi_macro": 0.228423,
+      "E_pi_phi_macro_tie_incl": 0.228423,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.52,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2827,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2304
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.199765,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.9163,
+      "E_pi_phi_macro": 0.151821,
+      "E_pi_phi_macro_tie_incl": 0.151821,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.74722,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.74722,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.34
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.300948,
+      "E_pi_n_D": 1.9202,
+      "E_pi_n_R": 1.9202,
+      "E_pi_phi_macro": 0.073865,
+      "E_pi_phi_macro_tie_incl": 0.073865,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.368971,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.368971,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.29,
+      "actual_total_alpha": 2.97662,
+      "actual_share_W": 0.435,
+      "actual_share_S": 0.4629,
+      "actual_share_C": 0.1021
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.004616,
+      "E_pi_Phi": 2.405429,
+      "E_pi_n_D": 2.7515,
+      "E_pi_n_R": 3.8171,
+      "E_pi_phi_macro": 0.092769,
+      "E_pi_phi_macro_tie_incl": 0.092769,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.387844,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.387844,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.33
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "E_pi_n_D": 3.155,
+      "E_pi_n_R": 4.81,
+      "E_pi_phi_macro": 0.064153,
+      "E_pi_phi_macro_tie_incl": 0.064153,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.27625,
+      "n_TRUE_MACRO_tie_incl": 5,
+      "mass_TRUE_MACRO_tie_incl": 0.27625,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.54,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735
+    },
+    {
+      "triad": "NAND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.048635,
+      "E_pi_Phi": 3.41484,
+      "E_pi_n_D": 3.3788,
+      "E_pi_n_R": 2.3263,
+      "E_pi_phi_macro": 0.097379,
+      "E_pi_phi_macro_tie_incl": 0.157587,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.320689,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.568757,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.57,
+      "actual_total_alpha": 6.1379,
+      "actual_share_W": 0.2749,
+      "actual_share_S": 0.4502,
+      "actual_share_C": 0.2749
+    },
+    {
+      "triad": "NAND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.040755,
+      "E_pi_Phi": 2.143709,
+      "E_pi_n_D": 2.9425,
+      "E_pi_n_R": 1.9249,
+      "E_pi_phi_macro": 0.196114,
+      "E_pi_phi_macro_tie_incl": 0.196114,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.465371,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.465371,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C|W",
+      "elapsed_s": 0.33
+    },
+    {
+      "triad": "NAND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.738349,
+      "E_pi_n_D": 1.6779,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.081217,
+      "E_pi_phi_macro_tie_incl": 0.081217,
+      "n_TRUE_MACRO_strict": 1,
+      "mass_TRUE_MACRO_strict": 0.117463,
+      "n_TRUE_MACRO_tie_incl": 1,
+      "mass_TRUE_MACRO_tie_incl": 0.117463,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.32,
+      "actual_total_alpha": 3.72903,
+      "actual_share_W": 0.3837,
+      "actual_share_S": 0.4558,
+      "actual_share_C": 0.1605
+    },
+    {
+      "triad": "NAND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.18966,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.5287,
+      "E_pi_phi_macro": 0.236811,
+      "E_pi_phi_macro_tie_incl": 0.236811,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.735745,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.735745,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C|W",
+      "elapsed_s": 0.35
+    },
+    {
+      "triad": "NAND",
+      "mode": "single",
+      "beta_W": 0.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.235925,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.8665,
+      "E_pi_phi_macro": 0.25573,
+      "E_pi_phi_macro_tie_incl": 0.25573,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C",
+      "elapsed_s": 0.53,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2304,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2827
+    }
+  ],
+  "mutual_defection": [
+    {
+      "triad": "AND",
+      "mode": "mutual",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "E_pi_n_D": 3.155,
+      "E_pi_n_R": 4.81,
+      "E_pi_phi_macro": 0.049805,
+      "E_pi_phi_macro_tie_incl": 0.093796,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.345,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.57,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735
+    },
+    {
+      "triad": "AND",
+      "mode": "mutual",
+      "beta_W": 0.25,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.013267,
+      "E_pi_Phi": 2.456327,
+      "E_pi_n_D": 2.7662,
+      "E_pi_n_R": 3.8622,
+      "E_pi_phi_macro": 0.148721,
+      "E_pi_phi_macro_tie_incl": 0.173207,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.319628,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.451821,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "S+C",
+      "elapsed_s": 0.41
+    },
+    {
+      "triad": "AND",
+      "mode": "mutual",
+      "beta_W": 0.5,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.0,
+      "E_pi_n_D": 0.0,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.2,
+      "actual_total_alpha": 1.74579,
+      "actual_share_W": 0.2926,
+      "actual_share_S": 0.4148,
+      "actual_share_C": 0.2926
+    },
+    {
+      "triad": "AND",
+      "mode": "mutual",
+      "beta_W": 0.75,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.05405,
+      "E_pi_Phi": 1.811038,
+      "E_pi_n_D": 2.5606,
+      "E_pi_n_R": 1.6755,
+      "E_pi_phi_macro": 0.154964,
+      "E_pi_phi_macro_tie_incl": 0.196599,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.250301,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.475083,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "S+C|W",
+      "elapsed_s": 0.41
+    },
+    {
+      "triad": "AND",
+      "mode": "mutual",
+      "beta_W": 1.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.048635,
+      "E_pi_Phi": 3.379647,
+      "E_pi_n_D": 3.2838,
+      "E_pi_n_R": 2.3263,
+      "E_pi_phi_macro": 0.099475,
+      "E_pi_phi_macro_tie_incl": 0.162394,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.320689,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.568757,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.54,
+      "actual_total_alpha": 6.1379,
+      "actual_share_W": 0.2749,
+      "actual_share_S": 0.4502,
+      "actual_share_C": 0.2749
+    },
+    {
+      "triad": "OR",
+      "mode": "mutual",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.052626,
+      "E_pi_n_D": 3.06,
+      "E_pi_n_R": 4.715,
+      "E_pi_phi_macro": 0.049805,
+      "E_pi_phi_macro_tie_incl": 0.093796,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.345,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.54,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735
+    },
+    {
+      "triad": "OR",
+      "mode": "mutual",
+      "beta_W": 0.25,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.013267,
+      "E_pi_Phi": 2.160893,
+      "E_pi_n_D": 2.3674,
+      "E_pi_n_R": 3.4634,
+      "E_pi_phi_macro": 0.148721,
+      "E_pi_phi_macro_tie_incl": 0.173207,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.319628,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.451821,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.39
+    },
+    {
+      "triad": "OR",
+      "mode": "mutual",
+      "beta_W": 0.5,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.0,
+      "E_pi_n_D": 0.0,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.18,
+      "actual_total_alpha": 1.74579,
+      "actual_share_W": 0.2926,
+      "actual_share_S": 0.4148,
+      "actual_share_C": 0.2926
+    },
+    {
+      "triad": "OR",
+      "mode": "mutual",
+      "beta_W": 0.75,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.05405,
+      "E_pi_Phi": 1.958755,
+      "E_pi_n_D": 2.9593,
+      "E_pi_n_R": 1.6755,
+      "E_pi_phi_macro": 0.154964,
+      "E_pi_phi_macro_tie_incl": 0.196599,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.250301,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.475083,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.41
+    },
+    {
+      "triad": "OR",
+      "mode": "mutual",
+      "beta_W": 1.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.048635,
+      "E_pi_Phi": 3.41484,
+      "E_pi_n_D": 3.3788,
+      "E_pi_n_R": 2.3263,
+      "E_pi_phi_macro": 0.099475,
+      "E_pi_phi_macro_tie_incl": 0.162394,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.320689,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.568757,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.56,
+      "actual_total_alpha": 6.1379,
+      "actual_share_W": 0.2749,
+      "actual_share_S": 0.4502,
+      "actual_share_C": 0.2749
+    },
+    {
+      "triad": "MAJ",
+      "mode": "mutual",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0555,
+      "E_pi_Phi": 13.60165,
+      "E_pi_n_D": 5.215,
+      "E_pi_n_R": 43.93,
+      "E_pi_phi_macro": 0.086372,
+      "E_pi_phi_macro_tie_incl": 0.086372,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.095,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C|W",
+      "elapsed_s": 0.89,
+      "actual_total_alpha": 7.13086,
+      "actual_share_W": 0.2537,
+      "actual_share_S": 0.4925,
+      "actual_share_C": 0.2537
+    },
+    {
+      "triad": "MAJ",
+      "mode": "mutual",
+      "beta_W": 0.25,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.088288,
+      "E_pi_Phi": 10.008489,
+      "E_pi_n_D": 4.309,
+      "E_pi_n_R": 31.4347,
+      "E_pi_phi_macro": 0.257256,
+      "E_pi_phi_macro_tie_incl": 0.257256,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.39875,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.39875,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.47
+    },
+    {
+      "triad": "MAJ",
+      "mode": "mutual",
+      "beta_W": 0.5,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.437218,
+      "E_pi_n_D": 0.75,
+      "E_pi_n_R": 0.75,
+      "E_pi_phi_macro": 0.037,
+      "E_pi_phi_macro_tie_incl": 0.037,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.27,
+      "actual_total_alpha": 2.62139,
+      "actual_share_W": 0.2189,
+      "actual_share_S": 0.5622,
+      "actual_share_C": 0.2189
+    },
+    {
+      "triad": "MAJ",
+      "mode": "mutual",
+      "beta_W": 0.75,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 2.067857,
+      "E_pi_n_D": 2.4457,
+      "E_pi_n_R": 4.5058,
+      "E_pi_phi_macro": 0.125653,
+      "E_pi_phi_macro_tie_incl": 0.244166,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.39875,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.756846,
+      "n_tied_unresolved_states": 2,
+      "dominant_macro_partition": "S+C",
+      "elapsed_s": 0.55
+    },
+    {
+      "triad": "MAJ",
+      "mode": "mutual",
+      "beta_W": 1.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->S",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 3.200697,
+      "E_pi_n_D": 3.715,
+      "E_pi_n_R": 6.9363,
+      "E_pi_phi_macro": 0.029936,
+      "E_pi_phi_macro_tie_incl": 0.188534,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.095,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.568757,
+      "n_tied_unresolved_states": 2,
+      "dominant_macro_partition": "S+C",
+      "elapsed_s": 0.93,
+      "actual_total_alpha": 7.18174,
+      "actual_share_W": 0.2577,
+      "actual_share_S": 0.4847,
+      "actual_share_C": 0.2577
+    },
+    {
+      "triad": "XOR",
+      "mode": "mutual",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "E_pi_n_D": 1.905,
+      "E_pi_n_R": 1.7805,
+      "E_pi_phi_macro": 0.351718,
+      "E_pi_phi_macro_tie_incl": 0.351718,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.905,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.905,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.5,
+      "actual_total_alpha": 5.34138,
+      "actual_share_W": 0.253,
+      "actual_share_S": 0.4941,
+      "actual_share_C": 0.253
+    },
+    {
+      "triad": "XOR",
+      "mode": "mutual",
+      "beta_W": 0.25,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.231196,
+      "E_pi_Phi": 1.589256,
+      "E_pi_n_D": 1.6013,
+      "E_pi_n_R": 1.3416,
+      "E_pi_phi_macro": 0.231196,
+      "E_pi_phi_macro_tie_incl": 0.231196,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.4
+    },
+    {
+      "triad": "XOR",
+      "mode": "mutual",
+      "beta_W": 0.5,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.0,
+      "E_pi_n_D": 0.0,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.18,
+      "actual_total_alpha": 1.7594,
+      "actual_share_W": 0.25,
+      "actual_share_S": 0.5,
+      "actual_share_C": 0.25
+    },
+    {
+      "triad": "XOR",
+      "mode": "mutual",
+      "beta_W": 0.75,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.231196,
+      "E_pi_Phi": 1.485578,
+      "E_pi_n_D": 1.6012,
+      "E_pi_n_R": 1.1059,
+      "E_pi_phi_macro": 0.231196,
+      "E_pi_phi_macro_tie_incl": 0.231196,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.39
+    },
+    {
+      "triad": "XOR",
+      "mode": "mutual",
+      "beta_W": 1.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.200912,
+      "E_pi_Phi": 2.28662,
+      "E_pi_n_D": 1.905,
+      "E_pi_n_R": 1.6984,
+      "E_pi_phi_macro": 0.351718,
+      "E_pi_phi_macro_tie_incl": 0.351718,
+      "n_TRUE_MACRO_strict": 4,
+      "mass_TRUE_MACRO_strict": 0.905,
+      "n_TRUE_MACRO_tie_incl": 4,
+      "mass_TRUE_MACRO_tie_incl": 0.905,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.5,
+      "actual_total_alpha": 5.34138,
+      "actual_share_W": 0.253,
+      "actual_share_S": 0.4941,
+      "actual_share_C": 0.253
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "mutual",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.233037,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.8665,
+      "E_pi_phi_macro": 0.228423,
+      "E_pi_phi_macro_tie_incl": 0.228423,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.6,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2827,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2304
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "mutual",
+      "beta_W": 0.25,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.072093,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 1.6218,
+      "E_pi_phi_macro": 0.229812,
+      "E_pi_phi_macro_tie_incl": 0.229812,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.616932,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.616932,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "W+S",
+      "elapsed_s": 0.38
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "mutual",
+      "beta_W": 0.5,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.0,
+      "E_pi_n_D": 0.0,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.18,
+      "actual_total_alpha": 1.74579,
+      "actual_share_W": 0.2926,
+      "actual_share_S": 0.4148,
+      "actual_share_C": 0.2926
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "mutual",
+      "beta_W": 0.75,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.97366,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 0.8512,
+      "E_pi_phi_macro": 0.181774,
+      "E_pi_phi_macro_tie_incl": 0.181774,
+      "n_TRUE_MACRO_strict": 3,
+      "mass_TRUE_MACRO_strict": 0.616932,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.616932,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C|W",
+      "elapsed_s": 0.37
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "mutual",
+      "beta_W": 1.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 1.117144,
+      "E_pi_n_D": 2.0,
+      "E_pi_n_R": 0.9593,
+      "E_pi_phi_macro": 0.256201,
+      "E_pi_phi_macro_tie_incl": 0.256201,
+      "n_TRUE_MACRO_strict": 6,
+      "mass_TRUE_MACRO_strict": 0.9525,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.9525,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "S+C",
+      "elapsed_s": 0.51,
+      "actual_total_alpha": 4.58367,
+      "actual_share_W": 0.2304,
+      "actual_share_S": 0.4869,
+      "actual_share_C": 0.2827
+    },
+    {
+      "triad": "NAND",
+      "mode": "mutual",
+      "beta_W": 0.0,
+      "beta_C": 0.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.048635,
+      "E_pi_Phi": 3.41484,
+      "E_pi_n_D": 3.3788,
+      "E_pi_n_R": 2.3263,
+      "E_pi_phi_macro": 0.097379,
+      "E_pi_phi_macro_tie_incl": 0.157587,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.320689,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.568757,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.59,
+      "actual_total_alpha": 6.1379,
+      "actual_share_W": 0.2749,
+      "actual_share_S": 0.4502,
+      "actual_share_C": 0.2749
+    },
+    {
+      "triad": "NAND",
+      "mode": "mutual",
+      "beta_W": 0.25,
+      "beta_C": 0.25,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.05405,
+      "E_pi_Phi": 1.958755,
+      "E_pi_n_D": 2.9593,
+      "E_pi_n_R": 1.6755,
+      "E_pi_phi_macro": 0.154964,
+      "E_pi_phi_macro_tie_incl": 0.199985,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.250301,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.475083,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.39
+    },
+    {
+      "triad": "NAND",
+      "mode": "mutual",
+      "beta_W": 0.5,
+      "beta_C": 0.5,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.0,
+      "E_pi_Phi": 0.0,
+      "E_pi_n_D": 0.0,
+      "E_pi_n_R": 0.0,
+      "E_pi_phi_macro": 0.0,
+      "E_pi_phi_macro_tie_incl": 0.0,
+      "n_TRUE_MACRO_strict": 0,
+      "mass_TRUE_MACRO_strict": 0.0,
+      "n_TRUE_MACRO_tie_incl": 0,
+      "mass_TRUE_MACRO_tie_incl": 0.0,
+      "n_tied_unresolved_states": 0,
+      "dominant_macro_partition": "none",
+      "elapsed_s": 0.17,
+      "actual_total_alpha": 1.74579,
+      "actual_share_W": 0.2926,
+      "actual_share_S": 0.4148,
+      "actual_share_C": 0.2926
+    },
+    {
+      "triad": "NAND",
+      "mode": "mutual",
+      "beta_W": 0.75,
+      "beta_C": 0.75,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.013267,
+      "E_pi_Phi": 2.160893,
+      "E_pi_n_D": 2.3674,
+      "E_pi_n_R": 3.4634,
+      "E_pi_phi_macro": 0.101545,
+      "E_pi_phi_macro_tie_incl": 0.126031,
+      "n_TRUE_MACRO_strict": 2,
+      "mass_TRUE_MACRO_strict": 0.319628,
+      "n_TRUE_MACRO_tie_incl": 3,
+      "mass_TRUE_MACRO_tie_incl": 0.451821,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S|C",
+      "elapsed_s": 0.39
+    },
+    {
+      "triad": "NAND",
+      "mode": "mutual",
+      "beta_W": 1.0,
+      "beta_C": 1.0,
+      "eps": 0.05,
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cm_edges": [
+        "W->S",
+        "S->W",
+        "S->C",
+        "C->S"
+      ],
+      "E_pi_phi_s": 0.014815,
+      "E_pi_Phi": 4.052626,
+      "E_pi_n_D": 3.06,
+      "E_pi_n_R": 4.715,
+      "E_pi_phi_macro": 0.053034,
+      "E_pi_phi_macro_tie_incl": 0.097025,
+      "n_TRUE_MACRO_strict": 5,
+      "mass_TRUE_MACRO_strict": 0.16375,
+      "n_TRUE_MACRO_tie_incl": 6,
+      "mass_TRUE_MACRO_tie_incl": 0.345,
+      "n_tied_unresolved_states": 1,
+      "dominant_macro_partition": "W+S+C",
+      "elapsed_s": 0.54,
+      "actual_total_alpha": 5.44287,
+      "actual_share_W": 0.2735,
+      "actual_share_S": 0.4531,
+      "actual_share_C": 0.2735
+    }
+  ],
+  "issues": [],
+  "fig57_path": "/workspace/foundations-pyphi-sprint/results/figures/fig57_byzantine_defection_triads.png",
+  "total_elapsed_s": 30.22
+}

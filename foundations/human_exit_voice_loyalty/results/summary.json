@@ -1,0 +1,7053 @@
+{
+  "study": "wave120_human_exit_voice_loyalty",
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "eps": 0.05,
+  "definitions": {
+    "exit": "P(H'=1) = (1-p_exit) P_base + p_exit * H_t, then channel noise eps",
+    "voice": "humans' base targets blended toward peer copy: W' <- C_t, C' <- W_t, weight gamma",
+    "TM_strict": "macro.complexes listed top complex is macro and beats micro triad",
+    "TM_lenient": "strict, or unresolved tie whose best record is macro and beats micro triad",
+    "TM_valid_systems": "macro.valid_systems: every tied top system is macro and beats micro triad",
+    "actual_shares": "stationary-weighted actual.account over all transitions, alpha split equally over mechanism nodes"
+  },
+  "mode_A_unilateral_exit": [
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.278197,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.333333,
+      "alpha_S": 0.333333,
+      "alpha_C": 0.333333,
+      "alpha_human": 0.666667,
+      "alpha_total": 5.278197,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.162362,
+        0.087638,
+        0.162362,
+        0.087638,
+        0.087638,
+        0.162362,
+        0.087638,
+        0.162362
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.987664,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.155618,
+      "alpha_W": 0.321147,
+      "alpha_S": 0.332724,
+      "alpha_C": 0.346129,
+      "alpha_human": 0.667276,
+      "alpha_total": 5.287861,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.18949,
+        0.06051,
+        0.18949,
+        0.06051,
+        0.06051,
+        0.18949,
+        0.06051,
+        0.18949
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.645144,
+      "pi_TM_strict": 0.757962,
+      "pi_TM_lenient_tie_inclusive": 0.757962,
+      "pi_TM_valid_systems": 0.757962,
+      "E_pi_delta_phi_valid": 0.187116,
+      "alpha_W": 0.301951,
+      "alpha_S": 0.325632,
+      "alpha_C": 0.372417,
+      "alpha_human": 0.674368,
+      "alpha_total": 5.403032,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.757962
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.210084,
+        0.039916,
+        0.210084,
+        0.039916,
+        0.039916,
+        0.210084,
+        0.039916,
+        0.210084
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.764257,
+      "pi_TM_strict": 1.0,
+      "pi_TM_lenient_tie_inclusive": 1.0,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.388638,
+      "alpha_W": 0.271327,
+      "alpha_S": 0.311371,
+      "alpha_C": 0.417302,
+      "alpha_human": 0.688629,
+      "alpha_total": 5.650499,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          1.0
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.220219,
+        0.029781,
+        0.220219,
+        0.029781,
+        0.029781,
+        0.220219,
+        0.029781,
+        0.220219
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.817632,
+      "pi_TM_strict": 0.880878,
+      "pi_TM_lenient_tie_inclusive": 0.880878,
+      "pi_TM_valid_systems": 0.880878,
+      "E_pi_delta_phi_valid": 0.263939,
+      "alpha_W": 0.224557,
+      "alpha_S": 0.318765,
+      "alpha_C": 0.456678,
+      "alpha_human": 0.681235,
+      "alpha_total": 5.519424,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.880878
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.224157,
+        0.025843,
+        0.224157,
+        0.025843,
+        0.025843,
+        0.224157,
+        0.025843,
+        0.224157
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.281718,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.083187,
+      "alpha_W": 0.193229,
+      "alpha_S": 0.324789,
+      "alpha_C": 0.481981,
+      "alpha_human": 0.675211,
+      "alpha_total": 5.417047,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.22625,
+        0.02375,
+        0.22625,
+        0.02375,
+        0.02375,
+        0.22625,
+        0.02375,
+        0.22625
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.016269,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.17061,
+      "alpha_S": 0.32939,
+      "alpha_C": 0.5,
+      "alpha_human": 0.67061,
+      "alpha_total": 5.34138,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.439318,
+        0.027923,
+        0.224549,
+        0.103037,
+        0.027923,
+        0.004836,
+        0.103037,
+        0.069377
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.586319,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.111001,
+      "alpha_W": 0.247394,
+      "alpha_S": 0.505211,
+      "alpha_C": 0.247394,
+      "alpha_human": 0.494789,
+      "alpha_total": 5.601799,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.437729,
+        0.026423,
+        0.249519,
+        0.077439,
+        0.029484,
+        0.006364,
+        0.07753,
+        0.095512
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.410063,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.118105,
+      "alpha_W": 0.239106,
+      "alpha_S": 0.495388,
+      "alpha_C": 0.265506,
+      "alpha_human": 0.504612,
+      "alpha_total": 5.667941,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.433205,
+        0.02503,
+        0.269092,
+        0.05652,
+        0.033947,
+        0.007818,
+        0.056806,
+        0.117582
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 7.002196,
+      "pi_TM_strict": 0.386674,
+      "pi_TM_lenient_tie_inclusive": 0.386674,
+      "pi_TM_valid_systems": 0.386674,
+      "E_pi_delta_phi_valid": 0.137163,
+      "alpha_W": 0.227497,
+      "alpha_S": 0.476502,
+      "alpha_C": 0.296002,
+      "alpha_human": 0.523498,
+      "alpha_total": 5.817937,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.386674
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.418994,
+        0.023328,
+        0.28222,
+        0.039097,
+        0.047965,
+        0.009712,
+        0.040006,
+        0.138678
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.237087,
+      "pi_TM_strict": 0.459994,
+      "pi_TM_lenient_tie_inclusive": 0.459994,
+      "pi_TM_valid_systems": 0.459994,
+      "E_pi_delta_phi_valid": 0.234581,
+      "alpha_W": 0.206892,
+      "alpha_S": 0.45408,
+      "alpha_C": 0.339028,
+      "alpha_human": 0.54592,
+      "alpha_total": 5.825146,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.459994
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.385437,
+        0.021083,
+        0.279794,
+        0.029865,
+        0.080998,
+        0.012482,
+        0.032465,
+        0.157876
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.931354,
+      "pi_TM_strict": 0.43767,
+      "pi_TM_lenient_tie_inclusive": 0.43767,
+      "pi_TM_valid_systems": 0.43767,
+      "E_pi_delta_phi_valid": 0.175057,
+      "alpha_W": 0.17883,
+      "alpha_S": 0.441804,
+      "alpha_C": 0.379366,
+      "alpha_human": 0.558196,
+      "alpha_total": 5.623606,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.43767
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.332352,
+        0.018126,
+        0.26322,
+        0.025893,
+        0.133158,
+        0.016364,
+        0.031471,
+        0.179416
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.462587,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.080299,
+      "alpha_W": 0.163215,
+      "alpha_S": 0.431319,
+      "alpha_C": 0.405466,
+      "alpha_human": 0.568681,
+      "alpha_total": 5.554061,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.236938,
+        0.013063,
+        0.226812,
+        0.023187,
+        0.226812,
+        0.023187,
+        0.034437,
+        0.215562
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.128321,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.158305,
+      "alpha_S": 0.420848,
+      "alpha_C": 0.420848,
+      "alpha_human": 0.579152,
+      "alpha_total": 5.598627,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.474875,
+        0.034438,
+        0.180125,
+        0.013063,
+        0.034438,
+        0.18125,
+        0.013062,
+        0.06875
+      ],
+      "E_pi_phi_s_micro": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "pi_TM_strict": 0.16375,
+      "pi_TM_lenient_tie_inclusive": 0.345,
+      "pi_TM_valid_systems": 0.345,
+      "E_pi_delta_phi_valid": 0.078981,
+      "alpha_W": 0.273456,
+      "alpha_S": 0.453088,
+      "alpha_C": 0.273456,
+      "alpha_human": 0.546912,
+      "alpha_total": 5.442872,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.06875
+        ],
+        [
+          "S+C|W",
+          0.0475
+        ],
+        [
+          "W+S|C",
+          0.0475
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.55638,
+        0.04852,
+        0.133453,
+        0.010502,
+        0.040259,
+        0.134419,
+        0.021528,
+        0.054938
+      ],
+      "E_pi_phi_s_micro": 0.011516,
+      "E_pi_Phi": 3.433597,
+      "pi_TM_strict": 0.310167,
+      "pi_TM_lenient_tie_inclusive": 0.310167,
+      "pi_TM_valid_systems": 0.310167,
+      "E_pi_delta_phi_valid": 0.094058,
+      "alpha_W": 0.269854,
+      "alpha_S": 0.442458,
+      "alpha_C": 0.287688,
+      "alpha_human": 0.557542,
+      "alpha_total": 5.31515,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.182939
+        ],
+        [
+          "W+S|C",
+          0.116726
+        ],
+        [
+          "S+C",
+          0.010502
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.617126,
+        0.059721,
+        0.095981,
+        0.00846,
+        0.048953,
+        0.09716,
+        0.028603,
+        0.043995
+      ],
+      "E_pi_phi_s_micro": 0.008832,
+      "E_pi_Phi": 3.229696,
+      "pi_TM_strict": 0.237939,
+      "pi_TM_lenient_tie_inclusive": 0.237939,
+      "pi_TM_valid_systems": 0.237939,
+      "E_pi_delta_phi_valid": 0.115358,
+      "alpha_W": 0.261147,
+      "alpha_S": 0.422406,
+      "alpha_C": 0.316447,
+      "alpha_human": 0.577594,
+      "alpha_total": 5.31954,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.169759
+        ],
+        [
+          "S+C|W",
+          0.059721
+        ],
+        [
+          "S+C",
+          0.00846
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.651079,
+        0.068345,
+        0.065108,
+        0.006835,
+        0.068345,
+        0.068345,
+        0.035971,
+        0.035971
+      ],
+      "E_pi_phi_s_micro": 0.006685,
+      "E_pi_Phi": 3.236394,
+      "pi_TM_strict": 0.147122,
+      "pi_TM_lenient_tie_inclusive": 0.147122,
+      "pi_TM_valid_systems": 0.147122,
+      "E_pi_delta_phi_valid": 0.143988,
+      "alpha_W": 0.250732,
+      "alpha_S": 0.386686,
+      "alpha_C": 0.362581,
+      "alpha_human": 0.613314,
+      "alpha_total": 5.410352,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.111151
+        ],
+        [
+          "W+S|C",
+          0.035971
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.62664,
+        0.0705,
+        0.048025,
+        0.006129,
+        0.105404,
+        0.060437,
+        0.046614,
+        0.036251
+      ],
+      "E_pi_phi_s_micro": 0.005652,
+      "E_pi_Phi": 2.992779,
+      "pi_TM_strict": 0.106751,
+      "pi_TM_lenient_tie_inclusive": 0.106751,
+      "pi_TM_valid_systems": 0.106751,
+      "E_pi_delta_phi_valid": 0.130728,
+      "alpha_W": 0.259555,
+      "alpha_S": 0.341574,
+      "alpha_C": 0.398871,
+      "alpha_human": 0.658426,
+      "alpha_total": 5.154384,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.106751
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.551906,
+        0.066417,
+        0.038242,
+        0.006063,
+        0.152904,
+        0.072099,
+        0.065942,
+        0.046426
+      ],
+      "E_pi_phi_s_micro": 0.002787,
+      "E_pi_Phi": 2.716037,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.104268,
+      "alpha_W": 0.264074,
+      "alpha_S": 0.314935,
+      "alpha_C": 0.420991,
+      "alpha_human": 0.685065,
+      "alpha_total": 5.097509,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "AND",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.41216,
+        0.054832,
+        0.026647,
+        0.00636,
+        0.216528,
+        0.106337,
+        0.105536,
+        0.071599
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.134469,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.111001,
+      "alpha_W": 0.264494,
+      "alpha_S": 0.303025,
+      "alpha_C": 0.432482,
+      "alpha_human": 0.696975,
+      "alpha_total": 5.248761,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.674785,
+        0.041064,
+        0.105765,
+        0.006436,
+        0.041064,
+        0.107587,
+        0.006436,
+        0.016863
+      ],
+      "E_pi_phi_s_micro": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "pi_TM_strict": 0.905,
+      "pi_TM_lenient_tie_inclusive": 0.905,
+      "pi_TM_valid_systems": 0.905,
+      "E_pi_delta_phi_valid": 0.150806,
+      "alpha_W": 0.252957,
+      "alpha_S": 0.494085,
+      "alpha_C": 0.252957,
+      "alpha_human": 0.505915,
+      "alpha_total": 5.34138,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.905
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.636009,
+        0.048828,
+        0.113065,
+        0.008335,
+        0.048784,
+        0.110422,
+        0.011781,
+        0.022775
+      ],
+      "E_pi_phi_s_micro": 0.227956,
+      "E_pi_Phi": 2.536371,
+      "pi_TM_strict": 0.363991,
+      "pi_TM_lenient_tie_inclusive": 0.363991,
+      "pi_TM_valid_systems": 0.363991,
+      "E_pi_delta_phi_valid": 0.039734,
+      "alpha_W": 0.248909,
+      "alpha_S": 0.480124,
+      "alpha_C": 0.270967,
+      "alpha_human": 0.519876,
+      "alpha_total": 5.488451,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.246262
+        ],
+        [
+          "W+S|C",
+          0.057119
+        ],
+        [
+          "S+C",
+          0.048828
+        ],
+        [
+          "S+C|W",
+          0.011781
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.570475,
+        0.062271,
+        0.123218,
+        0.012205,
+        0.060902,
+        0.114249,
+        0.022513,
+        0.034166
+      ],
+      "E_pi_phi_s_micro": 0.251514,
+      "E_pi_Phi": 2.838862,
+      "pi_TM_strict": 0.179853,
+      "pi_TM_lenient_tie_inclusive": 0.179853,
+      "pi_TM_valid_systems": 0.179853,
+      "E_pi_delta_phi_valid": 0.049126,
+      "alpha_W": 0.244379,
+      "alpha_S": 0.458925,
+      "alpha_C": 0.296696,
+      "alpha_human": 0.541075,
+      "alpha_total": 5.708035,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.062271
+        ],
+        [
+          "W+S|C",
+          0.060902
+        ],
+        [
+          "W+S+C",
+          0.034166
+        ],
+        [
+          "S+C|W",
+          0.022513
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.443387,
+        0.087968,
+        0.136177,
+        0.023077,
+        0.082151,
+        0.11946,
+        0.047955,
+        0.059827
+      ],
+      "E_pi_phi_s_micro": 0.111714,
+      "E_pi_Phi": 3.384754,
+      "pi_TM_strict": 0.639136,
+      "pi_TM_lenient_tie_inclusive": 0.639136,
+      "pi_TM_valid_systems": 0.639136,
+      "E_pi_delta_phi_valid": 0.229157,
+      "alpha_W": 0.236796,
+      "alpha_S": 0.425022,
+      "alpha_C": 0.338182,
+      "alpha_human": 0.574978,
+      "alpha_total": 6.0869,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.639136
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.296738,
+        0.112716,
+        0.139658,
+        0.046355,
+        0.104563,
+        0.12388,
+        0.083148,
+        0.092942
+      ],
+      "E_pi_phi_s_micro": 0.050522,
+      "E_pi_Phi": 2.926709,
+      "pi_TM_strict": 0.585544,
+      "pi_TM_lenient_tie_inclusive": 0.585544,
+      "pi_TM_valid_systems": 0.585544,
+      "E_pi_delta_phi_valid": 0.259202,
+      "alpha_W": 0.230876,
+      "alpha_S": 0.391279,
+      "alpha_C": 0.377845,
+      "alpha_human": 0.608721,
+      "alpha_total": 6.010493,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.585544
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.197657,
+        0.122069,
+        0.13316,
+        0.077927,
+        0.118694,
+        0.126629,
+        0.109033,
+        0.114831
+      ],
+      "E_pi_phi_s_micro": 0.017351,
+      "E_pi_Phi": 2.611185,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.142608,
+      "alpha_W": 0.223254,
+      "alpha_S": 0.370106,
+      "alpha_C": 0.40664,
+      "alpha_human": 0.629894,
+      "alpha_total": 6.042431,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "XOR",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 2.492482,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.215827,
+      "alpha_S": 0.356115,
+      "alpha_C": 0.428058,
+      "alpha_human": 0.643885,
+      "alpha_total": 6.113911,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.3275,
+        0.02375,
+        0.125,
+        0.02375,
+        0.02375,
+        0.125,
+        0.02375,
+        0.3275
+      ],
+      "E_pi_phi_s_micro": 0.0555,
+      "E_pi_Phi": 13.60165,
+      "pi_TM_strict": 0.095,
+      "pi_TM_lenient_tie_inclusive": 0.095,
+      "pi_TM_valid_systems": 0.345,
+      "E_pi_delta_phi_valid": 0.056612,
+      "alpha_W": 0.25375,
+      "alpha_S": 0.4925,
+      "alpha_C": 0.25375,
+      "alpha_human": 0.5075,
+      "alpha_total": 7.130859,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.0475
+        ],
+        [
+          "W+S|C",
+          0.0475
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.35567,
+        0.030849,
+        0.087638,
+        0.025843,
+        0.025843,
+        0.087638,
+        0.030849,
+        0.35567
+      ],
+      "E_pi_phi_s_micro": 0.04272,
+      "E_pi_Phi": 12.508008,
+      "pi_TM_strict": 0.288661,
+      "pi_TM_lenient_tie_inclusive": 0.288661,
+      "pi_TM_valid_systems": 0.288661,
+      "E_pi_delta_phi_valid": 0.088803,
+      "alpha_W": 0.249652,
+      "alpha_S": 0.486067,
+      "alpha_C": 0.264281,
+      "alpha_human": 0.513933,
+      "alpha_total": 7.131945,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.175277
+        ],
+        [
+          "S+C|W",
+          0.061697
+        ],
+        [
+          "W+S",
+          0.051687
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.373707,
+        0.036003,
+        0.06051,
+        0.029781,
+        0.029781,
+        0.06051,
+        0.036003,
+        0.373707
+      ],
+      "E_pi_phi_s_micro": 0.034552,
+      "E_pi_Phi": 13.435093,
+      "pi_TM_strict": 0.059561,
+      "pi_TM_lenient_tie_inclusive": 0.059561,
+      "pi_TM_valid_systems": 0.059561,
+      "E_pi_delta_phi_valid": 0.113888,
+      "alpha_W": 0.243314,
+      "alpha_S": 0.471932,
+      "alpha_C": 0.284754,
+      "alpha_human": 0.528068,
+      "alpha_total": 7.245127,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.059561
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.380252,
+        0.039916,
+        0.039916,
+        0.039916,
+        0.039916,
+        0.039916,
+        0.039916,
+        0.380252
+      ],
+      "E_pi_phi_s_micro": 0.031071,
+      "E_pi_Phi": 14.578672,
+      "pi_TM_strict": 0.079832,
+      "pi_TM_lenient_tie_inclusive": 0.079832,
+      "pi_TM_valid_systems": 0.079832,
+      "E_pi_delta_phi_valid": 0.086365,
+      "alpha_W": 0.232642,
+      "alpha_S": 0.447675,
+      "alpha_C": 0.319683,
+      "alpha_human": 0.552325,
+      "alpha_total": 7.505906,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.079832
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.367868,
+        0.041842,
+        0.029781,
+        0.06051,
+        0.06051,
+        0.029781,
+        0.041842,
+        0.367868
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 13.829593,
+      "pi_TM_strict": 0.121019,
+      "pi_TM_lenient_tie_inclusive": 0.121019,
+      "pi_TM_valid_systems": 0.121019,
+      "E_pi_delta_phi_valid": 0.112309,
+      "alpha_W": 0.240388,
+      "alpha_S": 0.41898,
+      "alpha_C": 0.340632,
+      "alpha_human": 0.58102,
+      "alpha_total": 7.187179,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.121019
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.343929,
+        0.04259,
+        0.025843,
+        0.087638,
+        0.087638,
+        0.025843,
+        0.04259,
+        0.343929
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 10.632518,
+      "pi_TM_strict": 0.226963,
+      "pi_TM_lenient_tie_inclusive": 0.226963,
+      "pi_TM_valid_systems": 0.226963,
+      "E_pi_delta_phi_valid": 0.118603,
+      "alpha_W": 0.243832,
+      "alpha_S": 0.401505,
+      "alpha_C": 0.354663,
+      "alpha_human": 0.598495,
+      "alpha_total": 7.007442,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.226963
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.308262,
+        0.042987,
+        0.02375,
+        0.125,
+        0.125,
+        0.02375,
+        0.042988,
+        0.308262
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 7.250821,
+      "pi_TM_strict": 0.2975,
+      "pi_TM_lenient_tie_inclusive": 0.2975,
+      "pi_TM_valid_systems": 0.2975,
+      "E_pi_delta_phi_valid": 0.125248,
+      "alpha_W": 0.244147,
+      "alpha_S": 0.391146,
+      "alpha_C": 0.364706,
+      "alpha_human": 0.608854,
+      "alpha_total": 6.91505,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.2975
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.74306,
+        0.043094,
+        0.075965,
+        0.004406,
+        0.043094,
+        0.078001,
+        0.004406,
+        0.007974
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.233037,
+      "pi_TM_strict": 0.9525,
+      "pi_TM_lenient_tie_inclusive": 0.9525,
+      "pi_TM_valid_systems": 0.9525,
+      "E_pi_delta_phi_valid": 0.228423,
+      "alpha_W": 0.282703,
+      "alpha_S": 0.486943,
+      "alpha_C": 0.230355,
+      "alpha_human": 0.513057,
+      "alpha_total": 4.583671,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.819025
+        ],
+        [
+          "S+C|W",
+          0.133475
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.723136,
+        0.048759,
+        0.079785,
+        0.005447,
+        0.052969,
+        0.076351,
+        0.005204,
+        0.00835
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.263272,
+      "pi_TM_strict": 0.941827,
+      "pi_TM_lenient_tie_inclusive": 0.941827,
+      "pi_TM_valid_systems": 0.941827,
+      "E_pi_delta_phi_valid": 0.226838,
+      "alpha_W": 0.27809,
+      "alpha_S": 0.470258,
+      "alpha_C": 0.251652,
+      "alpha_human": 0.529742,
+      "alpha_total": 4.679455,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.808367
+        ],
+        [
+          "S+C|W",
+          0.13346
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.68813,
+        0.058352,
+        0.086207,
+        0.007571,
+        0.07066,
+        0.073527,
+        0.006605,
+        0.008948
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.227582,
+      "pi_TM_strict": 0.922735,
+      "pi_TM_lenient_tie_inclusive": 0.922735,
+      "pi_TM_valid_systems": 0.922735,
+      "E_pi_delta_phi_valid": 0.213735,
+      "alpha_W": 0.272396,
+      "alpha_S": 0.444916,
+      "alpha_C": 0.282688,
+      "alpha_human": 0.555084,
+      "alpha_total": 4.84439,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.83269
+        ],
+        [
+          "S+C|W",
+          0.082475
+        ],
+        [
+          "S+C",
+          0.007571
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.609957,
+        0.077871,
+        0.09901,
+        0.013823,
+        0.112032,
+        0.067615,
+        0.009728,
+        0.009963
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.024255,
+      "pi_TM_strict": 0.810625,
+      "pi_TM_lenient_tie_inclusive": 0.810625,
+      "pi_TM_valid_systems": 0.810625,
+      "E_pi_delta_phi_valid": 0.194114,
+      "alpha_W": 0.264439,
+      "alpha_S": 0.404272,
+      "alpha_C": 0.331289,
+      "alpha_human": 0.595728,
+      "alpha_total": 5.129225,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.786839
+        ],
+        [
+          "S+C",
+          0.023787
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.486102,
+        0.101861,
+        0.113658,
+        0.028618,
+        0.184865,
+        0.05974,
+        0.014686,
+        0.010469
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.808928,
+      "pi_TM_strict": 0.010469,
+      "pi_TM_lenient_tie_inclusive": 0.010469,
+      "pi_TM_valid_systems": 0.010469,
+      "E_pi_delta_phi_valid": 0.180168,
+      "alpha_W": 0.26994,
+      "alpha_S": 0.357025,
+      "alpha_C": 0.373035,
+      "alpha_human": 0.642975,
+      "alpha_total": 5.118463,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.010469
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.361336,
+        0.114167,
+        0.118639,
+        0.04932,
+        0.27278,
+        0.05458,
+        0.019821,
+        0.009357
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 2.137619,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.137721,
+      "alpha_W": 0.269132,
+      "alpha_S": 0.326382,
+      "alpha_C": 0.404487,
+      "alpha_human": 0.673618,
+      "alpha_total": 5.181935,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "A",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "unilateral_exit_C",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.216528,
+        0.106337,
+        0.105536,
+        0.071599,
+        0.41216,
+        0.054832,
+        0.026647,
+        0.00636
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.124597,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.111001,
+      "alpha_W": 0.264494,
+      "alpha_S": 0.303025,
+      "alpha_C": 0.432482,
+      "alpha_human": 0.696975,
+      "alpha_total": 5.248761,
+      "strict_macro_partitions": []
+    }
+  ],
+  "mode_B_bilateral_exit": [
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.278197,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.333333,
+      "alpha_S": 0.333333,
+      "alpha_C": 0.333333,
+      "alpha_human": 0.666667,
+      "alpha_total": 5.278197,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.179273,
+        0.070727,
+        0.179273,
+        0.070727,
+        0.070727,
+        0.179273,
+        0.070727,
+        0.179273
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.063009,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.164927,
+      "alpha_W": 0.335199,
+      "alpha_S": 0.329602,
+      "alpha_C": 0.335199,
+      "alpha_human": 0.670398,
+      "alpha_total": 5.337942,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.201899,
+        0.048101,
+        0.201899,
+        0.048101,
+        0.048101,
+        0.201899,
+        0.048101,
+        0.201899
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.778832,
+      "pi_TM_strict": 0.807595,
+      "pi_TM_lenient_tie_inclusive": 0.807595,
+      "pi_TM_valid_systems": 0.807595,
+      "E_pi_delta_phi_valid": 0.222859,
+      "alpha_W": 0.343187,
+      "alpha_S": 0.313626,
+      "alpha_C": 0.343187,
+      "alpha_human": 0.686374,
+      "alpha_total": 5.609868,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.807595
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.210084,
+        0.039916,
+        0.210084,
+        0.039916,
+        0.039916,
+        0.210084,
+        0.039916,
+        0.210084
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.603582,
+      "pi_TM_strict": 0.840336,
+      "pi_TM_lenient_tie_inclusive": 0.840336,
+      "pi_TM_valid_systems": 0.840336,
+      "E_pi_delta_phi_valid": 0.388638,
+      "alpha_W": 0.357089,
+      "alpha_S": 0.285821,
+      "alpha_C": 0.357089,
+      "alpha_human": 0.714179,
+      "alpha_total": 6.155587,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.840336
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.201899,
+        0.048101,
+        0.201899,
+        0.048101,
+        0.048101,
+        0.201899,
+        0.048101,
+        0.201899
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.778832,
+      "pi_TM_strict": 0.807595,
+      "pi_TM_lenient_tie_inclusive": 0.807595,
+      "pi_TM_valid_systems": 0.807595,
+      "E_pi_delta_phi_valid": 0.237428,
+      "alpha_W": 0.343187,
+      "alpha_S": 0.313626,
+      "alpha_C": 0.343187,
+      "alpha_human": 0.686374,
+      "alpha_total": 5.609868,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.807595
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.179273,
+        0.070727,
+        0.179273,
+        0.070727,
+        0.070727,
+        0.179273,
+        0.070727,
+        0.179273
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.063009,
+      "pi_TM_strict": 0.717094,
+      "pi_TM_lenient_tie_inclusive": 0.717094,
+      "pi_TM_valid_systems": 0.717094,
+      "E_pi_delta_phi_valid": 0.129286,
+      "alpha_W": 0.335199,
+      "alpha_S": 0.329602,
+      "alpha_C": 0.335199,
+      "alpha_human": 0.670398,
+      "alpha_total": 5.337942,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.717094
+        ]
+      ]
+    },
+    {
+      "triad": "oracy_ring",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.278197,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.333333,
+      "alpha_S": 0.333333,
+      "alpha_C": 0.333333,
+      "alpha_human": 0.666667,
+      "alpha_total": 5.278197,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pi": [
+        0.439318,
+        0.027923,
+        0.224549,
+        0.103037,
+        0.027923,
+        0.004836,
+        0.103037,
+        0.069377
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 4.586319,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.111001,
+      "alpha_W": 0.247394,
+      "alpha_S": 0.505211,
+      "alpha_C": 0.247394,
+      "alpha_human": 0.494789,
+      "alpha_total": 5.601799,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.435519,
+        0.028605,
+        0.261726,
+        0.064747,
+        0.028605,
+        0.007271,
+        0.064747,
+        0.10878
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 6.108751,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.123281,
+      "alpha_W": 0.258733,
+      "alpha_S": 0.482533,
+      "alpha_C": 0.258733,
+      "alpha_human": 0.517467,
+      "alpha_total": 5.788402,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.425619,
+        0.03253,
+        0.277813,
+        0.046526,
+        0.03253,
+        0.00932,
+        0.046526,
+        0.129134
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 8.494576,
+      "pi_TM_strict": 0.406947,
+      "pi_TM_lenient_tie_inclusive": 0.406947,
+      "pi_TM_valid_systems": 0.406947,
+      "E_pi_delta_phi_valid": 0.172659,
+      "alpha_W": 0.279084,
+      "alpha_S": 0.441832,
+      "alpha_C": 0.279084,
+      "alpha_human": 0.558168,
+      "alpha_total": 6.201956,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.406947
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.397858,
+        0.044215,
+        0.278314,
+        0.040283,
+        0.044215,
+        0.013711,
+        0.040283,
+        0.141119
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.587207,
+      "pi_TM_strict": 0.419434,
+      "pi_TM_lenient_tie_inclusive": 0.419434,
+      "pi_TM_valid_systems": 0.419434,
+      "E_pi_delta_phi_valid": 0.238662,
+      "alpha_W": 0.297559,
+      "alpha_S": 0.404882,
+      "alpha_C": 0.297559,
+      "alpha_human": 0.595118,
+      "alpha_total": 6.147809,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.419434
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.3379,
+        0.068041,
+        0.255575,
+        0.050118,
+        0.068041,
+        0.026019,
+        0.050118,
+        0.144189
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.232829,
+      "pi_TM_strict": 0.399764,
+      "pi_TM_lenient_tie_inclusive": 0.399764,
+      "pi_TM_valid_systems": 0.399764,
+      "E_pi_delta_phi_valid": 0.161487,
+      "alpha_W": 0.311347,
+      "alpha_S": 0.377306,
+      "alpha_C": 0.311347,
+      "alpha_human": 0.622694,
+      "alpha_total": 5.642155,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.399764
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.252435,
+        0.097249,
+        0.21111,
+        0.074492,
+        0.097249,
+        0.053068,
+        0.074492,
+        0.139907
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.191596,
+      "pi_TM_strict": 0.351017,
+      "pi_TM_lenient_tie_inclusive": 0.351017,
+      "pi_TM_valid_systems": 0.351017,
+      "E_pi_delta_phi_valid": 0.104662,
+      "alpha_W": 0.322928,
+      "alpha_S": 0.354143,
+      "alpha_C": 0.322928,
+      "alpha_human": 0.645857,
+      "alpha_total": 5.379319,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.351017
+        ]
+      ]
+    },
+    {
+      "triad": "literacy_moderator",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pi": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 5.278197,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.333333,
+      "alpha_S": 0.333333,
+      "alpha_C": 0.333333,
+      "alpha_human": 0.666667,
+      "alpha_total": 5.278197,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.474875,
+        0.034438,
+        0.180125,
+        0.013063,
+        0.034438,
+        0.18125,
+        0.013062,
+        0.06875
+      ],
+      "E_pi_phi_s_micro": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "pi_TM_strict": 0.16375,
+      "pi_TM_lenient_tie_inclusive": 0.345,
+      "pi_TM_valid_systems": 0.345,
+      "E_pi_delta_phi_valid": 0.078981,
+      "alpha_W": 0.273456,
+      "alpha_S": 0.453088,
+      "alpha_C": 0.273456,
+      "alpha_human": 0.546912,
+      "alpha_total": 5.442872,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.06875
+        ],
+        [
+          "S+C|W",
+          0.0475
+        ],
+        [
+          "W+S|C",
+          0.0475
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.601691,
+        0.051373,
+        0.105259,
+        0.016981,
+        0.051373,
+        0.104855,
+        0.016981,
+        0.051487
+      ],
+      "E_pi_phi_s_micro": 0.011095,
+      "E_pi_Phi": 3.767103,
+      "pi_TM_strict": 0.136708,
+      "pi_TM_lenient_tie_inclusive": 0.136708,
+      "pi_TM_valid_systems": 0.29305,
+      "E_pi_delta_phi_valid": 0.08892,
+      "alpha_W": 0.287481,
+      "alpha_S": 0.425038,
+      "alpha_C": 0.287481,
+      "alpha_human": 0.574962,
+      "alpha_total": 5.40367,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.068354
+        ],
+        [
+          "W+S|C",
+          0.068354
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.65453,
+        0.066191,
+        0.064973,
+        0.01737,
+        0.066191,
+        0.06105,
+        0.01737,
+        0.052325
+      ],
+      "E_pi_phi_s_micro": 0.011616,
+      "E_pi_Phi": 4.37462,
+      "pi_TM_strict": 0.167122,
+      "pi_TM_lenient_tie_inclusive": 0.167122,
+      "pi_TM_valid_systems": 0.280497,
+      "E_pi_delta_phi_valid": 0.108424,
+      "alpha_W": 0.309105,
+      "alpha_S": 0.381789,
+      "alpha_C": 0.309105,
+      "alpha_human": 0.618211,
+      "alpha_total": 5.810361,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.083561
+        ],
+        [
+          "W+S|C",
+          0.083561
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.647068,
+        0.089886,
+        0.042104,
+        0.015614,
+        0.089886,
+        0.033316,
+        0.015614,
+        0.066511
+      ],
+      "E_pi_phi_s_micro": 0.014766,
+      "E_pi_Phi": 5.73284,
+      "pi_TM_strict": 0.211,
+      "pi_TM_lenient_tie_inclusive": 0.211,
+      "pi_TM_valid_systems": 0.277511,
+      "E_pi_delta_phi_valid": 0.160927,
+      "alpha_W": 0.340405,
+      "alpha_S": 0.31919,
+      "alpha_C": 0.340405,
+      "alpha_human": 0.68081,
+      "alpha_total": 6.380311,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.1055
+        ],
+        [
+          "W+S",
+          0.1055
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.561778,
+        0.127232,
+        0.031596,
+        0.015746,
+        0.127232,
+        0.025154,
+        0.015746,
+        0.095516
+      ],
+      "E_pi_phi_s_micro": 0.021205,
+      "E_pi_Phi": 4.068297,
+      "pi_TM_strict": 0.254465,
+      "pi_TM_lenient_tie_inclusive": 0.254465,
+      "pi_TM_valid_systems": 0.34998,
+      "E_pi_delta_phi_valid": 0.169152,
+      "alpha_W": 0.382799,
+      "alpha_S": 0.234401,
+      "alpha_C": 0.382799,
+      "alpha_human": 0.765599,
+      "alpha_total": 5.768667,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.127232
+        ],
+        [
+          "W+S",
+          0.127232
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.428076,
+        0.170425,
+        0.02338,
+        0.018548,
+        0.170425,
+        0.027537,
+        0.018548,
+        0.14306
+      ],
+      "E_pi_phi_s_micro": 0.010879,
+      "E_pi_Phi": 2.911197,
+      "pi_TM_strict": 0.14306,
+      "pi_TM_lenient_tie_inclusive": 0.14306,
+      "pi_TM_valid_systems": 0.14306,
+      "E_pi_delta_phi_valid": 0.126523,
+      "alpha_W": 0.40872,
+      "alpha_S": 0.182561,
+      "alpha_C": 0.40872,
+      "alpha_human": 0.817439,
+      "alpha_total": 5.519418,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.14306
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.236938,
+        0.226813,
+        0.013063,
+        0.023187,
+        0.226813,
+        0.034437,
+        0.023187,
+        0.215562
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.128321,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.420848,
+      "alpha_S": 0.158305,
+      "alpha_C": 0.420848,
+      "alpha_human": 0.841695,
+      "alpha_total": 5.598627,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.674785,
+        0.041064,
+        0.105765,
+        0.006436,
+        0.041064,
+        0.107587,
+        0.006436,
+        0.016863
+      ],
+      "E_pi_phi_s_micro": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "pi_TM_strict": 0.905,
+      "pi_TM_lenient_tie_inclusive": 0.905,
+      "pi_TM_valid_systems": 0.905,
+      "E_pi_delta_phi_valid": 0.150806,
+      "alpha_W": 0.252957,
+      "alpha_S": 0.494085,
+      "alpha_C": 0.252957,
+      "alpha_human": 0.505915,
+      "alpha_total": 5.34138,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.905
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.601092,
+        0.055349,
+        0.11751,
+        0.014571,
+        0.055349,
+        0.112353,
+        0.014571,
+        0.029204
+      ],
+      "E_pi_phi_s_micro": 0.244775,
+      "E_pi_Phi": 3.637713,
+      "pi_TM_strict": 0.058347,
+      "pi_TM_lenient_tie_inclusive": 0.058347,
+      "pi_TM_valid_systems": 0.058347,
+      "E_pi_delta_phi_valid": 0.022974,
+      "alpha_W": 0.269356,
+      "alpha_S": 0.461289,
+      "alpha_C": 0.269356,
+      "alpha_human": 0.538711,
+      "alpha_total": 5.734282,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.029204
+        ],
+        [
+          "S+C|W",
+          0.014571
+        ],
+        [
+          "W+S|C",
+          0.014571
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.502835,
+        0.071374,
+        0.120474,
+        0.033242,
+        0.071374,
+        0.116108,
+        0.033242,
+        0.051351
+      ],
+      "E_pi_phi_s_micro": 0.228485,
+      "E_pi_Phi": 5.387605,
+      "pi_TM_strict": 0.051351,
+      "pi_TM_lenient_tie_inclusive": 0.051351,
+      "pi_TM_valid_systems": 0.051351,
+      "E_pi_delta_phi_valid": 0.062458,
+      "alpha_W": 0.289357,
+      "alpha_S": 0.421285,
+      "alpha_C": 0.289357,
+      "alpha_human": 0.578715,
+      "alpha_total": 6.191614,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.051351
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.392823,
+        0.077159,
+        0.093773,
+        0.077159,
+        0.077159,
+        0.125087,
+        0.077159,
+        0.079681
+      ],
+      "E_pi_phi_s_micro": 0.10095,
+      "E_pi_Phi": 8.118161,
+      "pi_TM_strict": 0.079681,
+      "pi_TM_lenient_tie_inclusive": 0.079681,
+      "pi_TM_valid_systems": 0.472505,
+      "E_pi_delta_phi_valid": 0.263946,
+      "alpha_W": 0.317236,
+      "alpha_S": 0.365529,
+      "alpha_C": 0.317236,
+      "alpha_human": 0.634471,
+      "alpha_total": 7.001219,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.079681
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.296235,
+        0.064802,
+        0.057225,
+        0.139138,
+        0.064802,
+        0.157071,
+        0.139138,
+        0.081591
+      ],
+      "E_pi_phi_s_micro": 0.068984,
+      "E_pi_Phi": 4.746217,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.296235,
+      "E_pi_delta_phi_valid": 0.182687,
+      "alpha_W": 0.346745,
+      "alpha_S": 0.30651,
+      "alpha_C": 0.346745,
+      "alpha_human": 0.69349,
+      "alpha_total": 6.854178,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.233488,
+        0.049452,
+        0.040055,
+        0.18784,
+        0.049452,
+        0.190483,
+        0.18784,
+        0.06139
+      ],
+      "E_pi_phi_s_micro": 0.018835,
+      "E_pi_Phi": 3.616389,
+      "pi_TM_strict": 0.233488,
+      "pi_TM_lenient_tie_inclusive": 0.233488,
+      "pi_TM_valid_systems": 0.233488,
+      "E_pi_delta_phi_valid": 0.156616,
+      "alpha_W": 0.364643,
+      "alpha_S": 0.270715,
+      "alpha_C": 0.364643,
+      "alpha_human": 0.729285,
+      "alpha_total": 6.898417,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.233488
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.216125,
+        0.033875,
+        0.033875,
+        0.216125,
+        0.033875,
+        0.216125,
+        0.216125,
+        0.033875
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.339999,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.375868,
+      "alpha_S": 0.248263,
+      "alpha_C": 0.375868,
+      "alpha_human": 0.751737,
+      "alpha_total": 7.066281,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.3275,
+        0.02375,
+        0.125,
+        0.02375,
+        0.02375,
+        0.125,
+        0.02375,
+        0.3275
+      ],
+      "E_pi_phi_s_micro": 0.0555,
+      "E_pi_Phi": 13.60165,
+      "pi_TM_strict": 0.095,
+      "pi_TM_lenient_tie_inclusive": 0.095,
+      "pi_TM_valid_systems": 0.345,
+      "E_pi_delta_phi_valid": 0.056612,
+      "alpha_W": 0.25375,
+      "alpha_S": 0.4925,
+      "alpha_C": 0.25375,
+      "alpha_human": 0.5075,
+      "alpha_total": 7.130859,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.0475
+        ],
+        [
+          "W+S|C",
+          0.0475
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.368296,
+        0.031322,
+        0.069061,
+        0.031322,
+        0.031322,
+        0.069061,
+        0.031322,
+        0.368296
+      ],
+      "E_pi_phi_s_micro": 0.037028,
+      "E_pi_Phi": 14.300344,
+      "pi_TM_strict": 0.125286,
+      "pi_TM_lenient_tie_inclusive": 0.125286,
+      "pi_TM_valid_systems": 0.263408,
+      "E_pi_delta_phi_valid": 0.087926,
+      "alpha_W": 0.264093,
+      "alpha_S": 0.471814,
+      "alpha_C": 0.264093,
+      "alpha_human": 0.528186,
+      "alpha_total": 7.335017,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.062643
+        ],
+        [
+          "W+S|C",
+          0.062643
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.380194,
+        0.038089,
+        0.043628,
+        0.038089,
+        0.038089,
+        0.043628,
+        0.038089,
+        0.380194
+      ],
+      "E_pi_phi_s_micro": 0.032343,
+      "E_pi_Phi": 19.173245,
+      "pi_TM_strict": 0.152356,
+      "pi_TM_lenient_tie_inclusive": 0.152356,
+      "pi_TM_valid_systems": 0.152356,
+      "E_pi_delta_phi_valid": 0.130235,
+      "alpha_W": 0.281098,
+      "alpha_S": 0.437804,
+      "alpha_C": 0.281098,
+      "alpha_human": 0.562196,
+      "alpha_total": 7.802193,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.076178
+        ],
+        [
+          "S+C",
+          0.076178
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.370117,
+        0.050051,
+        0.029781,
+        0.050051,
+        0.050051,
+        0.029781,
+        0.050051,
+        0.370117
+      ],
+      "E_pi_phi_s_micro": 0.024401,
+      "E_pi_Phi": 20.387821,
+      "pi_TM_strict": 0.200205,
+      "pi_TM_lenient_tie_inclusive": 0.200205,
+      "pi_TM_valid_systems": 0.200205,
+      "E_pi_delta_phi_valid": 0.137566,
+      "alpha_W": 0.304385,
+      "alpha_S": 0.39123,
+      "alpha_C": 0.304385,
+      "alpha_human": 0.60877,
+      "alpha_total": 8.507245,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.100103
+        ],
+        [
+          "W+S",
+          0.100103
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.334605,
+        0.070189,
+        0.025016,
+        0.070189,
+        0.070189,
+        0.025016,
+        0.070189,
+        0.334605
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 16.327966,
+      "pi_TM_strict": 0.280758,
+      "pi_TM_lenient_tie_inclusive": 0.280758,
+      "pi_TM_valid_systems": 0.280758,
+      "E_pi_delta_phi_valid": 0.160803,
+      "alpha_W": 0.333016,
+      "alpha_S": 0.333968,
+      "alpha_C": 0.333016,
+      "alpha_human": 0.666032,
+      "alpha_total": 7.624806,
+      "strict_macro_partitions": [
+        [
+          "S+C",
+          0.140379
+        ],
+        [
+          "W+S",
+          0.140379
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.287897,
+        0.094079,
+        0.023944,
+        0.094079,
+        0.094079,
+        0.023944,
+        0.094079,
+        0.287897
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 10.751729,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.087423,
+      "alpha_W": 0.351702,
+      "alpha_S": 0.296597,
+      "alpha_C": 0.351702,
+      "alpha_human": 0.703403,
+      "alpha_total": 7.123419,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "MAJ",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.22625,
+        0.125,
+        0.02375,
+        0.125,
+        0.125,
+        0.02375,
+        0.125,
+        0.22625
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 6.323073,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.363787,
+      "alpha_S": 0.272426,
+      "alpha_C": 0.363787,
+      "alpha_human": 0.727574,
+      "alpha_total": 6.875539,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.74306,
+        0.043094,
+        0.075965,
+        0.004406,
+        0.043094,
+        0.078001,
+        0.004406,
+        0.007974
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.233037,
+      "pi_TM_strict": 0.9525,
+      "pi_TM_lenient_tie_inclusive": 0.9525,
+      "pi_TM_valid_systems": 0.9525,
+      "E_pi_delta_phi_valid": 0.228423,
+      "alpha_W": 0.282703,
+      "alpha_S": 0.486943,
+      "alpha_C": 0.230355,
+      "alpha_human": 0.513057,
+      "alpha_total": 4.583671,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.819025
+        ],
+        [
+          "S+C|W",
+          0.133475
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.1,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.70739,
+        0.052955,
+        0.07829,
+        0.010823,
+        0.058121,
+        0.074135,
+        0.005657,
+        0.01263
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.476886,
+      "pi_TM_strict": 0.936222,
+      "pi_TM_lenient_tie_inclusive": 0.936222,
+      "pi_TM_valid_systems": 0.936222,
+      "E_pi_delta_phi_valid": 0.226668,
+      "alpha_W": 0.30128,
+      "alpha_S": 0.447239,
+      "alpha_C": 0.251482,
+      "alpha_human": 0.552761,
+      "alpha_total": 4.956025,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.785679
+        ],
+        [
+          "S+C|W",
+          0.097588
+        ],
+        [
+          "W+S",
+          0.052955
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.25,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.660934,
+        0.06223,
+        0.075714,
+        0.02482,
+        0.079858,
+        0.068632,
+        0.007193,
+        0.020618
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 2.057478,
+      "pi_TM_strict": 0.91295,
+      "pi_TM_lenient_tie_inclusive": 0.91295,
+      "pi_TM_valid_systems": 0.91295,
+      "E_pi_delta_phi_valid": 0.213877,
+      "alpha_W": 0.324677,
+      "alpha_S": 0.398496,
+      "alpha_C": 0.276827,
+      "alpha_human": 0.601504,
+      "alpha_total": 5.470194,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.736649
+        ],
+        [
+          "S+C",
+          0.093453
+        ],
+        [
+          "S+C|W",
+          0.082848
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.5,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.591606,
+        0.064677,
+        0.061642,
+        0.059107,
+        0.11481,
+        0.067502,
+        0.008974,
+        0.031683
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 2.620372,
+      "pi_TM_strict": 0.68493,
+      "pi_TM_lenient_tie_inclusive": 0.68493,
+      "pi_TM_valid_systems": 0.68493,
+      "E_pi_delta_phi_valid": 0.381557,
+      "alpha_W": 0.355064,
+      "alpha_S": 0.332,
+      "alpha_C": 0.312936,
+      "alpha_human": 0.668,
+      "alpha_total": 6.127859,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.653248
+        ],
+        [
+          "S+C",
+          0.031683
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.75,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.488386,
+        0.056833,
+        0.043731,
+        0.115323,
+        0.161417,
+        0.088424,
+        0.010738,
+        0.035148
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 2.276331,
+      "pi_TM_strict": 0.523534,
+      "pi_TM_lenient_tie_inclusive": 0.523534,
+      "pi_TM_valid_systems": 0.523534,
+      "E_pi_delta_phi_valid": 0.32712,
+      "alpha_W": 0.393445,
+      "alpha_S": 0.248081,
+      "alpha_C": 0.358474,
+      "alpha_human": 0.751919,
+      "alpha_total": 5.726763,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.488386
+        ],
+        [
+          "S+C",
+          0.035148
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 0.9,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.368302,
+        0.047045,
+        0.032322,
+        0.172075,
+        0.206783,
+        0.130662,
+        0.012336,
+        0.030475
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 2.036877,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.117907,
+      "alpha_W": 0.413619,
+      "alpha_S": 0.193415,
+      "alpha_C": 0.392966,
+      "alpha_human": 0.806585,
+      "alpha_total": 5.566962,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "B",
+      "param_name": "p_exit",
+      "param": 1.0,
+      "tag": "bilateral_exit_WC",
+      "cm": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "pi": [
+        0.226813,
+        0.034438,
+        0.023187,
+        0.215562,
+        0.236937,
+        0.226813,
+        0.013062,
+        0.023187
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.097724,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.074001,
+      "alpha_W": 0.420848,
+      "alpha_S": 0.158305,
+      "alpha_C": 0.420848,
+      "alpha_human": 0.841695,
+      "alpha_total": 5.598627,
+      "strict_macro_partitions": []
+    }
+  ],
+  "mode_C_voice": [
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.474875,
+        0.034438,
+        0.180125,
+        0.013063,
+        0.034438,
+        0.18125,
+        0.013062,
+        0.06875
+      ],
+      "E_pi_phi_s_micro": 0.014815,
+      "E_pi_Phi": 4.123011,
+      "pi_TM_strict": 0.16375,
+      "pi_TM_lenient_tie_inclusive": 0.345,
+      "pi_TM_valid_systems": 0.345,
+      "E_pi_delta_phi_valid": 0.078981,
+      "alpha_W": 0.273456,
+      "alpha_S": 0.453088,
+      "alpha_C": 0.273456,
+      "alpha_human": 0.546912,
+      "alpha_total": 5.442872,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.06875
+        ],
+        [
+          "S+C|W",
+          0.0475
+        ],
+        [
+          "W+S|C",
+          0.0475
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.1,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.601691,
+        0.051373,
+        0.105259,
+        0.016981,
+        0.051373,
+        0.104855,
+        0.016981,
+        0.051487
+      ],
+      "E_pi_phi_s_micro": 0.028125,
+      "E_pi_Phi": 3.767103,
+      "pi_TM_strict": 0.789886,
+      "pi_TM_lenient_tie_inclusive": 0.789886,
+      "pi_TM_valid_systems": 0.894741,
+      "E_pi_delta_phi_valid": 0.181309,
+      "alpha_W": 0.287481,
+      "alpha_S": 0.425038,
+      "alpha_C": 0.287481,
+      "alpha_human": 0.574962,
+      "alpha_total": 5.40367,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.68714
+        ],
+        [
+          "W+S",
+          0.051373
+        ],
+        [
+          "S+C",
+          0.051373
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.25,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.65453,
+        0.066191,
+        0.064973,
+        0.01737,
+        0.066191,
+        0.06105,
+        0.01737,
+        0.052325
+      ],
+      "E_pi_phi_s_micro": 0.063875,
+      "E_pi_Phi": 4.37462,
+      "pi_TM_strict": 0.947675,
+      "pi_TM_lenient_tie_inclusive": 0.947675,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.176192,
+      "alpha_W": 0.309105,
+      "alpha_S": 0.381789,
+      "alpha_C": 0.309105,
+      "alpha_human": 0.618211,
+      "alpha_total": 5.810361,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.780553
+        ],
+        [
+          "W+S",
+          0.083561
+        ],
+        [
+          "S+C",
+          0.083561
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.5,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.647068,
+        0.089886,
+        0.042104,
+        0.015614,
+        0.089886,
+        0.033316,
+        0.015614,
+        0.066511
+      ],
+      "E_pi_phi_s_micro": 0.11991,
+      "E_pi_Phi": 5.73284,
+      "pi_TM_strict": 0.211,
+      "pi_TM_lenient_tie_inclusive": 0.211,
+      "pi_TM_valid_systems": 0.957896,
+      "E_pi_delta_phi_valid": 0.189812,
+      "alpha_W": 0.340405,
+      "alpha_S": 0.31919,
+      "alpha_C": 0.340405,
+      "alpha_human": 0.68081,
+      "alpha_total": 6.380311,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.1055
+        ],
+        [
+          "W+S|C",
+          0.1055
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.75,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.561778,
+        0.127232,
+        0.031596,
+        0.015746,
+        0.127232,
+        0.025154,
+        0.015746,
+        0.095516
+      ],
+      "E_pi_phi_s_micro": 0.112159,
+      "E_pi_Phi": 4.068297,
+      "pi_TM_strict": 0.688785,
+      "pi_TM_lenient_tie_inclusive": 0.688785,
+      "pi_TM_valid_systems": 0.688785,
+      "E_pi_delta_phi_valid": 0.311052,
+      "alpha_W": 0.382799,
+      "alpha_S": 0.234401,
+      "alpha_C": 0.382799,
+      "alpha_human": 0.765599,
+      "alpha_total": 5.768667,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.657294
+        ],
+        [
+          "W+S|C",
+          0.015746
+        ],
+        [
+          "S+C|W",
+          0.015746
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.9,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.428076,
+        0.170425,
+        0.02338,
+        0.018548,
+        0.170425,
+        0.027537,
+        0.018548,
+        0.14306
+      ],
+      "E_pi_phi_s_micro": 0.03799,
+      "E_pi_Phi": 2.911197,
+      "pi_TM_strict": 0.608232,
+      "pi_TM_lenient_tie_inclusive": 0.608232,
+      "pi_TM_valid_systems": 0.608232,
+      "E_pi_delta_phi_valid": 0.244944,
+      "alpha_W": 0.40872,
+      "alpha_S": 0.182561,
+      "alpha_C": 0.40872,
+      "alpha_human": 0.817439,
+      "alpha_total": 5.519418,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.571135
+        ],
+        [
+          "S+C|W",
+          0.018548
+        ],
+        [
+          "W+S|C",
+          0.018548
+        ]
+      ]
+    },
+    {
+      "triad": "AND",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 1.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.236938,
+        0.226812,
+        0.013063,
+        0.023188,
+        0.226812,
+        0.034438,
+        0.023188,
+        0.215563
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.128321,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.420848,
+      "alpha_S": 0.158305,
+      "alpha_C": 0.420848,
+      "alpha_human": 0.841695,
+      "alpha_total": 5.598627,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.674785,
+        0.041064,
+        0.105765,
+        0.006436,
+        0.041064,
+        0.107587,
+        0.006436,
+        0.016863
+      ],
+      "E_pi_phi_s_micro": 0.200912,
+      "E_pi_Phi": 2.322744,
+      "pi_TM_strict": 0.905,
+      "pi_TM_lenient_tie_inclusive": 0.905,
+      "pi_TM_valid_systems": 0.905,
+      "E_pi_delta_phi_valid": 0.150806,
+      "alpha_W": 0.252957,
+      "alpha_S": 0.494085,
+      "alpha_C": 0.252957,
+      "alpha_human": 0.505915,
+      "alpha_total": 5.34138,
+      "strict_macro_partitions": [
+        [
+          "W+S+C",
+          0.905
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.1,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.601092,
+        0.055349,
+        0.11751,
+        0.014571,
+        0.055349,
+        0.112353,
+        0.014571,
+        0.029204
+      ],
+      "E_pi_phi_s_micro": 0.24816,
+      "E_pi_Phi": 3.692967,
+      "pi_TM_strict": 0.770137,
+      "pi_TM_lenient_tie_inclusive": 0.770137,
+      "pi_TM_valid_systems": 0.770137,
+      "E_pi_delta_phi_valid": 0.132878,
+      "alpha_W": 0.269356,
+      "alpha_S": 0.461289,
+      "alpha_C": 0.269356,
+      "alpha_human": 0.538711,
+      "alpha_total": 5.734282,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.770137
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.25,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.502835,
+        0.071374,
+        0.120474,
+        0.033242,
+        0.071374,
+        0.116108,
+        0.033242,
+        0.051351
+      ],
+      "E_pi_phi_s_micro": 0.183254,
+      "E_pi_Phi": 5.472791,
+      "pi_TM_strict": 0.933517,
+      "pi_TM_lenient_tie_inclusive": 0.933517,
+      "pi_TM_valid_systems": 0.933517,
+      "E_pi_delta_phi_valid": 0.161212,
+      "alpha_W": 0.289357,
+      "alpha_S": 0.421285,
+      "alpha_C": 0.289357,
+      "alpha_human": 0.578715,
+      "alpha_total": 6.191614,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.933517
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.5,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.392823,
+        0.077159,
+        0.093773,
+        0.077159,
+        0.077159,
+        0.125087,
+        0.077159,
+        0.079681
+      ],
+      "E_pi_phi_s_micro": 0.087207,
+      "E_pi_Phi": 8.203623,
+      "pi_TM_strict": 0.388317,
+      "pi_TM_lenient_tie_inclusive": 0.388317,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.476318,
+      "alpha_W": 0.317236,
+      "alpha_S": 0.365529,
+      "alpha_C": 0.317236,
+      "alpha_human": 0.634471,
+      "alpha_total": 7.001219,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.308636
+        ],
+        [
+          "W+C|S",
+          0.079681
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.75,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.296235,
+        0.064802,
+        0.057225,
+        0.139138,
+        0.064802,
+        0.157071,
+        0.139138,
+        0.081591
+      ],
+      "E_pi_phi_s_micro": 0.063236,
+      "E_pi_Phi": 4.790994,
+      "pi_TM_strict": 0.785704,
+      "pi_TM_lenient_tie_inclusive": 0.785704,
+      "pi_TM_valid_systems": 0.785704,
+      "E_pi_delta_phi_valid": 0.46978,
+      "alpha_W": 0.346745,
+      "alpha_S": 0.30651,
+      "alpha_C": 0.346745,
+      "alpha_human": 0.69349,
+      "alpha_total": 6.854178,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.377826
+        ],
+        [
+          "S+C|W",
+          0.203939
+        ],
+        [
+          "W+S|C",
+          0.203939
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.9,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.233488,
+        0.049452,
+        0.040055,
+        0.18784,
+        0.049452,
+        0.190483,
+        0.18784,
+        0.06139
+      ],
+      "E_pi_phi_s_micro": 0.017534,
+      "E_pi_Phi": 3.629545,
+      "pi_TM_strict": 0.769463,
+      "pi_TM_lenient_tie_inclusive": 0.769463,
+      "pi_TM_valid_systems": 0.393782,
+      "E_pi_delta_phi_valid": 0.283792,
+      "alpha_W": 0.364643,
+      "alpha_S": 0.270715,
+      "alpha_C": 0.364643,
+      "alpha_human": 0.729285,
+      "alpha_total": 6.898417,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.294878
+        ],
+        [
+          "W+S|C",
+          0.237292
+        ],
+        [
+          "S+C|W",
+          0.237292
+        ]
+      ]
+    },
+    {
+      "triad": "XOR",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 1.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.216125,
+        0.033875,
+        0.033875,
+        0.216125,
+        0.033875,
+        0.216125,
+        0.216125,
+        0.033875
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.339999,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.375868,
+      "alpha_S": 0.248263,
+      "alpha_C": 0.375868,
+      "alpha_human": 0.751737,
+      "alpha_total": 7.066281,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.3275,
+        0.02375,
+        0.125,
+        0.02375,
+        0.02375,
+        0.125,
+        0.02375,
+        0.3275
+      ],
+      "E_pi_phi_s_micro": 0.0555,
+      "E_pi_Phi": 13.60165,
+      "pi_TM_strict": 0.095,
+      "pi_TM_lenient_tie_inclusive": 0.095,
+      "pi_TM_valid_systems": 0.345,
+      "E_pi_delta_phi_valid": 0.056612,
+      "alpha_W": 0.25375,
+      "alpha_S": 0.4925,
+      "alpha_C": 0.25375,
+      "alpha_human": 0.5075,
+      "alpha_total": 7.130859,
+      "strict_macro_partitions": [
+        [
+          "S+C|W",
+          0.0475
+        ],
+        [
+          "W+S|C",
+          0.0475
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.1,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.368296,
+        0.031322,
+        0.069061,
+        0.031322,
+        0.031322,
+        0.069061,
+        0.031322,
+        0.368296
+      ],
+      "E_pi_phi_s_micro": 0.054957,
+      "E_pi_Phi": 14.300344,
+      "pi_TM_strict": 0.861878,
+      "pi_TM_lenient_tie_inclusive": 0.861878,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.207656,
+      "alpha_W": 0.264093,
+      "alpha_S": 0.471814,
+      "alpha_C": 0.264093,
+      "alpha_human": 0.528186,
+      "alpha_total": 7.335017,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.861878
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.25,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.380194,
+        0.038089,
+        0.043628,
+        0.038089,
+        0.038089,
+        0.043628,
+        0.038089,
+        0.380194
+      ],
+      "E_pi_phi_s_micro": 0.084667,
+      "E_pi_Phi": 19.173245,
+      "pi_TM_strict": 0.912744,
+      "pi_TM_lenient_tie_inclusive": 0.912744,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.17683,
+      "alpha_W": 0.281098,
+      "alpha_S": 0.437804,
+      "alpha_C": 0.281098,
+      "alpha_human": 0.562196,
+      "alpha_total": 7.802193,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.912744
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.5,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.370117,
+        0.050051,
+        0.029781,
+        0.050051,
+        0.050051,
+        0.029781,
+        0.050051,
+        0.370117
+      ],
+      "E_pi_phi_s_micro": 0.122973,
+      "E_pi_Phi": 20.387821,
+      "pi_TM_strict": 0.259767,
+      "pi_TM_lenient_tie_inclusive": 0.259767,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.143269,
+      "alpha_W": 0.304385,
+      "alpha_S": 0.39123,
+      "alpha_C": 0.304385,
+      "alpha_human": 0.60877,
+      "alpha_total": 8.507245,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.200205
+        ],
+        [
+          "W+C|S",
+          0.059561
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.75,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.334605,
+        0.070189,
+        0.025016,
+        0.070189,
+        0.070189,
+        0.025016,
+        0.070189,
+        0.334605
+      ],
+      "E_pi_phi_s_micro": 0.112147,
+      "E_pi_Phi": 16.327966,
+      "pi_TM_strict": 0.669209,
+      "pi_TM_lenient_tie_inclusive": 0.669209,
+      "pi_TM_valid_systems": 0.669209,
+      "E_pi_delta_phi_valid": 0.28761,
+      "alpha_W": 0.333016,
+      "alpha_S": 0.333968,
+      "alpha_C": 0.333016,
+      "alpha_human": 0.666032,
+      "alpha_total": 7.624806,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.669209
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.9,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.287897,
+        0.094079,
+        0.023944,
+        0.094079,
+        0.094079,
+        0.023944,
+        0.094079,
+        0.287897
+      ],
+      "E_pi_phi_s_micro": 0.03802,
+      "E_pi_Phi": 10.751729,
+      "pi_TM_strict": 0.623682,
+      "pi_TM_lenient_tie_inclusive": 0.623682,
+      "pi_TM_valid_systems": 0.623682,
+      "E_pi_delta_phi_valid": 0.234328,
+      "alpha_W": 0.351702,
+      "alpha_S": 0.296597,
+      "alpha_C": 0.351702,
+      "alpha_human": 0.703403,
+      "alpha_total": 7.123419,
+      "strict_macro_partitions": [
+        [
+          "W+C",
+          0.623682
+        ]
+      ]
+    },
+    {
+      "triad": "MAJ",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 1.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.22625,
+        0.125,
+        0.02375,
+        0.125,
+        0.125,
+        0.02375,
+        0.125,
+        0.22625
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 6.323073,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.363787,
+      "alpha_S": 0.272426,
+      "alpha_C": 0.363787,
+      "alpha_human": 0.727574,
+      "alpha_total": 6.875539,
+      "strict_macro_partitions": []
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.74306,
+        0.043094,
+        0.075965,
+        0.004406,
+        0.043094,
+        0.078001,
+        0.004406,
+        0.007974
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 1.233037,
+      "pi_TM_strict": 0.9525,
+      "pi_TM_lenient_tie_inclusive": 0.9525,
+      "pi_TM_valid_systems": 0.9525,
+      "E_pi_delta_phi_valid": 0.228423,
+      "alpha_W": 0.282703,
+      "alpha_S": 0.486943,
+      "alpha_C": 0.230355,
+      "alpha_human": 0.513057,
+      "alpha_total": 4.583671,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.819025
+        ],
+        [
+          "S+C|W",
+          0.133475
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.1,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.702164,
+        0.058679,
+        0.082412,
+        0.005711,
+        0.053464,
+        0.077742,
+        0.010927,
+        0.008901
+      ],
+      "E_pi_phi_s_micro": 0.018059,
+      "E_pi_Phi": 1.471888,
+      "pi_TM_strict": 1.0,
+      "pi_TM_lenient_tie_inclusive": 1.0,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.217558,
+      "alpha_W": 0.297843,
+      "alpha_S": 0.447406,
+      "alpha_C": 0.254751,
+      "alpha_human": 0.552594,
+      "alpha_total": 4.95011,
+      "strict_macro_partitions": [
+        [
+          "W+C|S",
+          0.839847
+        ],
+        [
+          "W+S|C",
+          0.082412
+        ],
+        [
+          "S+C|W",
+          0.077742
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.25,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.6406,
+        0.083757,
+        0.088466,
+        0.007544,
+        0.065269,
+        0.078202,
+        0.026032,
+        0.010129
+      ],
+      "E_pi_phi_s_micro": 0.048392,
+      "E_pi_Phi": 1.678008,
+      "pi_TM_strict": 0.90399,
+      "pi_TM_lenient_tie_inclusive": 0.90399,
+      "pi_TM_valid_systems": 0.911534,
+      "E_pi_delta_phi_valid": 0.218453,
+      "alpha_W": 0.317037,
+      "alpha_S": 0.3991,
+      "alpha_C": 0.283864,
+      "alpha_human": 0.6009,
+      "alpha_total": 5.428333,
+      "strict_macro_partitions": [
+        [
+          "W+S",
+          0.724358
+        ],
+        [
+          "W+C|S",
+          0.091301
+        ],
+        [
+          "S+C",
+          0.088332
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.5,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.542916,
+        0.127667,
+        0.086261,
+        0.009979,
+        0.07192,
+        0.083614,
+        0.065726,
+        0.011915
+      ],
+      "E_pi_phi_s_micro": 0.098931,
+      "E_pi_Phi": 2.128554,
+      "pi_TM_strict": 0.990021,
+      "pi_TM_lenient_tie_inclusive": 0.990021,
+      "pi_TM_valid_systems": 1.0,
+      "E_pi_delta_phi_valid": 0.422536,
+      "alpha_W": 0.348174,
+      "alpha_S": 0.331765,
+      "alpha_C": 0.320061,
+      "alpha_human": 0.668235,
+      "alpha_total": 5.996641,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.629177
+        ],
+        [
+          "W+C",
+          0.199588
+        ],
+        [
+          "S+C|W",
+          0.09553
+        ],
+        [
+          "W+C|S",
+          0.065726
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.75,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.440951,
+        0.17537,
+        0.067013,
+        0.011666,
+        0.061745,
+        0.1036,
+        0.125291,
+        0.014363
+      ],
+      "E_pi_phi_s_micro": 0.079547,
+      "E_pi_Phi": 2.074079,
+      "pi_TM_strict": 0.64235,
+      "pi_TM_lenient_tie_inclusive": 0.64235,
+      "pi_TM_valid_systems": 0.64235,
+      "E_pi_delta_phi_valid": 0.437985,
+      "alpha_W": 0.391742,
+      "alpha_S": 0.247075,
+      "alpha_C": 0.361183,
+      "alpha_human": 0.752925,
+      "alpha_total": 5.656754,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.616321
+        ],
+        [
+          "S+C|W",
+          0.026029
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 0.9,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.346437,
+        0.212514,
+        0.045527,
+        0.012678,
+        0.048349,
+        0.140029,
+        0.176843,
+        0.017625
+      ],
+      "E_pi_phi_s_micro": 0.023671,
+      "E_pi_Phi": 2.029871,
+      "pi_TM_strict": 0.589253,
+      "pi_TM_lenient_tie_inclusive": 0.589253,
+      "pi_TM_valid_systems": 0.376739,
+      "E_pi_delta_phi_valid": 0.269873,
+      "alpha_W": 0.414467,
+      "alpha_S": 0.193126,
+      "alpha_C": 0.392407,
+      "alpha_human": 0.806874,
+      "alpha_total": 5.556355,
+      "strict_macro_partitions": [
+        [
+          "W+S|C",
+          0.55895
+        ],
+        [
+          "S+C|W",
+          0.030303
+        ]
+      ]
+    },
+    {
+      "triad": "W_AND_NOT_C",
+      "mode": "C",
+      "param_name": "gamma",
+      "param": 1.0,
+      "tag": "voice_gamma",
+      "cm": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "pi": [
+        0.226812,
+        0.236938,
+        0.023188,
+        0.013063,
+        0.034438,
+        0.226812,
+        0.215563,
+        0.023187
+      ],
+      "E_pi_phi_s_micro": 0.0,
+      "E_pi_Phi": 3.087525,
+      "pi_TM_strict": 0.0,
+      "pi_TM_lenient_tie_inclusive": 0.0,
+      "pi_TM_valid_systems": 0.0,
+      "E_pi_delta_phi_valid": 0.148001,
+      "alpha_W": 0.420848,
+      "alpha_S": 0.158305,
+      "alpha_C": 0.420848,
+      "alpha_human": 0.841695,
+      "alpha_total": 5.598627,
+      "strict_macro_partitions": []
+    }
+  ],
+  "thresholds": {
+    "mode_A_thresholds_strict": {
+      "oracy_ring": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 1.0,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.757962
+          ],
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0.75,
+            0.880878
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "literacy_moderator": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 0.459994,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.386674
+          ],
+          [
+            0.5,
+            0.459994
+          ],
+          [
+            0.75,
+            0.43767
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "AND": {
+        "baseline": 0.16375,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.1,
+        "peak_value": 0.310167,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.16375
+          ],
+          [
+            0.1,
+            0.310167
+          ],
+          [
+            0.25,
+            0.237939
+          ],
+          [
+            0.5,
+            0.147122
+          ],
+          [
+            0.75,
+            0.106751
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "XOR": {
+        "baseline": 0.905,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.905,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.905
+          ],
+          [
+            0.1,
+            0.363991
+          ],
+          [
+            0.25,
+            0.179853
+          ],
+          [
+            0.5,
+            0.639136
+          ],
+          [
+            0.75,
+            0.585544
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "MAJ": {
+        "baseline": 0.095,
+        "first_param_TM_zero": null,
+        "peak_param": 1.0,
+        "peak_value": 0.2975,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.095
+          ],
+          [
+            0.1,
+            0.288661
+          ],
+          [
+            0.25,
+            0.059561
+          ],
+          [
+            0.5,
+            0.079832
+          ],
+          [
+            0.75,
+            0.121019
+          ],
+          [
+            0.9,
+            0.226963
+          ],
+          [
+            1.0,
+            0.2975
+          ]
+        ]
+      },
+      "W_AND_NOT_C": {
+        "baseline": 0.9525,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.9525,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.9525
+          ],
+          [
+            0.1,
+            0.941827
+          ],
+          [
+            0.25,
+            0.922735
+          ],
+          [
+            0.5,
+            0.810625
+          ],
+          [
+            0.75,
+            0.010469
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "mode_B_thresholds_strict": {
+      "oracy_ring": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 0.840336,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.807595
+          ],
+          [
+            0.5,
+            0.840336
+          ],
+          [
+            0.75,
+            0.807595
+          ],
+          [
+            0.9,
+            0.717094
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "literacy_moderator": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 0.419434,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.406947
+          ],
+          [
+            0.5,
+            0.419434
+          ],
+          [
+            0.75,
+            0.399764
+          ],
+          [
+            0.9,
+            0.351017
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "AND": {
+        "baseline": 0.16375,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.75,
+        "peak_value": 0.254465,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.16375
+          ],
+          [
+            0.1,
+            0.136708
+          ],
+          [
+            0.25,
+            0.167122
+          ],
+          [
+            0.5,
+            0.211
+          ],
+          [
+            0.75,
+            0.254465
+          ],
+          [
+            0.9,
+            0.14306
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "XOR": {
+        "baseline": 0.905,
+        "first_param_TM_zero": 0.75,
+        "peak_param": 0.0,
+        "peak_value": 0.905,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.905
+          ],
+          [
+            0.1,
+            0.058347
+          ],
+          [
+            0.25,
+            0.051351
+          ],
+          [
+            0.5,
+            0.079681
+          ],
+          [
+            0.75,
+            0.0
+          ],
+          [
+            0.9,
+            0.233488
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "MAJ": {
+        "baseline": 0.095,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.75,
+        "peak_value": 0.280758,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.095
+          ],
+          [
+            0.1,
+            0.125286
+          ],
+          [
+            0.25,
+            0.152356
+          ],
+          [
+            0.5,
+            0.200205
+          ],
+          [
+            0.75,
+            0.280758
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "W_AND_NOT_C": {
+        "baseline": 0.9525,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.9525,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.9525
+          ],
+          [
+            0.1,
+            0.936222
+          ],
+          [
+            0.25,
+            0.91295
+          ],
+          [
+            0.5,
+            0.68493
+          ],
+          [
+            0.75,
+            0.523534
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "mode_C_thresholds_strict": {
+      "AND": {
+        "baseline": 0.16375,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.25,
+        "peak_value": 0.947675,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.16375
+          ],
+          [
+            0.1,
+            0.789886
+          ],
+          [
+            0.25,
+            0.947675
+          ],
+          [
+            0.5,
+            0.211
+          ],
+          [
+            0.75,
+            0.688785
+          ],
+          [
+            0.9,
+            0.608232
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "XOR": {
+        "baseline": 0.905,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.25,
+        "peak_value": 0.933517,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.905
+          ],
+          [
+            0.1,
+            0.770137
+          ],
+          [
+            0.25,
+            0.933517
+          ],
+          [
+            0.5,
+            0.388317
+          ],
+          [
+            0.75,
+            0.785704
+          ],
+          [
+            0.9,
+            0.769463
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "MAJ": {
+        "baseline": 0.095,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.25,
+        "peak_value": 0.912744,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.095
+          ],
+          [
+            0.1,
+            0.861878
+          ],
+          [
+            0.25,
+            0.912744
+          ],
+          [
+            0.5,
+            0.259767
+          ],
+          [
+            0.75,
+            0.669209
+          ],
+          [
+            0.9,
+            0.623682
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "W_AND_NOT_C": {
+        "baseline": 0.9525,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.1,
+        "peak_value": 1.0,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.9525
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.25,
+            0.90399
+          ],
+          [
+            0.5,
+            0.990021
+          ],
+          [
+            0.75,
+            0.64235
+          ],
+          [
+            0.9,
+            0.589253
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "mode_A_thresholds_lenient": {
+      "oracy_ring": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 1.0,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.757962
+          ],
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0.75,
+            0.880878
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "literacy_moderator": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 0.459994,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.386674
+          ],
+          [
+            0.5,
+            0.459994
+          ],
+          [
+            0.75,
+            0.43767
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "AND": {
+        "baseline": 0.345,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.345,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.345
+          ],
+          [
+            0.1,
+            0.310167
+          ],
+          [
+            0.25,
+            0.237939
+          ],
+          [
+            0.5,
+            0.147122
+          ],
+          [
+            0.75,
+            0.106751
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "XOR": {
+        "baseline": 0.905,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.905,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.905
+          ],
+          [
+            0.1,
+            0.363991
+          ],
+          [
+            0.25,
+            0.179853
+          ],
+          [
+            0.5,
+            0.639136
+          ],
+          [
+            0.75,
+            0.585544
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "MAJ": {
+        "baseline": 0.095,
+        "first_param_TM_zero": null,
+        "peak_param": 1.0,
+        "peak_value": 0.2975,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.095
+          ],
+          [
+            0.1,
+            0.288661
+          ],
+          [
+            0.25,
+            0.059561
+          ],
+          [
+            0.5,
+            0.079832
+          ],
+          [
+            0.75,
+            0.121019
+          ],
+          [
+            0.9,
+            0.226963
+          ],
+          [
+            1.0,
+            0.2975
+          ]
+        ]
+      },
+      "W_AND_NOT_C": {
+        "baseline": 0.9525,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.9525,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.9525
+          ],
+          [
+            0.1,
+            0.941827
+          ],
+          [
+            0.25,
+            0.922735
+          ],
+          [
+            0.5,
+            0.810625
+          ],
+          [
+            0.75,
+            0.010469
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "mode_B_thresholds_lenient": {
+      "oracy_ring": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 0.840336,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.807595
+          ],
+          [
+            0.5,
+            0.840336
+          ],
+          [
+            0.75,
+            0.807595
+          ],
+          [
+            0.9,
+            0.717094
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "literacy_moderator": {
+        "baseline": 0.0,
+        "first_param_TM_zero": 0.0,
+        "peak_param": 0.5,
+        "peak_value": 0.419434,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.25,
+            0.406947
+          ],
+          [
+            0.5,
+            0.419434
+          ],
+          [
+            0.75,
+            0.399764
+          ],
+          [
+            0.9,
+            0.351017
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "AND": {
+        "baseline": 0.345,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.0,
+        "peak_value": 0.345,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.345
+          ],
+          [
+            0.1,
+            0.136708
+          ],
+          [
+            0.25,
+            0.167122
+          ],
+          [
+            0.5,
+            0.211
+          ],
+          [
+            0.75,
+            0.254465
+          ],
+          [
+            0.9,
+            0.14306
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "XOR": {
+        "baseline": 0.905,
+        "first_param_TM_zero": 0.75,
+        "peak_param": 0.0,
+        "peak_value": 0.905,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.905
+          ],
+          [
+            0.1,
+            0.058347
+          ],
+          [
+            0.25,
+            0.051351
+          ],
+          [
+            0.5,
+            0.079681
+          ],
+          [
+            0.75,
+            0.0
+          ],
+          [
+            0.9,
+            0.233488
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "MAJ": {
+        "baseline": 0.095,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.75,
+        "peak_value": 0.280758,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.095
+          ],
+          [
+            0.1,
+            0.125286
+          ],
+          [
+            0.25,
+            0.152356
+          ],
+          [
+            0.5,
+            0.200205
+          ],
+          [
+            0.75,
+            0.280758
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "W_AND_NOT_C": {
+        "baseline": 0.9525,
+        "first_param_TM_zero": 0.9,
+        "peak_param": 0.0,
+        "peak_value": 0.9525,
+        "amplified_above_baseline": false,
+        "curve": [
+          [
+            0.0,
+            0.9525
+          ],
+          [
+            0.1,
+            0.936222
+          ],
+          [
+            0.25,
+            0.91295
+          ],
+          [
+            0.5,
+            0.68493
+          ],
+          [
+            0.75,
+            0.523534
+          ],
+          [
+            0.9,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "mode_C_thresholds_lenient": {
+      "AND": {
+        "baseline": 0.345,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.25,
+        "peak_value": 0.947675,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.345
+          ],
+          [
+            0.1,
+            0.789886
+          ],
+          [
+            0.25,
+            0.947675
+          ],
+          [
+            0.5,
+            0.211
+          ],
+          [
+            0.75,
+            0.688785
+          ],
+          [
+            0.9,
+            0.608232
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "XOR": {
+        "baseline": 0.905,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.25,
+        "peak_value": 0.933517,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.905
+          ],
+          [
+            0.1,
+            0.770137
+          ],
+          [
+            0.25,
+            0.933517
+          ],
+          [
+            0.5,
+            0.388317
+          ],
+          [
+            0.75,
+            0.785704
+          ],
+          [
+            0.9,
+            0.769463
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "MAJ": {
+        "baseline": 0.095,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.25,
+        "peak_value": 0.912744,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.095
+          ],
+          [
+            0.1,
+            0.861878
+          ],
+          [
+            0.25,
+            0.912744
+          ],
+          [
+            0.5,
+            0.259767
+          ],
+          [
+            0.75,
+            0.669209
+          ],
+          [
+            0.9,
+            0.623682
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "W_AND_NOT_C": {
+        "baseline": 0.9525,
+        "first_param_TM_zero": 1.0,
+        "peak_param": 0.1,
+        "peak_value": 1.0,
+        "amplified_above_baseline": true,
+        "curve": [
+          [
+            0.0,
+            0.9525
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.25,
+            0.90399
+          ],
+          [
+            0.5,
+            0.990021
+          ],
+          [
+            0.75,
+            0.64235
+          ],
+          [
+            0.9,
+            0.589253
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "issues": [],
+  "elapsed_s": 146.76
+}

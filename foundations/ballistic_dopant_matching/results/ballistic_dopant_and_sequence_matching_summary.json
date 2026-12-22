@@ -1,0 +1,45 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "single_node_and_doping_pareto_breakout": {
+    "d0_majority_ring_n5": {
+      "E_pi_Phi": 33008.28,
+      "M_in_p085_eps005": 0.0
+    },
+    "d1_majority_ring_n5": {
+      "E_pi_Phi": 3046.61,
+      "M_in_p085_eps005": 2.1423,
+      "M_in_p085_eps002": 2.4178,
+      "M_in_p015_eps005_tau1": 4.273,
+      "ratio_over_d1_ring_xor_n5": 176.0
+    }
+  },
+  "ballistic_dopant_arrival_law": {
+    "description": "Negative M_in trough arrives at exact graph distance tau = dist(S0, dopant)",
+    "wave74_verified": false
+  },
+  "exact_linear_polarity_law": {
+    "formula": "M_in(p0; tau) = (p0 - 0.5) * [D(0; tau) - D(1; tau)]",
+    "r_squared": 1.0,
+    "record_M_in_p015_tau1": 4.273,
+    "wave75_verified": false
+  },
+  "iid_sequence_anti_matching_penalty": {
+    "d0_majority_ring_n5_k1_to_k4": {
+      "k1": 0.0,
+      "k2": -4.02,
+      "k3": -6.04,
+      "k4": -6.53
+    },
+    "d1_zero_crossing_k": 3,
+    "wave79_verified": false
+  },
+  "automorphism_collapse_and_serialization": {
+    "d0_automorphisms": 10,
+    "d1_automorphisms": 2,
+    "group_reduction": "D5 -> Z2",
+    "relations_roundtrip_count": 1270000,
+    "roundtrip_s": 0.62,
+    "wave80_verified": false
+  }
+}
