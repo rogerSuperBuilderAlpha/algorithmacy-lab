@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18194,6 +18194,15 @@
     "python foundations/tractatus/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "triadic_pid_vs_iit4",
+   "title": "Why IIT 4.0? PID, O-information and Transfer Entropy vs Exact IIT 4.0",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, `eps = 0.05`",
+   "path": "foundations/triadic_pid_vs_iit4",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "open",

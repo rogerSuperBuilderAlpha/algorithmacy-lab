@@ -1165,6 +1165,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`psi_vs_phi`](foundations/psi_vs_phi) — maximum-caliber information ψ does not track exact IIT-4.0 Φ
 - [`structure_suite`](foundations/structure_suite) — scalar Φ is nearly orthogonal to the structure it summarizes
 - [`tractatus`](foundations/tractatus) — A machine-checked model of the Tractatus
+- [`triadic_pid_vs_iit4`](foundations/triadic_pid_vs_iit4) — Why IIT 4.0? PID, O-information and Transfer Entropy vs Exact IIT 4.0 (Wave 108)
 
 ### Reviews — experiments on the literature
 
