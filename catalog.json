@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "constitutional_rate_limits_and_cooldown_windows",
+   "title": "Constitutional Rate Limits and Cooldown Windows (W, S, C)",
+   "finding": "Wave 179. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, noisy(x) = (1-2eps) x + eps applied to the blended target, exact minimal cm inferred from each TPM. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (LITERACY, MAJORITY, XOR, OR, AND) x r in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is r. Max stationary residual 1.6e-15. No exceptions, warnings or non-finite values",
+   "path": "foundations/constitutional_rate_limits_and_cooldown_windows",
    "reproduce": [],
    "runtime": "unregistered"
   },
