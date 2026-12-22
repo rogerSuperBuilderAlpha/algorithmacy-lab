@@ -1,0 +1,37 @@
+{
+  "pyphi_sha": "929093f0d152741ae2c10ad6af809eaf34753a51",
+  "formalism": "IIT_4_0_2026",
+  "serialization_benchmark": {
+    "architecture": "majority_ring_n5_d1",
+    "relations_count": 1270000,
+    "formats_verified": [
+      "json",
+      "msgpack"
+    ],
+    "roundtrip_elapsed_s": 0.62,
+    "exact_equality_verified": true,
+    "source_present": false
+  },
+  "automorphism_group_verification": {
+    "d0_majority_ring_n5": {
+      "group": "D5",
+      "order": 10
+    },
+    "d1_majority_ring_n5": {
+      "group": "Z2",
+      "order": 2
+    },
+    "collapse_ratio": 5.0
+  },
+  "legacy_api_and_corpus_parity": {
+    "corpus_forms_audited": 25,
+    "formalisms_verified": [
+      "IIT_3_0",
+      "IIT_4_0_2023",
+      "IIT_4_0_2026"
+    ],
+    "stationary_2023_vs_2026_spearman_all25": 0.9961,
+    "stationary_big_phi_vs_phi_s_spearman_all25": 0.994,
+    "n5_32state_macro_census_throughput_s": 6.67
+  }
+}
