@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18107,6 +18107,15 @@
    "title": "cbh_complexity — a computational instantiation of the Complex Brain Hypothesis",
    "finding": "calls for. On the authors' own example systems, entropy is monotone in disorder while complexity is",
    "path": "foundations/cbh_complexity",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "ces_anatomy_triadic_forms",
+   "title": "Exact Φ-Structure Anatomy of Oracy, Literacy, and Algorithmacy ($n = 3$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "Takeaways:",
+   "path": "foundations/ces_anatomy_triadic_forms",
    "reproduce": [],
    "runtime": "unregistered"
   },
