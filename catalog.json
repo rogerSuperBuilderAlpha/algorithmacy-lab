@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "stochastic_resonance_and_noise_induced_agency_recovery",
+   "title": "Stochastic Resonance and Noise-Induced Agency Recovery ($m = 0.80$, `IIT_4_0_2026`)",
+   "finding": "All 120 systems ran with 0 errors, 0 warnings and no non-finite values, including the near-deterministic $\\varepsilon = 0.005$ systems. The largest stationary residual was $2.50 \\times 10^{-15}$, and every system had a unique stationary distribution. Computation took 108.6 s with 4 worker processes",
+   "path": "foundations/stochastic_resonance_and_noise_induced_agency_recovery",
    "reproduce": [],
    "runtime": "unregistered"
   },
