@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_training_and_algorithmic_literacy_skill_decay",
+   "title": "Human Training and Algorithmic-Literacy Skill Decay (W, S, C)",
+   "finding": "results/fig112_human_training_and_algorithmic_literacy_skill_decay.png: 3 x 5 panels (rows = regimes), columns E_pi[phi_s], a_S/a_H, a_W/a_C, complex masses ({W, C}, {W, S, C}, none), and TRUE_MACRO strict",
+   "path": "foundations/human_training_and_algorithmic_literacy_skill_decay",
    "reproduce": [],
    "runtime": "unregistered"
   },
