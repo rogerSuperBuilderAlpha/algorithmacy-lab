@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "cross_team_ai_bridge_in_quads",
+   "title": "Cross-Team AI Bridge in Quads (W, S, C, D)",
+   "finding": "Wave 205. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05 on all nodes, noisy(p) = (1-2eps) p + eps, the same as (1-eps) p + eps (1-p). Node order W, S, C, D: (W, C) = Team 1, S = shared AI, D = Team 2. Exact minimal cm inferred from each TPM. 60 exact 4-node systems: 3 architectures x 4 S gates (AND, OR, XOR, MAJORITY) x b in {0, 0.25, 0.5, 0.75, 1.0}. Row field x is b",
+   "path": "foundations/cross_team_ai_bridge_in_quads",
    "reproduce": [],
    "runtime": "unregistered"
   },
