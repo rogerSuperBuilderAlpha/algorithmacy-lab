@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "institutional_memory_audit_logs",
+   "title": "Institutional Memory and Audit Logs alongside Algorithmic Mediation ($(W, S, C, M)$, $\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, $\\epsilon = 0.05$. All 60 systems × 16 states were computed exactly (complexes, sia, full CES, and actual causation), with 0 errors. Stationary residuals are below $10^{-12}$",
+   "path": "foundations/institutional_memory_audit_logs",
    "reproduce": [],
    "runtime": "unregistered"
   },
