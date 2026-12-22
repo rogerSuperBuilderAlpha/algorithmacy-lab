@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_persuasion_framing_and_epistemic_anchoring_in_triads",
+   "title": "AI Persuasion, Framing and Epistemic Anchoring in Triads ($\\varepsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "All 90 systems ran with 0 errors, 0 warnings and no non-finite values. The largest stationary residual was $1.99e-15$, below $10^{-12}$, and every system had a unique stationary distribution. Computation took 96.8 s with 2 worker processes",
+   "path": "foundations/ai_persuasion_framing_and_epistemic_anchoring_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
