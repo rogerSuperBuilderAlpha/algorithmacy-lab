@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "algorithmic_personalization_and_echo_chamber_filter_bubbles",
+   "title": "Algorithmic Personalization and Echo-Chamber Filter Bubbles (W, S, C)",
+   "finding": "Algorithmic Personalization and Echo-Chamber Filter Bubbles (Wave 171, IIT 4.0 2026)",
+   "path": "foundations/algorithmic_personalization_and_echo_chamber_filter_bubbles",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
