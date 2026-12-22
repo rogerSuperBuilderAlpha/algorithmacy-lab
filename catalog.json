@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "pyphi2_50_findings_atlas",
+   "title": "PyPhi 2.0 Foundations Program: 50-Finding Master Synthesis & Cross-Study Atlas",
+   "finding": "1. **3-Era IIT Formalism Migration & Stationary Resolution:** Single-state `(1,1,1)` hierarchy inversions resolve under stationary $\\mathbb{E}_\\pi[\\varphi_s]$ ($\\rho(2023,2026)=+0.9896$ active / $+0.9961$ all 25; $\\mathbb{E}_\\pi[\\Phi]$ vs $\\mathbb{E}_\\pi[\\varphi_s]$ $\\rho=+0.9940$)",
+   "path": "foundations/pyphi2_50_findings_atlas",
    "reproduce": [],
    "runtime": "unregistered"
   },
