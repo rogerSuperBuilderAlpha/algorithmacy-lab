@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "multi_state_ternary_human_ai_mediation",
+   "title": "Multi-State Ternary Human-AI Mediation (W, S, C)",
+   "finding": "results/fig105_multi_state_ternary_human_ai_mediation.png: 2 x 4 panels (top ternary, bottom binary), columns E_pi[phi_s], E_pi[Phi], alpha_S, FULL complex mass, vs m",
+   "path": "foundations/multi_state_ternary_human_ai_mediation",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
