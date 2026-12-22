@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_heterogeneity_noise",
+   "title": "Human Heterogeneity (Expert vs Novice) and Algorithmic Hallucination/Noise",
+   "finding": "1. **AND and MAJ do not jump to 100% TRUE_MACRO as C becomes noisy.** AND strict TRUE_MACRO goes 2.0% → 36.7% → 32.7% → 38.3% → 11.3% → 0.0%, and MAJ goes 2.0% → 34.5% → 29.7% → 35.6% → 46.1% → 50.0%. This differs from Wave 119, where cutting the directed edge C→S raised AND TRUE_MACRO to 100%",
+   "path": "foundations/human_heterogeneity_noise",
    "reproduce": [],
    "runtime": "unregistered"
   },
