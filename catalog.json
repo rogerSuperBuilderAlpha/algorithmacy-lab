@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "ai_preference_learning_and_rlhf_feedback_loops_in_triads",
+   "title": "AI Preference Learning and RLHF Feedback Loops in Triads (W, S, C)",
+   "finding": "Each RLHF rule replaces the AI's own gate with its target at eta = 1, so the outcome is decided by that target: copying one annotator makes the triad asymmetric, majority feedback makes it a majority system, and contrarian feedback makes it an XOR system",
+   "path": "foundations/ai_preference_learning_and_rlhf_feedback_loops_in_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
