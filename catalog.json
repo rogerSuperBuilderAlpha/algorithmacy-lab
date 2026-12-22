@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "byzantine_defection_triads",
+   "title": "Byzantine Defection & Contrarian Gaming of Algorithmic Mediators",
+   "finding": "1. **Single-sided defiance paradoxically amplifies macro emergence in consensus mediators.** With W cooperative and C contrarian ($\\beta_C=1$), strict TRUE_MACRO mass rises AND 16.4% -> 95.2%, OR 16.4% -> 95.2%, MAJ 9.5% -> 95.2%, NAND 32.1% -> 95.2%. The contrarian C turns the AND triad into the asymmetric `W_AND_NOT_C`-type organization (baseline 95.2%)",
+   "path": "foundations/byzantine_defection_triads",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
