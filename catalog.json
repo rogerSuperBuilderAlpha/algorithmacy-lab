@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "dual_ai_competition_and_multi_vendor_mediation_in_quads",
+   "title": "Dual-AI Competition and Multi-Vendor Mediation in Quads (W, S1, S2, C)",
+   "finding": "Dual-AI Competition and Multi-Vendor Mediation in Quads (Wave 184, IIT 4.0 2026)",
+   "path": "foundations/dual_ai_competition_and_multi_vendor_mediation_in_quads",
    "reproduce": [],
    "runtime": "unregistered"
   },
