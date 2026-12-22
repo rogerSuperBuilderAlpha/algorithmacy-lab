@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18147,6 +18147,15 @@
     "python foundations/mind_and_world/check_surface.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "n5_organizational_motifs",
+   "title": "$n = 5$ Organizational Architectures: Triadic Decomposition vs $n = 5$ Fusion ($\\epsilon = 0.05$, `IIT_4_0_2026`)",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, $\\epsilon = 0.05$. All 18 cells × 32 states were computed exactly, with 0 errors. Stationary residuals are below $10^{-14}$",
+   "path": "foundations/n5_organizational_motifs",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
