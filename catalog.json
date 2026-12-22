@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "regulatory_auditing_and_human_oversight_in_quads",
+   "title": "Regulatory Auditing and Human Oversight in Quads (W, S, C, R)",
+   "finding": "Only the governance board puts the regulator inside a human complex, and it is the only architecture that raises the human share. Auditing the AI alone ends with the regulator inside the full four-node complex. The full audit loop frees {W, C} but moves share from humans and the AI to the regulator",
+   "path": "foundations/regulatory_auditing_and_human_oversight_in_quads",
    "reproduce": [],
    "runtime": "unregistered"
   },
