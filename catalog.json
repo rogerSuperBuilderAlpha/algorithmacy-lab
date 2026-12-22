@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "information_bottleneck_compression",
+   "title": "Information Bottleneck and Lossy Summarization in Algorithmic Mediation",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026. 30 systems: Part A binary bottleneck (3,2,3), 18 states, 6 maps × ε ∈ {0.02, 0.05, 0.15}; Part B uncompressed ternary mediator (3,3,3), 27 states, 4 rules × 3 noise levels",
+   "path": "foundations/information_bottleneck_compression",
    "reproduce": [],
    "runtime": "unregistered"
   },
