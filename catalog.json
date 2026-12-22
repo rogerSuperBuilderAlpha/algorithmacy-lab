@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18116,6 +18116,15 @@
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",
    "path": "foundations/consciousness_range",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "delegated_autonomy_and_human_override_budget",
+   "title": "Delegated Autonomy and Human Override Budget (W, S, C)",
+   "finding": "Wave 154. PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, p = (1-2eps) x + eps, exact minimal cm inferred from each TPM, 90 systems (3 override regimes x 5 S gates x u in {0, 0.1, 0.25, 0.5, 0.75, 1.0}). Max stationary residual 2.0e-15. No exceptions, warnings or non-finite values. At u = 0 all three regimes are identical (pure algorithmic mediation: W' , C' <- S), as designed",
+   "path": "foundations/delegated_autonomy_and_human_override_budget",
    "reproduce": [],
    "runtime": "unregistered"
   },
