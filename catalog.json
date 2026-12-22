@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_power_and_agenda_setting",
+   "title": "Asymmetric Human Power, Principal-Agent Hierarchy & Agenda-Setting",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, ε = 0.05, nodes (M, S, W). 75 systems, minimal cm",
+   "path": "foundations/asymmetric_power_and_agenda_setting",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
