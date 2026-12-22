@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18172,6 +18172,15 @@
    "title": "psi_vs_phi — does the MaxCal information ψ track exact IIT‑4.0 Φ?",
    "finding": "Kearney (2026) — the system-level scalar ψ(π) = log₂κ − H(π) − h(π) — is **essentially uncorrelated",
    "path": "foundations/psi_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "pyphi2_formalism_migration",
+   "title": "PyPhi 2.0 Formalism Migration & Full Phi-Structure Invariance (`IIT_4_0_2023` vs `IIT_4_0_2026`)",
+   "finding": "Does upgrading `algorithmacy-lab`'s exact IIT 4.0 pipeline from `IIT_4_0_2023` to PyPhi 2.0's `IIT_4_0_2026` formalism preserve full $\\Phi$-structure rankings and values across mixed-alphabet, ternary, and $n=4$ organizational forms, and how does stationary-weighted full $\\mathbb{E}_\\pi[\\Phi]$ separate genuine triadic mediation from false-dyad baselines across noise $\\epsilon$?",
+   "path": "foundations/pyphi2_formalism_migration",
    "reproduce": [],
    "runtime": "unregistered"
   },
