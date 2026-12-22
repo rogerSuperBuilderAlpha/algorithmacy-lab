@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "human_rebellion_threshold",
+   "title": "Human Rebellion Threshold",
+   "finding": "Wave 139, IIT 4.0 (2026), PyPhi 2.0 `929093f0`, `ε = 0.05`. All numbers come from `results/summary.json`. TM is stationary `TRUE_MACRO` mass in percent; d runs over 0.0, 0.1, 0.25, 0.5, 0.75, 1.0",
+   "path": "foundations/human_rebellion_threshold",
    "reproduce": [],
    "runtime": "unregistered"
   },
