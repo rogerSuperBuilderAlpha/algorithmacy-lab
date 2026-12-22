@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "hierarchical_oversight_and_human_supervisor_escalation",
+   "title": "Hierarchical Oversight and Human Supervisor Escalation (W, S, C, H)",
+   "finding": "Hierarchical Oversight and Human Supervisor Escalation (Wave 180, IIT 4.0 2026)",
+   "path": "foundations/hierarchical_oversight_and_human_supervisor_escalation",
    "reproduce": [],
    "runtime": "unregistered"
   },
