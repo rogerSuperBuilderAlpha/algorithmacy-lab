@@ -1167,6 +1167,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`mind_and_world`](foundations/mind_and_world) — A machine-checked model of Mind and World
 - [`perceptual_order_hierarchy`](foundations/perceptual_order_hierarchy) — Perceptual-Order Hierarchy & Symmetry-Breaking Pareto Rescue ($n=5$)
 - [`phiid_vs_phi`](foundations/phiid_vs_phi) — estimating Φ from data (via ΦID) roughly halves how well it tracks exact Φ
+- [`platform_competition_silos`](foundations/platform_competition_silos) — Platform Competition vs. Algorithmic Monopoly (W, S1, S2, C)
 - [`proxy_audit`](foundations/proxy_audit) — cheap proxies do not track exact IIT‑4.0 Φ
 - [`psi_vs_phi`](foundations/psi_vs_phi) — maximum-caliber information ψ does not track exact IIT-4.0 Φ
 - [`pyphi2_formalism_migration`](foundations/pyphi2_formalism_migration) — PyPhi 2.0 Formalism Invariance & $O(1/\epsilon)$ Mediation Separation

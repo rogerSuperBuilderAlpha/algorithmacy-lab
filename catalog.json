@@ -18213,6 +18213,15 @@
   },
   {
    "kind": "foundations",
+   "id": "platform_competition_silos",
+   "title": "Platform Competition vs. Algorithmic Monopoly (W, S1, S2, C) under IIT 4.0",
+   "finding": "PyPhi 2.0 main 929093f0, IIT_4_0_2026, eps = 0.05, exact minimal cm, 60 systems. Stationary residual max 1.3e-15. No exceptions, warnings or NaNs",
+   "path": "foundations/platform_competition_silos",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "proxy_audit",
    "title": "Proxy audit: do cheap measures track exact IIT‑4.0 Φ?",
    "finding": "empirical proxies (Lempel‑Ziv complexity, pairwise correlation) are essentially",
