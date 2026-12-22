@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18125,6 +18125,15 @@
    "title": "Causal emergence vs IIT Φ",
    "finding": "information pick out different systems.** Causal emergence is essentially",
    "path": "foundations/emergence_vs_phi",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
+   "id": "intent_specification_and_idempotent_integration_in_triads",
+   "title": "Intent Specification and Idempotent Integration in Triads (W, S, C)",
+   "finding": "Wave 190. PyPhi 2.0 main 929093f0, IIT_4_0_2026, exact minimal cm inferred from each TPM. Per-node noise p_noisy = (1-eps_i) p + eps_i (1-p). Human noise eps_H = 0.05; ambiguous baseline AI noise eps_S0 = 0.25. 90 exact 3-node (W, S, C) systems: 3 regimes x 5 S gates (AND, OR, XOR, XNOR, MAJORITY) x competency c in {0, 0.2, 0.4, 0.6, 0.8, 1.0}. Row field x is c",
+   "path": "foundations/intent_specification_and_idempotent_integration_in_triads",
    "reproduce": [],
    "runtime": "unregistered"
   },
