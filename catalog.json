@@ -4,7 +4,7 @@
   "question": 171,
   "probe": 464,
   "study": 806,
-  "foundations": 11,
+  "foundations": 12,
   "open": 15
  },
  "rows": [
@@ -18091,6 +18091,15 @@
     "python org_frontier/studies/zero_duty_retain_exact_phi/analyze_retain.py"
    ],
    "runtime": "fast"
+  },
+  {
+   "kind": "foundations",
+   "id": "asymmetric_cooption_phase_diagram",
+   "title": "Asymmetric Algorithmic Cooption & Power-Imbalance Phase Diagram ($\\alpha_W$ vs $\\alpha_C$)",
+   "finding": "We study the canonical $n=3$ `algorithmacy-lab` triad `(0=W, 1=S, 2=C)` at symmetric channel noise $\\epsilon = 0.05$ under `IIT_4_0_2026` (`wmayner/pyphi` `main` `929093f0`). Both human parties read the algorithmic mediator ($d_W = S$, $d_C = S$), while `S`'s feedback rule smoothly interpolates via exact bilinear weighting over $(\\alpha_W, \\alpha_C) \\in \\{0.00, 0.25, 0.50, 0.75, 1.00\\}^2$:",
+   "path": "foundations/asymmetric_cooption_phase_diagram",
+   "reproduce": [],
+   "runtime": "unregistered"
   },
   {
    "kind": "foundations",
