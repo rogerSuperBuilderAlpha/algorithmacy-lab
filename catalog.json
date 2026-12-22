@@ -18121,6 +18121,15 @@
   },
   {
    "kind": "foundations",
+   "id": "coalition_blackboxing_vs_coarse_graining",
+   "title": "Coalition Blackboxing vs. Coarse-Graining",
+   "finding": "PyPhi 2.0 `main` `929093f0`, `IIT_4_0_2026`, `eps = 0.05`. PyPhi 2.0 has no `Blackbox`/`CoarseGrain` classes; `macro.blackbox(k, grain, outputs)` and `macro.coarse_grain(k, on_counts)` return mapping tables. For every state we enumerate all valid macro systems with `macro.valid_systems` (n=3: `EXHAUSTIVE` mappings; n=4: `FAMILIES`) and classify each multi-constituent macro unit's table:",
+   "path": "foundations/coalition_blackboxing_vs_coarse_graining",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "foundations",
    "id": "consciousness_range",
    "title": "A range of minds: does \"level of consciousness\" capture the mind?",
    "finding": "to be it. We built a bestiary of ten small systems spanning low→high Φ and",

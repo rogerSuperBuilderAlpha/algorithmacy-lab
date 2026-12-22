@@ -1157,6 +1157,7 @@ The measure-validation arc that established exact Φ as the instrument.
 - [`ballistic_dopant_matching`](foundations/ballistic_dopant_matching) — Ballistic Dopant-Arrival, Exact Polarity Law, & IID Sequence Anti-Matching ($n=5$)
 - [`candidate_audit`](foundations/candidate_audit) — which candidate Φ measures track exact IIT‑4.0 Φ?
 - [`cbh_complexity`](foundations/cbh_complexity) — the entropy–content conundrum is resolvable on exactly-computable systems
+- [`coalition_blackboxing_vs_coarse_graining`](foundations/coalition_blackboxing_vs_coarse_graining) — Coalition Blackboxing vs. Coarse-Graining (Wave 105, IIT 4.0 2026)
 - [`consciousness_range`](foundations/consciousness_range) — a "level of consciousness" radically underdetermines the mind
 - [`emergence_vs_phi`](foundations/emergence_vs_phi) — causal emergence and IIT Φ are nearly orthogonal
 - [`hierarchy_stationary_macro_resurrection`](foundations/hierarchy_stationary_macro_resurrection) — Hierarchical $\epsilon_c = 0.0890$, De Morgan Duality, & $n=5$ Stationary Macro-Resurrection Atlas
