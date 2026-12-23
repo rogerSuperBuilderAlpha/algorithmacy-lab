@@ -1,10 +1,12 @@
 """Recompute the lab's published PyPhi 2.0 controls.
 
 Reference build: ``wmayner/pyphi`` ``main`` at
-``e2085e6e55164bd0f7b5b32418e44abd7961a7ea`` (version ``2.0.0rc5.dev170``).
+``07793e66fbf3d200e4a05bd84daab8b7dc0250ca`` (version ``2.0.0rc5.dev246+g07793e66``).
 The table below was first recorded at ``134a8f31`` (tag ``v2.0.0rc4``)
-and again at ``799c4e67`` (``2.0.0rc5.dev78``). On this re-run the printed
-figures were unchanged.
+and again at ``799c4e67`` (``2.0.0rc5.dev78``), at ``e2085e6e``
+(``2.0.0rc5.dev170``), at ``bfaef1f1`` (``2.0.0rc5.dev191``), and at
+``929093f0`` (``2.0.0rc5.dev206``). On this re-run the printed figures
+were unchanged.
 
 Binary noise is an independent output bit-flip: if the gate would emit
 ``b``, ``P(next=1) = (1-p)*b + p*(1-b)``. Ternary noise keeps the intended
@@ -23,12 +25,13 @@ from __future__ import annotations
 
 import sys
 
-PIN_COMMIT = "e2085e6e55164bd0f7b5b32418e44abd7961a7ea"
-VERSION_PREFIX = "2.0.0rc5.dev170"
+PIN_COMMIT = "07793e66fbf3d200e4a05bd84daab8b7dc0250ca"
+VERSION_PREFIX = "2.0.0rc5.dev246"
+VERSION = "2.0.0rc5.dev246+g07793e66"
 
-REFERENCE = f"pyphi2 reference: {PIN_COMMIT} version {VERSION_PREFIX}"
+REFERENCE = f"pyphi2 reference: {PIN_COMMIT} version {VERSION}"
 
-# Reconfirmed on e2085e6e under Python 3.13. Same figures as 799c4e67 and 134a8f31.
+# Reconfirmed on 07793e66 under Python 3.13. Same figures as 929093f0, bfaef1f1, e2085e6e, 799c4e67, and 134a8f31.
 EXPECTED = [
     REFERENCE,
     "iit4_2023 binary conjunctive (1,1,1) p=0.00 phi_s=2.000000 phi_c=2.000000 phi_e=2.000000 structure_phi=12.000000 distinctions=4 sum_phi_d=5.000000 relations=8 sum_phi_r=7.000000",
@@ -63,10 +66,10 @@ EXPECTED = [
 
 def _installed_pin_ok(version: str) -> bool:
     """True when this process is the pinned PyPhi 2.0 commit and version."""
-    base = version.split("+", 1)[0]
-    if not base.startswith(VERSION_PREFIX):
+    if version != VERSION:
         return False
-    if "e2085e6e" in version:
+    short = PIN_COMMIT[:8]
+    if short in version:
         return True
     try:
         from importlib.metadata import distribution
@@ -74,7 +77,7 @@ def _installed_pin_ok(version: str) -> bool:
         direct = distribution("pyphi").read_text("direct_url.json") or ""
     except Exception:
         return False
-    return "e2085e6e" in direct
+    return PIN_COMMIT in direct or short in direct
 
 
 def _is_pyphi2() -> bool:
@@ -176,7 +179,7 @@ def compute() -> list[str]:
     labels = ("W", "S", "C")
 
     def binary_line(formalism, p, full):
-        substrate = pyphi.Substrate(_binary_tpm(rules, p), cm=cm, node_labels=labels)
+        substrate = pyphi.Substrate(_binary_tpm(rules, p), cm=cm, unit_labels=labels)
         if full:
             analysis = _analyze(substrate, (1, 1, 1), formalism)
             ces = analysis.ces
@@ -219,7 +222,7 @@ def compute() -> list[str]:
 
     maj = _majority()
     maj_cm = _cm(maj)
-    maj_sub = pyphi.Substrate(_binary_tpm(maj, 0.0), cm=maj_cm, node_labels=("A", "B", "C"))
+    maj_sub = pyphi.Substrate(_binary_tpm(maj, 0.0), cm=maj_cm, unit_labels=("A", "B", "C"))
     for formalism, tag in (("IIT_4_0_2023", "iit4_2023"), ("IIT_4_0_2026", "iit4_2026")):
         sia = _analyze(maj_sub, (1, 1, 1), formalism, compute="sia")
         lines.append(
@@ -238,7 +241,7 @@ def compute() -> list[str]:
         return pyphi.Substrate(
             marginals=_ternary_marginals(eps),
             alphabet=3,
-            node_labels=("W", "S", "C"),
+            unit_labels=("W", "S", "C"),
         )
 
     analysis = _analyze(ternary(0.0), (2, 2, 2), "IIT_4_0_2023")

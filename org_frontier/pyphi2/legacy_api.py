@@ -10,9 +10,15 @@ system φ to 0 on ``phi`` and keeps the signed value on ``signed_phi``. The
 2-of-4 hub at η = 0.47 is −0.064486657 on the legacy pin and 0.0 on
 ``sia().phi`` here.
 
-``install()`` does nothing when ``pyphi.Network`` is already present. The
-multivalued overlay and study scripts that read cause/effect repertoires,
-partition tables, or ``pyphi.conf`` knobs still need the legacy pin: this shim
+``install()`` does nothing when ``pyphi.Network`` is already present. On
+PyPhi 2.0 at ``07793e66``, ``Substrate`` takes ``unit_labels``. The shim
+still accepts the legacy ``node_labels`` argument and passes it through as
+``unit_labels``. The same commit renamed
+``pyphi.convert.state_by_node2state_by_state`` to
+``state_by_unit2state_by_state``. The shim restores the legacy convert
+name so the classifier can still find reachable states. The multivalued
+overlay and study scripts that read cause/effect repertoires, partition
+tables, or ``pyphi.conf`` knobs still need the legacy pin: this shim
 covers the system-φ call the classifier makes, not those internals.
 """
 
@@ -47,7 +53,14 @@ def install() -> bool:
     if hasattr(pyphi, "Network"):
         return False
 
+    import pyphi.convert as convert
     import pyphi.exceptions as exceptions
+
+    # PyPhi 2.0 at 07793e66 renamed the state-by-node converter.
+    if not hasattr(convert, "state_by_node2state_by_state") and hasattr(
+        convert, "state_by_unit2state_by_state"
+    ):
+        convert.state_by_node2state_by_state = convert.state_by_unit2state_by_state
 
     class Network:
         """State-by-node TPM holder. ``substrate`` is the PyPhi 2.0 object."""
@@ -57,7 +70,8 @@ def install() -> bool:
             if cm is not None:
                 kwargs["cm"] = cm
             if node_labels is not None:
-                kwargs["node_labels"] = node_labels
+                # PyPhi 2.0 at 07793e66 renamed Substrate node_labels to unit_labels.
+                kwargs["unit_labels"] = node_labels
             self.tpm = tpm
             self.cm = cm
             self.node_labels = node_labels
