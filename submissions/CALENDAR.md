@@ -100,7 +100,7 @@ approval was obtained a month before writing.
   4 September 2026, CFP re-confirmed against the source PDF on 2026-08-07; day-level schedule in
   `PLAN.md`.
 - **Slacker chapter** — [`slacker_thirds/`](slacker_thirds/), terms in
-  [`slacker_thirds/COLLECTION_TERMS.md`](slacker_thirds/COLLECTION_TERMS.md). Bloomsbury, Chicago
+  `slacker_thirds/COLLECTION_TERMS.md` (kept private). Bloomsbury, Chicago
   with endnotes, 3,000–5,000 words (body currently ~5,630, over the range by the author's 13 Sep
   decision; length question goes to the editors). Locked thesis: the film models the
   operational logic of the modern platform (proximity + selection; connection, belief, and

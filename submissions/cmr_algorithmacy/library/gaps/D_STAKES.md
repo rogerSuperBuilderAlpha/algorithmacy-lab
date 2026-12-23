@@ -103,7 +103,7 @@ or common understanding as such, and none names Okhuysen and Bechky.
 Reading of the table. Where AI use is the only predictor, the association with burnout is small
 (odds ratio 1.20), null (Savolainen et al.) or negative (Coker et al.). Two reviews say the effect
 depends on what the AI does and how it is implemented. This pattern is what the editor's sentence
-predicts ("AI does not exhaust workers simply because they use it too much", `EDITOR_REPLY.md`, line
+predicts ("[editor's words removed]", `EDITOR_REPLY.md`, line
 11), so the weak main effect does not count against the gap. It does mean the paper cannot open by
 stating, as a settled fact, that AI is burning workers out.
 
@@ -399,9 +399,8 @@ transition processes "β = -0.13, p < 0.001"; action processes "β = -0.16, p < 
 overall: "(M = 1.32, SD = 0.61)".
 
 How damaging: mixed. Stress rose where the AI, not the human, held control, which cuts against
-the editor's "subordinate machine that must be constantly supervised" as the stressful arrangement.
-The team-process result supports the editor's other pole, the "coordinated human-algorithmic work
-system". The data are tweets scored by a language model, so I would not rest
+the editor's "[editor's words removed]" as the stressful arrangement.
+The team-process result supports the editor's other pole, the "[editor's words removed]". The data are tweets scored by a language model, so I would not rest
 either reading on it. The paper should cite it for both.
 
 **3.6 AI can replace coordination with people, and workers may like that.**
@@ -440,8 +439,7 @@ proposition with supporting analogies, not a finding.
 
 ### 4a. Does filling the gap answer the editor's two asks?
 
-The editor asks for two things (`EDITOR_REPLY.md`, line 13): "what your research reveals about
-organizing human-AI work differently, and what managers could do as a consequence".
+The editor asks for two things (`EDITOR_REPLY.md`, line 13): "[editor's words removed]".
 
 - Second ask: yes. Levers derived from three conditions answer "what managers could do", and CMR
   requires them: "Every manuscript should be practitioner-oriented, including prescriptive advice

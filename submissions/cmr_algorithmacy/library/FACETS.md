@@ -21,9 +21,7 @@
 
 ## What the library is for
 
-The editor's reading (`../EDITOR_REPLY.md`, line 11): AI "exhausts them when they relate to it as a
-subordinate machine that must be constantly supervised rather than as part of a coordinated
-human–algorithmic work system." The editor then asks two things (line 13): (a) what the research
+The editor's reading (`../EDITOR_REPLY.md`, line 11): AI "[editor's words removed]" The editor then asks two things (line 13): (a) what the research
 reveals about organizing human–AI work differently, and (b) what managers could do.
 
 The library must find and prove a gap around that reading: an open problem that is serious, interesting
@@ -36,7 +34,7 @@ gap, so each facet states what it must establish and what would count against th
 - **Supervision**: the worker stands outside the AI's work and checks, corrects and answers for its
   output. SOURCE calls this the "supervisory mode"; Bedard et al. (2026) call it "oversight" (card
   `bedard2026`).
-- **Coordinated work**: the editor's "coordinated human–algorithmic work system"; SOURCE's
+- **Coordinated work**: the editor's "[editor's words removed]"; SOURCE's
   "participatory mode". SOURCE describes it in one sentence (line 450) and names no measure. F4 and F6
   must find a definition a study could measure and a manager could apply, or show that none exists.
 - **Strain**: burnout, exhaustion, mental fatigue, technostress or cognitive overload. Each card
@@ -943,8 +941,7 @@ citation audit.
   using AI to cut routine tasks (burnout "15% lower"), which is delegating toil; "participatory" is
   SOURCE's word. Lee et al. measure self-reported critical thinking and effort, not burnout
   (`lee2025impact`). F2, G.
-- **W2 Use volume.** The editor wrote that AI does not exhaust workers "simply because they use it too
-  much". SOURCE goes further: "identical generative AI tools at identical intensity produce opposite
+- **W2 Use volume.** The editor wrote that AI does not exhaust workers "[editor's words removed]". SOURCE goes further: "identical generative AI tools at identical intensity produce opposite
   ... outcomes" (line 260). No source in SOURCE holds use volume constant, and Bedard et al. define
   their construct by "excessive use or oversight" and report a productivity dip beyond three tools
   (card). F2, F12.
