@@ -142,7 +142,7 @@ All checks 18 Dec 2026. "Verbatim" means the quoted string was found in the held
 
 ## Not done (needs your prose or a ruling)
 
-- The editor's line ("AI does not exhaust workers simply because they use it too much …") is not
+- The editor's line ("[editor's words removed]") is not
   quoted. Its source is a private reply; decide whether the paper should echo it.
 - Bedard et al. (HBR) is left out of Common ground: its "39%" figure is unsupported (GAP_REPORT §8).
 - Cuts to reach 700 words, if the outline's budget holds: Savolainen (Complication), the León setting

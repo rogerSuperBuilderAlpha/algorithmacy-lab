@@ -188,7 +188,7 @@ contribution to scholarship.
    assess its discriminant validity and nomological position quantitatively". Oullier 2026 says the cost
    "must be measured" (via A1).
 4. **The gap measures the wrong half of the editor's sentence.** The editor's insight is about how
-   workers *relate* to AI, "as a subordinate machine that must be constantly supervised"
+   workers *relate* to AI, "[editor's words removed]"
    (`EDITOR_REPLY.md`). Gap A is about how many minutes they check. The kill rounds excluded felt
    vigilance to keep the gap open, and that is where the nearest result sits: Zhang, Li & Chen 2026
    report vigilance related to emotional exhaustion (β = 0.180) with AI-use frequency controlled (via
@@ -225,8 +225,7 @@ costs (E2 on Marupudi et al. and Farach et al.; D2a on León). I did not re-read
 
 ### 4a. Does filling the gap answer the editor's two asks?
 
-Not directly. The editor asks "what your research reveals about organizing human–AI work differently,
-and what managers could do as a consequence" (`EDITOR_REPLY.md`). Filling gap A would establish the
+Not directly. The editor asks "[editor's words removed]" (`EDITOR_REPLY.md`). Filling gap A would establish the
 premise (checking, as distinct from use, carries strain). It would say nothing about how to organize
 the work, and its only direct managerial consequence is to measure and budget checking separately
 from use. That advice is already in print: CMR's "Burnout Tax" proposes an "AI Workload Impact Review" of

@@ -106,7 +106,7 @@ This section answers all five of Reviewer 2's questions on obligation (R2-1, R2-
 - **Who holds it first** (R2-1, R2-2).
   - The duty attaches to "the proprietor … and shall not attach to any other person" (HPA s 1(1)).
   - The proprietor answers for "a default in him or his servants" (*Calye*, fol. 33a).
-- **Several firms at once** (R2-1's "hotel company, operator, employee, platform, vendor").
+- **Several firms at once** (R2-1's "[reviewer's words removed]").
   - In 1981 three parties shared one Holiday Inn: owners, an operator "in actual day-to-day control", and a franchisor. The court held all three answerable, reaching the brand because it presented the property as its own and guests relied on that (*Crinkley v Holiday Inns*, 844 F.2d 156, paras 7, 49–52). That is one circuit on reliance evidence it called "marginal", and the paper should state its scope.
   - A firm whose "own duty is not to perform the relevant function but only to arrange for its performance" is not liable (*Woodland* [2013] UKSC 66, para 25(3)). The paper borrows that line: perform versus arrange.
   - Vendors sit in chains with "typically no one actor in overall control" (Cobbe et al. 2023: 1192).
@@ -124,7 +124,7 @@ This section answers all five of Reviewer 2's questions on obligation (R2-1, R2-
   - "No duty of care can be delegated, but its performance may well be" (Morgan 2015, accepted manuscript p. 7).
   - Woodland concerns schools and hospitals. The paper borrows the structure and says so; it does not claim hotels are already in the non-delegable category.
 - **A paid provider.** A provider paid for the service already holds non-delegable responsibilities by contract, and contracting out of them is "limited by legislation" (*Woodland* para 25(5)).
-- **Against Kong** (R2-2: "more familiar problem of organizational delegation or algorithmic accountability").
+- **Against Kong** (R2-2: "[reviewer's words removed]").
   - Kong keeps answerability with the deployer through control over the act of delegating (2026: 4–5).
   - The paper's duty is first-order, owed to a particular person, and held from reception onward.
   - Kropf et al. (2026: 7, 9) support the robot-as-role-performer side.
@@ -311,7 +311,7 @@ This answers R3's points that the contributions were unconvincing and the well-b
 - **Well-being (must stay; about 150 words).** The editor asked for well-being and societal implications (`submission/RESPONSE_TO_EDITOR.md`, row 4), and R3 could not see the link, so state it in a chain the reader can follow. Name the distinction first: standing held versus exercised (§3.1).
   - For the individual guest: captivity "may carry a personal cost and loss" (Wilson-Nash et al. 2026: 979), and a guest who cannot press a claim bears that cost alone.
   - For the collective: the same mediation can enchant, disenchant or re-enchant (De Vos et al. 2024), depending on whether the arrangement keeps a path to authority.
-  - Drop "two levels" and "a direction of travel for research rather than a finished theory" (R3).
+  - Drop "two levels" and "[reviewer's words removed]" (R3).
 - **Not a case against the technology.** One paragraph, plain.
 
 ## 9. Limitations and a research agenda (450)

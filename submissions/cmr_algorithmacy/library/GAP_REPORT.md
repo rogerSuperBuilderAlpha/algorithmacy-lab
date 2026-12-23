@@ -183,8 +183,7 @@ not a finding.
 ## 6. Candidate research questions (notes, not prose)
 
 Each is mapped to the 5Cs (Lange & Pfarrer; the gap supplies Complication and Concern) and to the
-editor's two asks (`EDITOR_REPLY.md`, line 13: "what your research reveals about organizing human–AI
-work differently, and what managers could do as a consequence").
+editor's two asks (`EDITOR_REPLY.md`, line 13: "[editor's words removed]").
 
 **RQ1 (recommended; conceptual, no new data).** When generative AI enters knowledge work, which of the
 three integrating conditions does it disturb among the people who produce, check and use its output,

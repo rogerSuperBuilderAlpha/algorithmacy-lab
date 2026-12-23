@@ -28,6 +28,7 @@ MS = V8.parent
 
 ledger = (V8 / "LEDGER.md").read_text(encoding="utf-8").splitlines()
 draft = (MS / "DRAFT_v8.md").read_text(encoding="utf-8")
+# The referee reports and the letter templates are kept private (23 Dec 2026); this script needs local copies.
 reviews = (MS / "reviews/journal_2026-11/REVIEWS_FULL.md").read_text(encoding="utf-8")
 
 # --- sentences by ledger id, read as assemble_v8.py reads them ---------------------------------

@@ -194,7 +194,7 @@ The full fix also answers R1's first-round request for host–guest negotiation 
 
 **What the paper claims.** 'Negotiation requires a moment in which negotiation can take place' (At the touchpoint ¶8, l. 160), and the paper proposes 'interruptible hospitality' in place of frictionless service (l. 160).
 
-**What fails.** In round one, Reviewer 1 asked for 'articles that reference host-guest negotiation inherent in the hospitality literature'. v9 uses 'negotiation' three times (ll. 160, 162) and cites nothing for it (also R1). The sources are already in the paper's own bibliography or library:
+**What fails.** In round one, Reviewer 1 asked for '[reviewer's words removed]'. v9 uses 'negotiation' three times (ll. 160, 162) and cites nothing for it (also R1). The sources are already in the paper's own bibliography or library:
 
 - **Pitt-Rivers on reciprocity.** Host and guest's 'mutual obligations are in essence unspecific … each must accede to the desires of the other. To this extent the relationship is reciprocal' (2012: 513).
 - **Pitt-Rivers's turned plate.** A guest dissatisfied with his place at table could turn his plate over, 'thereby making it impossible to serve him'. He thus 'retired from his role until the error was corrected, or at least until his protest had been registered, without showing any discourtesy to his host' (2012: 513–514; saved text). That is a sanctioned interruption: the guest halts the service to register a failure without usurping the host or leaving.

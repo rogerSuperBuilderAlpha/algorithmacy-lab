@@ -114,7 +114,7 @@ against itself is worth quoting from, with its limits stated.
 ## A4 — The collection's title, editor of record, and deadline ~~are unknown~~ are known
 
 **Status: CLOSED 2026-08-13** by the acceptance email, recorded in
-[`../COLLECTION_TERMS.md`](../COLLECTION_TERMS.md). *Slacker: Answering the True Call —
+`../COLLECTION_TERMS.md` (kept private). *Slacker: Answering the True Call —
 Essays on Linklater's Cult Classic* (working title), eds. Sara Bizarro and Melissa Remark,
 Bloomsbury. **Final draft 2026-11-01**, optional feedback draft 2026-10-01, 3,000–5,000
 words, Chicago with endnotes, US English per Merriam-Webster 11th.

@@ -125,7 +125,7 @@ Critical hospitality studies treats that doubleness as hospitality's defining fe
 
 ### The response letter, in my field
 
-- **R3.8 is answered only on paper.** Reviewer 3 asked whether the claims hold "across other types of host(ing) contexts and encounters in the wider hospitality sector". The letter answers with formats (rentals, restaurants). The other hosting contexts the paper itself cites are camps, contracted asylum hotels and homestays, and in those the claims do not hold as stated.
+- **R3.8 is answered only on paper.** Reviewer 3 asked whether the claims hold "[reviewer's words removed]". The letter answers with formats (rentals, restaurants). The other hosting contexts the paper itself cites are camps, contracted asylum hotels and homestays, and in those the claims do not hold as stated.
 - **R2.1, 'several actors'.** The letter says the allocation answers who holds the obligation when "several actors" control the experience. The allocation (holds out, controls, arranges) has no place for the state, though three of the paper's cases include it: Petie's Home Office, Xiang's "government's and subdistrict's anti-epidemic policies", and Bulley's sovereign at the camp's border.
 - **R1.2.** The negotiation literature the reviewer asked for exists in the paper's library (Lugosi 2009; Bulley 2015, PDF p. 19), and the letter points instead to an escalation case (also R1).
 
