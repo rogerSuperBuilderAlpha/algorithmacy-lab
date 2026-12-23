@@ -152,6 +152,29 @@ def _submissions() -> list:
     return out
 
 
+def _algorithmacy_x() -> list:
+    """The public @algorithmacy X media experiment, if present."""
+    base = os.path.join(_ROOT, "algorithmacy_x")
+    readme = os.path.join(base, "README.md")
+    if not os.path.exists(readme):
+        return []
+    title = _first_heading(readme) or "algorithmacy X"
+    summary = _clip(_first_paragraph(readme))
+    out = [f"- **[{title}]({_link(readme)})** — {summary}"]
+    links = []
+    for fname, label in [("ARCHITECTURE.md", "Architecture"),
+                         ("BASELINE.md", "Baseline"),
+                         ("EXPERIMENTS.md", "Experiments"),
+                         ("RADAR.md", "Strategy radar"),
+                         ("UPDATES.md", "Updates")]:
+        path = os.path.join(base, fname)
+        if os.path.exists(path):
+            links.append(f"[{label}]({_link(path)})")
+    if links:
+        out.append("  - " + " · ".join(links))
+    return out
+
+
 def _articles() -> list:
     out = []
     for path in sorted(glob.glob(os.path.join(_ROOT, "org_frontier", "essays", "*.md"))):
@@ -502,6 +525,7 @@ def _research() -> list:
 
 def build_directory() -> str:
     submissions = _submissions()
+    algorithmacy_x = _algorithmacy_x()
     articles = _articles()
     syntheses = _syntheses()
     handoff = _handoff()
@@ -530,6 +554,13 @@ def build_directory() -> str:
         L += ["### Submissions — outward manuscripts", "",
               "Live deadlines and canonical drafts. Start at [`NOW.md`](NOW.md).", ""]
         L += submissions
+        L.append("")
+
+    if algorithmacy_x:
+        L += ["### @algorithmacy X media experiment", "",
+              "A public log of the research account's multi-agent publishing on X: "
+              "architecture, baseline metrics, open experiments, and a strategy radar.", ""]
+        L += algorithmacy_x
         L.append("")
 
     L += ["### Reviews & articles",

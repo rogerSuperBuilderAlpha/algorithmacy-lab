@@ -70,3 +70,19 @@ submissions/*/cfp/source/
 submissions/algorithmacy_ot/open_questions/**/*.pdf
 submissions/algorithmacy_ot/open_questions/**/*.txt
 submissions/algorithmacy_ot/open_questions/**/*.html
+
+# Confidential or third-party texts removed on 23 Dec 2026 (public repo; local copies only).
+# Referee reports, editors' letters and the replies that quote them; coauthors' private messages.
+submissions/**/reviews/journal_*/
+submissions/**/RESPONSE_TO_*
+submissions/**/letter_editor*
+submissions/**/letter_reviewers*
+submissions/**/Who_hosts_the_guest_*_package.docx
+submissions/**/FABLE_REVIEW_2026-11-10.md
+submissions/cmr_algorithmacy/EDITOR_REPLY.md
+submissions/exetasis_sovereignty/PLAN_SCALA_*.md
+submissions/slacker_thirds/COLLECTION_TERMS.md
+# Full third-party texts.
+submissions/slacker_thirds/sources/transcript.md
+submissions/coordinative_sovereignty/chapter/process/sentence_pass/MODEL.md
+foundations/psi_vs_phi/literature/pdfs/itti2009_surprise.pdf

@@ -151,6 +151,9 @@ _EMPIRICAL = [
 _COMPUTATIONAL_ARMS = ["classifier", "corpus", "multiparty", "principal", "proxy_bridge",
                        "landscape", "outreach", "protocol", "llm_variance", "research", "reviews",
                        "thinkers", "ergodicity"]
+_PUBLIC_MEDIA = [
+    ("algorithmacy_x", "Public @algorithmacy X media experiment: architecture, baseline, experiments, radar"),
+]
 _SUBMISSIONS = [
     ("submissions", "Outward manuscripts — IGI, Hospitality & Society, Lima, Slacker, OT, Hegel"),
     ("submissions/coordinative_sovereignty", None),
@@ -222,6 +225,11 @@ def _programs() -> list:
         "Empirical and bridge arms",
         "Field, qualitative, recurrence, survey, cognition — packets ready; most still pre-field.",
         _rows_from(_EMPIRICAL),
+    )
+    out += _section(
+        "Public media experiment",
+        "Live X publishing on [@algorithmacy](https://x.com/algorithmacy), documented for external readers.",
+        _rows_from(_PUBLIC_MEDIA),
     )
     out += _section(
         "Submissions",

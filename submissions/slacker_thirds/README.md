@@ -24,7 +24,7 @@ Bloomsbury collection *Slacker: Answering the True Call*. Final draft **2026-11-
 | [`outline.md`](outline.md) | Section jobs |
 | [`AGENTS.md`](AGENTS.md) | How to operate in this folder |
 | [`abstract.md`](abstract.md) | Accepted abstract (verbatim; not the live thesis) |
-| [`COLLECTION_TERMS.md`](COLLECTION_TERMS.md) | Venue terms |
+| `COLLECTION_TERMS.md` (kept private) | Venue terms |
 | [`AUTHOR_TASKS.md`](AUTHOR_TASKS.md) | Disc, editors, AI policy |
 | [`sources/`](sources/) | Transcript and scene notes |
 | [`library/`](library/) | Source library; sweeps audit earlier drafts |

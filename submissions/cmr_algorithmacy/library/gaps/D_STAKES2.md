@@ -278,12 +278,10 @@ levers (Leon) shows costs and has no strain scale.
 6. **Read before relying:** Gera and Zhou & Liu bodies (their levers may already be condition-like, `gaps/D6.md`
    Limits); Choi et al. on the CMR page; Hall et al. full text. Each could move items from (c) to (a).
 
-**Framing for CMR's managers** (research note, not prose). The editor asks "what your research reveals about
-organizing human–AI work differently, and what managers could do as a consequence" (`EDITOR_REPLY.md`). The
+**Framing for CMR's managers** (research note, not prose). The editor asks "[editor's words removed]" (`EDITOR_REPLY.md`). The
 answer the gap supports:
 - **Organize the hand-off, not the user.** The unit is the passage of AI-assisted work from the person who
-  generated it to the people who must use or check it. The editor's "subordinate machine that must be
-  constantly supervised" maps to one condition (accountability) held without the other two (`gaps/D_STAKES.md`
+  generated it to the people who must use or check it. The editor's "[editor's words removed]" maps to one condition (accountability) held without the other two (`gaps/D_STAKES.md`
   §4c reached the same mapping).
 - **What managers do differently:** diagnose which condition is missing at a hand-off, then choose the lever;
   do not answer a predictability or understanding gap with another sign-off; where the AI cannot be made

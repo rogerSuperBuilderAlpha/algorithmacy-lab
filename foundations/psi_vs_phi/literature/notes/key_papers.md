@@ -66,7 +66,7 @@ controls.
 
 ## Predictive coding / Bayesian surprise
 
-**Itti & Baldi (2009) — Bayesian surprise attracts attention** [Vision Research, OA → `itti2009_surprise.pdf`]
+**Itti & Baldi (2009) — Bayesian surprise attracts attention** [Vision Research, PDF not redistributed]
 Surprise = KL(posterior‖prior); 72–84% of saccades target above-average-surprise locations.
 *Relevance:* a concrete **template for falsifiable validation of a KL-type measure** against data —
 the kind of test ψ currently lacks; grounds the ψ↔Bayesian-surprise link.

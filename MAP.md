@@ -65,6 +65,14 @@ Field, qualitative, recurrence, survey, cognition — packets ready; most still 
 | [`org_frontier/survey/`](org_frontier/survey/) | Survey — measuring algorithmacy in real workers |
 | [`org_frontier/cognition/`](org_frontier/cognition/) | Cognition — the formal bridge to the cognitive theories of coordination |
 
+## Public media experiment
+
+Live X publishing on [@algorithmacy](https://x.com/algorithmacy), documented for external readers.
+
+| path | what it is |
+|---|---|
+| [`algorithmacy_x/`](algorithmacy_x/) | Public @algorithmacy X media experiment: architecture, baseline, experiments, radar |
+
 ## Submissions
 
 Outward manuscripts. Live dates in [`NOW.md`](NOW.md) and [`submissions/CALENDAR.md`](submissions/CALENDAR.md).

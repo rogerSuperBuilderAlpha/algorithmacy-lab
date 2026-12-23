@@ -54,7 +54,7 @@ A conceptual FAccT paper. It argues that the "many hands" frame, which treats an
 
 ## Which reviewer point(s) it answers
 
-R2.1e (responsibility "may sit with the hotel company, operator, employee, platform, vendor, or several actors at once"); R2.2d (how responsibility is shared among multiple actors); R2.2e in part (shows what is general about the mechanism, which the paper should concede).
+R2.1e (responsibility "[reviewer's words removed]"); R2.2d (how responsibility is shared among multiple actors); R2.2e in part (shows what is general about the mechanism, which the paper should concede).
 Corrected in rr-2026-11-h after VERIFY_H_v1/v2 (2026-11-10): Summary no longer attributes an "allocation must follow factual control" rule to the authors; p. 8 reports the CJEU data-protection rule.
 
 Fable-checked rr-2026-11-h (2026-11-10): verifier notes accepted; all quotations re-matched to arXiv v2 and read in context. The applied fix (no "allocation must follow factual control" rule) is right but went a step too far: the authors do state a direction for allocation at p. 8, §4.1.2, now quoted. Also changed: "We do not offer..." relocated from pp. 2-3 to p. 2; the authors' adoption of the mechanism sense quoted; proceedings-page map recorded as the verifier's, unchecked by me.

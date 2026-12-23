@@ -2,7 +2,7 @@
 
 **2026-08-14: do not send this as written.** The acceptance email answers items 2 and 3 outright —
 title, editors, deadline, and Chicago style are all fixed, and are recorded in
-[`COLLECTION_TERMS.md`](COLLECTION_TERMS.md).
+`COLLECTION_TERMS.md` (kept private).
 
 **Two questions below survive, and both are worth asking.** Item 1 changed on 13 September: the body
 is now ~5,600 words, over the confirmed 3,000–5,000 range by the author's decision, so the question is
