@@ -98,6 +98,7 @@ Canonical URL: https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab
 - [The recurrence program](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/org_frontier/recurrence/README.md): exact Φ paired with cross-recurrence quantification — the structural reading on the model, the behavioral reading on a run of it. Unclaimed pairing in the literature; has run on real open-source event data (v8-v10), confirming the veto-player and disintermediation priors and showing governance style changes the gate.
 - [The survey program](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/org_frontier/survey/README.md): the human-subjects arm — self-report measuring algorithmacy as a lived competence (counterpart inference, signal compression, rule-change tracking) in workers inside a real coordination arrangement. A pre-registered panel study; the measurement side of the validation gap. Pre-fieldwork, no data collected yet.
 - [Community note](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/org_frontier/COMMUNITY_NOTE.md): the two-layer framing and the reusable artifacts for the PyPhi community.
+- [The @algorithmacy X media experiment](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/blob/main/algorithmacy_x/README.md): a public log of the research account's multi-agent publishing on X, with architecture, the Dec 18-21 2026 baseline, open experiments, and a strategy radar. Platform metrics here are evidence about one account's observed reach.
 
 ## How to contribute or become a representative
 

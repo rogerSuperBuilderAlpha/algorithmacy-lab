@@ -129,6 +129,10 @@ theory. Each is a different lens on the same coordination arrangement.
   coordination arrangement, drafted by a model and gated on verbatim evidence, then computed to exact Φ(MIP),
   the major complex and the mediator's position. `python irreducibility-pipeline/reproduce.py` re-derives
   its 17 reference results. <!-- DRAFTED by Claude, 27 Oct 2026 -->
+- **The @algorithmacy X media experiment** in [`algorithmacy_x/`](algorithmacy_x/) is the public log of
+  the research account's multi-agent publishing on X. It records the 12-bot hybrid architecture, the
+  Dec 18-21, 2026 baseline, open experiments, and a growth-strategy radar so external readers can follow
+  what the team is finding.
 
 Four readings meet on one arrangement: structure, fieldwork, behavior, and measurement. The field protocol
 turns real evidence into the structural reading, and the cognition program ties that structure back to the
@@ -154,6 +158,13 @@ Live deadlines and canonical drafts. Start at [`NOW.md`](NOW.md).
 - [*Slacker* chapter](submissions/slacker_thirds/README.md) — Bloomsbury collection *Slacker: Answering the True Call*. Final draft **2026-11-01**. Optional editor draft 2026-10-01. 3,000–5,000 words. Chicago endnotes
 - [Hegel and the coordination program — a public reading](submissions/hegel_coordination/README.md) — A Substack series that reads Hegel against the lab's coordination program, and a small research spine
 - [Proposals — submissions to external calls](submissions/proposals/README.md) — Planning documents for manuscripts the lab prepares for journal calls and special issues. Each proposal
+
+### @algorithmacy X media experiment
+
+A public log of the research account's multi-agent publishing on X: architecture, baseline metrics, open experiments, and a strategy radar.
+
+- **[@algorithmacy X media experiment](algorithmacy_x/README.md)** — An open research log of how [@algorithmacy](https://x.com/algorithmacy) publishes on X, and of what that publishing reveals about coordinating through an opaque…
+  - [Architecture](algorithmacy_x/ARCHITECTURE.md) · [Baseline](algorithmacy_x/BASELINE.md) · [Experiments](algorithmacy_x/EXPERIMENTS.md) · [Strategy radar](algorithmacy_x/RADAR.md) · [Updates](algorithmacy_x/UPDATES.md)
 
 ### Reviews & articles
 
