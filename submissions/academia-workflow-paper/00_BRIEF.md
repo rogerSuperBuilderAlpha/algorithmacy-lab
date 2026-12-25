@@ -1,0 +1,39 @@
+# Brief: Short Paper on the Academia Research and Writing Pipeline
+
+- project slug: `academia-workflow-paper`
+- mode: `paper`
+- effort: `short`
+- requested by: Roger Hunt, via Academic Coordinator (`125088e0-3abc-48df-a2fa-53db736362ce`), on Friday, December 25, 2026, 7:04 AM ET
+- Roger's instructions (verbatim): "Can you write up a short paper on our academic workflow just created"
+- inputs:
+  - `/workspace/academia-research-pipeline/ARCHITECTURE.md`
+  - Live pipeline bot profiles under `/home/box/agent-data/agents/`:
+    - Academia Pipeline Coordinator: `/home/box/agent-data/agents/e80d15d5-43d5-4f44-99b8-68636717439a/profile.json`
+    - Deep Reader: `/home/box/agent-data/agents/9e37fbc9-1ab0-4835-8041-4a0873e40f76/profile.json`
+    - Research: `/home/box/agent-data/agents/acdf73d2-6f4f-4c66-ad11-69057de54282/profile.json`
+    - Algorithmacy Theorist: `/home/box/agent-data/agents/837aa812-f0b5-4d42-a87c-ccbc90adf37e/profile.json`
+    - Research Writer: `/home/box/agent-data/agents/9c00b1ed-82e3-430f-9628-6e8e54e94698/profile.json`
+    - Manuscript Auditor: `/home/box/agent-data/agents/73d8c848-709b-4a9a-8dc6-bc0a1a8e7693/profile.json`
+    - Academic Coordinator: `/home/box/agent-data/agents/125088e0-3abc-48df-a2fa-53db736362ce/profile.json`
+- target venue or outlet: Scholarly methodology short paper (target under ~3,000 words per `short` effort; APA 7th, no subtitle, no external submission portal specified yet)
+- audience: academic
+- citation placement rule: repo `CLAUDE.md` (APA 7th, 100 percent one-to-one parity between in-text citations and reference list)
+- prior related work:
+  - `/workspace/academia-research-pipeline/ARCHITECTURE.md`
+  - `rogerSuperBuilderAlpha/algorithmacy-lab` (`MAP.md`, `llms.txt`, `OVERVIEW.md`, `CLAUDE.md`, `NOW.md`, `org_frontier/reviews/RESEARCH_PLAYBOOK.md`, `org_frontier/protocol/RESEARCH_PROTOCOL.md`, `sentence-by-sentence/STAGES.md`)
+  - Open PRs on `rogerSuperBuilderAlpha/algorithmacy-lab` (`contrib`): PR #1892 (2026-12-24 articles and reviews), PR #1893 (PyPhi 2.0 pin to `ce6ca31e`)
+- coauthors and their input: None (solo author: Roger Hunt)
+- deliverables:
+  - Native Google Doc in Roger's Drive: yes
+  - Unmerged PR to `contrib` on `rogerSuperBuilderAlpha/algorithmacy-lab` under `submissions/academia-workflow-paper/`: yes
+  - `PIPELINE_STATUS.md` returned to Academic Coordinator: yes
+  - Conference Submissions handoff: no (only on Roger's explicit request)
+- Roger checkpoint after Stage 3: no (run end-to-end by default)
+- constraints and embargoes:
+  - Grounded in both the baseline audit and external literature in `ARCHITECTURE.md` and Roger's algorithmacy lens.
+  - Standing rules: Roger's December 19, 2026 definitions govern theory (oracy, literacy, algorithmacy; three parallel conditions; Möbius form from Stark and Vanden Broeck, 2024; numeracy model from Peters et al., 2006 and Reyna and Brainerd, 2023, not Ong; algorithmacy is not legibility).
+  - Zero fabricated citations, quotations, page numbers, DOIs, data, or results.
+  - Drop subtitles from titles by default.
+  - Prose rules: clear subject-verb-object sentences, zero dashes, zero bold in body prose, `human-pangram-prose` and `warburton-plain-philosophy`, `clean_prose.py` for hidden Unicode.
+  - No external emails, posts, conference/journal submissions, or PR merges without Roger's explicit authorization. Never touch `dissertation/`.
+- open questions for Roger: None blocking.
