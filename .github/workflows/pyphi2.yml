@@ -1,6 +1,6 @@
 name: pyphi2
 
-# New studies use wmayner/pyphi main at 07793e66 (2.0.0rc5.dev246+g07793e66), Python 3.13.
+# New studies use wmayner/pyphi main at edbc1750 (2.0.0rc5.dev311+gedbc1750), Python 3.13.
 # Archived reproduction stays on feature/iit-4.0 at b78d0e342 in reproduce.yml:
 # PyPhi 2.0 clamps negative system φ to 0 and drops GeneralSetPartition,
 # ExplicitTPM, and pyphi.metrics. This job recomputes the published controls
@@ -46,8 +46,8 @@ jobs:
           import pyphi
           version = pyphi.__version__
           print(version)
-          if version != "2.0.0rc5.dev246+g07793e66":
-              raise SystemExit(f"expected 2.0.0rc5.dev246+g07793e66, got {version}")
+          if version != "2.0.0rc5.dev311+gedbc1750":
+              raise SystemExit(f"expected 2.0.0rc5.dev311+gedbc1750, got {version}")
           PY
 
       - name: Recompute the published controls
