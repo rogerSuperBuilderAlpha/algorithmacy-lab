@@ -6,7 +6,8 @@ The table below was first recorded at ``134a8f31`` (tag ``v2.0.0rc4``)
 and again at ``799c4e67`` (``2.0.0rc5.dev78``), at ``e2085e6e``
 (``2.0.0rc5.dev170``), at ``bfaef1f1`` (``2.0.0rc5.dev191``), at
 ``929093f0`` (``2.0.0rc5.dev206``), and at ``07793e66``
-(``2.0.0rc5.dev246``).
+(``2.0.0rc5.dev246``). On this re-run the printed figures
+were unchanged.
 
 Binary noise is an independent output bit-flip: if the gate would emit
 ``b``, ``P(next=1) = (1-p)*b + p*(1-b)``. Ternary noise keeps the intended
