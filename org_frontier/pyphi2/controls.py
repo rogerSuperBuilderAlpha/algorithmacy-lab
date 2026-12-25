@@ -9,7 +9,8 @@ and again at ``799c4e67`` (``2.0.0rc5.dev78``), at ``e2085e6e``
 (``2.0.0rc5.dev246``), at ``edbc1750``
 (``2.0.0rc5.dev311``), at ``ce6ca31e``
 (``2.0.0rc5.dev332``), and at ``f796ecdd``
-(``2.0.0rc5.dev333``).
+(``2.0.0rc5.dev333``). On this re-run the printed figures
+were unchanged.
 
 Binary noise is an independent output bit-flip: if the gate would emit
 ``b``, ``P(next=1) = (1-p)*b + p*(1-b)``. Ternary noise keeps the intended

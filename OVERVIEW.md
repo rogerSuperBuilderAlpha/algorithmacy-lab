@@ -72,7 +72,7 @@ The instrument is the shared base; the four programs build around it.
   `rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k`. New studies use upstream PyPhi 2.0,
   `wmayner/pyphi` `main` at `a52dde980a321bdb89f777352f0043ac20c36c95` (version `2.0.0rc5.dev334+ga52dde98`):
   `pyphi.iit4_2023()` reproduces the published controls, and `pyphi.iit4_2026()` is the Mayner,
-  Marshall, and Tononi (2026) default. The control table is unchanged from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from
+  Marshall, and Tononi (2026) default. The control table is unchanged from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from
   `134a8f31` (tag `v2.0.0rc4`). Install that line from `requirements-pyphi2.txt`.
 
 The **computational program** — exact Φ on Boolean models, the structural reading and the prior catalog:

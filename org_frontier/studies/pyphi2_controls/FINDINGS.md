@@ -1,6 +1,6 @@
 # PyPhi 2.0 controls
 
-I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `f796ecdd985e8f6c2007160586d27bfc0b8c13ac` (version `2.0.0rc5.dev333+gf796ecdd`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267. Every printed figure matches the tables recorded at `ce6ca31e` (`2.0.0rc5.dev332`), at `edbc1750` (`2.0.0rc5.dev311`), at `07793e66` (`2.0.0rc5.dev246`), at `929093f0` (`2.0.0rc5.dev206`), at `bfaef1f1` (`2.0.0rc5.dev191`), at `e2085e6e` (`2.0.0rc5.dev170`), at `799c4e67` (`2.0.0rc5.dev78`), and at `134a8f31` (tag `v2.0.0rc4`). New studies use this commit. Archived reproduction stays on `b78d0e342`.
+I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `a52dde980a321bdb89f777352f0043ac20c36c95` (version `2.0.0rc5.dev334+ga52dde98`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267. Every printed figure matches the tables recorded at `f796ecdd` (`2.0.0rc5.dev333`), at `ce6ca31e` (`2.0.0rc5.dev332`), at `edbc1750` (`2.0.0rc5.dev311`), at `07793e66` (`2.0.0rc5.dev246`), at `929093f0` (`2.0.0rc5.dev206`), at `bfaef1f1` (`2.0.0rc5.dev191`), at `e2085e6e` (`2.0.0rc5.dev170`), at `799c4e67` (`2.0.0rc5.dev78`), and at `134a8f31` (tag `v2.0.0rc4`). New studies use this commit. Archived reproduction stays on `b78d0e342`.
 
 ## Choice
 
@@ -28,7 +28,9 @@ The control table also did not move between `edbc1750` (`2.0.0rc5.dev311+gedbc17
 
 The control table also did not move between `ce6ca31e` (`2.0.0rc5.dev332+gce6ca31e`) and `f796ecdd` (`2.0.0rc5.dev333+gf796ecdd`). The one commit in that range is pull request #175, which preserves cause ties and final-cut margins in Lagrangian MIP search. `Substrate` still takes `unit_labels`, and `pyphi.convert.state_by_unit2state_by_state` is still the converter name. That change did not move the lines below.
 
-These calls fail on `e2085e6e` before a study can recompute an archived number. On `bfaef1f1`, on `929093f0`, on `07793e66`, on `edbc1750`, on `ce6ca31e`, and again on `f796ecdd` the imports of `pyphi.tpm`, `pyphi.network`, `pyphi.new_big_phi`, `pyphi.metrics`, and `pyphi.models.cuts` still raise `ModuleNotFoundError`:
+The control table also did not move between `f796ecdd` (`2.0.0rc5.dev333+gf796ecdd`) and `a52dde98` (`2.0.0rc5.dev334+ga52dde98`). The one commit in that range is pull request #176, which refreshes locked tooling and optional dependencies for 2.0. `Substrate` still takes `unit_labels`, and `pyphi.convert.state_by_unit2state_by_state` is still the converter name. That change did not move the lines below.
+
+These calls fail on `e2085e6e` before a study can recompute an archived number. On `bfaef1f1`, on `929093f0`, on `07793e66`, on `edbc1750`, on `ce6ca31e`, on `f796ecdd`, and again on `a52dde98` the imports of `pyphi.tpm`, `pyphi.network`, `pyphi.new_big_phi`, `pyphi.metrics`, and `pyphi.models.cuts` still raise `ModuleNotFoundError`:
 
 | Call the corpus makes | Result on `e2085e6e` |
 |---|---|
@@ -59,4 +61,4 @@ python -m org_frontier.pyphi2.controls
 python -m org_frontier.pyphi2.run_instrument
 ```
 
-On the legacy pin the control script prints the recorded lines and `recomputed: no`. On PyPhi 2.0 at `f796ecdd` it recomputes them and prints `recomputed: yes`. A different 2.0 commit exits non-zero before the comparison.
+On the legacy pin the control script prints the recorded lines and `recomputed: no`. On PyPhi 2.0 at `a52dde98` it recomputes them and prints `recomputed: yes`. A different 2.0 commit exits non-zero before the comparison.
