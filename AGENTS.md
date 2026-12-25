@@ -115,8 +115,8 @@ python ci/reproduce.py instrument-controls     # the same gate as CI runs it
 ```
 
 New studies use PyPhi 2.0 instead of the archived pin. Install `requirements-pyphi2.txt` on Python
-≥ 3.13 (`wmayner/pyphi` `main` at `ce6ca31e18e84a300244b95d2c496ab84f32ef03`, version
-`2.0.0rc5.dev332+gce6ca31e`) and confirm with `python -m org_frontier.pyphi2.controls` and
+≥ 3.13 (`wmayner/pyphi` `main` at `f796ecdd985e8f6c2007160586d27bfc0b8c13ac`, version
+`2.0.0rc5.dev333+gf796ecdd`) and confirm with `python -m org_frontier.pyphi2.controls` and
 `python -m org_frontier.pyphi2.run_instrument`. Leave `requirements.txt` on `b78d0e342`: that is what
 `ci/reproduce.py` and `third_party/pyphi_iit4_mv` import, and PyPhi 2.0 clamps negative system φ to 0.
 
