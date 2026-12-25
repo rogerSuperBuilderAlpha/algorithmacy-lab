@@ -49,7 +49,7 @@ New studies install PyPhi 2.0 from `requirements-pyphi2.txt` on Python ≥ 3.13,
 environment. That file pins `wmayner/pyphi` `main` at `ce6ca31e18e84a300244b95d2c496ab84f32ef03`
 (version `2.0.0rc5.dev332+gce6ca31e`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()`
 reproducing the published controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026)
-default. The control table is unchanged from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (16 October 2026; tag
+default. The control table is unchanged from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (16 October 2026; tag
 `v2.0.0rc4`). The archived corpus still installs from `requirements.txt`, which pulls PyPhi's
 IIT-4.0 line and `phyid` from git and needs network access. That line is `wmayner/pyphi`
 `feature/iit-4.0` at `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` (`1.2.1.dev1470+gb78d0e342`,
