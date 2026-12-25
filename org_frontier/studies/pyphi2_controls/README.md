@@ -5,7 +5,7 @@ shim that lets the classifier call `Network` / `Subsystem` / `new_big_phi.sia`
 under `pyphi.iit4_2023`.
 
 New studies use this pin. `requirements-pyphi2.txt` installs `wmayner/pyphi`
-`main` at `edbc1750c5015057af355294f7ba4c4d908611f6` (`2.0.0rc5.dev311+gedbc1750`) and
+`main` at `ce6ca31e18e84a300244b95d2c496ab84f32ef03` (`2.0.0rc5.dev332+gce6ca31e`) and
 needs Python 3.13 or newer. `requirements.txt` stays on `feature/iit-4.0` at
 `b78d0e342` so `ci/reproduce.py` and `third_party/pyphi_iit4_mv` keep
 reproducing the archived corpus. The workflow `.github/workflows/pyphi2.yml`
@@ -14,7 +14,7 @@ runs the two commands below on the 2.0 pin.
 ## Run
 
 On the legacy pin the control script prints the recorded table. On PyPhi 2.0
-at `edbc1750` it recomputes the table and exits non-zero if a line differs or
+at `ce6ca31e` it recomputes the table and exits non-zero if a line differs or
 the installed commit is not that pin.
 
 ```bash

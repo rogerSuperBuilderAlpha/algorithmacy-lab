@@ -46,8 +46,8 @@ prebuilt wheel there; it fails with `x86_64-linux-gnu-g++: No such file or direc
 3.10 to 3.12 install from prebuilt wheels.
 
 New studies install PyPhi 2.0 from `requirements-pyphi2.txt` on Python ≥ 3.13, in its own
-environment. That file pins `wmayner/pyphi` `main` at `edbc1750c5015057af355294f7ba4c4d908611f6`
-(version `2.0.0rc5.dev311+gedbc1750`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()`
+environment. That file pins `wmayner/pyphi` `main` at `ce6ca31e18e84a300244b95d2c496ab84f32ef03`
+(version `2.0.0rc5.dev332+gce6ca31e`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()`
 reproducing the published controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026)
 default. The control table is unchanged from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (16 October 2026; tag
 `v2.0.0rc4`). The archived corpus still installs from `requirements.txt`, which pulls PyPhi's
