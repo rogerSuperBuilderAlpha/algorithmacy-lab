@@ -11,7 +11,7 @@ system φ to 0 on ``phi`` and keeps the signed value on ``signed_phi``. The
 ``sia().phi`` here.
 
 ``install()`` does nothing when ``pyphi.Network`` is already present. On
-PyPhi 2.0 at ``07793e66``, ``Substrate`` takes ``unit_labels``. The shim
+PyPhi 2.0 at ``0b1f8d5f``, ``Substrate`` takes ``unit_labels``. The shim
 still accepts the legacy ``node_labels`` argument and passes it through as
 ``unit_labels``. The same commit renamed
 ``pyphi.convert.state_by_node2state_by_state`` to
@@ -56,7 +56,7 @@ def install() -> bool:
     import pyphi.convert as convert
     import pyphi.exceptions as exceptions
 
-    # PyPhi 2.0 at 07793e66 renamed the state-by-node converter.
+    # PyPhi 2.0 at 0b1f8d5f renamed the state-by-node converter.
     if not hasattr(convert, "state_by_node2state_by_state") and hasattr(
         convert, "state_by_unit2state_by_state"
     ):
@@ -70,7 +70,7 @@ def install() -> bool:
             if cm is not None:
                 kwargs["cm"] = cm
             if node_labels is not None:
-                # PyPhi 2.0 at 07793e66 renamed Substrate node_labels to unit_labels.
+                # PyPhi 2.0 at 0b1f8d5f renamed Substrate node_labels to unit_labels.
                 kwargs["unit_labels"] = node_labels
             self.tpm = tpm
             self.cm = cm
