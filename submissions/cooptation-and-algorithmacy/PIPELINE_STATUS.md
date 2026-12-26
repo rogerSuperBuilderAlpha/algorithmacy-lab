@@ -21,7 +21,7 @@
 - Local final manuscript (`06_FINAL.md`): `/workspace/cooptation-and-algorithmacy/pipeline/06_FINAL.md`, SHA-256 `c921b138430044e8c79f1b2dda8e86db5dc86598055c520fe9c1665d9c42cf17` (byte-identical to accepted `04_MANUSCRIPT_REV1.md`; 9,520 words total, 8,863 without references, 39/39 APA 7 parity). The four optional MINOR edits n1-n4 from the recheck were not applied, so the accepted text is unchanged.
 - Google Doc: native Google Doc "Cooptation Under Algorithmacy", ID `1SHNJZhBbaRFH9em7KwhOgvBHIT8Ck2vDz_RslqsNxyI`, URL https://docs.google.com/document/d/1SHNJZhBbaRFH9em7KwhOgvBHIT8Ck2vDz_RslqsNxyI/edit (MIME `application/vnd.google-apps.document`, owner Roger Hunt). Read-back: 1 Heading 1 (title), 7 Heading 2, 21 Heading 3; 3 native tables (3x3, 7x6, 11x3); 0 stray Markdown characters; italics rendered (63 italic spans); bold in body only on "Keywords:"; lead, Parts I-III, Note on Sources and Drafting, placeholder, and all 39 references present.
 - Target repo: `rogerSuperBuilderAlpha/algorithmacy-lab`, base branch `contrib` (head at branch creation `f3dc35a06f63029079c8ac039744085c022397e7`), head branch `pipeline/cooptation-and-algorithmacy`, path `submissions/cooptation-and-algorithmacy/`
-- Repo branch: `pipeline/cooptation-and-algorithmacy` (to be created off `contrib`)
-- Commit SHA: pending push
-- PR number and state: pending (to be opened into `contrib`, unmerged)
+- Repo branch: `pipeline/cooptation-and-algorithmacy`, created off `contrib` at `f3dc35a06f63029079c8ac039744085c022397e7`
+- Commit SHA: `7abc07a5b7bec234374b3361b4aaa577f3606add` (one commit adding all 11 files under `submissions/cooptation-and-algorithmacy/`). A follow-up commit on the same branch updates only this status file with the pull request record.
+- PR number and state: #1899, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1899, open and unmerged, `pipeline/cooptation-and-algorithmacy` into `contrib`, opened with cursor-github
 - Merged: no
