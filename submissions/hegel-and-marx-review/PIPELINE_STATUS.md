@@ -25,9 +25,12 @@
   - ID: `1gD6ka6hruzzbSwFz6LTkN_DF5d8FOyCBd7vDnRv8wgs`
   - URL: https://docs.google.com/document/d/1gD6ka6hruzzbSwFz6LTkN_DF5d8FOyCBd7vDnRv8wgs/edit
   - Readback (2026-12-26 08:38 AM ET): native headings (1 H1, 10 H2, 22 H3), native Table 1 (10 rows x 4 columns, 40 cells), bold only on "Keywords:", 30 italic runs matching 30 source italics, zero stray Markdown (`##`, `**`, `|---|`, backticks), title, byline, abstract, disclosures, and references intact, text matches `06_FINAL.md`
-- Repo branch: not created yet
-- Commit SHA: not created yet
-- PR number and state: not opened yet
+- Repo: `rogerSuperBuilderAlpha/algorithmacy-lab`
+- Repo branch: `pipeline/hegel-and-marx-review`, created off `contrib` at `cca0dd17c0af2223d82441377d66121b31845113`
+- Commit SHA: `53c43f1d4a57f98f6d58ead18e253807e0e03469` (first push, 12 files under `submissions/hegel-and-marx-review/`); this status update follows in a second commit on the same branch
+- Byte-for-byte check: 12 of 12 pushed files at `53c43f1d` match local SHA-256 (raw files fetched from the commit); directory holds exactly those 12 files; `source/` and `runs/` not pushed; `dissertation/` untouched; no repository cloned
+- PR: #1897, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1897
+- PR state: open, unmerged, base `contrib`
 - Merged: no
 
 ## Roger's sign-off items before any submission
