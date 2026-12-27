@@ -25,3 +25,28 @@
 - Commit SHA: `7abc07a5b7bec234374b3361b4aaa577f3606add` (one commit adding all 11 files under `submissions/cooptation-and-algorithmacy/`). A follow-up commit on the same branch updates only this status file with the pull request record.
 - PR number and state: #1899, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1899, open and unmerged, `pipeline/cooptation-and-algorithmacy` into `contrib`, opened with cursor-github
 - Merged: no
+
+
+## Revision Round 2 (Roger Forensic Review, ask-ptk3w2, initiated 2026-12-26 08:28 PM ET)
+
+Input: `/workspace/cooptation-and-algorithmacy/ROGER_REVIEW_AND_RESEARCH_2026-12-26.txt` (50,512 bytes, 6,507 words)
+
+| Stage | Bot | File | Gate Result | Finished (ET) |
+|---|---|---|---|---|
+| 2R. Research Verification | Research (`acdf73d2-6f4f-4c66-ad11-69057de54282`) | `02R_RESEARCH_VERIFICATION.md` | PASS (9,467 words; 113 forensic claims verified: 56 CONFIRMED, 14 REFUTED, 20 ALREADY VERIFIED, 8 PAYWALL-BLOCKED, 15 UNRESOLVED; 81 lit entries; 0 em/en dashes, 0 bold) | 2026-12-26 08:50 PM ET |
+| 3R. Algorithmacy Theorist | Algorithmacy Theorist (`837aa812-f0b5-4d42-a87c-ccbc90adf37e`) | `03R_THEORY_REVISION.md` | PASS (6,817 words; 127/127 dual-labeled paragraphs; DO-NOT-ADOPT guard enforced for 14 REFUTED / 8 PAYWALL / 15 UNRESOLVED / METADATA ONLY; 0 em/en dashes, 0 bold) | 2026-12-26 08:57 PM ET |
+| 4R. Research Writer | Research Writer (`9c00b1ed-82e3-430f-9628-6e8e54e94698`) | `04_MANUSCRIPT_REV2.md` | PASS (11,515 words; SHA-256 `6bc036e20b03`; 51/51 APA 7 parity; 82/82 quotes; 0 em/en dashes, bold only on Keywords) | 2026-12-26 09:07 PM ET |
+| 5R. Manuscript Auditor | Manuscript Auditor (`73d8c848-709b-4a9a-8dc6-bc0a1a8e7693`) | `05c_RECHECK_REV2.md`, `HANDOFF_05R.md` | ACCEPT (PASS): 0 CRITICAL, 0 MAJOR, 5 MINOR (r1-r5, applied at packaging) | 2026-12-26 09:13 PM ET |
+| Packaging Update (In Place) | Academia Pipeline Coordinator | `06_FINAL.md`, existing Google Doc `1SHNJZhBbaRFH9em7KwhOgvBHIT8Ck2vDz_RslqsNxyI`, PR #1899 | DONE: `06_FINAL.md` rebuilt from REV2 with r1-r5; existing Google Doc updated in place and read back; Revision Round 2 files pushed to PR #1899 branch | 2026-12-26 09:20 PM ET |
+
+## Revision Round 2 Packaging (in place)
+
+- Local final manuscript (`06_FINAL.md`): `/workspace/cooptation-and-algorithmacy/pipeline/06_FINAL.md`, SHA-256 `907975d6c05327db3a3bca8e013100e3a189287542747ada75e661b91b8a4dfd`. Built from accepted `04_MANUSCRIPT_REV2.md` (SHA-256 `6bc036e20b031b66059edf43dc27c3b1248841db102e11f0971c30d2789060cc`, unchanged) with the five MINOR packaging fixes from `05c_RECHECK_REV2.md`: r1 adds the Art. 9(6) limit sentence; r2 moves the Pettit citation to the Pettit sentence and cites Lovett (2026, sec. 1.2) for the slaves example; r3 puts Blakeson (2019) before Blakeson (2020); r4 links Becher and Benoliel (2023) to the Boston College Law Review version (https://bclawreview.bc.edu/articles/2228) and gives Berman (1998) the DOI https://doi.org/10.2307/1600300; r5 replaces the repeated clause at line 86. 11,539 words total, 10,547 before References. 51/51 APA 7 parity, reference order clean, 0 em dashes, 0 en dashes, bold only on Keywords, `clean_prose.py --inspect` 0 flags, placeholder intact.
+- Google Doc: existing native Google Doc "Cooptation Under Algorithmacy", ID `1SHNJZhBbaRFH9em7KwhOgvBHIT8Ck2vDz_RslqsNxyI`, URL https://docs.google.com/document/d/1SHNJZhBbaRFH9em7KwhOgvBHIT8Ck2vDz_RslqsNxyI/edit, updated in place (same ID, no duplicate). The Drive upload tool reported no file version for this native Doc, so the content was replaced through the Google Docs editor API instead. Read-back: 1 Heading 1 (title), 7 Heading 2, 21 Heading 3; 3 native tables (3x3, 7x6, 11x3); 51 hanging-indent references; 0 stray Markdown characters; bold only on "Keywords:"; exported copy matches the docx built from `06_FINAL.md` in text, styles, bold, and italics (0 differences). Revision Round 2 markers present: Corentin Curchod, Leese & Matzner, Art. 9(6) with its limit, 40%, and the r1-r5 fixes. Updated 2026-12-26 09:17 PM ET.
+- Repo branch: `pipeline/cooptation-and-algorithmacy`. Branch head before Revision Round 2 pushes: `e216e378aa12bd58cf4a3a970997501e808bb17f`.
+- Commit `6d4a3d93ab0878302fcd7f86a87db9269861bf89`: added `02R_RESEARCH_VERIFICATION.md`, `HANDOFF_02R.md`, `03R_THEORY_REVISION.md`, `HANDOFF_03R.md`.
+- Commit `b771aecf5c80ec46b53bda3cd41af99536f90389`: added `04_MANUSCRIPT_REV2.md`, `HANDOFF_04R.md`, `05c_RECHECK_REV2.md`, `HANDOFF_05R.md`.
+- Next commit on the same branch: replaces `06_FINAL.md` with the Revision Round 2 text and updates this status file. Its SHA is reported by the coordinator after the push.
+- PR number and state: #1899, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1899, open and unmerged, `pipeline/cooptation-and-algorithmacy` into `contrib`.
+- Merged: no
+- Roger sign-off still required before publication, including his review and changes statement. See section 10 of `05c_RECHECK_REV2.md`.
