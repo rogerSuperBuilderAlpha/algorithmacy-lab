@@ -25,11 +25,11 @@ jobs:
       run:
         working-directory: foundations/mind_and_world
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # lean-action installs elan; the toolchain comes from foundations/mind_and_world/lean-toolchain.
       # Build, test, and lint stay off here so the stub check below runs before `lake build`.
       - name: Install elan
-        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
         with:
           lake-package-directory: foundations/mind_and_world
           auto-config: "false"
