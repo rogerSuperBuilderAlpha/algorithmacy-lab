@@ -19,7 +19,7 @@
 | 5. Manuscript Auditor | Manuscript Auditor (`73d8c848-709b-4a9a-8dc6-bc0a1a8e7693`) | `05_AUDIT_AND_REDTEAM.md` | DONE, verdict REVISE (0 CRITICAL, 2 MAJOR, 9 MINOR; SHA-256 `78083f60e684e17f57af9fc4e941eb046b98dd7180d2771ab91cbaa9aa230da5`) | 2026-12-28 08:55 PM ET |
 | 6a. Revision | Research Writer (`9c00b1ed-82e3-430f-9628-6e8e54e94698`) | `04_MANUSCRIPT_REV1.md` | PASS (11/11 findings applied, 10,177 words, 45/45 refs, 0 hygiene flags; SHA-256 `9e36355088521fd183f7e2b8d6e358e8cdcb09af70254e519a4a7f20a1bf315d`) | 2026-12-28 08:57 PM ET |
 | 6b. Recheck | Manuscript Auditor (`73d8c848-709b-4a9a-8dc6-bc0a1a8e7693`) | `05b_RECHECK.md` | PASS (0 CRITICAL, 0 MAJOR, 0 MINOR; SHA-256 `f9b204d075bc8c51fa6191aebca0caf490022f84bef3efcd69cf4e4264e2b892`) | 2026-12-28 09:00 PM ET |
-| Packaging | Academia Pipeline Coordinator | `06_FINAL.md`, Google Doc, PR | DONE (PR open, unmerged) | 2026-12-28 09:05 PM ET |
+| Packaging | Academia Pipeline Coordinator | `06_FINAL.md`, Google Doc, PR | DONE (PR #1906 open, unmerged) | 2026-12-28 09:05 PM ET |
 
 ## Artifact States
 
@@ -60,5 +60,6 @@
 - Local final: `/workspace/sensory-psycholinguistics-review/pipeline/06_FINAL.md`, SHA-256 `9e36355088521fd183f7e2b8d6e358e8cdcb09af70254e519a4a7f20a1bf315d` (exact copy of `04_MANUSCRIPT_REV1.md`, 10,177 words).
 - Google Doc (native): https://docs.google.com/document/d/1krIYI2M3P1b4GgToNWlFp9ElfjZsVSsrPD2SvzfaBZ8/edit, read back with 20 native headings, 1 native 11x3 table, 0 stray Markdown, 0 em/en dashes.
 - Branch: `pipeline/sensory-psycholinguistics-review` off `contrib` at `2e6ab1579eb694886ef3d516e22f565c7b6b11fc`; file commits `3f59191c`, `6ae00043`, `a7798ab8`, plus this status file.
-- PR into `contrib`: opened with cursor-github, open and unmerged (number recorded in the coordinator report).
+- PR: https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1906 into `contrib`, opened with cursor-github, open and unmerged.
+- Byte verification: 11 of 11 pushed files match local `git hash-object` blob SHAs.
 - Not pushed: `source/` (copyrighted), `HANDOFF_*`, `packaging/`.
