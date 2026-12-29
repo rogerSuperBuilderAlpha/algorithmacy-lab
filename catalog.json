@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 818,
+  "study": 819,
   "foundations": 149,
   "open": 15
  },
@@ -15594,6 +15594,15 @@
    "title": "pyphi2 multivalued triad cooptation n3",
    "finding": "Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))",
    "path": "org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_noise_resonance_cooptation_n5",
+   "title": "pyphi2 noise resonance cooptation n5",
+   "finding": "Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)",
+   "path": "org_frontier/studies/pyphi2_noise_resonance_cooptation_n5",
    "reproduce": [],
    "runtime": "unregistered"
   },
