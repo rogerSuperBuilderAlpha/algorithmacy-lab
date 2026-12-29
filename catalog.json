@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 811,
+  "study": 814,
   "foundations": 149,
   "open": 15
  },
@@ -15491,6 +15491,15 @@
   },
   {
    "kind": "study",
+   "id": "pyphi2_coalition_oversight_n6",
+   "title": "pyphi2 coalition oversight n6",
+   "finding": "6-Node Platform Oversight and Coalition Governance under PyPhi 2.0 (n = 6)",
+   "path": "org_frontier/studies/pyphi2_coalition_oversight_n6",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "pyphi2_controls",
    "title": "PyPhi 2.0 controls",
    "finding": "I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760` (version `2.0.0rc5.dev338+gbffcf18e`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267",
@@ -15504,6 +15513,15 @@
    "title": "pyphi2 cooptation triad 2026 n4",
    "finding": "All four figures agree to 6 decimals between `bffcf18e` and PR #185 (`20f48af6`). Under `IIT_4_0_2026`, `inspirational_maj` loses 75.8% of its system integration while `reasoned_xor` retains 89.6% and leads by 3.5x; `blackmail_asym` retains 100.0% and overtakes `inspirational_maj`",
    "path": "org_frontier/studies/pyphi2_cooptation_triad_2026_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_full_structure_cooptation_n5",
+   "title": "pyphi2 full structure cooptation n5",
+   "finding": "Full Phi-Structure of 5-Node Möbius Cooptation under PyPhi 2.0 (n = 5)",
+   "path": "org_frontier/studies/pyphi2_full_structure_cooptation_n5",
    "reproduce": [],
    "runtime": "unregistered"
   },
@@ -15531,6 +15549,15 @@
    "title": "pyphi2 mobius cooptation n5",
    "finding": "Two results stand out:",
    "path": "org_frontier/studies/pyphi2_mobius_cooptation_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_multivalued_triad_cooptation_n3",
+   "title": "pyphi2 multivalued triad cooptation n3",
+   "finding": "Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))",
+   "path": "org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3",
    "reproduce": [],
    "runtime": "unregistered"
   },
