@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 823,
+  "study": 824,
   "foundations": 149,
   "open": 15
  },
@@ -15639,6 +15639,15 @@
    "title": "pyphi2 timescale cooptation n5",
    "finding": "Multi-Timescale Cooptation and Full Phi-Structure Persistence (n = 5)",
    "path": "org_frontier/studies/pyphi2_timescale_cooptation_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_triadic_mediation_cooptation_n6",
+   "title": "pyphi2 triadic mediation cooptation n6",
+   "finding": "Triadic Mediation vs Direct Dyadic Coordination across Four Cooptation Modes (n = 6)",
+   "path": "org_frontier/studies/pyphi2_triadic_mediation_cooptation_n6",
    "reproduce": [],
    "runtime": "unregistered"
   },
