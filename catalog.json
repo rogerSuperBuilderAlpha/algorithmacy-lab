@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 816,
+  "study": 818,
   "foundations": 149,
   "open": 15
  },
@@ -15482,6 +15482,15 @@
   },
   {
    "kind": "study",
+   "id": "pyphi2_background_conditioning_n6",
+   "title": "pyphi2 background conditioning n6",
+   "finding": "Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)",
+   "path": "org_frontier/studies/pyphi2_background_conditioning_n6",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "pyphi2_bipartite_platform_2026_n4",
    "title": "pyphi2 bipartite platform 2026 n4",
    "finding": "Two major results stand out:",
@@ -15513,6 +15522,15 @@
    "title": "pyphi2 cooptation asymmetry n6",
    "finding": "6-Node Asymmetric Cooptation Spectrum under PyPhi 2.0 (n = 6)",
    "path": "org_frontier/studies/pyphi2_cooptation_asymmetry_n6",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_cooptation_four_modes_n6",
+   "title": "pyphi2 cooptation four modes n6",
+   "finding": "Four-Mode Cooptation Triad under PyPhi 2.0 (n = 6)",
+   "path": "org_frontier/studies/pyphi2_cooptation_four_modes_n6",
    "reproduce": [],
    "runtime": "unregistered"
   },
