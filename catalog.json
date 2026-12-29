@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 827,
+  "study": 828,
   "foundations": 149,
   "open": 15
  },
@@ -15603,6 +15603,15 @@
    "title": "pyphi2 macro timescale cooptation n4",
    "finding": "Macro coarse-graining produces strictly larger `phi_s` than the full 4-node micro system in 12/24 state evaluations under `FAMILIES` (including `coercive_and` at `(1,1,1,1)`, jumping from `0.337962` to `0.663709`, and `blackmail_asym` emerging from `0.000000` to `0.468931`), while `reasoned_xor` remains irreducible at the micro scale (`0.536395`)",
    "path": "org_frontier/studies/pyphi2_macro_timescale_cooptation_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_mobius_blackmail_threshold_n6",
+   "title": "pyphi2 mobius blackmail threshold n6",
+   "finding": "Mobius Blackmail-to-Reason Phase Transition (n = 6)",
+   "path": "org_frontier/studies/pyphi2_mobius_blackmail_threshold_n6",
    "reproduce": [],
    "runtime": "unregistered"
   },
