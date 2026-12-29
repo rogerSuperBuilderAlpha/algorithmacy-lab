@@ -75,3 +75,21 @@ Upstream remained unchanged at `main` (`bffcf18e`), PR #185 (`20f48af6`), PR #18
    - **28 / 28** distinct PyPhi 2.0 object types (including `Substrate`, `System`, `Analysis` across `iit4_2026`/`iit4_2023`/mixed-arity/tied/null/concrete, `SIA`, `NullSIA`, `CES`, `ResolvedDistinctions`, `AnalyticalRelations`, `ConcreteRelations`, `Complex`, IIT 3.0 `SIA`/`Complex`, binary & non-binary AC 2019 `Transition`/`Account`, `MacroUnit`/`MacroSystem`/`Macro_Analysis`, and PR #187 flattened `Settings`) passed full round-trips across `pyphi.serialize.dumps/loads`, `.json.gz` `save/load`, and `pickle`.
    - Malformed payloads (**4 / 4**) and PR #185 `ConfigSnapshot` cross-version loads cleanly raised `ValueError` with no silent corruption.
    - No new upstream bugs were found on PR #187 (`404a74b81`).
+
+
+## Round 24 Verification: Macro, `n=6` Relations, and Non-Binary IIT 3.0 (2:15 PM ET)
+
+Committed as `org_frontier/studies/pyphi2_pr187_macro_rel6_nonbin_iit3_audit/`:
+
+1. **Macro analysis under PR #187's flattened options (`exp_240`):**
+   - Independent coarse-graining TPM oracle on 10 random `n=4 -> n=2` macro systems: **0 / 10** mismatches (`max_err = 3.33e-16`).
+   - `pyphi.macro.complexes` across 4 `n=3, 4` symmetric and random substrates: bit-for-bit identical between PR #187 and PR #185.
+   - Impossible micro-state history at `update_grain=2` cleanly raises `TransitionUnreachableError`, and depth-2 `is_intrinsic_unit` evaluates recursively without error.
+2. **`IIT_4_0_2026` relations at `n=6` (`exp_241`):**
+   - `ANALYTICAL` vs `CONCRETE` across 5 tractable `n=6` networks (up to 1,646 relations): **0 / 5** mismatches (`max_err = 0.0`).
+   - `ANALYTICAL` vs an independent zero-PyPhi brute-force IIT 4.0 relation oracle across all 5 tractable `n=6` networks (2,953 total relations): **0 / 5** mismatches (`max_err = 4.90e-13`).
+   - `ANALYTICAL` scaled cleanly to 167,206, 2,129,240, and 139,162,999 relations on dense `n=6` networks in 3.77 s total.
+3. **Non-binary IIT 3.0 (`exp_242`):**
+   - Tested 20 mixed-arity `(3, 2)` and `(3, 2, 2)` `FactoredTPM` substrates under both `EMD` and `SUM_SMALL_PHI`: **0 / 20** failures on unit-permutation invariance (`max_err = 2.50e-16`), ternary state-relabeling invariance (`max_err = 1.94e-16`), and independent `min_cut |Delta|` verification (`max_err = 0.0`).
+   - Differential check vs PR #185 also observed 1 stochastic `(3, 2, 2)` network whose `SUM_SMALL_PHI` was negative on PR #185 (`-0.002427`) and positive on PR #187 (`+0.002427`) under commit `fac591b1a`.
+4. **Neutral evidence note drafted:** `/workspace/pyphi-campaign-2026-12/drafts/PR186-abs-phi-sum-small-phi-note.md` (not posted).
