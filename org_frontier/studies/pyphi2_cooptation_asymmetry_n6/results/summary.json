@@ -1,0 +1,334 @@
+{
+  "study": "pyphi2_cooptation_asymmetry_n6",
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 294.523,
+  "peak_memory_mb": 27.06,
+  "invariance": {
+    "perm_checked": 24,
+    "perm_fails": 0,
+    "relabel_checked": 24,
+    "relabel_fails": 0
+  },
+  "grid": [
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "n_reachable": 19,
+      "n_unreachable": 45,
+      "mean_phi_s": 0.15789474,
+      "max_phi_s": 3.0,
+      "pos_frac": 0.052632
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_threat",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.03190756,
+      "max_phi_s": 2.04208399,
+      "pos_frac": 0.015625
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.0211247,
+      "max_phi_s": 1.35198097,
+      "pos_frac": 0.015625
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.01539772,
+      "max_phi_s": 0.985454,
+      "pos_frac": 0.015625
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.0,
+      "n_reachable": 20,
+      "n_unreachable": 44,
+      "mean_phi_s": 0.04001638,
+      "max_phi_s": 0.4150375,
+      "pos_frac": 0.1
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00865597,
+      "max_phi_s": 0.28664652,
+      "pos_frac": 0.03125
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00583273,
+      "max_phi_s": 0.19268461,
+      "pos_frac": 0.03125
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00239042,
+      "max_phi_s": 0.07852793,
+      "pos_frac": 0.03125
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.0,
+      "n_reachable": 40,
+      "n_unreachable": 24,
+      "mean_phi_s": 0.57369667,
+      "max_phi_s": 1.4150375,
+      "pos_frac": 0.75
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.24960374,
+      "max_phi_s": 0.96734119,
+      "pos_frac": 0.46875
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.17162651,
+      "max_phi_s": 0.64334493,
+      "pos_frac": 0.46875
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.07362708,
+      "max_phi_s": 0.25628041,
+      "pos_frac": 0.46875
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_reason_parity",
+      "eps": 0.0,
+      "n_reachable": 32,
+      "n_unreachable": 32,
+      "mean_phi_s": 1.5,
+      "max_phi_s": 1.5,
+      "pos_frac": 1.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_reason_parity",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.61653402,
+      "max_phi_s": 1.23306805,
+      "pos_frac": 0.5
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_reason_parity",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.47956192,
+      "max_phi_s": 0.95912385,
+      "pos_frac": 0.5
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "pure_reason_parity",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.23603817,
+      "max_phi_s": 0.47207635,
+      "pos_frac": 0.5
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "n_reachable": 19,
+      "n_unreachable": 45,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_threat",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 7.68e-05,
+      "max_phi_s": 0.00491503,
+      "pos_frac": 0.015625
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00042818,
+      "max_phi_s": 0.02740344,
+      "pos_frac": 0.015625
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00360814,
+      "max_phi_s": 0.23092109,
+      "pos_frac": 0.015625
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.0,
+      "n_reachable": 20,
+      "n_unreachable": 44,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00309527,
+      "max_phi_s": 0.1140144,
+      "pos_frac": 0.03125
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00583273,
+      "max_phi_s": 0.19268461,
+      "pos_frac": 0.03125
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_blackmail_blend",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.00239042,
+      "max_phi_s": 0.07852793,
+      "pos_frac": 0.03125
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.0,
+      "n_reachable": 40,
+      "n_unreachable": 24,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.15773682,
+      "max_phi_s": 0.44400349,
+      "pos_frac": 0.46875
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.17162651,
+      "max_phi_s": 0.64334493,
+      "pos_frac": 0.46875
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "inspiration_reason_blend",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.07362708,
+      "max_phi_s": 0.25628041,
+      "pos_frac": 0.46875
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_reason_parity",
+      "eps": 0.0,
+      "n_reachable": 32,
+      "n_unreachable": 32,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_reason_parity",
+      "eps": 0.05,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.22200174,
+      "max_phi_s": 0.44400349,
+      "pos_frac": 0.5
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_reason_parity",
+      "eps": 0.1,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.45600928,
+      "max_phi_s": 0.91201856,
+      "pos_frac": 0.5
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "pure_reason_parity",
+      "eps": 0.2,
+      "n_reachable": 64,
+      "n_unreachable": 0,
+      "mean_phi_s": 0.23603817,
+      "max_phi_s": 0.47207635,
+      "pos_frac": 0.5
+    }
+  ]
+}
