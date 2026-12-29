@@ -1,0 +1,399 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.631,
+  "peak_mem_mb": 11.306,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.3,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.3015419559804759
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.3,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.3442983862370683
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.3,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.3015419559804759
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.3,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.3442983862370683
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.6,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.2247292812949887
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.6,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.2818171398638972
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.6,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.2247292812949887
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 0.6,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.2818171398638972
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.13762973882386523
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.1853946738868757
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.13762973882386523
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.1853946738868757
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.5,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.07266576132404967
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.5,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.10471861130278917
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.5,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.07266576132404967
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 1.5,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.07550927189639338
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 2.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.04028972761820476
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 2.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.06246157862579272
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 2.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.04028972761820476
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 2.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 3.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.016406217312325368
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 3.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.02969845387773243
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 3.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.016406217312325368
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "w_down": 3.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.3535848821042243
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.3,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.3015419559804759
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.3,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.3442983862370683
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.3,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.3015419559804759
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.3,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.3442983862370683
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.6,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.2247292812949887
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.6,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.2818171398638972
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.6,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.2247292812949887
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 0.6,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.2818171398638972
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.13762973882386523
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.1853946738868757
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.13762973882386523
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.1853946738868757
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.5,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.07266576132404967
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.5,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.10471861130278917
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.5,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.07266576132404967
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 1.5,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.07550927189639338
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 2.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.04028972761820476
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 2.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.06246157862579272
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 2.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.04028972761820476
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 2.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 3.0,
+      "plat_state": "00",
+      "whole_phi": 0.0,
+      "user_phi": 0.016406217312325368
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 3.0,
+      "plat_state": "01",
+      "whole_phi": 0.0,
+      "user_phi": 0.02969845387773243
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 3.0,
+      "plat_state": "10",
+      "whole_phi": 0.0,
+      "user_phi": 0.016406217312325368
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "w_down": 3.0,
+      "plat_state": "11",
+      "whole_phi": 0.0,
+      "user_phi": 0.0
+    }
+  ]
+}

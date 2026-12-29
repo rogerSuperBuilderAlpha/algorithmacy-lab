@@ -1,0 +1,45 @@
+# Study 136 Findings: Multi-Timescale Markov Power Robustness P^t (t=1, 2, 3, 4, 8)
+
+- **maxDiff (main vs PR #185):** `2.220e-16` | **PR #185:** `22.173s/14.742MB` vs main `55.851s/28.142MB` (**2.52x faster**)
+
+## Results (PR #185)
+- IIT_4_0_2026 | ising_oneway       | t=1 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | ising_oneway       | t=2 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | ising_oneway       | t=3 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | ising_oneway       | t=4 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | ising_oneway       | t=8 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | ising_recip        | t=1 | phi_0=0.114280 | mean_4=0.057140 | max_4=0.114280
+- IIT_4_0_2026 | ising_recip        | t=2 | phi_0=0.018520 | mean_4=0.009260 | max_4=0.018520
+- IIT_4_0_2026 | ising_recip        | t=3 | phi_0=0.019309 | mean_4=0.009816 | max_4=0.019309
+- IIT_4_0_2026 | ising_recip        | t=4 | phi_0=0.004957 | mean_4=0.002478 | max_4=0.004957
+- IIT_4_0_2026 | ising_recip        | t=8 | phi_0=0.001150 | mean_4=0.000575 | max_4=0.001150
+- IIT_4_0_2026 | xor_eps002_oneway  | t=1 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | xor_eps002_oneway  | t=2 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | xor_eps002_oneway  | t=3 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | xor_eps002_oneway  | t=4 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | xor_eps002_oneway  | t=8 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | xor_eps002_recip   | t=1 | phi_0=0.175265 | mean_4=0.175265 | max_4=0.175265
+- IIT_4_0_2026 | xor_eps002_recip   | t=2 | phi_0=0.545105 | mean_4=0.545105 | max_4=0.545105
+- IIT_4_0_2026 | xor_eps002_recip   | t=3 | phi_0=0.867966 | mean_4=0.867966 | max_4=0.867966
+- IIT_4_0_2026 | xor_eps002_recip   | t=4 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2026 | xor_eps002_recip   | t=8 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | ising_oneway       | t=1 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | ising_oneway       | t=2 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | ising_oneway       | t=3 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | ising_oneway       | t=4 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | ising_oneway       | t=8 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | ising_recip        | t=1 | phi_0=0.114280 | mean_4=0.057140 | max_4=0.114280
+- IIT_4_0_2023 | ising_recip        | t=2 | phi_0=0.018520 | mean_4=0.009260 | max_4=0.018520
+- IIT_4_0_2023 | ising_recip        | t=3 | phi_0=0.019309 | mean_4=0.009816 | max_4=0.019309
+- IIT_4_0_2023 | ising_recip        | t=4 | phi_0=0.004957 | mean_4=0.002478 | max_4=0.004957
+- IIT_4_0_2023 | ising_recip        | t=8 | phi_0=0.001150 | mean_4=0.000575 | max_4=0.001150
+- IIT_4_0_2023 | xor_eps002_oneway  | t=1 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | xor_eps002_oneway  | t=2 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | xor_eps002_oneway  | t=3 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | xor_eps002_oneway  | t=4 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | xor_eps002_oneway  | t=8 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | xor_eps002_recip   | t=1 | phi_0=1.703887 | mean_4=1.703887 | max_4=1.703887
+- IIT_4_0_2023 | xor_eps002_recip   | t=2 | phi_0=1.200242 | mean_4=1.200242 | max_4=1.200242
+- IIT_4_0_2023 | xor_eps002_recip   | t=3 | phi_0=1.350267 | mean_4=1.350267 | max_4=1.350267
+- IIT_4_0_2023 | xor_eps002_recip   | t=4 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
+- IIT_4_0_2023 | xor_eps002_recip   | t=8 | phi_0=0.000000 | mean_4=0.000000 | max_4=0.000000
