@@ -1,0 +1,754 @@
+{
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 30.74704849999398,
+  "peak_mem_mb": 27.848844528198242,
+  "n_evals": 48,
+  "rows": [
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.03413645532478467,
+      "big_phi": 0.03413645532478467,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.2,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.03413645532478464,
+      "big_phi": 0.03413645532478464,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.21085638994513956,
+      "big_phi": 0.21085638994513956,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.5,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.21085638994513956,
+      "big_phi": 0.21085638994513956,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6167887187702384,
+      "big_phi": 0.6167887187702384,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.8,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.6167887187702382,
+      "big_phi": 0.6167887187702382,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.95,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5429040657696071,
+      "big_phi": 0.5429040657696071,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.95,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.95,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 6,
+      "n_relations": 0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.95,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.5429040657696071,
+      "big_phi": 0.5429040657696071,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.051204682987176994,
+      "big_phi": 0.051204682987176994,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.2,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.05120468298717695,
+      "big_phi": 0.05120468298717695,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.31628458491770933,
+      "big_phi": 0.31628458491770933,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.5,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.31628458491770933,
+      "big_phi": 0.31628458491770933,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.9251830781553575,
+      "big_phi": 0.9251830781553575,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.8,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.9251830781553573,
+      "big_phi": 0.9251830781553573,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.95,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5429040657696071,
+      "big_phi": 0.5429040657696071,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.95,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.95,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 7,
+      "n_relations": 0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.95,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.5429040657696071,
+      "big_phi": 0.5429040657696071,
+      "n_distinctions": 16,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.2,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.5,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.8,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.95,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.95,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.95,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.95,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_distinctions": 1,
+      "n_relations": 0
+    }
+  ],
+  "inv_checks": [
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.8,
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "c": 0.8,
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "c": 0.8,
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "c": 0.95,
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0
+    }
+  ]
+}

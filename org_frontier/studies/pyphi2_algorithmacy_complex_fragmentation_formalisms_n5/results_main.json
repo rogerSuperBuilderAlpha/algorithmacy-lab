@@ -1,0 +1,455 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 22.138,
+  "peak_mem_mb": 23.642,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "threat",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 2,
+      "phi_s": 0.03032357546036503
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "threat",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 1,
+      "phi_s": 0.029146345659516508
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 2,
+      "phi_s": 0.28189681081673007
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 1,
+      "phi_s": 0.21759143507262677
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "blackmail",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 3,
+      "phi_s": 0.07352510865097592
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "blackmail",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 3,
+      "phi_s": 0.08743903697854957
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 3,
+      "phi_s": 0.5789888277095503
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 3,
+      "phi_s": 0.6388048366643191
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "inspiration",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.1457317282975827
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "inspiration",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 5,
+      "phi_s": 0.1457317282975827
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.5802079945351075
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 5,
+      "phi_s": 0.5802079945351075
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "reason",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.1457317282975827
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "reason",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 0,
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.24602960417944172
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 0,
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "threat",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 2,
+      "phi_s": 1.8648156992572005
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "threat",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 1,
+      "phi_s": 0.949547141378049
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 2,
+      "phi_s": 1.1573387492405702
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 1,
+      "phi_s": 0.6038666391032652
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "blackmail",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 3,
+      "phi_s": 1.8275193852720564
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "blackmail",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 3,
+      "phi_s": 1.0440169680587288
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 3,
+      "phi_s": 0.9953113243468905
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 3,
+      "phi_s": 0.6388048366643191
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "inspiration",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.949064742962662
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "inspiration",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 2,
+      "phi_s": 0.9295784117613219
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.5802079945351075
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 5,
+      "phi_s": 0.5802079945351075
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "reason",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.36406386824114517
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "reason",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 0,
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complex_size": 5,
+      "phi_s": 0.2906909305556411
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "complex_size": 0,
+      "phi_s": 0.0
+    }
+  ]
+}
