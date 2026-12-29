@@ -18,7 +18,7 @@
 | 5. Audit | Manuscript Auditor (`73d8c848-709b-4a9a-8dc6-bc0a1a8e7693`) | `05_AUDIT_AND_REDTEAM.md` | REVISE (0 CRITICAL, 1 MAJOR, 10 MINOR; M1: bibliography does list all three Brandom works, so the Stage 2 slip claim was wrong; SHA-256 `8befa27756e580bd2cb7702ba305dec27d1d4fb10ad839bc46256549cc5a3237`) | 2026-12-29 12:01 PM ET |
 | 6a. Revision | Research Writer (`9c00b1ed-82e3-430f-9628-6e8e54e94698`) | `04_MANUSCRIPT_REV1.md` | DONE (M1 and 10/10 MINOR applied; 8,081 words, 32/32 parity, chapter DOIs added, 0 hygiene flags; SHA-256 `d296349ec922dae1471047e8cb63c4bd67f390fb6c0587dde443e782eaf3e396`) | 2026-12-29 12:03 PM ET |
 | 6b. Recheck | Manuscript Auditor (`73d8c848-709b-4a9a-8dc6-bc0a1a8e7693`) | `05b_RECHECK.md` | ACCEPT (11/11 resolved; 0 CRITICAL, 0 MAJOR, 0 MINOR; m4 and m5 recorded as sign-off notes; SHA-256 `159c79e118ff3d4d3dabc1e13bf7cae101071d7e27355e8a223d52290d561280`) | 2026-12-29 12:13 PM ET |
-| Packaging | Academia Pipeline Coordinator | `06_FINAL.md`, Google Doc, PR | IN PROGRESS (native Google Doc read back with 18 headings and 1 10x3 table, 0 stray Markdown; branch `pipeline/conceptualising-concepts-review` created off `contrib` at `2e6ab1579eb694886ef3d516e22f565c7b6b11fc`) | 2026-12-29 12:16 PM ET |
+| Packaging | Academia Pipeline Coordinator | `06_FINAL.md`, Google Doc, PR | DONE (native Google Doc read back with 18 headings and 1 10x3 table, 0 stray Markdown; 11 files pushed to `pipeline/conceptualising-concepts-review`; 11/11 blob SHAs matched; PR #1908 open and unmerged) | 2026-12-29 12:17 PM ET |
 
 ## Artifact States
 
@@ -37,8 +37,8 @@
 - `contrib` head at intake: `2e6ab1579eb694886ef3d516e22f565c7b6b11fc`
 - Repo branch: `pipeline/conceptualising-concepts-review` off `contrib` at `2e6ab1579eb694886ef3d516e22f565c7b6b11fc` (contrib head unchanged at packaging)
 - Path: `submissions/conceptualising-concepts-review/`
-- Commit SHA: none
-- PR number and state: none
+- Commit SHA: file commits `bad83177`, `5e74864a`, `12ad2cfc`, plus the final status commit recorded below
+- PR number and state: #1908, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1908, into `contrib`, opened with cursor-github, open and unmerged
 - Merged: no
 
 ## Notes
@@ -58,3 +58,13 @@
 - Stage 6a done; Stage 6b recheck dispatched to Manuscript Auditor at 12:03 PM ET.
 - Stage 6b ACCEPT. 06_FINAL.md copied from 04_MANUSCRIPT_REV1.md at 12:13 PM ET. Packaging in progress.
 - Packaging started at 12:14 PM ET. Google Doc created and read back at 12:15 PM ET. Branch `pipeline/conceptualising-concepts-review` created off `contrib` at 12:16 PM ET.
+- Packaging finished at 12:17 PM ET. PR #1908 opened into `contrib` and left unmerged.
+
+## Packaging artifacts
+
+- Local final: `/workspace/conceptualising-concepts-review/pipeline/06_FINAL.md`, SHA-256 `d296349ec922dae1471047e8cb63c4bd67f390fb6c0587dde443e782eaf3e396` (exact copy of `04_MANUSCRIPT_REV1.md`, 8,081 words).
+- Google Doc (native): https://docs.google.com/document/d/1tFmOsS7lmvFV7uSkYe4T8aAGHzCoQSZiq34EmsADoJY/edit, read back with 18 native headings, 1 native 10x3 table, 0 stray Markdown, 0 em/en dashes.
+- Branch: `pipeline/conceptualising-concepts-review` off `contrib` at `2e6ab1579eb694886ef3d516e22f565c7b6b11fc`; file commits `bad83177`, `5e74864a`, `12ad2cfc`, plus this status file.
+- PR: https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1908 into `contrib`, opened with cursor-github, open and unmerged.
+- Byte verification: 11 of 11 pushed files match local `git hash-object` blob SHAs.
+- Not pushed: `source/` (the book is CC BY-NC, and the theory texts are copyrighted), `HANDOFF_*`, `packaging/`.
