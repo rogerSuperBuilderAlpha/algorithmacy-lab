@@ -126,9 +126,16 @@ def run_study(out_path: Path) -> dict:
                 preset = pyphi.iit4_2023 if form == "IIT_4_0_2023" else pyphi.iit4_2026
                 phis = []
                 with pyphi.config.override(**preset, progress_bars=False):
+                    n_unres = 0
                     for st in STATES:
-                        phi_s = float(pyphi.System(sub, st).sia().phi)
-                        phis.append(phi_s)
+                        try:
+                            phi_s = float(pyphi.System(sub, st).sia().phi)
+                            phis.append(phi_s)
+                            status = "ok"
+                        except pyphi.exceptions.UnresolvedCompositionError:
+                            phi_s = None
+                            n_unres += 1
+                            status = "unresolved_composition"
                         grid.append(
                             {
                                 "mode": mode,
@@ -136,11 +143,14 @@ def run_study(out_path: Path) -> dict:
                                 "formalism": form,
                                 "state": list(st),
                                 "phi_s": phi_s,
+                                "status": status,
                             }
                         )
                 summary[mode][str(tw)][form] = {
-                    "mean_phi_s": float(np.mean(phis)),
-                    "max_phi_s": float(np.max(phis)),
+                    "mean_phi_s": float(np.mean(phis)) if phis else None,
+                    "max_phi_s": float(np.max(phis)) if phis else None,
+                    "n_resolved": len(phis),
+                    "n_unresolved": n_unres,
                     "n_positive": int(sum(1 for x in phis if x > 1e-12)),
                 }
 
@@ -158,12 +168,15 @@ def run_study(out_path: Path) -> dict:
         st_r = tuple(st[i] ^ mask[i] for i in range(6))
         for form in FORMALISMS:
             preset = pyphi.iit4_2023 if form == "IIT_4_0_2023" else pyphi.iit4_2026
-            with pyphi.config.override(**preset, progress_bars=False):
-                p0 = float(pyphi.System(sub, st).sia().phi)
-                pp = float(pyphi.System(sub_p, st_p).sia().phi)
-                pr = float(pyphi.System(sub_r, st_r).sia().phi)
-            inv_errors.append(abs(p0 - pp))
-            inv_errors.append(abs(p0 - pr))
+            try:
+                with pyphi.config.override(**preset, progress_bars=False):
+                    p0 = float(pyphi.System(sub, st).sia().phi)
+                    pp = float(pyphi.System(sub_p, st_p).sia().phi)
+                    pr = float(pyphi.System(sub_r, st_r).sia().phi)
+                inv_errors.append(abs(p0 - pp))
+                inv_errors.append(abs(p0 - pr))
+            except pyphi.exceptions.UnresolvedCompositionError:
+                pass
 
     elapsed = round(time.perf_counter() - t0, 3)
     _, peak = tracemalloc.get_traced_memory()

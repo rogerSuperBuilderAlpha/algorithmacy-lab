@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 821,
+  "study": 822,
   "foundations": 149,
   "open": 15
  },
@@ -15585,6 +15585,15 @@
    "title": "pyphi2 mobius cooptation n5",
    "finding": "Two results stand out:",
    "path": "org_frontier/studies/pyphi2_mobius_cooptation_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_mobius_cooptation_n6",
+   "title": "pyphi2 mobius cooptation n6",
+   "finding": "Mobius-Form Cooptation Boundary Crossing under PyPhi 2.0 (n = 6)",
+   "path": "org_frontier/studies/pyphi2_mobius_cooptation_n6",
    "reproduce": [],
    "runtime": "unregistered"
   },
