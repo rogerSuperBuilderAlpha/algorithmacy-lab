@@ -901,6 +901,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 background conditioning n6](org_frontier/studies/pyphi2_background_conditioning_n6)** — Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)
 - **[pyphi2 bipartite platform 2026 n4](org_frontier/studies/pyphi2_bipartite_platform_2026_n4)** — Two major results stand out:
 - **[pyphi2 coalition oversight n6](org_frontier/studies/pyphi2_coalition_oversight_n6)** — 6-Node Platform Oversight and Coalition Governance under PyPhi 2.0 (n = 6)
+- **[pyphi2 coalition scaling n5 n6 n7](org_frontier/studies/pyphi2_coalition_scaling_n5_n6_n7)** — Cross-Scale Cooptation Integration from n = 5 to n = 7 under PyPhi 2.0
 - **[PyPhi 2.0 controls](org_frontier/studies/pyphi2_controls/README.md)** — I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760` (version `2.0.0rc5.dev338+gbffcf18e`, Python…
 - **[pyphi2 cooptation asymmetry n6](org_frontier/studies/pyphi2_cooptation_asymmetry_n6)** — 6-Node Asymmetric Cooptation Spectrum under PyPhi 2.0 (n = 6)
 - **[pyphi2 cooptation four modes n6](org_frontier/studies/pyphi2_cooptation_four_modes_n6)** — Four-Mode Cooptation Triad under PyPhi 2.0 (n = 6)
