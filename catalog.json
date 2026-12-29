@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 806,
+  "study": 809,
   "foundations": 149,
   "open": 15
  },
@@ -15482,10 +15482,37 @@
   },
   {
    "kind": "study",
+   "id": "pyphi2_bipartite_platform_2026_n4",
+   "title": "pyphi2 bipartite platform 2026 n4",
+   "finding": "Two major results stand out:",
+   "path": "org_frontier/studies/pyphi2_bipartite_platform_2026_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
    "id": "pyphi2_controls",
    "title": "PyPhi 2.0 controls",
    "finding": "I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760` (version `2.0.0rc5.dev338+gbffcf18e`, Python 3.13). Under `pyphi.iit4_2023` the binary conjunctive triad at (1, 1, 1) is φ_s = 2.000000 with structure Φ = 12.000000, and the ternary conjunctive triad at (2, 2, 2) is φ_s = 3.169925 with structure Φ = 16.906267",
    "path": "org_frontier/studies/pyphi2_controls",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_cooptation_triad_2026_n4",
+   "title": "pyphi2 cooptation triad 2026 n4",
+   "finding": "All four figures agree to 6 decimals between `bffcf18e` and PR #185 (`20f48af6`). Under `IIT_4_0_2026`, `inspirational_maj` loses 75.8% of its system integration while `reasoned_xor` retains 89.6% and leads by 3.5x; `blackmail_asym` retains 100.0% and overtakes `inspirational_maj`",
+   "path": "org_frontier/studies/pyphi2_cooptation_triad_2026_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_invariance_and_pr185_audit",
+   "title": "pyphi2 invariance and pr185 audit",
+   "finding": "This study verifies PyPhi 2.0 (`bffcf18e`) and cross-checks upstream PR #185 (`review/package-2.0`, `20f48af6`) on the lab's 28 published controls, state-relabeling invariance at `phi_s > 0`, mixed-alphabet `(2, 3, 2)` permutation and `ANALYTICAL` vs `CONCRETE` relation parity, `pyphi.timescale` input validation, and public API surface changes",
+   "path": "org_frontier/studies/pyphi2_invariance_and_pr185_audit",
    "reproduce": [],
    "runtime": "unregistered"
   },
