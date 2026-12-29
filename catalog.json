@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 809,
+  "study": 811,
   "foundations": 149,
   "open": 15
  },
@@ -15513,6 +15513,24 @@
    "title": "pyphi2 invariance and pr185 audit",
    "finding": "This study verifies PyPhi 2.0 (`bffcf18e`) and cross-checks upstream PR #185 (`review/package-2.0`, `20f48af6`) on the lab's 28 published controls, state-relabeling invariance at `phi_s > 0`, mixed-alphabet `(2, 3, 2)` permutation and `ANALYTICAL` vs `CONCRETE` relation parity, `pyphi.timescale` input validation, and public API surface changes",
    "path": "org_frontier/studies/pyphi2_invariance_and_pr185_audit",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_macro_timescale_cooptation_n4",
+   "title": "pyphi2 macro timescale cooptation n4",
+   "finding": "Macro coarse-graining produces strictly larger `phi_s` than the full 4-node micro system in 12/24 state evaluations under `FAMILIES` (including `coercive_and` at `(1,1,1,1)`, jumping from `0.337962` to `0.663709`, and `blackmail_asym` emerging from `0.000000` to `0.468931`), while `reasoned_xor` remains irreducible at the micro scale (`0.536395`)",
+   "path": "org_frontier/studies/pyphi2_macro_timescale_cooptation_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_mobius_cooptation_n5",
+   "title": "pyphi2 mobius cooptation n5",
+   "finding": "Two results stand out:",
+   "path": "org_frontier/studies/pyphi2_mobius_cooptation_n5",
    "reproduce": [],
    "runtime": "unregistered"
   },

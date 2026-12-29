@@ -67,8 +67,11 @@ def run(out_path: Path | None = None) -> dict:
     families_relabel_diffs = 0
     exhaustive_relabel_diffs = 0
 
-    bounds_fam = macro.SearchBounds(mappings="FAMILIES")
-    bounds_ex = macro.SearchBounds(mappings="EXHAUSTIVE")
+    import inspect
+    sb_params = inspect.signature(macro.SearchBounds).parameters
+    cap_kw = {"max_micro_units": 3} if "max_micro_units" in sb_params else {"max_constituents": 3}
+    bounds_fam = macro.SearchBounds(mappings="FAMILIES", **cap_kw)
+    bounds_ex = macro.SearchBounds(mappings="EXHAUSTIVE", **cap_kw)
 
     for regime in REGIMES:
         for eps in NOISES:

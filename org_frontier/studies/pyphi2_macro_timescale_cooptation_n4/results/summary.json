@@ -1,0 +1,467 @@
+{
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 13.18,
+  "n_networks": 12,
+  "t2_cond_dep": 12,
+  "t2_stochastic_ok": 12,
+  "families_relabel_diffs": 3,
+  "exhaustive_relabel_diffs": 1,
+  "records": [
+    {
+      "regime": "coercive_and",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.082264,
+      "fam_complex_phis": [
+        0.400917
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "coercive_and",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.148001
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "coercive_and",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.337962,
+      "fam_complex_phis": [
+        0.663709
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [
+        0.663709
+      ],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "coercive_and",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.282427
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [
+        0.282427
+      ],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "coercive_and",
+      "eps": 0.3,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.116551,
+      "fam_complex_phis": [
+        0.720347
+      ],
+      "fam_relabel_match": false,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "coercive_and",
+      "eps": 0.3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.099477
+      ],
+      "fam_relabel_match": false,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "blackmail_asym",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.242703
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "blackmail_asym",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.166434
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "blackmail_asym",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.468931
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [
+        0.468931
+      ],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "blackmail_asym",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.111168
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [
+        0.340585
+      ],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "blackmail_asym",
+      "eps": 0.3,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.18777
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "blackmail_asym",
+      "eps": 0.3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [
+        0.049151
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "inspirational_maj",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "inspirational_maj",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "inspirational_maj",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "inspirational_maj",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "inspirational_maj",
+      "eps": 0.3,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "inspirational_maj",
+      "eps": 0.3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.0,
+      "fam_complex_phis": [],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "reasoned_xor",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.296002,
+      "fam_complex_phis": [
+        0.296002
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "reasoned_xor",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.296002,
+      "fam_complex_phis": [
+        0.296002
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "reasoned_xor",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.536395,
+      "fam_complex_phis": [
+        0.536395
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": [
+        0.536395
+      ],
+      "ex_relabel_match": true
+    },
+    {
+      "regime": "reasoned_xor",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.536395,
+      "fam_complex_phis": [
+        0.536395
+      ],
+      "fam_relabel_match": false,
+      "ex_complex_phis": [
+        0.536395
+      ],
+      "ex_relabel_match": false
+    },
+    {
+      "regime": "reasoned_xor",
+      "eps": 0.3,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.20095,
+      "fam_complex_phis": [
+        0.20095
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    },
+    {
+      "regime": "reasoned_xor",
+      "eps": 0.3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ci_at_t2": false,
+      "stochastic_t2_ok": true,
+      "micro_phi_2026": 0.20095,
+      "fam_complex_phis": [
+        0.20095
+      ],
+      "fam_relabel_match": true,
+      "ex_complex_phis": null,
+      "ex_relabel_match": null
+    }
+  ]
+}
