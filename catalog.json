@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 825,
+  "study": 826,
   "foundations": 149,
   "open": 15
  },
@@ -15495,6 +15495,15 @@
    "title": "pyphi2 bipartite platform 2026 n4",
    "finding": "Two major results stand out:",
    "path": "org_frontier/studies/pyphi2_bipartite_platform_2026_n4",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_coalition_defection_resilience_n6",
+   "title": "pyphi2 coalition defection resilience n6",
+   "finding": "Coalition Defection and Oversight Resilience (n = 6)",
+   "path": "org_frontier/studies/pyphi2_coalition_defection_resilience_n6",
    "reproduce": [],
    "runtime": "unregistered"
   },
