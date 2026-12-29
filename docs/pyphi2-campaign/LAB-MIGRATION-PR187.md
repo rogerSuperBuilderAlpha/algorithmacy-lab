@@ -131,3 +131,9 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 - **Optional `pyphi[emd]` (`POT 0.9.7.post1`) installed in scratch venv:** both previously skipped EMD studies passed on PR #187 with 0 mismatches (`pyphi2_pr187_macro_rel6_nonbin_iit3_audit`: `20.81 s`; `pyphi2_pr187_under_tested_audit`: `49.61 s`).
 - **All 9 previously timed-out studies re-run sequentially (no timeout) on PR #185 vs PR #187:** 9/9 passed (`rc=0`), **9/9 bit-for-bit numerical parity (`max_diff = 0.0`)**, all within `-2.74%` to `+2.88%` (`pyphi2_coalition_oversight_n6` -1.09%, `pyphi2_cooptation_asymmetry_n6` -0.81%, `pyphi2_hierarchical_oversight_n7` +0.67%, `pyphi2_modular_condensation_n6` -2.74%, `pyphi2_timescale_cooptation_n5` +2.66%, `pyphi2_algorithmacy_nonbinary_triadic_actual_causation_n3_n4` +0.06%, `pyphi2_algorithmacy_triad_actual_causation_n5` -2.51%, `pyphi2_iit2026_federated_noise_asymmetry_n7` +2.88%, `pyphi2_mobius_blackmail_threshold_n6` -2.06%).
 - **Final suite tally on PR #187 (`404a74b81`):** **149 / 149 executable `pyphi2_*` studies PASS** (plus 1 docs-only `pyphi2_controls`), 0 API/migration failures, 0 numerical parity mismatches.
+
+## Round 30 (2026-12-29): Lab PR Preparation & One-Command Campaign Runner
+- Confirmed upstream `wmayner/pyphi` PRs #185 (`20f48af6b`), #186 (`b80441dfc`), and #187 (`404a74b81`) unchanged.
+- Added `ci/run_pyphi2_campaign.py` (one-command runner and numerical parity gate against stored reference JSON, supporting `--fast`, `--pattern`, `--studies`, `--workers`, `--tol`, and `--json-out`, restoring `results/` cleanly with zero repo pollution). Tested `--fast` on PR #187 `404a74b81`: 11/11 passed, 0 parity diffs, wall `33.831s`.
+- Audited branch hygiene against `origin/contrib` (`2e6ab157`): 0 files > 1 MB, 0 generated junk files, clean local test merge in `/tmp` with 0 conflicts.
+- Drafted PR description at `/workspace/pyphi-campaign-2026-12/drafts/lab-pr-description.md`.
