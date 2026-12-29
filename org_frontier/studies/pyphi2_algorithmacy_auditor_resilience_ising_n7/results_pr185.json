@@ -1,0 +1,405 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 0.927,
+  "peak_mem_mb": 18.78,
+  "rows": [
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.0,
+      "temp": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.01796051093565228,
+      "norm_phi": 0.0017960510935652282
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.0,
+      "temp": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.0,
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.010788692770067622,
+      "norm_phi": 0.0010788692770067622
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.0,
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.4,
+      "temp": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.017482742921999354,
+      "norm_phi": 0.002913790486999892
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.4,
+      "temp": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.4,
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.021678109027847652,
+      "norm_phi": 0.0021678109027847654
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.4,
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.8,
+      "temp": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.017617254006107273,
+      "norm_phi": 0.002936209001017879
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.8,
+      "temp": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.8,
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.016259179696968894,
+      "norm_phi": 0.0027098632828281488
+    },
+    {
+      "regime": "symmetric_oversight",
+      "j_aud": 0.8,
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.0,
+      "temp": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.0,
+      "temp": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.0,
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.0,
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.4,
+      "temp": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.4,
+      "temp": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.4,
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.4,
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.8,
+      "temp": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.8,
+      "temp": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.8,
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "captured_auditors",
+      "j_aud": 0.8,
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "symmetric": true,
+      "phi0": 0.0,
+      "phip": 0.0,
+      "diff": 0.0
+    },
+    {
+      "symmetric": false,
+      "phi0": 0.0,
+      "phip": 0.0,
+      "diff": 0.0
+    }
+  ]
+}
