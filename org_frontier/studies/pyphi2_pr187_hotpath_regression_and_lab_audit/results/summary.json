@@ -531,5 +531,163 @@
         "pct_delta": "<-63%"
       }
     ]
+  },
+  "round_29_completion": {
+    "date": "2026-12-29",
+    "pw17_downgrade_folded_into_pw16": {
+      "n_triples": 16,
+      "evals_per_run": 1024,
+      "checksum_tot": 0.036725079,
+      "checksum_pos": 2,
+      "vs_187": {
+        "median_185_s": 1.933893,
+        "median_187_s": 2.095285,
+        "mean_185_s": 1.961656,
+        "mean_187_s": 2.120977,
+        "pct_delta": 8.35,
+        "mw_p": 0.0000508775595038961,
+        "wilcoxon_p": 0.000762939453125,
+        "welch_p": 0.000010662037827847843
+      },
+      "vs_pw16": {
+        "median_185_s": 1.933893,
+        "median_pw16_s": 1.972136,
+        "mean_185_s": 1.961656,
+        "mean_pw16_s": 1.999489,
+        "pct_delta": 1.98,
+        "mw_p": 0.11779641058356675,
+        "wilcoxon_p": 0.083251953125,
+        "welch_p": 0.2642046789471303
+      },
+      "verdict": "Downgraded (<10% on 1,024-eval 16-triple slice: +8.35%) and confirmed same root cause as PW-16 (PW-16 patch reduces to +1.98%, p=0.118)."
+    },
+    "pyemd_studies_after_installing_pot_0_9_7_post1": [
+      {
+        "study": "pyphi2_pr187_macro_rel6_nonbin_iit3_audit",
+        "rc187": 0,
+        "t187_s": 20.808,
+        "mismatches": 0
+      },
+      {
+        "study": "pyphi2_pr187_under_tested_audit",
+        "rc187": 0,
+        "t187_s": 49.607,
+        "mismatches": 0
+      }
+    ],
+    "nine_previously_timed_out_studies_no_timeout": [
+      {
+        "study": "pyphi2_coalition_oversight_n6",
+        "rc185": 0,
+        "t185_s": 222.527,
+        "rc187": 0,
+        "t187_s": 220.106,
+        "pct_delta": -1.09,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      },
+      {
+        "study": "pyphi2_cooptation_asymmetry_n6",
+        "rc185": 0,
+        "t185_s": 204.716,
+        "rc187": 0,
+        "t187_s": 203.06,
+        "pct_delta": -0.81,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      },
+      {
+        "study": "pyphi2_hierarchical_oversight_n7",
+        "rc185": 0,
+        "t185_s": 189.366,
+        "rc187": 0,
+        "t187_s": 190.643,
+        "pct_delta": 0.67,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      },
+      {
+        "study": "pyphi2_modular_condensation_n6",
+        "rc185": 0,
+        "t185_s": 193.518,
+        "rc187": 0,
+        "t187_s": 188.206,
+        "pct_delta": -2.74,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      },
+      {
+        "study": "pyphi2_timescale_cooptation_n5",
+        "rc185": 0,
+        "t185_s": 101.519,
+        "rc187": 0,
+        "t187_s": 104.22,
+        "pct_delta": 2.66,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": [
+          ".peak_memory_mb: 17.368 vs 17.365"
+        ]
+      },
+      {
+        "study": "pyphi2_algorithmacy_nonbinary_triadic_actual_causation_n3_n4",
+        "rc185": 0,
+        "t185_s": 97.105,
+        "rc187": 0,
+        "t187_s": 97.166,
+        "pct_delta": 0.06,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      },
+      {
+        "study": "pyphi2_algorithmacy_triad_actual_causation_n5",
+        "rc185": 0,
+        "t185_s": 262.433,
+        "rc187": 0,
+        "t187_s": 255.859,
+        "pct_delta": -2.51,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      },
+      {
+        "study": "pyphi2_iit2026_federated_noise_asymmetry_n7",
+        "rc185": 0,
+        "t185_s": 98.354,
+        "rc187": 0,
+        "t187_s": 101.187,
+        "pct_delta": 2.88,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": [
+          ".peak_memory_mb: 19.702935218811035 vs 19.70194149017334"
+        ]
+      },
+      {
+        "study": "pyphi2_mobius_blackmail_threshold_n6",
+        "rc185": 0,
+        "t185_s": 155.346,
+        "rc187": 0,
+        "t187_s": 152.144,
+        "pct_delta": -2.06,
+        "numerical_parity_exact": true,
+        "max_numerical_diff": 0,
+        "metadata_diff_only": null
+      }
+    ],
+    "final_lab_suite_status_on_pr187": {
+      "total_pyphi2_dirs": 150,
+      "docs_only_dirs": 1,
+      "executable_studies": 149,
+      "passed_on_pr187": 149,
+      "failed_on_pr187": 0,
+      "numerical_parity_mismatches": 0,
+      "new_slowdowns_gt10pct": 0
+    }
   }
 }
