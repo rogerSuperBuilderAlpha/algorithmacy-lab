@@ -93,3 +93,19 @@ Committed as `org_frontier/studies/pyphi2_pr187_macro_rel6_nonbin_iit3_audit/`:
    - Tested 20 mixed-arity `(3, 2)` and `(3, 2, 2)` `FactoredTPM` substrates under both `EMD` and `SUM_SMALL_PHI`: **0 / 20** failures on unit-permutation invariance (`max_err = 2.50e-16`), ternary state-relabeling invariance (`max_err = 1.94e-16`), and independent `min_cut |Delta|` verification (`max_err = 0.0`).
    - Differential check vs PR #185 also observed 1 stochastic `(3, 2, 2)` network whose `SUM_SMALL_PHI` was negative on PR #185 (`-0.002427`) and positive on PR #187 (`+0.002427`) under commit `fac591b1a`.
 4. **Neutral evidence note drafted:** `/workspace/pyphi-campaign-2026-12/drafts/PR186-abs-phi-sum-small-phi-note.md` (not posted).
+
+
+## Round 25 Verification: Performance Regressions, Parallel Determinism, and Config Edge Cases (2:30 PM ET)
+
+Committed as `org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/`:
+
+1. **Performance regressions (#187 `404a74b81` vs #185 `20f48af6`; `main` `bffcf18e` requires `joblib` which PR #185 removed):**
+   - **Flagged >10% regression on asymmetric `maximal_complex()`:** `asym_n4_mc_x10` `+29.6%` (0.2073 s -> 0.2687 s), `asym_n5_mc_x5` `+26.7%` (0.2247 s -> 0.2846 s), `asym_n6_mc_x3` `+34.6%` (0.2969 s -> 0.3995 s), `asym_n7_mc_x2` `+41.5%` (0.4561 s -> 0.6456 s).
+   - **Root cause (not symmetry detection):** `cProfile` attributes 93.4% of the delta (`0.467 s` of `+0.500 s` on `asym_n6_mc_x3`) to `pyphi/formalism/iit4/_minimum.py:206` (commit `d21a53780`), where `exact = self.signed_phi < 0 or ...` unconditionally evaluates Python `fractions.Fraction` objects on `141 / 189` candidate subsystems even though `141 / 141` already have `|phi| > 1e-6` in both directions. Drafted upstream-worthy note at `/workspace/pyphi-campaign-2026-12/drafts/PR186-asymmetric-maximal-complex-regression-note.md` (not posted).
+   - **Whole-system `analyze()` and real lab studies:** `asym_n6_analyze_x3` was `-3.5%` faster; `sym_n6_analyze_x1` and `sym_n7_mc_x1` were `-64.2%` and `-60.6%` faster; three completed heavy repo studies (`pyphi2_full_structure_cooptation_n5`: 66.32 s vs 70.49 s; `pyphi2_cooptation_triad_2026_n4`: 11.01 s vs 11.63 s; `pyphi2_bipartite_platform_2026_n4`: 16.23 s vs 18.24 s) were 5.3% to 11.0% faster on PR #187.
+2. **Parallel determinism & worker-count invariance (`exp_244`):**
+   - **0 / 30** mismatches across 6 symmetric and asymmetric `n=6..8` networks x 5 configs (`serial`, `parallel_workers=1, 2, 4, 8`).
+   - Forced parallel dispatch (`sequential_threshold=1` across all 4 parallel levels) at `n=6` (1,658,497 relations) and `n=7` (`maximal_complex`) also had **0** mismatches across `serial`, `w=2`, and `w=4` while speeding up cleanly (`1.104 s -> 0.588 s` at `n=6`, `0.426 s -> 0.181 s` at `n=7`).
+3. **Config edge cases (`exp_245`):**
+   - All **15 / 15** removed/renamed PR #185 attributes, **6 / 6** tested PyPhi 1.x names, and **5 / 5** dotted paths raised clear `AttributeError`/`ConfigurationError` pointing to the replacement name.
+   - Conflicting overrides (`iit4_2026` + `ces_measure="EMD"`, negative `precision`, `parallel_workers=0`) raised cleanly and left global config untouched; nested `override()` blocks restored outer and global snapshots bit-for-bit even after inner runtime and config exceptions.
