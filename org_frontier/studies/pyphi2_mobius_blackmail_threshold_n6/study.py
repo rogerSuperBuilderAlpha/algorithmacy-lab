@@ -61,22 +61,35 @@ def main(out_path: str) -> None:
             for st in states:
                 sys_obj = pyphi.System(sub, st)
                 for form in formalisms:
-                    sia = sys_obj.sia(formalism=form)
-                    records.append({
-                        "lam": lam,
-                        "eps": eps,
-                        "state": list(st),
-                        "formalism": form,
-                        "phi_s": float(sia.phi),
-                        "normalized_phi": float(sia.normalized_phi),
-                    })
-                    if eps == 0.12 and st == states[0]:
-                        tpm_f, st_f = flip_unit0(tpm, st)
-                        sia_f = pyphi.System(pyphi.Substrate(tpm_f), st_f).sia(formalism=form)
-                        inv_checks.append({
+                    try:
+                        sia = sys_obj.sia(formalism=form)
+                        records.append({
                             "lam": lam,
+                            "eps": eps,
+                            "state": list(st),
                             "formalism": form,
-                            "diff_phi": abs(float(sia.phi) - float(sia_f.phi)),
+                            "status": "ok",
+                            "phi_s": float(sia.phi),
+                            "normalized_phi": float(sia.normalized_phi),
+                        })
+                        if eps == 0.12 and st == states[0]:
+                            tpm_f, st_f = flip_unit0(tpm, st)
+                            sia_f = pyphi.System(pyphi.Substrate(tpm_f), st_f).sia(formalism=form)
+                            inv_checks.append({
+                                "lam": lam,
+                                "formalism": form,
+                                "diff_phi": abs(float(sia.phi) - float(sia_f.phi)),
+                            })
+                    except pyphi.exceptions.UnresolvedCompositionError as exc:
+                        records.append({
+                            "lam": lam,
+                            "eps": eps,
+                            "state": list(st),
+                            "formalism": form,
+                            "status": "unresolved_composition",
+                            "phi_s": None,
+                            "normalized_phi": None,
+                            "error": str(exc)[:180],
                         })
 
     elapsed = time.perf_counter() - t0
