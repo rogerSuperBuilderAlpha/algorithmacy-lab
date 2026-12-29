@@ -109,3 +109,14 @@ Committed as `org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/`:
 3. **Config edge cases (`exp_245`):**
    - All **15 / 15** removed/renamed PR #185 attributes, **6 / 6** tested PyPhi 1.x names, and **5 / 5** dotted paths raised clear `AttributeError`/`ConfigurationError` pointing to the replacement name.
    - Conflicting overrides (`iit4_2026` + `ces_measure="EMD"`, negative `precision`, `parallel_workers=0`) raised cleanly and left global config untouched; nested `override()` blocks restored outer and global snapshots bit-for-bit even after inner runtime and config exceptions.
+
+
+## Round 27 Verification: Other Exact-Arithmetic Paths and `n=8..10` Memory (3:10 PM ET)
+
+Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
+
+1. **Other `exact_phi` / `Fraction` paths (`exp_246`):** Audited all remaining `exact_phi` and `Fraction` call sites across `pyphi/` (`_minimum.py:128`, `_search.py:779,886`, `formalism.py:138`). Across 5 rotated interleaved runs of `asym_n5_ces_x5` (+3.09%), `asym_n6_ces_x2` (-3.64%), `round03_n4_analyze_x12` (+5.80%), `det_n5_mc_x8` (-1.49%), and `asym_n6_sia_exact_x4` (+8.21%, -0.68% with PW-16), zero other paths showed a >10% regression. PW-16 (`_minimum.py:206`) is the sole hot-path `exact_phi` regression on PR #187.
+2. **Memory at `n=8..10` (`exp_247`):** Isolated subprocesses measuring peak `tracemalloc` and peak OS RSS on PR #187 vs PR #185:
+   - Symmetric rings `maximal_complex()` (`n=8, 9, 10`): PR #187 used less memory (`sym_n10_mc`: 10.015 MB vs 11.088 MB tracemalloc, -9.68%; 63.82 MB vs 65.08 MB RSS, -1.94%).
+   - Asymmetric `sia()` (`n=8, 9, 10`): virtually identical (+0.04% to +0.13% tracemalloc, +0.63% to +0.93% RSS; ~2.4–2.7 MB tracemalloc, ~53 MB RSS).
+   - Asymmetric `n=8` `maximal_complex()`: +12.0% tracemalloc (9.616 MB -> 10.770 MB) and +3.07% RSS (64.18 MB -> 66.15 MB) on unpatched PR #187, attributable to PW-16's `Fraction` allocations (time under `tracemalloc` dropped from 4.742 s to 1.661 s with PW-16).
