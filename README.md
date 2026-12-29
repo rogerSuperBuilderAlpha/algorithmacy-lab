@@ -919,6 +919,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 multivalued cooptation n4](org_frontier/studies/pyphi2_multivalued_cooptation_n4)** — Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))
 - **[pyphi2 multivalued triad cooptation n3](org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3)** — Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))
 - **[pyphi2 noise resonance cooptation n5](org_frontier/studies/pyphi2_noise_resonance_cooptation_n5)** — Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)
+- **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
 - **[pyphi2 timescale cooptation n5](org_frontier/studies/pyphi2_timescale_cooptation_n5)** — Multi-Timescale Cooptation and Full Phi-Structure Persistence (n = 5)
 - **[pyphi2 triadic mediation cooptation n6](org_frontier/studies/pyphi2_triadic_mediation_cooptation_n6)** — Triadic Mediation vs Direct Dyadic Coordination across Four Cooptation Modes (n = 6)
 - **[PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit](org_frontier/studies/pyphi_4_0_invariant_audit/README.md)** — Inside `if partitions is None:`, line 352 checks `if partitions == "GENERAL":` instead of `if partition_scheme == "GENERAL":`. That branch can never execute

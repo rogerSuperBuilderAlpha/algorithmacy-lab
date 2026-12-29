@@ -1,0 +1,50 @@
+{
+  "study": "pyphi2_platform_capture_asymmetry_n7",
+  "date": "2026-12-29",
+  "targets": {
+    "main": {
+      "sha": "bffcf18e",
+      "version": "2.0.0rc5.dev338+gbffcf18ea",
+      "elapsed_s": 26.252,
+      "peak_mem_mb": 30.359
+    },
+    "pr185": {
+      "sha": "20f48af6",
+      "version": "2.0.0rc5.dev1306+g20f48af6b",
+      "elapsed_s": 23.228,
+      "peak_mem_mb": 20.475
+    }
+  },
+  "parity": {
+    "n_evals": 36,
+    "diffs_above_1e12": 0,
+    "max_abs_diff": 2.7755575615628914e-17,
+    "n_inv_checks": 6,
+    "max_inv_diff_main": 0,
+    "max_inv_diff_pr185": 0,
+    "speedup_pr185_vs_main": 1.13,
+    "peak_mem_ratio_main_over_pr185": 1.48
+  },
+  "mean_phi_s_2026": {
+    "symmetric_reason": {
+      "0.06": 0.156218,
+      "0.14": 0.119672,
+      "0.24": 0.055366
+    },
+    "regulatory_capture": {
+      "0.06": 0.156218,
+      "0.14": 0.138564,
+      "0.24": 0.058937
+    },
+    "coercive_lockin": {
+      "0.06": 0,
+      "0.14": 0,
+      "0.24": 0
+    }
+  },
+  "hypotheses": {
+    "H1_governance_ordering": false,
+    "H2_noise_monotonic_degradation": true,
+    "H3_parity_invariance_efficiency": true
+  }
+}

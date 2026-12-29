@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 826,
+  "study": 827,
   "foundations": 149,
   "open": 15
  },
@@ -15648,6 +15648,15 @@
    "title": "pyphi2 noise resonance cooptation n5",
    "finding": "Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)",
    "path": "org_frontier/studies/pyphi2_noise_resonance_cooptation_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_platform_capture_asymmetry_n7",
+   "title": "pyphi2 platform capture asymmetry n7",
+   "finding": "Platform Capture and Regulatory Asymmetry (n = 7)",
+   "path": "org_frontier/studies/pyphi2_platform_capture_asymmetry_n7",
    "reproduce": [],
    "runtime": "unregistered"
   },
