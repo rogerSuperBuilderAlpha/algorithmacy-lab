@@ -1,0 +1,317 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.487,
+  "peak_mem_mb": 2.278,
+  "rows": [
+    {
+      "mode": "threat",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.042484416929507,
+      "n_dist": 2
+    },
+    {
+      "mode": "threat",
+      "eps": 0.08,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.0212422084647534,
+      "n_dist": 1
+    },
+    {
+      "mode": "threat",
+      "eps": 0.08,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.347494805643169,
+      "n_dist": 1
+    },
+    {
+      "mode": "threat",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.3602278089874837,
+      "n_dist": 2
+    },
+    {
+      "mode": "threat",
+      "eps": 0.16,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.6801139044937419,
+      "n_dist": 1
+    },
+    {
+      "mode": "threat",
+      "eps": 0.16,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.120075936329161,
+      "n_dist": 1
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.877330910653492,
+      "n_dist": 2
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.08,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.0212422084647534,
+      "n_dist": 1
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.08,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.5707258014591587,
+      "n_dist": 1
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.9578582500573862,
+      "n_dist": 2
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.16,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.240151872658322,
+      "n_dist": 1
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.16,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.4784709182660427,
+      "n_dist": 1
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.36088270115313537,
+      "big_phi": 10.760554519944089,
+      "n_dist": 4
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.08,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.36088270115313537,
+      "big_phi": 10.760554519944089,
+      "n_dist": 4
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.08,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.36088270115313537,
+      "big_phi": 7.239820091759618,
+      "n_dist": 4
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7546163009878929,
+      "big_phi": 7.865621255277899,
+      "n_dist": 4
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.16,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.7546163009878932,
+      "big_phi": 7.865621255277899,
+      "n_dist": 4
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.16,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.7546163009878932,
+      "big_phi": 5.344106307413693,
+      "n_dist": 4
+    },
+    {
+      "mode": "reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.36088270115313537,
+      "big_phi": 10.760554519944089,
+      "n_dist": 4
+    },
+    {
+      "mode": "reason",
+      "eps": 0.08,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.36088270115313537,
+      "big_phi": 10.76055451994409,
+      "n_dist": 4
+    },
+    {
+      "mode": "reason",
+      "eps": 0.08,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.36088270115313537,
+      "big_phi": 7.239820091759618,
+      "n_dist": 4
+    },
+    {
+      "mode": "reason",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7546163009878929,
+      "big_phi": 7.865621255277899,
+      "n_dist": 4
+    },
+    {
+      "mode": "reason",
+      "eps": 0.16,
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "phi_s": 0.7546163009878932,
+      "big_phi": 7.865621255277899,
+      "n_dist": 4
+    },
+    {
+      "mode": "reason",
+      "eps": 0.16,
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "phi_s": 0.7546163009878932,
+      "big_phi": 5.344106307413693,
+      "n_dist": 4
+    }
+  ],
+  "invariance": [
+    {
+      "mode": "threat",
+      "diff_phi_s": 0.0,
+      "diff_big_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "diff_phi_s": 0.0,
+      "diff_big_phi": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "diff_phi_s": 2.220446049250313e-16,
+      "diff_big_phi": 1.7763568394002505e-15
+    },
+    {
+      "mode": "reason",
+      "diff_phi_s": 0.0,
+      "diff_big_phi": 1.7763568394002505e-15
+    }
+  ]
+}

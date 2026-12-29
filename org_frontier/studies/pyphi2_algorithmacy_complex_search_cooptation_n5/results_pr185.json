@@ -1,0 +1,452 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 5.157,
+  "peak_mem_mb": 5.932,
+  "rows": [
+    {
+      "mode": "threat",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.1402281610864706,
+      "complex_size": 2,
+      "complex": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "threat",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.12029423371771177,
+      "complex_size": 1,
+      "complex": [
+        0
+      ]
+    },
+    {
+      "mode": "threat",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.12029423371771177,
+      "complex_size": 1,
+      "complex": [
+        0
+      ]
+    },
+    {
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.28189681081673007,
+      "complex_size": 2,
+      "complex": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.21759143507262677,
+      "complex_size": 1,
+      "complex": [
+        0
+      ]
+    },
+    {
+      "mode": "threat",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.21759143507262677,
+      "complex_size": 1,
+      "complex": [
+        0
+      ]
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.31174704498166006,
+      "complex_size": 3,
+      "complex": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.36088270115313537,
+      "complex_size": 3,
+      "complex": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.29108512744526144,
+      "complex_size": 3,
+      "complex": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.5789888277095501,
+      "complex_size": 3,
+      "complex": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.6388048366643194,
+      "complex_size": 3,
+      "complex": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "blackmail",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.3416411889062417,
+      "complex_size": 2,
+      "complex": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.6014711685885589,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.6014711685885589,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.6014711685885589,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.5802079945351075,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.5802079945351075,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "inspiration",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.5802079945351075,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.24941046697073602,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "reason",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.0,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.0,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_phi_s": 0.24602960417944172,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "max_phi_s": 0.0,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "reason",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "max_phi_s": 0.0,
+      "complex_size": 5,
+      "complex": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

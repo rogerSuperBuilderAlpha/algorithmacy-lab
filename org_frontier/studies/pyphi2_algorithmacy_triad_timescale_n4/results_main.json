@@ -1,0 +1,789 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 2.162,
+  "peak_mem_mb": 27.273,
+  "rows": [
+    {
+      "regime": "oracy",
+      "tau": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 1,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 2,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 3,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 3,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 4,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 4,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "oracy",
+      "tau": 4,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 1,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 2,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 3,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 3,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 4,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 4,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "literacy",
+      "tau": 4,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 1,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 2,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 3,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 3,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 4,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 4,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "tau": 4,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": false,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 1,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 2,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 3,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 3,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 4,
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 4,
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "tau": 4,
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "reachable": true,
+      "phi_s": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "regime": "oracy",
+      "diff": 0.0
+    },
+    {
+      "regime": "literacy",
+      "diff": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "diff": 0.0
+    }
+  ]
+}

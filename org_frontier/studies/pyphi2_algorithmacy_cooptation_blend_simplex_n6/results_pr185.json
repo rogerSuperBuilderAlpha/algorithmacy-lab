@@ -1,0 +1,2055 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 3.754,
+  "peak_mem_mb": 5.895,
+  "rows": [
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.04010002420625413
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.09311589426544205
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.12878591385610344
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1282952133082604
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.31238007672121254
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.04510999259200731
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.09666066556355395
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.14316811780350605
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.17292035153690483
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1812690084802374
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.04010002420625413
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.09311589426544205
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.12878591385610344
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1282952133082604
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.31238007672121254
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.04510999259200731
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.09666066556355395
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.14316811780350605
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.17292035153690483
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1812690084802374
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 0.5,
+      "lambda": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "omega": 1.0,
+      "lambda": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "omega": 0.0,
+      "lambda": 0.4,
+      "diff": 0.0
+    },
+    {
+      "omega": 0.0,
+      "lambda": 1.0,
+      "diff": 0.0
+    },
+    {
+      "omega": 0.5,
+      "lambda": 0.4,
+      "diff": 6.938893903907228e-18
+    },
+    {
+      "omega": 0.5,
+      "lambda": 1.0,
+      "diff": 0.0
+    },
+    {
+      "omega": 1.0,
+      "lambda": 0.4,
+      "diff": 0.0
+    },
+    {
+      "omega": 1.0,
+      "lambda": 1.0,
+      "diff": 0.0
+    }
+  ]
+}

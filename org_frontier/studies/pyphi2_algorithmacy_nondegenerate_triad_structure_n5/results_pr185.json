@@ -1,0 +1,727 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 9.799,
+  "peak_mem_mb": 7.522,
+  "rows": [
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 3311.5491997576223,
+      "n_dist": 16,
+      "n_rel": 28863
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 11.47303886779871,
+      "n_dist": 6,
+      "n_rel": 60
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 2485.6536846191248,
+      "n_dist": 16,
+      "n_rel": 28860
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 10.649692727054475,
+      "n_dist": 6,
+      "n_rel": 57
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.754298766798675,
+      "big_phi": 2312.1095381912432,
+      "n_dist": 16,
+      "n_rel": 28863
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 8.396750283412654,
+      "n_dist": 6,
+      "n_rel": 60
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.754298766798675,
+      "big_phi": 1737.4763356869832,
+      "n_dist": 16,
+      "n_rel": 28860
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 7.799493947884482,
+      "n_dist": 6,
+      "n_rel": 57
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4778790741067637,
+      "big_phi": 1347.3405835754538,
+      "n_dist": 16,
+      "n_rel": 28863
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 5.25691049461852,
+      "n_dist": 6,
+      "n_rel": 60
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4778790741067637,
+      "big_phi": 1013.8941885431142,
+      "n_dist": 16,
+      "n_rel": 28860
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.887606150989585,
+      "n_dist": 6,
+      "n_rel": 57
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 7528.591330114931,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 13.85174398734863,
+      "n_dist": 7,
+      "n_rel": 124
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 7528.591330114931,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 14.565600851882294,
+      "n_dist": 7,
+      "n_rel": 126
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 5918.2733941481965,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 10.793625654031745,
+      "n_dist": 7,
+      "n_rel": 124
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 5918.2733941481965,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 11.342637022697701,
+      "n_dist": 7,
+      "n_rel": 126
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7168186111601456,
+      "big_phi": 4093.8674651788156,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 7.379866596210206,
+      "n_dist": 7,
+      "n_rel": 124
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7168186111601456,
+      "big_phi": 4093.8674651788156,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 7.748736754493802,
+      "n_dist": 7,
+      "n_rel": 126
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.366733282791442,
+      "n_dist": 3,
+      "n_rel": 5
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.4092321560228642,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.4092321560228642,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.4092321560228642,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.6887865435140332,
+      "n_dist": 3,
+      "n_rel": 5
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.0351925757318803,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.0351925757318803,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.0351925757318803,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.82861441282918,
+      "n_dist": 3,
+      "n_rel": 5
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.5606148484574787,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.5606148484574787,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.5606148484574787,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 386.43421047170494,
+      "n_dist": 11,
+      "n_rel": 2047
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 334.30498915450414,
+      "n_dist": 11,
+      "n_rel": 2044
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 375.6778348632052,
+      "n_dist": 11,
+      "n_rel": 2046
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.2944684452678426,
+      "big_phi": 328.76629846371765,
+      "n_dist": 11,
+      "n_rel": 2043
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 285.14901792041064,
+      "n_dist": 11,
+      "n_rel": 2047
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 246.91529953258055,
+      "n_dist": 11,
+      "n_rel": 2044
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 277.28763631028886,
+      "n_dist": 11,
+      "n_rel": 2046
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 242.7019684511469,
+      "n_dist": 11,
+      "n_rel": 2043
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7937864234625698,
+      "big_phi": 180.20333854719001,
+      "n_dist": 11,
+      "n_rel": 2047
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.7937864234625698,
+      "big_phi": 155.20137314454777,
+      "n_dist": 11,
+      "n_rel": 2044
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7937864234625698,
+      "big_phi": 175.27081900265588,
+      "n_dist": 11,
+      "n_rel": 2046
+    },
+    {
+      "arch": "triadic_nondeg",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.7937864234625698,
+      "big_phi": 152.80723781041047,
+      "n_dist": 11,
+      "n_rel": 2043
+    }
+  ]
+}

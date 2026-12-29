@@ -1,0 +1,631 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 2.803,
+  "peak_mem_mb": 28.018,
+  "rows": [
+    {
+      "mode": "no_feedback",
+      "T": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "no_feedback",
+      "T": 1.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.07097209523610874
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.00240545997415606
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.046244210266725996
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.002157885615635995
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.027531104646058388
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.001758606729563076
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.01831891336327004
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "buffered_2step",
+      "T": 1.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0014371151312750927
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 0.8,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.02708910556809494
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 0.8,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 0.8,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 0.8,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.02141489885587886
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.015291365509079561
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.011382269025619191
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "immediate_plus_buffer",
+      "T": 1.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    }
+  ]
+}

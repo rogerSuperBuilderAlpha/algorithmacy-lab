@@ -1,0 +1,697 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 5.952,
+  "peak_mem_mb": 22.46,
+  "rows": [
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.420556410122628,
+      "norm_phi": 0.023364245006812667
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3658331533343369,
+      "norm_phi": 0.020324064074129827
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3043678494483082,
+      "norm_phi": 0.016909324969350454
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.16,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.16,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "speaking_hearing_oracy",
+      "eps": 0.16,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5334139910964215,
+      "norm_phi": 0.031377293593907146
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.5334139910964215,
+      "norm_phi": 0.031377293593907146
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.5334139910964215,
+      "norm_phi": 0.031377293593907146
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.5334139910964215,
+      "norm_phi": 0.031377293593907146
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3787565622443922,
+      "norm_phi": 0.022279797779081893
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.3787565622443922,
+      "norm_phi": 0.022279797779081893
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.3787565622443922,
+      "norm_phi": 0.022279797779081893
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.3787565622443922,
+      "norm_phi": 0.022279797779081893
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.26293295789520194,
+      "norm_phi": 0.015466644582070702
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.16,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.26293295789520194,
+      "norm_phi": 0.015466644582070702
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.16,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.26293295789520194,
+      "norm_phi": 0.015466644582070702
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "eps": 0.16,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.26293295789520194,
+      "norm_phi": 0.015466644582070702
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7217654023062707,
+      "norm_phi": 0.040098077905903924
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7217654023062707,
+      "norm_phi": 0.040098077905903924
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.7217654023062707,
+      "norm_phi": 0.040098077905903924
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7217654023062707,
+      "norm_phi": 0.040098077905903924
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7575131244887843,
+      "norm_phi": 0.042084062471599126
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7575131244887843,
+      "norm_phi": 0.042084062471599126
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.7575131244887843,
+      "norm_phi": 0.042084062471599126
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.7575131244887843,
+      "norm_phi": 0.042084062471599126
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5258659157904038,
+      "norm_phi": 0.029214773099466875
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.5258659157904038,
+      "norm_phi": 0.029214773099466875
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.5258659157904038,
+      "norm_phi": 0.029214773099466875
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "eps": 0.16,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.5258659157904038,
+      "norm_phi": 0.029214773099466875
+    }
+  ],
+  "invariance": [
+    {
+      "regime": "speaking_hearing_oracy",
+      "diff": 0.0
+    },
+    {
+      "regime": "reading_writing_literacy",
+      "diff": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "diff": 0.0
+    },
+    {
+      "regime": "idempotent_interface_algorithmacy",
+      "diff": 0.0
+    }
+  ]
+}
