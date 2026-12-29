@@ -912,6 +912,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 macro timescale cooptation n4](org_frontier/studies/pyphi2_macro_timescale_cooptation_n4)** — Macro coarse-graining produces strictly larger `phi_s` than the full 4-node micro system in 12/24 state evaluations under `FAMILIES` (including `coercive_and` at…
 - **[pyphi2 mobius cooptation n5](org_frontier/studies/pyphi2_mobius_cooptation_n5)** — Two results stand out:
 - **[pyphi2 modular condensation n6](org_frontier/studies/pyphi2_modular_condensation_n6)**
+- **[pyphi2 multivalued cooptation n4](org_frontier/studies/pyphi2_multivalued_cooptation_n4)** — Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))
 - **[pyphi2 multivalued triad cooptation n3](org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3)** — Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))
 - **[pyphi2 noise resonance cooptation n5](org_frontier/studies/pyphi2_noise_resonance_cooptation_n5)** — Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)
 - **[pyphi2 timescale cooptation n5](org_frontier/studies/pyphi2_timescale_cooptation_n5)**

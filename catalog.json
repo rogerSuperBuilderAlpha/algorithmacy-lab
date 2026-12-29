@@ -3,7 +3,7 @@
  "counts": {
   "question": 171,
   "probe": 464,
-  "study": 819,
+  "study": 820,
   "foundations": 149,
   "open": 15
  },
@@ -15585,6 +15585,15 @@
    "title": "pyphi2 mobius cooptation n5",
    "finding": "Two results stand out:",
    "path": "org_frontier/studies/pyphi2_mobius_cooptation_n5",
+   "reproduce": [],
+   "runtime": "unregistered"
+  },
+  {
+   "kind": "study",
+   "id": "pyphi2_multivalued_cooptation_n4",
+   "title": "pyphi2 multivalued cooptation n4",
+   "finding": "Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))",
+   "path": "org_frontier/studies/pyphi2_multivalued_cooptation_n4",
    "reproduce": [],
    "runtime": "unregistered"
   },
