@@ -1,0 +1,57 @@
+# Lab Migration Notes for PyPhi PR #186 and PR #187
+
+Updated: Tuesday, December 29, 2026, 9:45 AM ET
+
+## Scope
+
+Will Mayner opened two stacked pull requests at 8:32 AM ET on December 29, 2026 on top of PR #185 (20f48af6):
+
+1. PR #186 (review/symmetry-and-results, eb33c10db4eb324d992b25b86bb7db3ebbdd2b6f): adds symmetry-reduced search across candidate systems, mechanisms, and tied states; refines near-zero phi rounding and exact weighted-input sums; chooses the tied system state with the largest big_phi when phi_s is 0 (commit 3f3b7ec59); defines SUM_SMALL_PHI by absolute difference (fac591b1a); and clamps only sensory units in PerceptualSystem.perceptions (86f1d4d98).
+2. PR #187 (review/option-names, 835146d01cceaebc86b60bfacade6328be34b1e4): stacks on PR #185 and PR #186, flattens pyphi.config by removing all group prefixes (such as config.iit., config.numerics., and config.infrastructure.), and renames 11 configuration options.
+
+## Option Renames in PR #187
+
+All dotted paths (such as "iit.relation_computation") raise ConfigurationError on PR #187, and grouped attribute access (such as pyphi.config.iit.precision) raises AttributeError. The 11 renamed options are:
+
+- formalism -> iit_version
+- mip_tie_resolution -> mechanism_partition_tie_resolution
+- sia_tie_resolution -> system_partition_tie_resolution
+- state_tie_resolution -> purview_state_tie_resolution
+- shortcircuit_sia -> shortcircuit_partitions
+- alpha_measure -> actual_causation_measure
+- ac_partition_scheme -> actual_causation_partition_scheme
+- ac_partitioned_repertoire_scheme -> actual_causation_partitioned_repertoire_scheme
+- parallel_partition_evaluation -> parallel_system_partition_evaluation
+- memory_ceiling_percentage -> maximum_cache_memory_percentage
+- memory_ceiling_bytes -> maximum_cache_memory_bytes
+- Parallel level name "partitions" -> "system_partitions"
+
+Presets still unpack directly into pyphi.config.override(**pyphi.iit4_2026, progress_bars=False) with no changes.
+
+## Audit of Algorithmacy-Lab Scripts
+
+Scanning all 146 pyphi2_* study scripts (25 in algorithmacy-lab/org_frontier/studies and 121 staged in /tmp/pyphi-campaign-scratch/lab-pending) plus /workspace/phi-lab found zero breakages in any PyPhi 2.0 script (0/146). Every pyphi2_* study uses preset unpacking in pyphi.config.override and remains compatible with PR #187. Only one legacy PyPhi 1.x script references an old name: algorithmacy-lab/org_frontier/studies/hierarchical_federation_n5/study.py at line 596 reads pyphi.config.SHORTCIRCUIT_SIA.
+
+Six representative pyphi2_* studies (three from the repository and three staged robustness studies) ran end to end under PR #187 with exit code 0.
+
+## Behavioral Change Relevant to Lab Results
+
+Commit 3f3b7ec59 in PR #186 changes unguarded pyphi.analyze() output when phi_s is 0 and multiple system states tie. When Study 141 (pyphi2_robustness_adv_nonbinary_triad_full_structure_n3) ran on PR #187, the one-way ternary triad (where phi_s = 0) rose from mean_big_phi = 2.364383 and mean_rel = 1.000 on PR #185 to mean_big_phi = 2.579327 and mean_rel = 1.333333 on PR #187, under both IIT_4_0_2026 and IIT_4_0_2023. The reciprocal ternary triad (phi_s > 0) was bit-for-bit unchanged at mean_big_phi = 1.911. This reinforces Lab Methods Rule 1: never report unguarded whole-system big_phi when phi_s is 0, and always gate on phi_s > 0 or maximal_complex().
+
+## Verification and Symmetry Speedup Summary
+
+Across 611 differential checks comparing PR #187 against PR #185 (exp_224 through exp_229: 54 symmetric and near-symmetric cases, 465 random binary, mixed-arity, and AC 2019 cases, 81 symmetry-torture cases including mixed-arity (3,2,3,2), tiny symmetry-breaking perturbations from 1e-16 to 1e-8, background-conditioned subsystems, and 50 random circulant networks, plus 11 large-ring and near-zero checks), PR #187 matched PR #185 with zero numerical discrepancies. Full pytest on PR #187 passed (11,871 passed, 8 skipped, 27 deselected, 0 failed) and ruff check pyphi/ passed cleanly.
+
+Measured symmetry speedups on PR #187 over PR #185:
+- K_5 clique full analyze(): 0.57 s vs 2.23 s (3.92x faster, 5,165,498 relations)
+- n=6 symmetric Ising ring maximal_complex(): 0.086 s vs 0.395 s (4.62x faster)
+- n=7 symmetric Ising ring full analyze(): 0.123 s vs 0.378 s (3.08x faster, 1,806,253 relations)
+- n=8 symmetric Ising ring full analyze(): 0.157 s vs 0.350 s (2.23x to 2.41x faster)
+- n=8, n=9, n=10 symmetric Ising ring maximal_complex(): 4.51x, 10.13x, and 14.86x faster (n=10 in 0.296 s vs 4.590 s)
+
+## Update for Latest Heads b80441dfc (#186) and 404a74b81 (#187) (10:36 AM ET)
+
+1. IIT 3.0 symmetry repair (commit b80441dfc, merged into #187 as 404a74b81): "Analyze every system by itself under IIT 3.0" disables symmetry reuse across candidate systems under IIT 3.0 because equal-size purview ties depend on unit order (3 of 1,480 random symmetric n=3 networks differed). None of our algorithmacy-lab studies or tie findings (PW-02, PW-04, PW-11, #162, #164) use IIT 3.0, so there is zero overlap and zero lab impact.
+2. Resolution of #162, #164, and PW-04: on PR #187 (404a74b81), Issue #162 (2-XOR state relabeling), Issue #164 (both Example 1 tied cause states and Example 2 unused-connection purview eligibility), and PW-04 (binary state relabeling at phi_s = 0) are all resolved for pyphi.analyze(). Per commit 3f3b7ec59, system.sia() alone still does not compare big_phi when phi_s is 0.
+3. Preset unpacking caution discovered during PW-12 rebase: because PR #187 flattens preset dictionaries (such as pyphi.iit4_2026), passing a key that already appears in the preset alongside unpacked kwargs (pyphi.config.override(**pyphi.iit4_2026, mip_search="EXACT")) raises TypeError for duplicate keyword argument. Use positional preset form instead: pyphi.config.override(pyphi.iit4_2026, mip_search="EXACT"). None of the 146 existing pyphi2_* lab studies hit this (they only add progress_bars=False), and all 20 of 20 runnable repo pyphi2_* studies completed under PR #187 with exit code 0 (4 long-running studies hit the 180 s smoke timeout).
+4. Expanded PR #187 oracle and scaling verification (exp_231 and exp_233): 6,000 independent brute-force IIT 4.0 phi_s oracle checks across n=3..5 binary and (3,2,2) mixed-arity substrates (0 failures, max error 4.51e-16), 210 UPPER_BOUND vs EXACT checks for n=4..10 (0 violations, 210/210 exact), 100 ANALYTICAL vs CONCRETE relations checks (0 failures, max error 1.70e-16), and FactoredTPM.from_factors + UPPER_BOUND at n=50 in 0.768 s and 2.67 MB (1.47x faster than PR #185).

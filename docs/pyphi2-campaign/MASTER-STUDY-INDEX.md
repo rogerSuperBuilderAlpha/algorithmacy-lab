@@ -1,0 +1,154 @@
+# Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
+
+Generated: Tuesday, December 29, 2026, 8:58 AM ET
+
+Total studies indexed: 146 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+
+| # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
+|---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
+| 1 | 25 | `pyphi2_cooptation_four_factor_ablation_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 4.44e-16 | 1.76x | n/a | n/a |
+| 2 | 26 | `pyphi2_oversight_bandwidth_bottleneck_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 1.11e-16 | 1.07x | n/a | n/a |
+| 3 | 27 | `pyphi2_iit2026_noise_cooptation_ranking_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 2.26x | n/a | n/a |
+| 4 | 28 | `pyphi2_iit2026_oversight_rigidity_collapse_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | <=1e-12 | 1.53x | n/a | n/a |
+| 5 | 29 | `pyphi2_iit2026_temporal_emergence_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.85x | n/a | n/a |
+| 6 | 30 | `pyphi2_iit2026_federated_noise_asymmetry_n7` | staged | 7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.21x | n/a | n/a |
+| 7 | 31 | `pyphi2_oracy_literacy_algorithmacy_triad_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 2.22e-16 | 1.84x | n/a | n/a |
+| 8 | 32 | `pyphi2_mobius_cooptation_escalation_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 0.00e+0 | 6.49x | n/a | n/a |
+| 9 | 33 | `pyphi2_mobius_cooptation_full_structure_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 2.22e-16 | 2.19x | n/a | n/a |
+| 10 | 34 | `pyphi2_cooptation_coalition_scaling_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 3.47e-17 | 3.12x | n/a | n/a |
+| 11 | 35 | `pyphi2_ternary_cooptation_triad_n4` | staged | 4 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.44e-16 | 3.07x | n/a | n/a |
+| 12 | 36 | `pyphi2_algorithmacy_exit_voice_loyalty_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | <=1e-12 | 3.08x | n/a | 11.0 |
+| 13 | 37 | `pyphi2_mobius_cooptation_exact_timescale_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | <=1e-12 | 1.94x | n/a | 15.9 |
+| 14 | 38 | `pyphi2_algorithmacy_capture_threshold_n7` | staged | 7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | n/a | n/a | 17.7 |
+| 15 | 39 | `pyphi2_algorithmacy_triadic_mediation_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 1.78e-15 | 3.02x | n/a | 7.6 |
+| 16 | 40 | `pyphi2_algorithmacy_cooptation_ising_temperature_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 0.00e+0 | 1.60x | n/a | 5.3 |
+| 17 | 41 | `pyphi2_algorithmacy_federated_ising_coalitions_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 1.39e-17 | 1.24x | n/a | 9.0 |
+| 18 | 42 | `pyphi2_algorithmacy_mobius_cooptation_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | <=1e-12 | 1.17x | n/a | 1.7 |
+| 19 | 43 | `pyphi2_algorithmacy_opacity_mediation_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | <=1e-12 | 2.90x | n/a | 7.6 |
+| 20 | 44 | `pyphi2_algorithmacy_cooptation_blackbox_macro_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 5.55e-17 | 2.10x | 3.37 | 6.0 |
+| 21 | 45 | `pyphi2_algorithmacy_nonbinary_triadic_actual_causation_n3_n4` | staged | 3/4 | AC_2019 | 3 (H1,H2,H3) | confirmed | 1.11e-16 | 5.94x | 97.57 | 3.7 |
+| 22 | 46 | `pyphi2_algorithmacy_auditor_resilience_ising_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 2.08e-17 | 2.46x | 0.93 | 18.8 |
+| 23 | 47 | `pyphi2_algorithmacy_triadic_irreducibility_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 0.00e+0 | 3.18x | 10.06 | 7.5 |
+| 24 | 48 | `pyphi2_algorithmacy_cooptation_blend_simplex_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 2.08e-16 | 2.15x | 3.75 | 5.9 |
+| 25 | 49 | `pyphi2_algorithmacy_mobius_feedback_inversion_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 8.33e-17 | 2.45x | 1.39 | 18.9 |
+| 26 | 50 | `pyphi2_algorithmacy_ising_scaling_n8` | staged | 8 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 5.55e-17 | 8.51x | 2.32 | 12.5 |
+| 27 | 51 | `pyphi2_algorithmacy_timescale_cooptation_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | refuted | 3.55e-1 | 2.21x | 3.67 | 5.4 |
+| 28 | 52 | `pyphi2_algorithmacy_complex_search_cooptation_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 2.14e-1 | 3.23x | 5.16 | 5.9 |
+| 29 | 53 | `pyphi2_algorithmacy_triadic_competencies_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 1.11e-16 | 4.71x | 1.26 | 3.3 |
+| 30 | 54 | `pyphi2_algorithmacy_cooptation_noise_robustness_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 2.22e-16 | 1.72x | 13.26 | 7.3 |
+| 31 | 55 | `pyphi2_algorithmacy_nonbinary_cooptation_modes_n3` | staged | 3 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 0.00e+0 | 2.89x | 1.49 | 2.3 |
+| 32 | 56 | `pyphi2_algorithmacy_cooptation_ising_n8` | staged | 8 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 1.91e-17 | 7.42x | 1.26 | 11.4 |
+| 33 | 57 | `pyphi2_algorithmacy_idempotent_oversight_ising_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | mixed (confirmed+refuted) | 3.47e-17 | 2.15x | 2.05 | 19.0 |
+| 34 | 58 | `pyphi2_algorithmacy_triadic_full_analyze_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 0.00e+0 | 2.41x | 4.01 | 5.7 |
+| 35 | 59 | `pyphi2_algorithmacy_mobius_blackmail_threshold_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 5.55e-17 | 2.89x | 0.77 | 12.0 |
+| 36 | 60 | `pyphi2_algorithmacy_parochial_vs_universal_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | 2.08e-17 | 16.41x | 0.94 | 18.7 |
+| 37 | 61 | `pyphi2_algorithmacy_cooptation_actual_causation_n4` | staged | 4 | AC_2019 | 3 (H1,H2,H3) | completed | 0.00e+0 | 15.37x | 76.54 | 5.5 |
+| 38 | 62 | `pyphi2_algorithmacy_regulator_escalation_ising_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.00e+0 | 4.03x | 1.05 | 18.6 |
+| 39 | 63 | `pyphi2_algorithmacy_idempotent_capture_ising_n8` | staged | 8 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.00e+0 | 10.10x | 1.02 | 11.4 |
+| 40 | 64 | `pyphi2_algorithmacy_cooptation_coalition_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.00e+0 | 1.79x | 1.47 | 12.2 |
+| 41 | 65 | `pyphi2_algorithmacy_triad_timescale_n4` | staged | 4 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.00e+0 | 2.02x | 1.07 | 11.4 |
+| 42 | 66 | `pyphi2_algorithmacy_stochastic_resonance_topologies_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.875e-1 | 1.57x | 58.26 | 7.8 |
+| 43 | 67 | `pyphi2_algorithmacy_ising_temperature_resonance_n5_n7` | staged | 5/7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.776e-16 | 1.80x | 3.15 | 19.9 |
+| 44 | 68 | `pyphi2_algorithmacy_stochastic_resonance_structure_n4` | staged | 4 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.893e+0 | 1.73x | 5.32 | 3.6 |
+| 45 | 69 | `pyphi2_algorithmacy_ternary_stochastic_resonance_n3` | staged | 3 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 8.882e-16 | 3.44x | 1.76 | 1.5 |
+| 46 | 70 | `pyphi2_algorithmacy_triad_resonance_crossover_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.441e-16 | 3.14x | 7.99 | 4.4 |
+| 47 | 71 | `pyphi2_algorithmacy_four_cooptation_ising_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 8.327e-17 | 12.94x | 1.50 | 18.9 |
+| 48 | 72 | `pyphi2_algorithmacy_four_tier_hierarchy_ising_n8` | staged | 8 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.041e-17 | 17.15x | 1.33 | 11.3 |
+| 49 | 73 | `pyphi2_algorithmacy_hierarchy_capture_ising_n9` | staged | 9 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.337e-18 | 19.68x | 0.92 | 11.3 |
+| 50 | 74 | `pyphi2_algorithmacy_cooptation_macro_emergence_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 8.327e-17 | 2.13x | 1.23 | 12.5 |
+| 51 | 75 | `pyphi2_algorithmacy_triad_competency_ablation_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.220e-16 | 2.89x | 4.20 | 4.1 |
+| 52 | 76 | `pyphi2_algorithmacy_mobius_dyadic_vs_triadic_structure_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.853e-16 | 2.59x | 7.14 | 7.3 |
+| 53 | 77 | `pyphi2_algorithmacy_cooptation_phase_boundary_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.857e-17 | 2.32x | 1.43 | 12.4 |
+| 54 | 78 | `pyphi2_algorithmacy_multitimescale_resonance_n4` | staged | 4 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 1.69x | 4.79 | 2.2 |
+| 55 | 79 | `pyphi2_algorithmacy_triad_actual_causation_n4` | staged | 4 | AC_2019 | 3 (H1,H2,H3) | completed | 7.496e-13 | 9.25x | 44.86 | 4.9 |
+| 56 | 80 | `pyphi2_algorithmacy_coalition_escalation_ising_n8` | staged | 8 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 8.14x | 2.20 | 11.5 |
+| 57 | 81 | `pyphi2_algorithmacy_nonbinary_idempotent_cooptation_n3` | staged | 3 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 3.14x | 0.85 | 2.0 |
+| 58 | 82 | `pyphi2_algorithmacy_macro_emergence_ising_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 6.939e-17 | 10.19x | 1.14 | 19.2 |
+| 59 | 83 | `pyphi2_algorithmacy_complex_fragmentation_formalisms_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 3.20x | 6.91 | 6.4 |
+| 60 | 84 | `pyphi2_algorithmacy_full_structure_cooptation_sweep_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.202e-16 | 2.37x | 26.19 | 7.9 |
+| 61 | 85 | `pyphi2_algorithmacy_ising_scaling_n6_to_n10` | staged | 6/10 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | <=1e-12 | 2.0x | n/a | n/a |
+| 62 | 86 | `pyphi2_algorithmacy_nondegenerate_triad_structure_n5` | staged | 5 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 8.489e-3 | 2.81x | 9.80 | 7.5 |
+| 63 | 87 | `pyphi2_algorithmacy_blackmail_asymmetry_grid_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 2.45x | 1.53 | 12.2 |
+| 64 | 88 | `pyphi2_algorithmacy_ising_frontier_n11_n12` | staged | 11/12 | IIT_4_0_2026 | 2 (H1,H2) | completed | pr185-only | n/a | n/a | n/a |
+| 65 | 89 | `pyphi2_algorithmacy_full_structure_cooptation_ising_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 9.376e-16 | 9.50x | 9.96 | 18.3 |
+| 66 | 90 | `pyphi2_algorithmacy_spatiotemporal_macro_emergence_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 6.592e-17 | 2.37x | 1.02 | 11.8 |
+| 67 | 91 | `pyphi2_algorithmacy_exit_voice_loyalty_ising_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 3.296e-17 | 2.23x | 1.62 | 19.0 |
+| 68 | 92 | `pyphi2_algorithmacy_federated_platform_competition_ising_n8` | staged | 8 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.163e-17 | 3.19x | 1.35 | 11.4 |
+| 69 | 93 | `pyphi2_algorithmacy_interface_dropout_resilience_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 3.816e-17 | 1.86x | 1.33 | 12.1 |
+| 70 | 94 | `pyphi2_algorithmacy_full_structure_ising_temp_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.216e-15 | 2.01x | 57.12 | 19.6 |
+| 71 | 95 | `pyphi2_algorithmacy_triad_actual_causation_n5` | staged | 5 | AC_2019 | 2 (H1,H2) | completed | pr185-only | n/a | 252.00 | 13.7 |
+| 72 | 96 | `pyphi2_algorithmacy_nonbinary_resonance_q3_q4_n3` | staged | 3 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.220e-16 | 3.54x | 0.62 | 1.4 |
+| 73 | 97 | `pyphi2_algorithmacy_mobius_cooptation_simplex_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 3.123e-17 | 4.07x | 1.27 | 12.4 |
+| 74 | 98 | `pyphi2_algorithmacy_ising_frontier_n13_n14` | staged | 13/14 | IIT_4_0_2026 | 2 (H1,H2) | completed | pr185-only | n/a | 1.32 | 36.3 |
+| 75 | 99 | `pyphi2_algorithmacy_mobius_topology_comparison_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.776e-17 | 3.08x | 8.14 | 22.5 |
+| 76 | 100 | `pyphi2_algorithmacy_centenary_full_structure_synthesis_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 9.543e-16 | 3.75x | 9.59 | 15.9 |
+| 77 | 101 | `pyphi2_algorithmacy_noise_asymmetry_cooptation_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.110e-16 | 2.22x | 9.01 | 6.2 |
+| 78 | 102 | `pyphi2_algorithmacy_macro_blackbox_vs_coarsegrain_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.041e-16 | 1.81x | 1.41 | 11.8 |
+| 79 | 103 | `pyphi2_algorithmacy_ising_full_structure_n6_evl` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 6.667e-16 | 4.74x | 17.96 | 19.1 |
+| 80 | 104 | `pyphi2_algorithmacy_multi_step_full_structure_n4` | staged | 4 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 5.000e-1 | 4.70x | 35.86 | 4.7 |
+| 81 | 105 | `pyphi2_algorithmacy_ising_frontier_n15` | staged | 15 | IIT_4_0_2026 | 2 (H1,H2) | completed | pr185-only | n/a | 2.42 | 63.7 |
+| 82 | 106 | `pyphi2_algorithmacy_mobius_feedback_delay_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.082e-17 | 1.94x | 1.44 | 11.9 |
+| 83 | 107 | `pyphi2_algorithmacy_coalition_countervailing_power_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.949e-17 | 2.52x | 1.91 | 19.0 |
+| 84 | 108 | `pyphi2_algorithmacy_nonbinary_full_structure_q3_n3` | staged | 3 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.388e-17 | 2.61x | 1.48 | 2.3 |
+| 85 | 109 | `pyphi2_algorithmacy_deterministic_limit_n2_n3_n4` | staged | 2/3/4 | IIT_4_0_2026 | 2 (H1,H2) | completed | pr185-only | 3.74x | 0.46 | 1.3 |
+| 86 | 110 | `pyphi2_algorithmacy_full_structure_federated_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.095e-15 | 4.11x | 24.23 | 19.2 |
+| 87 | 111 | `pyphi2_algorithmacy_algorithmic_opacity_gradient_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 3.296e-17 | 2.03x | 1.34 | 12.1 |
+| 88 | 112 | `pyphi2_algorithmacy_regulator_oversight_node_n7` | staged | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.908e-17 | 2.52x | 1.91 | 19.2 |
+| 89 | 113 | `pyphi2_algorithmacy_peer_to_peer_disintermediation_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.597e-17 | 5.36x | 1.45 | 12.4 |
+| 90 | 114 | `pyphi2_robustness_adv_oneway_internal_recurrence_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 11.53x | 5.75 | 12.2 |
+| 91 | 115 | `pyphi2_robustness_adv_noisy_reciprocity_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.000e+0 | 5.91x | 0.30 | 1.3 |
+| 92 | 116 | `pyphi2_robustness_adv_inhibitory_reciprocity_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.128e-17 | 2.27x | 1.43 | 12.4 |
+| 93 | 117 | `pyphi2_robustness_adv_exhaustive_64states_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 8.674e-18 | 22.21x | 3.76 | 12.9 |
+| 94 | 118 | `pyphi2_robustness_adv_antagonistic_64states_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.000e+0 | 1.90x | 3.23 | 12.7 |
+| 95 | 119 | `pyphi2_robustness_adv_boolean_64states_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.000e+0 | 2.18x | 14.01 | 4.8 |
+| 96 | 120 | `pyphi2_robustness_adv_weak_return_threshold_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.535e-16 | 1.89x | 1.25 | 11.4 |
+| 97 | 121 | `pyphi2_robustness_adv_antagonistic_mechanism_n2_n4` | staged | 2/4 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 1.77x | 2.94 | 12.0 |
+| 98 | 122 | `pyphi2_robustness_adv_bijective_vs_ising_64states_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.220e-16 | 2.75x | 4.47 | 2.9 |
+| 99 | 123 | `pyphi2_robustness_adv_common_cause_background_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.776e-17 | 1.78x | 1.17 | 11.3 |
+| 100 | 124 | `pyphi2_robustness_adv_macro_reciprocity_illusion_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 1.388e-17 | 2.16x | 1.13 | 11.7 |
+| 101 | 125 | `pyphi2_robustness_adv_external_field_bias_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 3.339e-17 | 2.83x | 0.70 | 2.4 |
+| 102 | 126 | `pyphi2_robustness_adv_heterogeneous_noise_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 5.898e-17 | 2.24x | 0.69 | 1.6 |
+| 103 | 127 | `pyphi2_robustness_adv_full_structure_oneway_recurrence_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 3.951e-16 | 1.43x | 13.65 | 19.3 |
+| 104 | 128 | `pyphi2_robustness_adv_asymmetric_coupling_grid_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.207e-17 | 2.56x | 1.52 | 11.6 |
+| 105 | 129 | `pyphi2_robustness_adv_nonbinary_exhaustive_n3` | staged | 3 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.000e+0 | 4.40x | 2.04 | 2.0 |
+| 106 | 130 | `pyphi2_robustness_adv_random_ensemble_replication_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | verified | 1.665e-16 | 11.12x | 2.61 | 10.9 |
+| 107 | 131 | `pyphi2_robustness_adv_macro_false_positive_rate_n6` | staged | 6 | IIT_4_0_2026 | 3 (H1,H2,H3) | verified | 8.327e-17 | 2.38x | 1.34 | 10.7 |
+| 108 | 132 | `pyphi2_robustness_adv_random_ensemble_n6_64states` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | verified | 1.735e-18 | 4.64x | 7.25 | 11.8 |
+| 109 | 133 | `pyphi2_robustness_adv_full_structure_ensemble_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 4.542e-16 | 1.97x | 8.10 | 14.4 |
+| 110 | 134 | `pyphi2_robustness_adv_random_ensemble_n7_128states` | staged | 7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | verified | 7.589e-19 | 5.54x | 10.85 | 18.6 |
+| 111 | 135 | `pyphi2_robustness_adv_nonising_random_ensemble_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | verified | 5.551e-17 | 3.49x | 12.53 | 4.7 |
+| 112 | 136 | `pyphi2_robustness_adv_multistep_markov_powers_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 2.52x | 22.17 | 14.7 |
+| 113 | 137 | `pyphi2_robustness_adv_full_structure_markov_timescale_n4` | staged | 4 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | n/a | 25.46 | 8.3 |
+| 114 | 138 | `pyphi2_robustness_adv_full_structure_odd_markov_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | 1.84x | 4.89 | 6.0 |
+| 115 | 139 | `pyphi2_robustness_adv_random_ensemble_n8_256states` | staged | 8 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | verified | 4.879e-19 | 35.87x | 9.39 | 11.1 |
+| 116 | 140 | `pyphi2_robustness_adv_mechanism_cancellation_threshold_n4` | staged | 4 | IIT_4_0_2023+IIT_4_0_2026 | 2 (H1,H2) | completed | 2.776e-17 | 1.61x | 2.78 | 11.3 |
+| 117 | 141 | `pyphi2_robustness_adv_nonbinary_triad_full_structure_n3` | staged | 3 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 0.000e+0 | 4.38x | 3.27 | 1.9 |
+| 118 | 142 | `pyphi2_robustness_adv_background_conditioning_cooptation_n6` | staged | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 2.220e-16 | 2.82x | 1.63 | 11.3 |
+| 119 | 143 | `pyphi2_robustness_adv_maximal_complex_suppression_n5` | staged | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | 5.551e-17 | 14.94x | 5.97 | 10.8 |
+| 120 | 144 | `pyphi2_robustness_adv_random_ensemble_n9_512states` | staged | 9 | IIT_4_0_2023+IIT_4_0_2026 | 2 (H1,H2) | verified | pr185-only | n/a | 9.78 | 11.4 |
+| 121 | 145 | `pyphi2_robustness_adv_random_ensemble_n10_1024states` | staged | 10 | IIT_4_0_2023+IIT_4_0_2026 | 2 (H1,H2) | verified | pr185-only | n/a | 21.30 | 12.3 |
+| 122 |  | `pyphi2_background_conditioning_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | mixed (confirmed+refuted) | pr185-only | 2.39x | n/a | n/a |
+| 123 |  | `pyphi2_bipartite_platform_2026_n4` | repo | 4 | IIT_4_0_2023+IIT_4_0_2026 | 5 (H1,H2,H3,H4,H5) | mixed (confirmed+refuted) | <=1e-12 | n/a | n/a | n/a |
+| 124 |  | `pyphi2_coalition_defection_resilience_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 2.91x | n/a | n/a |
+| 125 |  | `pyphi2_coalition_oversight_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | 1.24x | n/a | n/a |
+| 126 |  | `pyphi2_coalition_scaling_n5_n6_n7` | repo | 5/6/7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.13x | n/a | n/a |
+| 127 |  | `pyphi2_controls` | repo | various | IIT_4_0_2023+IIT_4_0_2026 | pre-reg | completed | <=1e-12 | n/a | n/a | n/a |
+| 128 |  | `pyphi2_cooptation_asymmetry_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | 1.28x | n/a | n/a |
+| 129 |  | `pyphi2_cooptation_four_modes_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.24x | n/a | n/a |
+| 130 |  | `pyphi2_cooptation_triad_2026_n4` | repo | 4 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | refuted | pr185-only | n/a | n/a | n/a |
+| 131 |  | `pyphi2_federated_platform_n7` | repo | 7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 2.05x | n/a | n/a |
+| 132 |  | `pyphi2_full_structure_cooptation_n5` | repo | 5 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | <=1e-12 | 2.53x | n/a | n/a |
+| 133 |  | `pyphi2_hierarchical_oversight_n7` | repo | 7 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | n/a | n/a | n/a |
+| 134 |  | `pyphi2_invariance_and_pr185_audit` | repo | various | IIT_4_0_2023+IIT_4_0_2026 | pre-reg | completed | <=1e-12 | n/a | n/a | n/a |
+| 135 |  | `pyphi2_macro_coarse_grain_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.36x | n/a | n/a |
+| 136 |  | `pyphi2_macro_timescale_cooptation_n4` | repo | 4 | IIT_4_0_2026 | 3 (H1,H2,H3) | completed | pr185-only | n/a | n/a | n/a |
+| 137 |  | `pyphi2_mobius_blackmail_threshold_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.52x | n/a | n/a |
+| 138 |  | `pyphi2_mobius_cooptation_n5` | repo | 5 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | completed | pr185-only | n/a | n/a | n/a |
+| 139 |  | `pyphi2_mobius_cooptation_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | n/a | n/a | n/a |
+| 140 |  | `pyphi2_modular_condensation_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | completed | pr185-only | n/a | n/a | n/a |
+| 141 |  | `pyphi2_multivalued_cooptation_n4` | repo | 4 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | 2.81x | n/a | n/a |
+| 142 |  | `pyphi2_multivalued_triad_cooptation_n3` | repo | 3 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | 2.32x | n/a | n/a |
+| 143 |  | `pyphi2_noise_resonance_cooptation_n5` | repo | 5 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | 2.00x | n/a | n/a |
+| 144 |  | `pyphi2_platform_capture_asymmetry_n7` | repo | 7 | IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | 1.13x | n/a | n/a |
+| 145 |  | `pyphi2_timescale_cooptation_n5` | repo | 5 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1,H2,H3) | confirmed | pr185-only | n/a | n/a | n/a |
+| 146 |  | `pyphi2_triadic_mediation_cooptation_n6` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 4 (H1,H2,H3,H4) | confirmed | pr185-only | 3.83x | n/a | n/a |
