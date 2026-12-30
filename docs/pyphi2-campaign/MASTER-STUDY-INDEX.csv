@@ -167,3 +167,4 @@ index,study_num,study_name,location,n,formalisms,hypotheses,outcome,main_vs_pr18
 166,166,pyphi2_pr187_analyze_compute_modes_and_edge_substrates,repo,3-14,IIT_4_0_2026,"audit (12 cases)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a
 167,167,pyphi2_gf2_general_graphs_and_creeping_cooptation_n12_20,repo,12-20,IIT_4_0_2026,"3 (H1-H3)",confirmed (r=0.9484),pr187-only,n/a,n/a,n/a
 168,168,pyphi2_pr187_validate_utils_tpm_timescale_audit,repo,2-3,core+timescale,"audit (5 suites)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a
+169,169,pyphi2_exact_image_membership_theorem_gf2_gf3,repo,4-6,IIT_4_0_2023+IIT_4_0_2026,"3 (H1-H3)",confirmed (3584/3584 exact),pr187-only,n/a,n/a,n/a

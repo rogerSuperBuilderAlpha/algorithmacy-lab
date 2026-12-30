@@ -181,3 +181,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ### Round 39 (Dec 30, 2026, ~10:35 AM EST)
 - Added `org_frontier/studies/pyphi2_gf2_general_graphs_and_creeping_cooptation_n12_20/` (generalizing the `2^{-nullity}` law across 64 sparse graphs, `r = 0.9484`, `R^2 = 0.8982`, and separating algebraic rank drop from topological strong-connectivity collapse under creeping cooptation) and `org_frontier/studies/pyphi2_pr187_validate_utils_tpm_timescale_audit/` (5/5 PASS, 0 bugs).
 - Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **168** studies.
+### Round 40 (Dec 30, 2026, ~10:42 AM EST)
+- Added `org_frontier/studies/pyphi2_exact_image_membership_theorem_gf2_gf3/` (3,584/3,584 = 100.00% exact `s in im(M)` equivalence over `GF(2)`; 0 FP / 98.15% over `GF(3)`; 0/48 nonlinear `AND`/`OR` rescue) and wrote synthesis doc `docs/pyphi2-campaign/ALGEBRAIC-INTEGRATION-LAW.md`.
+- Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **169** studies.
