@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 3:54 PM ET (refreshed through Wave 12)
+Generated: Wednesday, December 30, 2026, 4:20 PM ET (refreshed through Wave 13)
 
-Total studies indexed: 255 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 258 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -261,3 +261,6 @@ Total studies indexed: 255 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 253 | 253 | `pyphi2_heterogeneous_timescales_fast_algo_vs_slow_delib` | repo | 6, 16 | IIT_4_0_2023+IIT_4_0_2026 | fast algorithmic feedback and slow human deliberation | confirmed (tenfold speed mismatch separates fast units at consensus; only near-matched rates preserve unity under dissent) | pr187-only | n/a | n/a | n/a |
 | 254 | 254 | `pyphi2_exit_voice_loyalty_hirschman_dynamics` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | Hirschman exit, voice, loyalty, and counterpublic enclaves | confirmed (reciprocal voice integrates; loyalty and suppressed voice give zero; counterpublic enclaves preserve internal integration) | pr187-only | n/a | n/a | n/a |
 | 255 | 255 | `pyphi2_incentive_misalignment_goodhart_proxy_capture` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | Goodhart proxy capture and KPI bottlenecks | partial (peer backchannel restores integration with responsive KPI; captured KPI removes it; 4 dual-KPI ties unresolved) | pr187-only | n/a | n/a | n/a |
+| 256 | 256 | `pyphi2_coalition_formation_and_veto_players` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | Tsebelis unilateral and suspensive vetoes and coalition blocks | confirmed (unilateral veto collapses whole-system integration even when unused; co-signed vetoes preserve some integration; reciprocal coalitions remain positive) | pr187-only | n/a | n/a | n/a |
+| 257 | 257 | `pyphi2_reputation_and_shaming_feedback_loops` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | algorithmic reputation ledgers, public shaming, and right of reply | partial (one-way shaming excludes target in 32/32; right of reply restores unity in 28/32; 1 majority-sanction tie unresolved) | pr187-only | n/a | n/a | n/a |
+| 258 | 258 | `pyphi2_ostrom_polycentric_commons_governance` | repo | 8, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | Ostrom polycentric nested commons and reciprocal bridges | partial (two-bridge nested commons tie flat Mobius at n = 20; atomism, Leviathan, and unaccountable federation give zero; 6 ties unresolved) | pr187-only | n/a | n/a | n/a |

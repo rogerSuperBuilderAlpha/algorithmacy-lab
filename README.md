@@ -992,6 +992,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 Study: Causal Emergence Gap Between Macro and Micro Grains](org_frontier/studies/pyphi2_causal_emergence_macro_vs_micro_gap/README.md)**
 - **[PyPhi 2.0 Study: Coalition Governments and Federal Bicameralism](org_frontier/studies/pyphi2_coalition_and_federal_bicameralism/README.md)**
 - **[pyphi2 coalition defection resilience n6](org_frontier/studies/pyphi2_coalition_defection_resilience_n6)** — Coalition Defection and Oversight Resilience (n = 6)
+- **[PyPhi 2.0 Study: Coalition Formation and Veto Players](org_frontier/studies/pyphi2_coalition_formation_and_veto_players/README.md)**
 - **[pyphi2 coalition oversight n6](org_frontier/studies/pyphi2_coalition_oversight_n6)** — 6-Node Platform Oversight and Coalition Governance under PyPhi 2.0 (n = 6)
 - **[pyphi2 coalition scaling n5 n6 n7](org_frontier/studies/pyphi2_coalition_scaling_n5_n6_n7)** — Cross-Scale Cooptation Integration from n = 5 to n = 7 under PyPhi 2.0
 - **[Platform Content Moderation & Appeals Governance (n = 6 Micro/Macro/AC + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_content_moderation_appeal_governance/README.md)**
@@ -1074,6 +1075,7 @@ Multi-experiment batteries on one theme.
 - **[Large-scale platform governance, federated oversight, and cooptation (n = 14..20)](org_frontier/studies/pyphi2_org_scale_governance_cooptation_n14_20/README.md)**
 - **[Certified large-scale governance frontier (n = 26, 28, 30; up to 1.07 billion states)](org_frontier/studies/pyphi2_org_scale_n26_30_certified_frontier/README.md)**
 - **[Open-Source Governance and Bus-Factor Capture (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_oss_maintainer_bus_factor/README.md)**
+- **[Ostrom polycentric commons governance](org_frontier/studies/pyphi2_ostrom_polycentric_commons_governance/README.md)**
 - **[pyphi2 oversight bandwidth bottleneck n7](org_frontier/studies/pyphi2_oversight_bandwidth_bottleneck_n7)** — Study 26 Findings: Oversight Bandwidth Bottleneck (n = 7)
 - **[Fine-grained universality of the dissent-collapse phase transition (binary & ternary)](org_frontier/studies/pyphi2_phase_transition_universality_binary_ternary/README.md)**
 - **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
@@ -1100,6 +1102,7 @@ Multi-experiment batteries on one theme.
 - **[High-Resolution Bifurcation and Critical-Exponent Sweep (n = 6)](org_frontier/studies/pyphi2_reciprocity_bifurcation_exponents/README.md)**
 - **[Recommender Echo Chambers vs Bridging-Based Ranking (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_recommender_bridging_ranking/README.md)**
 - **[Regulatory Capture and Revolving-Door Oversight (PyPhi 2.0)](org_frontier/studies/pyphi2_regulatory_capture_revolving_door/README.md)**
+- **[PyPhi 2.0 Study: Algorithmic Reputation Scoring and Public Shaming](org_frontier/studies/pyphi2_reputation_and_shaming_feedback_loops/README.md)**
 - **[pyphi2 robustness adv antagonistic 64states n6](org_frontier/studies/pyphi2_robustness_adv_antagonistic_64states_n6)** — Study 118 Findings: Exhaustive 64-State Sweep of Antagonistic and Frustrated Reciprocity (n=6 Ising)
 - **[pyphi2 robustness adv antagonistic mechanism n2 n4](org_frontier/studies/pyphi2_robustness_adv_antagonistic_mechanism_n2_n4)** — Study 121 Findings: Mechanism of Antagonistic (+w, -w) vs Mutual-Inhibition (-w, -w) Feedback (n=2, 3, 4)
 - **[pyphi2 robustness adv asymmetric coupling grid n5](org_frontier/studies/pyphi2_robustness_adv_asymmetric_coupling_grid_n5)** — Study 128 Findings: 2D Forward vs Return Coupling Bottleneck Grid (n=5 Ising)
