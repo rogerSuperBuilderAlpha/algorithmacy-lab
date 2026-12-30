@@ -902,6 +902,7 @@ Multi-experiment batteries on one theme.
 - **[Adaptive AI Tutoring and Classroom Governance (PyPhi 2.0)](org_frontier/studies/pyphi2_adaptive_ai_tutoring_governance/README.md)**
 - **[PyPhi 2.0 Study: Adversarial Byzantine Fault Tolerance of Integrated Information (n = 6, 16, 20)](org_frontier/studies/pyphi2_adversarial_byzantine_fault_tolerance/README.md)**
 - **[Adversarial falsification at organizational scale (n = 16, 18, 20)](org_frontier/studies/pyphi2_adversarial_falsification_n16_20/README.md)**
+- **[PyPhi 2.0 Study: Human-AI Hybrid Oversight Loops](org_frontier/studies/pyphi2_ai_human_hybrid_oversight_loop/README.md)**
 - **[Human-in-the-Loop vs Rubber-Stamp AI Oversight (n = 6 Micro/Macro/AC + n = 16..24 Scaling)](org_frontier/studies/pyphi2_ai_human_oversight_delegation/README.md)**
 - **[pyphi2 algorithmacy algorithmic opacity gradient n6](org_frontier/studies/pyphi2_algorithmacy_algorithmic_opacity_gradient_n6)** — Study 111 Findings: Algorithmic Opacity Gradient (n=6 Ising)
 - **[pyphi2 algorithmacy auditor resilience ising n7](org_frontier/studies/pyphi2_algorithmacy_auditor_resilience_ising_n7)** — Study 46 Findings: Auditor Resilience Against Platform Capture (n=7 Ising)
@@ -1053,6 +1054,7 @@ Multi-experiment batteries on one theme.
 - **[Stark's Mobius cooptation and 4-mode blend at organizational scale (n = 16, 20, 24)](org_frontier/studies/pyphi2_mobius_four_mode_cooptation_n16_24/README.md)**
 - **[Mobius Heterarchy Scale and Fault-Tolerance Curve (n = 6 to 28)](org_frontier/studies/pyphi2_mobius_scale_and_fault_tolerance/README.md)**
 - **[Organizational Topology Gallery: Stark's Mobius Heterarchy vs Hierarchy, Flat Ring, and Hub-and-Spoke](org_frontier/studies/pyphi2_mobius_topology_gallery/README.md)**
+- **[PyPhi 2.0 Study: Community Modularity and Bridges](org_frontier/studies/pyphi2_modular_community_density_vs_bridges/README.md)**
 - **[pyphi2 modular condensation n6](org_frontier/studies/pyphi2_modular_condensation_n6)**
 - **[PyPhi 2.0 Study: Multilayer Network Coupling between Market and Democratic Oversight](org_frontier/studies/pyphi2_multilayer_network_coupling/README.md)**
 - **[Multi-Speed Governance and Optimal Cadence (tau = 1, 2, 3, 4)](org_frontier/studies/pyphi2_multispeed_governance_timescale/README.md)**

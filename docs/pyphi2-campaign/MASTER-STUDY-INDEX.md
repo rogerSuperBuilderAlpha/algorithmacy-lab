@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 3:07 PM ET (refreshed through Wave 9)
+Generated: Wednesday, December 30, 2026, 3:20 PM ET (refreshed through Wave 10)
 
-Total studies indexed: 247 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 249 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -253,3 +253,5 @@ Total studies indexed: 247 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 245 | 245 | `pyphi2_coalition_and_federal_bicameralism` | repo | 6, 15, 18 | IIT_4_0_2023+IIT_4_0_2026 | separation of powers and bicameral legislatures | partial (unicameral Mobius leads at n=18; directed check cycle beats reciprocal checks; seven primary n=15 ties unresolved) | pr187-only | n/a | n/a | n/a |
 | 246 | 246 | `pyphi2_information_cascade_and_herding_collapse` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | information cascades and algorithmic herding | confirmed (one-way cascades collapse; larger networks lose integration with less herding) | pr187-only | n/a | n/a | n/a |
 | 247 | 247 | `pyphi2_scale_free_hubs_vs_regular_mobius` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | hub concentration and targeted compromise | partial (Mobius leads at n=16; hub vulnerability depends on size; some ties unresolved) | pr187-only | n/a | n/a | n/a |
+| 248 | 248 | `pyphi2_ai_human_hybrid_oversight_loop` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | human-AI oversight and reciprocal co-deliberation | confirmed (one-way regimes exclude one side; reciprocal deliberation unifies humans and AI) | pr187-only | n/a | n/a | n/a |
+| 249 | 249 | `pyphi2_modular_community_density_vs_bridges` | repo | 6, 8, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | community modularity and reciprocal bridges | partial (modularity correlates negatively with integration; intermediate bridges reach peak phi_s; some ties unresolved) | pr187-only | n/a | n/a | n/a |
