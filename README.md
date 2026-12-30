@@ -1015,6 +1015,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 24 Deep Audit: Macro, `n=6` Relations, and Non-Binary IIT 3.0](org_frontier/studies/pyphi2_pr187_macro_rel6_nonbin_iit3_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 25 Audit: Performance, Parallel Determinism, and Config Edge Cases](org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Under-Tested Areas Verification Audit](org_frontier/studies/pyphi2_pr187_under_tested_audit/README.md)**
+- **[PyPhi 2.0 (PR #187) real UPPER_BOUND vs EXACT audit at n=13..24](org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/README.md)**
 - **[pyphi2 robustness adv antagonistic 64states n6](org_frontier/studies/pyphi2_robustness_adv_antagonistic_64states_n6)** — Study 118 Findings: Exhaustive 64-State Sweep of Antagonistic and Frustrated Reciprocity (n=6 Ising)
 - **[pyphi2 robustness adv antagonistic mechanism n2 n4](org_frontier/studies/pyphi2_robustness_adv_antagonistic_mechanism_n2_n4)** — Study 121 Findings: Mechanism of Antagonistic (+w, -w) vs Mutual-Inhibition (-w, -w) Feedback (n=2, 3, 4)
 - **[pyphi2 robustness adv asymmetric coupling grid n5](org_frontier/studies/pyphi2_robustness_adv_asymmetric_coupling_grid_n5)** — Study 128 Findings: 2D Forward vs Return Coupling Bottleneck Grid (n=5 Ising)

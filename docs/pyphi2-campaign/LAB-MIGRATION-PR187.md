@@ -146,3 +146,9 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 - Correction: systems of 12 units or fewer are always searched exactly, so earlier UPPER_BOUND checks at those sizes (including the 210 checks at n=4..10 above) compared the exact search with itself. First real checks at n=13..15: 17 of 18 agree; the one miss understated phi_s by half (PW-19 candidate).
 - Macro analysis rejects units with more than two states, with a clear error.
 - Study: org_frontier/studies/pyphi2_pr187_interfaces_cache_upper_bound_audit/.
+
+## Round 32 (2026-12-30): PW-18 Patch & Real UPPER_BOUND Audit at n=13..24 on PR #187 (404a74b81)
+- PW-18: confirmed formalism= replacing all 23 options in RESULT_OPTIONS - {"relation_computation"} is intentional documented precedence in PR #187, but silently resetting mip_search="UPPER_BOUND" produces a contradictory error at n>=21. Saved minimal UserWarning patch (patches/0001-PW18-warn-when-formalism-resets-mip-search-pr187.patch) and note (drafts/PW-18-formalism-mip-search-warning.md); verified 10,588 pytest, ruff, pyright, and mutation check.
+- Real UPPER_BOUND vs EXACT at n=13..15: 96 checks (62 IIT_4_0_2026 + 34 IIT_4_0_2023, 68 nonzero) gave 0 partition_score or normalized_phi bound violations and 94/96 exact phi_s agreement (2/68 nonzero misses had raw phi_ub < phi_exact while partition_score_ub > partition_score_exact). Scaling at n=16..24 succeeded in 0.09 to 0.52 s.
+- PW-19 closed: docs/howto/large-systems.md, docs/theory/algorithms.md, and pyphi/conf/settings.py already state both that n<=12 runs exact search and that sia.partition_score is the upper bound while sia.phi is not a bound in either direction.
+- Study: org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/.
