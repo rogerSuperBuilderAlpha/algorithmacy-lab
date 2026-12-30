@@ -1011,6 +1011,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 noise resonance cooptation n5](org_frontier/studies/pyphi2_noise_resonance_cooptation_n5)** — Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)
 - **[pyphi2 oracy literacy algorithmacy triad n6](org_frontier/studies/pyphi2_oracy_literacy_algorithmacy_triad_n6)** — Study 31 Findings: Oracy, Literacy, and Algorithmacy Triadic Coordination Architectures (n = 6)
 - **[Large-scale platform governance, federated oversight, and cooptation (n = 14..20)](org_frontier/studies/pyphi2_org_scale_governance_cooptation_n14_20/README.md)**
+- **[Certified large-scale governance frontier (n = 26, 28, 30; up to 1.07 billion states)](org_frontier/studies/pyphi2_org_scale_n26_30_certified_frontier/README.md)**
 - **[pyphi2 oversight bandwidth bottleneck n7](org_frontier/studies/pyphi2_oversight_bandwidth_bottleneck_n7)** — Study 26 Findings: Oversight Bandwidth Bottleneck (n = 7)
 - **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 27 Audit: Other Exact-Arithmetic Paths and `n=8..10` Memory](org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/README.md)**
