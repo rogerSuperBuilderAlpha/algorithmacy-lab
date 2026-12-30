@@ -987,6 +987,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 cooptation four factor ablation n5](org_frontier/studies/pyphi2_cooptation_four_factor_ablation_n5)** — Study 25 Findings: Four-Factor Cooptation Ablation (n = 5)
 - **[pyphi2 cooptation four modes n6](org_frontier/studies/pyphi2_cooptation_four_modes_n6)** — Four-Mode Cooptation Triad under PyPhi 2.0 (n = 6)
 - **[pyphi2 cooptation triad 2026 n4](org_frontier/studies/pyphi2_cooptation_triad_2026_n4)** — All four figures agree to 6 decimals between `bffcf18e` and PR #185 (`20f48af6`). Under `IIT_4_0_2026`, `inspirational_maj` loses 75.8% of its system integration…
+- **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
 - **[pyphi2 federated platform n7](org_frontier/studies/pyphi2_federated_platform_n7)** — 7-Node Federated Platform Governance and Scalability under PyPhi 2.0 (n = 7)
 - **[pyphi2 full structure cooptation n5](org_frontier/studies/pyphi2_full_structure_cooptation_n5)** — Full Phi-Structure of 5-Node Möbius Cooptation under PyPhi 2.0 (n = 5)
 - **[pyphi2 hierarchical oversight n7](org_frontier/studies/pyphi2_hierarchical_oversight_n7)**
@@ -1020,6 +1021,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 (PR #187) interfaces, caching, and mip_search audit](org_frontier/studies/pyphi2_pr187_interfaces_cache_upper_bound_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 24 Deep Audit: Macro, `n=6` Relations, and Non-Binary IIT 3.0](org_frontier/studies/pyphi2_pr187_macro_rel6_nonbin_iit3_audit/README.md)**
 - **[Non-binary FactoredTPM + mip_search="UPPER_BOUND" audit (n = 13..18)](org_frontier/studies/pyphi2_pr187_nonbinary_upper_bound_n13_18/README.md)**
+- **[Option-matrix stress test and Actual Causation FactoredTPM parity (PR #187)](org_frontier/studies/pyphi2_pr187_option_matrix_and_ac_factored/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 25 Audit: Performance, Parallel Determinism, and Config Edge Cases](org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Under-Tested Areas Verification Audit](org_frontier/studies/pyphi2_pr187_under_tested_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) real UPPER_BOUND vs EXACT audit at n=13..24](org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/README.md)**
