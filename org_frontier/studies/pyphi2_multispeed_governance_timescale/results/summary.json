@@ -1,0 +1,672 @@
+{
+  "study": "pyphi2_multispeed_governance_timescale",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "headlines": {
+    "exact_delay_consensus_n4_tau_star": {
+      "IIT_4_0_2023": 3,
+      "IIT_4_0_2026": 0
+    },
+    "uniform_fast_control_n4_tau_star": {
+      "IIT_4_0_2023": 1,
+      "IIT_4_0_2026": 3
+    },
+    "slow_human_governance_n4_tau_star": {
+      "IIT_4_0_2023": 2,
+      "IIT_4_0_2026": 2
+    },
+    "uniform_fast_control_n6_tau_star": {
+      "IIT_4_0_2023": 1,
+      "IIT_4_0_2026": 1
+    },
+    "slow_human_governance_n6_tau_star": {
+      "IIT_4_0_2023": 1,
+      "IIT_4_0_2026": 1
+    },
+    "macro_n4_slow_human_selected_grain_2026": 3
+  },
+  "sweeps": [
+    {
+      "label": "exact_delay_consensus_n4",
+      "n": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "tau_star": {
+        "IIT_4_0_2023": 3,
+        "IIT_4_0_2026": 0
+      },
+      "versions_agree_on_tau_star": false,
+      "by_version": {
+        "IIT_4_0_2023": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.192645,
+            "mc_units": [
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 2.0,
+            "big_phi": 12.12637,
+            "n_distinctions": 6
+          },
+          {
+            "tau": 2,
+            "method": "exact_run_tpm",
+            "phi_s": 0.415037,
+            "mc_units": [
+              0,
+              2
+            ],
+            "mc_phi_s": 1.0,
+            "big_phi": 184.726808,
+            "n_distinctions": 12
+          },
+          {
+            "tau": 3,
+            "method": "exact_run_tpm",
+            "phi_s": 1.093109,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 1.093109,
+            "big_phi": 14.215389,
+            "n_distinctions": 6
+          },
+          {
+            "tau": 4,
+            "method": "exact_run_tpm",
+            "phi_s": 0.0,
+            "mc_units": [
+              3
+            ],
+            "mc_phi_s": 1.0,
+            "big_phi": 0.0,
+            "n_distinctions": 0
+          }
+        ],
+        "IIT_4_0_2026": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.0,
+            "mc_units": [],
+            "mc_phi_s": 0.0,
+            "big_phi": 0.0,
+            "n_distinctions": 0
+          },
+          {
+            "tau": 2,
+            "method": "exact_run_tpm",
+            "phi_s": 0.0,
+            "mc_units": [],
+            "mc_phi_s": 0.0,
+            "big_phi": 0.0,
+            "n_distinctions": 0
+          },
+          {
+            "tau": 3,
+            "method": "exact_run_tpm",
+            "phi_s": 0.0,
+            "mc_units": [],
+            "mc_phi_s": 0.0,
+            "big_phi": 0.0,
+            "n_distinctions": 0
+          },
+          {
+            "tau": 4,
+            "method": "exact_run_tpm",
+            "phi_s": 0.0,
+            "mc_units": [],
+            "mc_phi_s": 0.0,
+            "big_phi": 0.0,
+            "n_distinctions": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "uniform_fast_control_n4",
+      "n": 4,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tau_star": {
+        "IIT_4_0_2023": 1,
+        "IIT_4_0_2026": 3
+      },
+      "versions_agree_on_tau_star": false,
+      "by_version": {
+        "IIT_4_0_2023": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 1.004519,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 1.004519,
+            "big_phi": 15.800681,
+            "n_distinctions": 13
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.120558,
+            "mc_units": [
+              1,
+              3
+            ],
+            "mc_phi_s": 0.859076,
+            "big_phi": 13.919915,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.515112,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 0.515112,
+            "big_phi": 24.803629,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.063795,
+            "mc_units": [
+              3
+            ],
+            "mc_phi_s": 0.315367,
+            "big_phi": 14.678959,
+            "n_distinctions": 15
+          }
+        ],
+        "IIT_4_0_2026": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.474996,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 0.474996,
+            "big_phi": 15.800681,
+            "n_distinctions": 13
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.120558,
+            "mc_units": [
+              1,
+              3
+            ],
+            "mc_phi_s": 0.453836,
+            "big_phi": 13.919915,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.515112,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 0.515112,
+            "big_phi": 24.803629,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.063795,
+            "mc_units": [
+              3
+            ],
+            "mc_phi_s": 0.315367,
+            "big_phi": 14.678959,
+            "n_distinctions": 15
+          }
+        ]
+      }
+    },
+    {
+      "label": "slow_human_governance_n4",
+      "n": 4,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tau_star": {
+        "IIT_4_0_2023": 2,
+        "IIT_4_0_2026": 2
+      },
+      "versions_agree_on_tau_star": true,
+      "by_version": {
+        "IIT_4_0_2023": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.031979,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.839511,
+            "big_phi": 13.983989,
+            "n_distinctions": 13
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.034347,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.712193,
+            "big_phi": 229.557328,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.019682,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.608487,
+            "big_phi": 897.017051,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.010311,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.576567,
+            "big_phi": 980.334925,
+            "n_distinctions": 15
+          }
+        ],
+        "IIT_4_0_2026": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.031979,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "mc_phi_s": 0.031979,
+            "big_phi": 13.983989,
+            "n_distinctions": 13
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.034347,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.038996,
+            "big_phi": 229.557328,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.019682,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.070979,
+            "big_phi": 897.017051,
+            "n_distinctions": 15
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.010311,
+            "mc_units": [
+              0
+            ],
+            "mc_phi_s": 0.108412,
+            "big_phi": 980.334925,
+            "n_distinctions": 15
+          }
+        ]
+      }
+    },
+    {
+      "label": "uniform_fast_control_n6",
+      "n": 6,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tau_star": {
+        "IIT_4_0_2023": 1,
+        "IIT_4_0_2026": 1
+      },
+      "versions_agree_on_tau_star": true,
+      "by_version": {
+        "IIT_4_0_2023": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.225588,
+            "mc_units": [
+              1,
+              3,
+              5
+            ],
+            "mc_phi_s": 0.691415
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.225346,
+            "mc_units": [
+              1,
+              3,
+              5
+            ],
+            "mc_phi_s": 0.450733
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.146039,
+            "mc_units": [
+              1
+            ],
+            "mc_phi_s": 0.239299
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.193079,
+            "mc_units": [
+              1,
+              3,
+              5
+            ],
+            "mc_phi_s": 0.195849
+          }
+        ],
+        "IIT_4_0_2026": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.225588,
+            "mc_units": [
+              1,
+              3,
+              5
+            ],
+            "mc_phi_s": 0.25986
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.225346,
+            "mc_units": [
+              1,
+              3,
+              5
+            ],
+            "mc_phi_s": 0.450733
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.146039,
+            "mc_units": [
+              5
+            ],
+            "mc_phi_s": 0.236708
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.193079,
+            "mc_units": [
+              1,
+              3,
+              5
+            ],
+            "mc_phi_s": 0.195849
+          }
+        ]
+      }
+    },
+    {
+      "label": "slow_human_governance_n6",
+      "n": 6,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tau_star": {
+        "IIT_4_0_2023": 1,
+        "IIT_4_0_2026": 1
+      },
+      "versions_agree_on_tau_star": true,
+      "by_version": {
+        "IIT_4_0_2023": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.038239,
+            "mc_units": [
+              1
+            ],
+            "mc_phi_s": 0.808009
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.035283,
+            "mc_units": [
+              1
+            ],
+            "mc_phi_s": 0.678054
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.007339,
+            "mc_units": [
+              1
+            ],
+            "mc_phi_s": 0.618545
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.007687,
+            "mc_units": [
+              1
+            ],
+            "mc_phi_s": 0.563148
+          }
+        ],
+        "IIT_4_0_2026": [
+          {
+            "tau": 1,
+            "method": "exact_run_tpm",
+            "phi_s": 0.038239,
+            "mc_units": [
+              4,
+              5
+            ],
+            "mc_phi_s": 0.098306
+          },
+          {
+            "tau": 2,
+            "method": "dense_time_marginal",
+            "phi_s": 0.035283,
+            "mc_units": [
+              0,
+              1
+            ],
+            "mc_phi_s": 0.041389
+          },
+          {
+            "tau": 3,
+            "method": "dense_time_marginal",
+            "phi_s": 0.007339,
+            "mc_units": [
+              0,
+              1
+            ],
+            "mc_phi_s": 0.080647
+          },
+          {
+            "tau": 4,
+            "method": "dense_time_marginal",
+            "phi_s": 0.007687,
+            "mc_units": [
+              0,
+              1
+            ],
+            "mc_phi_s": 0.103289
+          }
+        ]
+      }
+    }
+  ],
+  "macro_temporal_coarse_grain_n4": {
+    "uniform_fast_control_n4": {
+      "IIT_4_0_2023": {
+        "winner_phi_s": 1.004519,
+        "winner_macro_units": [
+          {
+            "constituents": [
+              0
+            ],
+            "update_grain": 1
+          },
+          {
+            "constituents": [
+              1
+            ],
+            "update_grain": 1
+          },
+          {
+            "constituents": [
+              2
+            ],
+            "update_grain": 1
+          },
+          {
+            "constituents": [
+              3
+            ],
+            "update_grain": 1
+          }
+        ],
+        "max_update_grain_selected": 1,
+        "n_complexes": 1
+      },
+      "IIT_4_0_2026": {
+        "winner_phi_s": 0.474996,
+        "winner_macro_units": [
+          {
+            "constituents": [
+              0
+            ],
+            "update_grain": 1
+          },
+          {
+            "constituents": [
+              1
+            ],
+            "update_grain": 1
+          },
+          {
+            "constituents": [
+              2
+            ],
+            "update_grain": 1
+          },
+          {
+            "constituents": [
+              3
+            ],
+            "update_grain": 1
+          }
+        ],
+        "max_update_grain_selected": 1,
+        "n_complexes": 1
+      }
+    },
+    "slow_human_governance_n4": {
+      "IIT_4_0_2023": {
+        "winner_phi_s": 0.839511,
+        "winner_macro_units": [
+          {
+            "constituents": [
+              0
+            ],
+            "update_grain": 1
+          }
+        ],
+        "max_update_grain_selected": 1,
+        "n_complexes": 4
+      },
+      "IIT_4_0_2026": {
+        "winner_phi_s": 0.185292,
+        "winner_macro_units": [
+          {
+            "constituents": [
+              0
+            ],
+            "update_grain": 3
+          }
+        ],
+        "max_update_grain_selected": 3,
+        "n_complexes": 4
+      }
+    }
+  },
+  "elapsed_s": 4.19
+}

@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 11:12 AM ET (refreshed through Round 44)
+Generated: Wednesday, December 30, 2026, 11:20 AM ET (refreshed through Round 45)
 
-Total studies indexed: 178 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 180 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -184,3 +184,5 @@ Total studies indexed: 178 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 176 | 176 | `pyphi2_cooptation_escape_interventions` | repo | 6 | IIT_4_0_2026+AC_2019 | 8 interventions | confirmed (ctrl loop threshold) | pr187-only | n/a | n/a | n/a |
 | 177 | 177 | `pyphi2_triad_vs_higher_order_composition` | repo | 3-5 | IIT_4_0_2026 | order k=2..5 | confirmed (phi_s/big_phi inv) | pr187-only | n/a | n/a | n/a |
 | 178 | 178 | `pyphi2_pr187_benchmark_suite` | repo | 4-24 | IIT_4_0_2026+AC_2019 | 15 workloads | confirmed (up to 26.4x) | pr187-only | n/a | n/a | n/a |
+| 179 | 179 | `pyphi2_cooptation_escape_scaling` | repo | 12-24 | IIT_4_0_2026 | 96 UB runs (siloed/ring/audit) | confirmed (f=1 vs f=1/m) | pr187-only | n/a | n/a | n/a |
+| 180 | 180 | `pyphi2_multispeed_governance_timescale` | repo | 4-6 | IIT_4_0_2023+IIT_4_0_2026 | tau=1..4 + macro grain | confirmed (tau*=2; grain=3) | pr187-only | n/a | n/a | n/a |

@@ -986,6 +986,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 cooptation asymmetry n6](org_frontier/studies/pyphi2_cooptation_asymmetry_n6)** — 6-Node Asymmetric Cooptation Spectrum under PyPhi 2.0 (n = 6)
 - **[pyphi2 cooptation coalition scaling n6](org_frontier/studies/pyphi2_cooptation_coalition_scaling_n6)** — Study 34 Findings: Progressive Platform Capture Scaling in a 6-Unit Deliberative Ring (n = 6)
 - **[Minimal Structural Interventions to Escape Coercive Cooptation (n = 6)](org_frontier/studies/pyphi2_cooptation_escape_interventions/README.md)**
+- **[Large-n Accountability-Density Threshold (n = 12, 16, 20, 24)](org_frontier/studies/pyphi2_cooptation_escape_scaling/README.md)**
 - **[pyphi2 cooptation four factor ablation n5](org_frontier/studies/pyphi2_cooptation_four_factor_ablation_n5)** — Study 25 Findings: Four-Factor Cooptation Ablation (n = 5)
 - **[Four-Mode Cooptation & Stark's Möbius Form (n = 6 Micro/Macro/AC + n = 14..24 Scaling)](org_frontier/studies/pyphi2_cooptation_four_modes_mobius/README.md)**
 - **[pyphi2 cooptation four modes n6](org_frontier/studies/pyphi2_cooptation_four_modes_n6)** — Four-Mode Cooptation Triad under PyPhi 2.0 (n = 6)
@@ -1015,6 +1016,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 mobius cooptation n6](org_frontier/studies/pyphi2_mobius_cooptation_n6)** — Mobius-Form Cooptation Boundary Crossing under PyPhi 2.0 (n = 6)
 - **[Stark's Mobius cooptation and 4-mode blend at organizational scale (n = 16, 20, 24)](org_frontier/studies/pyphi2_mobius_four_mode_cooptation_n16_24/README.md)**
 - **[pyphi2 modular condensation n6](org_frontier/studies/pyphi2_modular_condensation_n6)**
+- **[Multi-Speed Governance and Optimal Cadence (tau = 1, 2, 3, 4)](org_frontier/studies/pyphi2_multispeed_governance_timescale/README.md)**
 - **[pyphi2 multivalued cooptation n4](org_frontier/studies/pyphi2_multivalued_cooptation_n4)** — Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))
 - **[pyphi2 multivalued triad cooptation n3](org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3)** — Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))
 - **[pyphi2 noise resonance cooptation n5](org_frontier/studies/pyphi2_noise_resonance_cooptation_n5)** — Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)
