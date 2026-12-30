@@ -900,6 +900,7 @@ Multi-experiment batteries on one theme.
 - **[Rosas Ψ, Exact CCS-ΦID, and Directional-Cut TV vs. Exact IIT-4.0 Φ (`n = 3, 4`)](org_frontier/studies/psi_phiid_vs_phi_n4_boundary/README.md)** — 1. **Directional-cut TV dominates both information-theoretic emergence families (`H1`, `H2` supported).** Across all 234 `n = 3, 4` systems (`185` irreducible, `85`…
 - **[Academic Journal and Peer-Review Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_academic_peer_review_governance/README.md)**
 - **[Adaptive AI Tutoring and Classroom Governance (PyPhi 2.0)](org_frontier/studies/pyphi2_adaptive_ai_tutoring_governance/README.md)**
+- **[PyPhi 2.0 Study: Adversarial Byzantine Fault Tolerance of Integrated Information (n = 6, 16, 20)](org_frontier/studies/pyphi2_adversarial_byzantine_fault_tolerance/README.md)**
 - **[Adversarial falsification at organizational scale (n = 16, 18, 20)](org_frontier/studies/pyphi2_adversarial_falsification_n16_20/README.md)**
 - **[Human-in-the-Loop vs Rubber-Stamp AI Oversight (n = 6 Micro/Macro/AC + n = 16..24 Scaling)](org_frontier/studies/pyphi2_ai_human_oversight_delegation/README.md)**
 - **[pyphi2 algorithmacy algorithmic opacity gradient n6](org_frontier/studies/pyphi2_algorithmacy_algorithmic_opacity_gradient_n6)** — Study 111 Findings: Algorithmic Opacity Gradient (n=6 Ising)
@@ -982,6 +983,7 @@ Multi-experiment batteries on one theme.
 - **[Capture vs Recovery Asymmetry and Institutional Hysteresis (n = 6, 16, 20)](org_frontier/studies/pyphi2_algorithmic_capture_hysteresis/README.md)**
 - **[Algorithmic Pricing Collusion vs Regulated Competition (n = 6 Micro/Macro/AC + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_algorithmic_collusion_cartel/README.md)**
 - **[Algorithmic Management on a Gig Platform (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_algorithmic_management_gig_platform/README.md)**
+- **[PyPhi 2.0 Study: Algorithmic Platform Intermediation, Federated Co-governance & Peer Commons](org_frontier/studies/pyphi2_algorithmic_platform_intermediation/README.md)**
 - **[Dyadic (k=2) vs Triadic (k=3) vs Tetradic (k=4) local update rules (n = 12, 16)](org_frontier/studies/pyphi2_arity_order_dyadic_triadic_tetradic_n12_16/README.md)**
 - **[pyphi2 background conditioning n6](org_frontier/studies/pyphi2_background_conditioning_n6)** — Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)
 - **[pyphi2 bipartite platform 2026 n4](org_frontier/studies/pyphi2_bipartite_platform_2026_n4)** — Two major results stand out:
@@ -1129,6 +1131,7 @@ Multi-experiment batteries on one theme.
 - **[Tri-Formalism Governance Benchmark: IIT 3.0 vs IIT 4.0 (2023) vs IIT 4.0 (2026)](org_frontier/studies/pyphi2_tri_formalism_governance_benchmark/README.md)**
 - **[Triadic vs Dyadic vs Higher-Order (n >= 4) Integration & Relation Structure](org_frontier/studies/pyphi2_triad_vs_higher_order_composition/README.md)**
 - **[pyphi2 triadic mediation cooptation n6](org_frontier/studies/pyphi2_triadic_mediation_cooptation_n6)** — Triadic Mediation vs Direct Dyadic Coordination across Four Cooptation Modes (n = 6)
+- **[PyPhi 2.0 Study: Triadic vs Dyadic vs Tetradic Relational Primitives (n = 4, 5, 6, 16, 20)](org_frontier/studies/pyphi2_triadic_vs_dyadic_primitive_integration/README.md)**
 - **[Ultra-Scale n = 26, 28, 30, 32 (4.29 Billion States) Frontier](org_frontier/studies/pyphi2_ultra_scale_n26_to_n32/README.md)**
 - **[Ultra-Scale n = 32, 36, 40 (1.1 Trillion States) Deliberative Frontier and int32 Audit](org_frontier/studies/pyphi2_ultra_scale_n32_to_n40_trillion/README.md)**
 - **[PR #187 UPPER_BOUND vs EXACT Tightness Audit at n = 13](org_frontier/studies/pyphi2_upper_bound_exact_tightness_n13/README.md)**

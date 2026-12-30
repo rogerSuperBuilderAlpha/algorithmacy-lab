@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 1:24 PM ET (refreshed through Wave 5)
+Generated: Wednesday, December 30, 2026, 2:17 PM ET (refreshed through Wave 6)
 
-Total studies indexed: 236 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 239 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -242,3 +242,6 @@ Total studies indexed: 236 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 234 | 234 | `pyphi2_epistemic_echo_chamber_polarization` | repo | 6, 16, 20 | IIT_4_0_2026 | echo-chamber bridge directionality | confirmed (reciprocal bridges unify blocs) | pr187-only | n/a | n/a | n/a |
 | 235 | 235 | `pyphi2_stochastic_noise_phase_diagram` | repo | 5, 16 | IIT_4_0_2023+IIT_4_0_2026 | noise sweep epsilon 0 to 0.5 | confirmed (interior phi_s peak under IIT_4_0_2026) | pr187-only | n/a | n/a | n/a |
 | 236 | 236 | `pyphi2_multistate_ternary_cooptation` | repo | 3-5 | IIT_4_0_2026 | ternary four-mode cooptation | partial (coercive collapse generalizes; reason is state-dependent) | pr187-only | n/a | n/a | n/a |
+| 237 | 237 | `pyphi2_triadic_vs_dyadic_primitive_integration` | repo | 4-6, 16, 20 | IIT_4_0_2026 | dyadic, triadic and tetradic relational primitives | partial (triadic Mobius leads at n=16, 20; small-n ties) | pr187-only | n/a | n/a | n/a |
+| 238 | 238 | `pyphi2_algorithmic_platform_intermediation` | repo | 5, 6, 17, 21 | IIT_4_0_2023+IIT_4_0_2026 | platform intermediation and peer autonomy | confirmed (federated co-governance and peer commons integrate) | pr187-only | n/a | n/a | n/a |
+| 239 | 239 | `pyphi2_adversarial_byzantine_fault_tolerance` | repo | 6, 16, 20 | IIT_4_0_2026 | censorship, behavioral faults and degraded noise | confirmed (fault-type-dependent collapse) | pr187-only | n/a | n/a | n/a |
