@@ -1,0 +1,83 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 0.008,
+  "all_ok": true,
+  "checks": [
+    {
+      "check": "validate_valid_and_invalid",
+      "ok": true,
+      "detail": {
+        "raised": {
+          "bad_state_len": "ValueError",
+          "bad_state_type": "TypeError",
+          "bad_state_idx": "TypeError",
+          "bad_overlap": "ValueError",
+          "bad_cm_shape": "ValueError",
+          "bad_cm_vals": "ValueError",
+          "bad_not_sub": "ValueError"
+        }
+      }
+    },
+    {
+      "check": "utils_core_helpers",
+      "ok": true,
+      "detail": {
+        "n_states_3": 8,
+        "powerset_3": 8,
+        "hash_match": true
+      }
+    },
+    {
+      "check": "convert_roundtrip_and_errors",
+      "ok": true,
+      "detail": {
+        "diff_sbu": 1.1102230246251565e-16,
+        "diff_dim": 0.0,
+        "diff_endian": 0.0,
+        "cd_exc": "ConditionallyDependentError",
+        "bad_excs": {
+          "neg": "ValueError",
+          "gt1": "ValueError",
+          "nan": "ValueError",
+          "bad_sbs_sum": "InvalidTPM"
+        }
+      }
+    },
+    {
+      "check": "timescale_binary_sbu_factored_sparse_dense",
+      "ok": true,
+      "detail": {
+        "diffs": {
+          "stoch_t0_sbu": 0.0,
+          "stoch_t0_fact": 0.0,
+          "stoch_t1_sbu": 1.1102230246251565e-16,
+          "stoch_t1_fact": 1.1102230246251565e-16,
+          "det_t0_sbu": 0.0,
+          "det_t0_fact": 0.0,
+          "det_t1_sbu": 0.0,
+          "det_t1_fact": 0.0,
+          "det_t2_sbu": 0.0,
+          "det_t2_fact": 0.0,
+          "det_t3_sbu": 0.0,
+          "det_t3_fact": 0.0,
+          "sparse_vs_dense_t2": 2.7755575615628914e-17
+        },
+        "bad_scales": {
+          "neg": "ValueError",
+          "bool_true": "ValueError",
+          "float": "ValueError"
+        }
+      }
+    },
+    {
+      "check": "timescale_nonbinary_and_run_cm",
+      "ok": true,
+      "detail": {
+        "ternary_sparse_t2_diff": 2.7755575615628914e-17,
+        "ternary_dense_t2_diff": 0.0,
+        "ternary_ftpm_run_tpm_behavior": "ValueError: run_tpm requires a binary state-by-unit TPM",
+        "run_cm_t2_sum": 9
+      }
+    }
+  ]
+}

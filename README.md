@@ -991,6 +991,7 @@ Multi-experiment batteries on one theme.
 - **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
 - **[pyphi2 federated platform n7](org_frontier/studies/pyphi2_federated_platform_n7)** — 7-Node Federated Platform Governance and Scalability under PyPhi 2.0 (n = 7)
 - **[pyphi2 full structure cooptation n5](org_frontier/studies/pyphi2_full_structure_cooptation_n5)** — Full Phi-Structure of 5-Node Möbius Cooptation under PyPhi 2.0 (n = 5)
+- **[General-Graph GF(2) Invertibility Law & Creeping Cooptation (n = 12, 16, 20)](org_frontier/studies/pyphi2_gf2_general_graphs_and_creeping_cooptation_n12_20/README.md)**
 - **[GF(2) & GF(3) Invertibility Law and Institutional Symmetry-Breaking Rescue](org_frontier/studies/pyphi2_gf2_gf3_invertibility_and_institutional_rescue/README.md)**
 - **[pyphi2 hierarchical oversight n7](org_frontier/studies/pyphi2_hierarchical_oversight_n7)**
 - **[pyphi2 iit2026 federated noise asymmetry n7](org_frontier/studies/pyphi2_iit2026_federated_noise_asymmetry_n7)** — Study 30 — Federated Platform Noise Asymmetry under IIT 4.0 (2026) (n = 7)
@@ -1029,6 +1030,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 25 Audit: Performance, Parallel Determinism, and Config Edge Cases](org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Under-Tested Areas Verification Audit](org_frontier/studies/pyphi2_pr187_under_tested_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) real UPPER_BOUND vs EXACT audit at n=13..24](org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/README.md)**
+- **[PR #187 `validate`, `utils`, `convert`/`FactoredTPM`, & `timescale` Audit](org_frontier/studies/pyphi2_pr187_validate_utils_tpm_timescale_audit/README.md)**
 - **[pyphi2 robustness adv antagonistic 64states n6](org_frontier/studies/pyphi2_robustness_adv_antagonistic_64states_n6)** — Study 118 Findings: Exhaustive 64-State Sweep of Antagonistic and Frustrated Reciprocity (n=6 Ising)
 - **[pyphi2 robustness adv antagonistic mechanism n2 n4](org_frontier/studies/pyphi2_robustness_adv_antagonistic_mechanism_n2_n4)** — Study 121 Findings: Mechanism of Antagonistic (+w, -w) vs Mutual-Inhibition (-w, -w) Feedback (n=2, 3, 4)
 - **[pyphi2 robustness adv asymmetric coupling grid n5](org_frontier/studies/pyphi2_robustness_adv_asymmetric_coupling_grid_n5)** — Study 128 Findings: 2D Forward vs Return Coupling Bottleneck Grid (n=5 Ising)

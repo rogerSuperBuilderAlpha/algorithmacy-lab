@@ -178,3 +178,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ### Round 38 (Dec 30, 2026, ~10:26 AM EST)
 - Added `org_frontier/studies/pyphi2_gf2_gf3_invertibility_and_institutional_rescue/` (confirming exact `GF(2)` & `GF(3)` nullity-coverage law across `n = 11..20` and rank-1 institutional rescue requiring `>= nu` unit tie-breakers for 100% coverage & `d = 1` survival) and `org_frontier/studies/pyphi2_pr187_analyze_compute_modes_and_edge_substrates/` (12/12 PASS, 0 bugs).
 - Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **166** studies.
+### Round 39 (Dec 30, 2026, ~10:35 AM EST)
+- Added `org_frontier/studies/pyphi2_gf2_general_graphs_and_creeping_cooptation_n12_20/` (generalizing the `2^{-nullity}` law across 64 sparse graphs, `r = 0.9484`, `R^2 = 0.8982`, and separating algebraic rank drop from topological strong-connectivity collapse under creeping cooptation) and `org_frontier/studies/pyphi2_pr187_validate_utils_tpm_timescale_audit/` (5/5 PASS, 0 bugs).
+- Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **168** studies.
