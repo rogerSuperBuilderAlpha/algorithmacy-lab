@@ -986,6 +986,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 cooptation asymmetry n6](org_frontier/studies/pyphi2_cooptation_asymmetry_n6)** — 6-Node Asymmetric Cooptation Spectrum under PyPhi 2.0 (n = 6)
 - **[pyphi2 cooptation coalition scaling n6](org_frontier/studies/pyphi2_cooptation_coalition_scaling_n6)** — Study 34 Findings: Progressive Platform Capture Scaling in a 6-Unit Deliberative Ring (n = 6)
 - **[pyphi2 cooptation four factor ablation n5](org_frontier/studies/pyphi2_cooptation_four_factor_ablation_n5)** — Study 25 Findings: Four-Factor Cooptation Ablation (n = 5)
+- **[Four-Mode Cooptation & Stark's Möbius Form (n = 6 Micro/Macro/AC + n = 14..24 Scaling)](org_frontier/studies/pyphi2_cooptation_four_modes_mobius/README.md)**
 - **[pyphi2 cooptation four modes n6](org_frontier/studies/pyphi2_cooptation_four_modes_n6)** — Four-Mode Cooptation Triad under PyPhi 2.0 (n = 6)
 - **[pyphi2 cooptation triad 2026 n4](org_frontier/studies/pyphi2_cooptation_triad_2026_n4)** — All four figures agree to 6 decimals between `bffcf18e` and PR #185 (`20f48af6`). Under `IIT_4_0_2026`, `inspirational_maj` loses 75.8% of its system integration…
 - **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
@@ -1028,6 +1029,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 27 Audit: Other Exact-Arithmetic Paths and `n=8..10` Memory](org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/README.md)**
 - **[PR #187 (404a74b81) Round 28 Hot-Path Regression Hunt & Lab End-to-End Audit](org_frontier/studies/pyphi2_pr187_hotpath_regression_and_lab_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) interfaces, caching, and mip_search audit](org_frontier/studies/pyphi2_pr187_interfaces_cache_upper_bound_audit/README.md)**
+- **[PR #187 Adversarial Edge-Case Audit of `pyphi.macro` & `pyphi.actual`](org_frontier/studies/pyphi2_pr187_macro_actual_causation_edge_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 24 Deep Audit: Macro, `n=6` Relations, and Non-Binary IIT 3.0](org_frontier/studies/pyphi2_pr187_macro_rel6_nonbin_iit3_audit/README.md)**
 - **[Non-binary FactoredTPM + mip_search="UPPER_BOUND" audit (n = 13..18)](org_frontier/studies/pyphi2_pr187_nonbinary_upper_bound_n13_18/README.md)**
 - **[Option-matrix stress test and Actual Causation FactoredTPM parity (PR #187)](org_frontier/studies/pyphi2_pr187_option_matrix_and_ac_factored/README.md)**

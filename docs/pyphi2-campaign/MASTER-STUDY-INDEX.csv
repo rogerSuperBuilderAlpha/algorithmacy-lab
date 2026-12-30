@@ -172,3 +172,5 @@ index,study_num,study_name,location,n,formalisms,hypotheses,outcome,main_vs_pr18
 171,171,pyphi2_pr187_complexes_differential_audit,repo,4-6,IIT_4_0_2023+IIT_4_0_2026,"audit (108 checks)",confirmed (108/108, 0.0 diff),pr187-only,n/a,n/a,n/a
 172,172,pyphi2_macro_emergence_and_actual_causation_boundary,repo,4-6,IIT_4_0_2026+AC_2019,"2 (A,B)",confirmed (macro+AC),pr187-only,n/a,n/a,n/a
 173,173,pyphi2_pr187_relations_system_models_visualize_audit,repo,1-4,IIT_4_0_2026,"audit (4 suites)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a
+174,174,pyphi2_cooptation_four_modes_mobius,repo,6-24,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4-mode Mobius + scale",confirmed (n=24 cert),pr187-only,n/a,n/a,n/a
+175,175,pyphi2_pr187_macro_actual_causation_edge_audit,repo,2-4,IIT_4_0_2026+AC_2019,"audit (8 suites)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a

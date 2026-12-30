@@ -190,3 +190,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ### Round 42 (Dec 30, 2026, ~10:55 AM EST)
 - Added `org_frontier/studies/pyphi2_macro_emergence_and_actual_causation_boundary/` (macro causal emergence `0.3135` on reciprocal governance vs elite-only `0.4204` on one-way cooptation; 0 macro rescue outside `im(M)`; AC stays nonzero when `phi_s = 0`) and `org_frontier/studies/pyphi2_pr187_relations_system_models_visualize_audit/` (4/4 PASS, 0 bugs).
 - Updated `docs/pyphi2-campaign/ALGEBRAIC-INTEGRATION-LAW.md` and refreshed `MASTER-STUDY-INDEX.{csv,md}` to **173** studies.
+### Round 43 (Dec 30, 2026, ~11:02 AM EST)
+- Added `org_frontier/studies/pyphi2_cooptation_four_modes_mobius/` (4-mode Threat/Blackmail/Inspiration/Reason Möbius micro/macro/AC study + `n = 14..24` certified `UPPER_BOUND` scaling) and `org_frontier/studies/pyphi2_pr187_macro_actual_causation_edge_audit/` (8/8 PASS, 0 bugs).
+- Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **175** studies.
