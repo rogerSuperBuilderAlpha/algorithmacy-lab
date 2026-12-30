@@ -175,3 +175,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 - Added `org_frontier/studies/pyphi2_phase_transition_universality_binary_ternary/` (scale-invariant `p_c = 0.55` across `n = 12, 16, 20`, `GF(2)` coprimality law `3 | 12`, and ternary `k = 3, n = 14` `noisy_mod3` phase transition) and `org_frontier/studies/pyphi2_arity_order_dyadic_triadic_tetradic_n12_16/` (dyadic/triadic/tetradic arity sweep confirming `gcd(k, n)` / `GF(2)` invertibility governs dissent resilience).
 - Updated `ci/run_pyphi2_campaign.py` `IGNORE_KEYS` for `time_s`, `t_exact_s`, `t_ub_s`, `t_dense_s`, `t_factored_s`: **22/22 PASS** (11/11 Round 31–37 studies at `0.00e+00` + 11/11 `--fast` sweep at `<= 1.11e-16`, 0 failures, 0 parity diffs).
 - Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **164** studies.
+### Round 38 (Dec 30, 2026, ~10:26 AM EST)
+- Added `org_frontier/studies/pyphi2_gf2_gf3_invertibility_and_institutional_rescue/` (confirming exact `GF(2)` & `GF(3)` nullity-coverage law across `n = 11..20` and rank-1 institutional rescue requiring `>= nu` unit tie-breakers for 100% coverage & `d = 1` survival) and `org_frontier/studies/pyphi2_pr187_analyze_compute_modes_and_edge_substrates/` (12/12 PASS, 0 bugs).
+- Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **166** studies.

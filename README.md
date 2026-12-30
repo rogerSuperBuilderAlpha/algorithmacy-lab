@@ -991,6 +991,7 @@ Multi-experiment batteries on one theme.
 - **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
 - **[pyphi2 federated platform n7](org_frontier/studies/pyphi2_federated_platform_n7)** — 7-Node Federated Platform Governance and Scalability under PyPhi 2.0 (n = 7)
 - **[pyphi2 full structure cooptation n5](org_frontier/studies/pyphi2_full_structure_cooptation_n5)** — Full Phi-Structure of 5-Node Möbius Cooptation under PyPhi 2.0 (n = 5)
+- **[GF(2) & GF(3) Invertibility Law and Institutional Symmetry-Breaking Rescue](org_frontier/studies/pyphi2_gf2_gf3_invertibility_and_institutional_rescue/README.md)**
 - **[pyphi2 hierarchical oversight n7](org_frontier/studies/pyphi2_hierarchical_oversight_n7)**
 - **[pyphi2 iit2026 federated noise asymmetry n7](org_frontier/studies/pyphi2_iit2026_federated_noise_asymmetry_n7)** — Study 30 — Federated Platform Noise Asymmetry under IIT 4.0 (2026) (n = 7)
 - **[pyphi2 iit2026 noise cooptation ranking n5](org_frontier/studies/pyphi2_iit2026_noise_cooptation_ranking_n5)** — Study 27 — IIT 4.0 (2026) Noise-Cooptation Ranking and Conjunctive Suppression (n = 5)
@@ -1018,6 +1019,7 @@ Multi-experiment batteries on one theme.
 - **[Fine-grained universality of the dissent-collapse phase transition (binary & ternary)](org_frontier/studies/pyphi2_phase_transition_universality_binary_ternary/README.md)**
 - **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
 - **[Positive-integration manifold at organizational scale: Hamming profiles & update rules (n = 16, 20)](org_frontier/studies/pyphi2_positive_manifold_hamming_mechanisms_n16_20/README.md)**
+- **[PR #187 `pyphi.analyze(..., compute=...)` Modes & Edge-Case Substrate Audit](org_frontier/studies/pyphi2_pr187_analyze_compute_modes_and_edge_substrates/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 27 Audit: Other Exact-Arithmetic Paths and `n=8..10` Memory](org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/README.md)**
 - **[PR #187 (404a74b81) Round 28 Hot-Path Regression Hunt & Lab End-to-End Audit](org_frontier/studies/pyphi2_pr187_hotpath_regression_and_lab_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) interfaces, caching, and mip_search audit](org_frontier/studies/pyphi2_pr187_interfaces_cache_upper_bound_audit/README.md)**

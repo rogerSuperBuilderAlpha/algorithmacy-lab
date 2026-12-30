@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 10:15 AM ET (refreshed through Round 37)
+Generated: Wednesday, December 30, 2026, 10:26 AM ET (refreshed through Round 38)
 
-Total studies indexed: 164 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 166 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -170,3 +170,5 @@ Total studies indexed: 164 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 162 | 162 | `pyphi2_pr187_perf_parallel_config_audit` | repo | 4-8 | IIT_4_0_2023+IIT_4_0_2026 | audit | confirmed (0 diffs) | pr187-only | n/a | n/a | n/a |
 | 163 | 163 | `pyphi2_pr187_under_tested_audit` | repo | 3-5 | IIT_4_0_2023+IIT_4_0_2026+IIT_3_0 | audit | confirmed (0 diffs) | pr187-only | n/a | n/a | n/a |
 | 164 | 164 | `pyphi2_pr187_upper_bound_n13_24_audit` | repo | 13-24 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1-H3) | confirmed (0 bound viol) | pr187-only | n/a | n/a | n/a |
+| 165 | 165 | `pyphi2_gf2_gf3_invertibility_and_institutional_rescue` | repo | 11-20 | IIT_4_0_2026 | 4 (H1-H4) | confirmed (nu=0 -> 100%) | pr187-only | n/a | n/a | n/a |
+| 166 | 166 | `pyphi2_pr187_analyze_compute_modes_and_edge_substrates` | repo | 3-14 | IIT_4_0_2026 | audit (12 cases) | confirmed (0 bugs) | pr187-only | n/a | n/a | n/a |

@@ -163,3 +163,5 @@ index,study_num,study_name,location,n,formalisms,hypotheses,outcome,main_vs_pr18
 162,162,pyphi2_pr187_perf_parallel_config_audit,repo,4-8,IIT_4_0_2023+IIT_4_0_2026,"audit",confirmed (0 diffs),pr187-only,n/a,n/a,n/a
 163,163,pyphi2_pr187_under_tested_audit,repo,3-5,IIT_4_0_2023+IIT_4_0_2026+IIT_3_0,"audit",confirmed (0 diffs),pr187-only,n/a,n/a,n/a
 164,164,pyphi2_pr187_upper_bound_n13_24_audit,repo,13-24,IIT_4_0_2023+IIT_4_0_2026,"3 (H1-H3)",confirmed (0 bound viol),pr187-only,n/a,n/a,n/a
+165,165,pyphi2_gf2_gf3_invertibility_and_institutional_rescue,repo,11-20,IIT_4_0_2026,"4 (H1-H4)",confirmed (nu=0 -> 100%),pr187-only,n/a,n/a,n/a
+166,166,pyphi2_pr187_analyze_compute_modes_and_edge_substrates,repo,3-14,IIT_4_0_2026,"audit (12 cases)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a
