@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 11:50 AM ET (refreshed through the parallel wave)
+Generated: Wednesday, December 30, 2026, 12:51 PM ET (refreshed through Wave 4)
 
-Total studies indexed: 229 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 233 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -235,3 +235,7 @@ Total studies indexed: 229 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 227 | 227 | `pyphi2_macro_asymmetric_grain_and_audit` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 7 grain profiles + 18 audits | confirmed (6 validation quirks logged) | pr187-only | n/a | n/a | n/a |
 | 228 | 228 | `pyphi2_tri_formalism_governance_benchmark` | repo | 4 | IIT_3_0+IIT_4_0_2023+IIT_4_0_2026 | 6 archs x 3 formalisms | confirmed (2023/2026 rho=0.948) | pr187-only | n/a | n/a | n/a |
 | 229 | 229 | `pyphi2_reciprocity_bifurcation_exponents` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 26w x 21r fine bifurcation | confirmed (sharp reciprocity onset) | pr187-only | n/a | n/a | n/a |
+| 230 | 230 | `pyphi2_upper_bound_exact_tightness_n13` | repo | 13 | IIT_4_0_2026 | UPPER_BOUND vs EXACT partition_score | confirmed (score bound 12/12; max gap +1.90%) | pr187-only | n/a | n/a | n/a |
+| 231 | 231 | `pyphi2_nonlinear_boolean_image_law` | repo | 4-5 | IIT_4_0_2026 | nonlinear degree-2 Boolean image membership | partial (98.86% precision; 61.57% recall) | pr187-only | n/a | n/a | n/a |
+| 232 | 232 | `pyphi2_iterated_prisoners_dilemma_strategies` | repo | 4-20 | IIT_4_0_2023+IIT_4_0_2026 | 4 IPD governance strategies | confirmed (Pavlov leads; d=1 survival) | pr187-only | n/a | n/a | n/a |
+| 233 | 233 | `pyphi2_small_world_rewiring_curve` | repo | 6, 16, 20 | IIT_4_0_2026 | Watts-Strogatz rewiring sweep | confirmed (interior d=1 small-world peak) | pr187-only | n/a | n/a | n/a |

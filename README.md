@@ -1028,6 +1028,7 @@ Multi-experiment batteries on one theme.
 - **[Institutional Memory and Staff Turnover / Churn Collapse (n = 6, 16, 20)](org_frontier/studies/pyphi2_institutional_memory_turnover/README.md)**
 - **[The 64-Bit Boundary Audit (n = 48, 63, 64, 65; 2^65 = 3.69e19 States)](org_frontier/studies/pyphi2_int64_boundary_n64_n65_audit/README.md)**
 - **[pyphi2 invariance and pr185 audit](org_frontier/studies/pyphi2_invariance_and_pr185_audit)** — This study verifies PyPhi 2.0 (`bffcf18e`) and cross-checks upstream PR #185 (`review/package-2.0`, `20f48af6`) on the lab's 28 published controls, state-relabeling…
+- **[Iterated Prisoner's Dilemma Governance Strategies (PyPhi 2.0)](org_frontier/studies/pyphi2_iterated_prisoners_dilemma_strategies/README.md)**
 - **[Liquid Democracy and Proxy Delegation Concentration (n = 6 exact; n = 16, 20 UPPER_BOUND)](org_frontier/studies/pyphi2_liquid_democracy_delegation/README.md)**
 - **[Multi-Agent AI Orchestration Topologies (PyPhi 2.0)](org_frontier/studies/pyphi2_llm_multiagent_orchestration/README.md)**
 - **[PyPhi 2.0 Study: Asymmetric Mixed-Grain Macro Governance and pyphi.macro Validation Audit](org_frontier/studies/pyphi2_macro_asymmetric_grain_and_audit/README.md)**
@@ -1052,6 +1053,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 multivalued triad cooptation n3](org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3)** — Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))
 - **[2D Noise-vs-Reciprocity Phase Diagram (n = 6 Mobius Platform)](org_frontier/studies/pyphi2_noise_reciprocity_phase_diagram/README.md)**
 - **[pyphi2 noise resonance cooptation n5](org_frontier/studies/pyphi2_noise_resonance_cooptation_n5)** — Stochastic Resonance and Noise Curves across Cooptation Regimes under PyPhi 2.0 (n = 5)
+- **[Beyond Linear Z/mZ: Nonlinear Degree-2 Boolean Maps (AND + XOR ANF)](org_frontier/studies/pyphi2_nonlinear_boolean_image_law/README.md)**
 - **[Non-Monotonicity and Integration Under Disagreement (n = 4, 5, 6)](org_frontier/studies/pyphi2_nonmonotone_disagreement_theorem/README.md)**
 - **[pyphi2 oracy literacy algorithmacy triad n6](org_frontier/studies/pyphi2_oracy_literacy_algorithmacy_triad_n6)** — Study 31 Findings: Oracy, Literacy, and Algorithmacy Triadic Coordination Architectures (n = 6)
 - **[Large-scale platform governance, federated oversight, and cooptation (n = 14..20)](org_frontier/studies/pyphi2_org_scale_governance_cooptation_n14_20/README.md)**
@@ -1114,6 +1116,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 robustness adv random ensemble n9 512states](org_frontier/studies/pyphi2_robustness_adv_random_ensemble_n9_512states)** — Study 144 Findings: Exhaustive 512-State Coverage on Nine-Unit Ising Governance Graphs
 - **[pyphi2 robustness adv random ensemble replication n5](org_frontier/studies/pyphi2_robustness_adv_random_ensemble_replication_n5)** — Study 130 Findings: 50-Graph Random Ensemble Replication (n=5 Ising)
 - **[pyphi2 robustness adv weak return threshold n5](org_frontier/studies/pyphi2_robustness_adv_weak_return_threshold_n5)** — Study 120 Findings: Minimum Return Coupling Threshold for Positive phi_s (n=5)
+- **[PyPhi 2.0 Study: Watts-Strogatz Small-World Rewiring Curve (n = 6, 16, 20)](org_frontier/studies/pyphi2_small_world_rewiring_curve/README.md)**
 - **[Smart-City Algorithmic Governance vs Participatory Budgeting (PyPhi 2.0)](org_frontier/studies/pyphi2_smart_city_participatory_governance/README.md)**
 - **[Smart Grid and Algorithmic Demand-Response Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_smart_grid_demand_response/README.md)**
 - **[Spectral and Cut-Capacity Predictors of IIT 4.0 phi_s (n = 4, 5; 100 Strongly Connected Graphs)](org_frontier/studies/pyphi2_spectral_and_cut_capacity_bounds/README.md)**
@@ -1125,6 +1128,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 triadic mediation cooptation n6](org_frontier/studies/pyphi2_triadic_mediation_cooptation_n6)** — Triadic Mediation vs Direct Dyadic Coordination across Four Cooptation Modes (n = 6)
 - **[Ultra-Scale n = 26, 28, 30, 32 (4.29 Billion States) Frontier](org_frontier/studies/pyphi2_ultra_scale_n26_to_n32/README.md)**
 - **[Ultra-Scale n = 32, 36, 40 (1.1 Trillion States) Deliberative Frontier and int32 Audit](org_frontier/studies/pyphi2_ultra_scale_n32_to_n40_trillion/README.md)**
+- **[PR #187 UPPER_BOUND vs EXACT Tightness Audit at n = 13](org_frontier/studies/pyphi2_upper_bound_exact_tightness_n13/README.md)**
 - **[Whistleblower Protection & Retaliation-Risk Threshold (n = 6 Micro/Macro/AC + n = 16..24 Scaling)](org_frontier/studies/pyphi2_whistleblower_protection_threshold/README.md)**
 - **[Workplace Bossware Surveillance vs Autonomous Team Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_workplace_bossware_vs_autonomy/README.md)**
 - **[PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit](org_frontier/studies/pyphi_4_0_invariant_audit/README.md)** — Inside `if partitions is None:`, line 352 checks `if partitions == "GENERAL":` instead of `if partition_scheme == "GENERAL":`. That branch can never execute
