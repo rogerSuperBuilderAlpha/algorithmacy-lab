@@ -976,6 +976,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 algorithmacy triadic full analyze n6](org_frontier/studies/pyphi2_algorithmacy_triadic_full_analyze_n6)** — Study 58 Findings: Full 6-Unit Phi-Structure Across Oracy, Literacy, and Algorithmacy (n=6)
 - **[pyphi2 algorithmacy triadic irreducibility n5](org_frontier/studies/pyphi2_algorithmacy_triadic_irreducibility_n5)** — Study 47 Findings: Full Phi-Structure Across Oracy, Literacy, and Algorithmacy (n=5)
 - **[pyphi2 algorithmacy triadic mediation n5](org_frontier/studies/pyphi2_algorithmacy_triadic_mediation_n5)** — Study 39 (Triadic Mediation and Algorithmacy, n=5)
+- **[Dyadic (k=2) vs Triadic (k=3) vs Tetradic (k=4) local update rules (n = 12, 16)](org_frontier/studies/pyphi2_arity_order_dyadic_triadic_tetradic_n12_16/README.md)**
 - **[pyphi2 background conditioning n6](org_frontier/studies/pyphi2_background_conditioning_n6)** — Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)
 - **[pyphi2 bipartite platform 2026 n4](org_frontier/studies/pyphi2_bipartite_platform_2026_n4)** — Two major results stand out:
 - **[pyphi2 coalition defection resilience n6](org_frontier/studies/pyphi2_coalition_defection_resilience_n6)** — Coalition Defection and Oversight Resilience (n = 6)
@@ -1014,6 +1015,7 @@ Multi-experiment batteries on one theme.
 - **[Large-scale platform governance, federated oversight, and cooptation (n = 14..20)](org_frontier/studies/pyphi2_org_scale_governance_cooptation_n14_20/README.md)**
 - **[Certified large-scale governance frontier (n = 26, 28, 30; up to 1.07 billion states)](org_frontier/studies/pyphi2_org_scale_n26_30_certified_frontier/README.md)**
 - **[pyphi2 oversight bandwidth bottleneck n7](org_frontier/studies/pyphi2_oversight_bandwidth_bottleneck_n7)** — Study 26 Findings: Oversight Bandwidth Bottleneck (n = 7)
+- **[Fine-grained universality of the dissent-collapse phase transition (binary & ternary)](org_frontier/studies/pyphi2_phase_transition_universality_binary_ternary/README.md)**
 - **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
 - **[Positive-integration manifold at organizational scale: Hamming profiles & update rules (n = 16, 20)](org_frontier/studies/pyphi2_positive_manifold_hamming_mechanisms_n16_20/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 27 Audit: Other Exact-Arithmetic Paths and `n=8..10` Memory](org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/README.md)**
