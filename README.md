@@ -1005,6 +1005,7 @@ Multi-experiment batteries on one theme.
 - **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
 - **[PyPhi 2.0 Study: Hoel Effective Information (EI) and Shannon Entropy vs IIT 4.0](org_frontier/studies/pyphi2_effective_information_vs_iit4/README.md)**
 - **[Epistemic Diversity vs Cognitive Homogeneity (n = 4, 5, 6)](org_frontier/studies/pyphi2_epistemic_diversity_vs_homogeneity/README.md)**
+- **[PyPhi 2.0 Study: Epistemic Echo Chambers, Inter-Bloc Polarization & Bridge Nodes (n = 6, 16, 20)](org_frontier/studies/pyphi2_epistemic_echo_chamber_polarization/README.md)**
 - **[Exact Image-Membership Theorem (GF(2), GF(3), and Nonlinear Perturbation)](org_frontier/studies/pyphi2_exact_image_membership_theorem_gf2_gf3/README.md)**
 - **[Hirschman's Exit-Voice-Loyalty as Ternary Governance (n = 4, 6)](org_frontier/studies/pyphi2_exit_voice_loyalty_ternary/README.md)**
 - **[Federalism, Subsidiarity, and Nested Complexes (n = 6, 16, 20)](org_frontier/studies/pyphi2_federalism_subsidiarity_complexes/README.md)**
@@ -1049,6 +1050,7 @@ Multi-experiment batteries on one theme.
 - **[Organizational Topology Gallery: Stark's Mobius Heterarchy vs Hierarchy, Flat Ring, and Hub-and-Spoke](org_frontier/studies/pyphi2_mobius_topology_gallery/README.md)**
 - **[pyphi2 modular condensation n6](org_frontier/studies/pyphi2_modular_condensation_n6)**
 - **[Multi-Speed Governance and Optimal Cadence (tau = 1, 2, 3, 4)](org_frontier/studies/pyphi2_multispeed_governance_timescale/README.md)**
+- **[Multistate Ternary Cooptation (q = 3)](org_frontier/studies/pyphi2_multistate_ternary_cooptation/README.md)**
 - **[pyphi2 multivalued cooptation n4](org_frontier/studies/pyphi2_multivalued_cooptation_n4)** — Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))
 - **[pyphi2 multivalued triad cooptation n3](org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3)** — Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))
 - **[2D Noise-vs-Reciprocity Phase Diagram (n = 6 Mobius Platform)](org_frontier/studies/pyphi2_noise_reciprocity_phase_diagram/README.md)**
@@ -1120,6 +1122,7 @@ Multi-experiment batteries on one theme.
 - **[Smart-City Algorithmic Governance vs Participatory Budgeting (PyPhi 2.0)](org_frontier/studies/pyphi2_smart_city_participatory_governance/README.md)**
 - **[Smart Grid and Algorithmic Demand-Response Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_smart_grid_demand_response/README.md)**
 - **[Spectral and Cut-Capacity Predictors of IIT 4.0 phi_s (n = 4, 5; 100 Strongly Connected Graphs)](org_frontier/studies/pyphi2_spectral_and_cut_capacity_bounds/README.md)**
+- **[Stochastic Noise and Temperature Phase Diagram (PyPhi 2.0)](org_frontier/studies/pyphi2_stochastic_noise_phase_diagram/README.md)**
 - **[Algorithmic Supply-Chain and Procurement Governance (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_supply_chain_algorithmic_procurement/README.md)**
 - **[pyphi2 ternary cooptation triad n4](org_frontier/studies/pyphi2_ternary_cooptation_triad_n4)** — Study 35 Findings: Ternary (3-State) Cooptation and Triadic Deliberation (n = 4, 81 States)
 - **[pyphi2 timescale cooptation n5](org_frontier/studies/pyphi2_timescale_cooptation_n5)** — Multi-Timescale Cooptation and Full Phi-Structure Persistence (n = 5)

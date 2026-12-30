@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 12:51 PM ET (refreshed through Wave 4)
+Generated: Wednesday, December 30, 2026, 1:24 PM ET (refreshed through Wave 5)
 
-Total studies indexed: 233 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 236 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -239,3 +239,6 @@ Total studies indexed: 233 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 231 | 231 | `pyphi2_nonlinear_boolean_image_law` | repo | 4-5 | IIT_4_0_2026 | nonlinear degree-2 Boolean image membership | partial (98.86% precision; 61.57% recall) | pr187-only | n/a | n/a | n/a |
 | 232 | 232 | `pyphi2_iterated_prisoners_dilemma_strategies` | repo | 4-20 | IIT_4_0_2023+IIT_4_0_2026 | 4 IPD governance strategies | confirmed (Pavlov leads; d=1 survival) | pr187-only | n/a | n/a | n/a |
 | 233 | 233 | `pyphi2_small_world_rewiring_curve` | repo | 6, 16, 20 | IIT_4_0_2026 | Watts-Strogatz rewiring sweep | confirmed (interior d=1 small-world peak) | pr187-only | n/a | n/a | n/a |
+| 234 | 234 | `pyphi2_epistemic_echo_chamber_polarization` | repo | 6, 16, 20 | IIT_4_0_2026 | echo-chamber bridge directionality | confirmed (reciprocal bridges unify blocs) | pr187-only | n/a | n/a | n/a |
+| 235 | 235 | `pyphi2_stochastic_noise_phase_diagram` | repo | 5, 16 | IIT_4_0_2023+IIT_4_0_2026 | noise sweep epsilon 0 to 0.5 | confirmed (interior phi_s peak under IIT_4_0_2026) | pr187-only | n/a | n/a | n/a |
+| 236 | 236 | `pyphi2_multistate_ternary_cooptation` | repo | 3-5 | IIT_4_0_2026 | ternary four-mode cooptation | partial (coercive collapse generalizes; reason is state-dependent) | pr187-only | n/a | n/a | n/a |

@@ -1,0 +1,3311 @@
+{
+  "study": "pyphi2_epistemic_echo_chamber_polarization",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "epsilon": 0.05,
+  "fan_in": 3,
+  "architectures": [
+    "isolated_chambers",
+    "one_way_propaganda_bridge",
+    "single_reciprocal_bridge",
+    "double_reciprocal_bridge",
+    "mobius_cross_woven"
+  ],
+  "mechanisms": [
+    "conformist_ising",
+    "deliberative_parity"
+  ],
+  "states": [
+    "consensus",
+    "polarized",
+    "dissent_1"
+  ],
+  "headlines": {
+    "n_evaluations": 90,
+    "n_large_evaluations": 60,
+    "large_certified_or_exhaustive": 60,
+    "large_specified_state_certified_values": [
+      "None"
+    ],
+    "all_certified_or_exhaustive": true,
+    "phi_s": {
+      "n6_conformist_ising_consensus": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.0
+      },
+      "n6_conformist_ising_polarized": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.06534037
+      },
+      "n6_conformist_ising_dissent_1": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.0
+      },
+      "n6_deliberative_parity_consensus": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.20777591,
+        "double_reciprocal_bridge": 0.44400349,
+        "mobius_cross_woven": 0.44400349
+      },
+      "n6_deliberative_parity_polarized": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.20777591,
+        "double_reciprocal_bridge": 0.44400349,
+        "mobius_cross_woven": 0.44400349
+      },
+      "n6_deliberative_parity_dissent_1": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.20777591,
+        "double_reciprocal_bridge": 0.44400349,
+        "mobius_cross_woven": 0.44400349
+      },
+      "n16_conformist_ising_consensus": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.0
+      },
+      "n16_conformist_ising_polarized": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.17127447
+      },
+      "n16_conformist_ising_dissent_1": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.0
+      },
+      "n16_deliberative_parity_consensus": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.40755704,
+        "double_reciprocal_bridge": 0.81511408,
+        "mobius_cross_woven": 1.1840093
+      },
+      "n16_deliberative_parity_polarized": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.40755704,
+        "double_reciprocal_bridge": 0.81511408,
+        "mobius_cross_woven": 1.1840093
+      },
+      "n16_deliberative_parity_dissent_1": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.40755704,
+        "double_reciprocal_bridge": 0.81511408,
+        "mobius_cross_woven": 1.1840093
+      },
+      "n20_conformist_ising_consensus": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.0
+      },
+      "n20_conformist_ising_polarized": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.21409308
+      },
+      "n20_conformist_ising_dissent_1": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.0,
+        "double_reciprocal_bridge": 0.0,
+        "mobius_cross_woven": 0.0
+      },
+      "n20_deliberative_parity_consensus": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.33195776,
+        "double_reciprocal_bridge": 0.66391551,
+        "mobius_cross_woven": 1.32783102
+      },
+      "n20_deliberative_parity_polarized": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.33195776,
+        "double_reciprocal_bridge": 0.66391551,
+        "mobius_cross_woven": 1.32783102
+      },
+      "n20_deliberative_parity_dissent_1": {
+        "isolated_chambers": 0.0,
+        "one_way_propaganda_bridge": 0.0,
+        "single_reciprocal_bridge": 0.33195776,
+        "double_reciprocal_bridge": 0.66391551,
+        "mobius_cross_woven": 1.32783102
+      }
+    },
+    "n6_complex_classification": {
+      "conformist_ising_consensus": {
+        "isolated_chambers": "no_complex",
+        "one_way_propaganda_bridge": "no_complex",
+        "single_reciprocal_bridge": "no_complex",
+        "double_reciprocal_bridge": "no_complex",
+        "mobius_cross_woven": "no_complex"
+      },
+      "conformist_ising_polarized": {
+        "isolated_chambers": "no_complex",
+        "one_way_propaganda_bridge": "single_chamber_only",
+        "single_reciprocal_bridge": "split_fragmented_chambers",
+        "double_reciprocal_bridge": "split_fragmented_chambers",
+        "mobius_cross_woven": "partial_bridge"
+      },
+      "conformist_ising_dissent_1": {
+        "isolated_chambers": "single_chamber_only",
+        "one_way_propaganda_bridge": "split_fragmented_chambers",
+        "single_reciprocal_bridge": "split_fragmented_chambers",
+        "double_reciprocal_bridge": "split_fragmented_chambers",
+        "mobius_cross_woven": "single_chamber_only"
+      },
+      "deliberative_parity_consensus": {
+        "isolated_chambers": "split_two_chambers",
+        "one_way_propaganda_bridge": "single_chamber_only",
+        "single_reciprocal_bridge": "unified_public_sphere",
+        "double_reciprocal_bridge": "unified_public_sphere",
+        "mobius_cross_woven": "unified_public_sphere"
+      },
+      "deliberative_parity_polarized": {
+        "isolated_chambers": "split_two_chambers",
+        "one_way_propaganda_bridge": "single_chamber_only",
+        "single_reciprocal_bridge": "unified_public_sphere",
+        "double_reciprocal_bridge": "unified_public_sphere",
+        "mobius_cross_woven": "unified_public_sphere"
+      },
+      "deliberative_parity_dissent_1": {
+        "isolated_chambers": "single_chamber_only",
+        "one_way_propaganda_bridge": "no_complex",
+        "single_reciprocal_bridge": "unified_public_sphere",
+        "double_reciprocal_bridge": "unified_public_sphere",
+        "mobius_cross_woven": "unified_public_sphere"
+      }
+    },
+    "n6_conformist_unified_count": 0,
+    "n6_deliberative_unified_count": 9,
+    "n6_deliberative_split_count": 2,
+    "n6_conformist_split_count": 5
+  },
+  "architecture_parents": [
+    {
+      "n": 6,
+      "architecture": "isolated_chambers",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 0
+    },
+    {
+      "n": 6,
+      "architecture": "one_way_propaganda_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 2
+    },
+    {
+      "n": 6,
+      "architecture": "single_reciprocal_bridge",
+      "parents": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 2
+    },
+    {
+      "n": 6,
+      "architecture": "double_reciprocal_bridge",
+      "parents": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 4
+    },
+    {
+      "n": 6,
+      "architecture": "mobius_cross_woven",
+      "parents": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 8
+    },
+    {
+      "n": 16,
+      "architecture": "isolated_chambers",
+      "parents": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          8,
+          9,
+          12
+        ],
+        [
+          9,
+          10,
+          13
+        ],
+        [
+          10,
+          11,
+          14
+        ],
+        [
+          11,
+          12,
+          15
+        ],
+        [
+          8,
+          12,
+          13
+        ],
+        [
+          9,
+          13,
+          14
+        ],
+        [
+          10,
+          14,
+          15
+        ],
+        [
+          8,
+          11,
+          15
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 0
+    },
+    {
+      "n": 16,
+      "architecture": "one_way_propaganda_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          9,
+          10,
+          13
+        ],
+        [
+          10,
+          11,
+          14
+        ],
+        [
+          11,
+          12,
+          15
+        ],
+        [
+          4,
+          12,
+          13
+        ],
+        [
+          9,
+          13,
+          14
+        ],
+        [
+          10,
+          14,
+          15
+        ],
+        [
+          8,
+          11,
+          15
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 2
+    },
+    {
+      "n": 16,
+      "architecture": "single_reciprocal_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          9,
+          10,
+          13
+        ],
+        [
+          10,
+          11,
+          14
+        ],
+        [
+          11,
+          12,
+          15
+        ],
+        [
+          8,
+          12,
+          13
+        ],
+        [
+          9,
+          13,
+          14
+        ],
+        [
+          10,
+          14,
+          15
+        ],
+        [
+          8,
+          11,
+          15
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 2
+    },
+    {
+      "n": 16,
+      "architecture": "double_reciprocal_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          4,
+          5,
+          12
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          9,
+          10,
+          13
+        ],
+        [
+          10,
+          11,
+          14
+        ],
+        [
+          11,
+          12,
+          15
+        ],
+        [
+          4,
+          12,
+          13
+        ],
+        [
+          9,
+          13,
+          14
+        ],
+        [
+          10,
+          14,
+          15
+        ],
+        [
+          8,
+          11,
+          15
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 4
+    },
+    {
+      "n": 16,
+      "architecture": "mobius_cross_woven",
+      "parents": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          4,
+          11
+        ],
+        [
+          4,
+          5,
+          12
+        ],
+        [
+          5,
+          6,
+          13
+        ],
+        [
+          6,
+          7,
+          14
+        ],
+        [
+          7,
+          8,
+          15
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          2,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          4,
+          12,
+          13
+        ],
+        [
+          5,
+          13,
+          14
+        ],
+        [
+          6,
+          14,
+          15
+        ],
+        [
+          0,
+          7,
+          15
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 18
+    },
+    {
+      "n": 20,
+      "architecture": "isolated_chambers",
+      "parents": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          9
+        ],
+        [
+          10,
+          11,
+          15
+        ],
+        [
+          11,
+          12,
+          16
+        ],
+        [
+          12,
+          13,
+          17
+        ],
+        [
+          13,
+          14,
+          18
+        ],
+        [
+          14,
+          15,
+          19
+        ],
+        [
+          10,
+          15,
+          16
+        ],
+        [
+          11,
+          16,
+          17
+        ],
+        [
+          12,
+          17,
+          18
+        ],
+        [
+          13,
+          18,
+          19
+        ],
+        [
+          10,
+          14,
+          19
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 0
+    },
+    {
+      "n": 20,
+      "architecture": "one_way_propaganda_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          9
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          11,
+          12,
+          16
+        ],
+        [
+          12,
+          13,
+          17
+        ],
+        [
+          13,
+          14,
+          18
+        ],
+        [
+          14,
+          15,
+          19
+        ],
+        [
+          5,
+          15,
+          16
+        ],
+        [
+          11,
+          16,
+          17
+        ],
+        [
+          12,
+          17,
+          18
+        ],
+        [
+          13,
+          18,
+          19
+        ],
+        [
+          10,
+          14,
+          19
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 2
+    },
+    {
+      "n": 20,
+      "architecture": "single_reciprocal_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          10
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          9
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          11,
+          12,
+          16
+        ],
+        [
+          12,
+          13,
+          17
+        ],
+        [
+          13,
+          14,
+          18
+        ],
+        [
+          14,
+          15,
+          19
+        ],
+        [
+          10,
+          15,
+          16
+        ],
+        [
+          11,
+          16,
+          17
+        ],
+        [
+          12,
+          17,
+          18
+        ],
+        [
+          13,
+          18,
+          19
+        ],
+        [
+          10,
+          14,
+          19
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 2
+    },
+    {
+      "n": 20,
+      "architecture": "double_reciprocal_bridge",
+      "parents": [
+        [
+          0,
+          1,
+          10
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          5,
+          6,
+          15
+        ],
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          9
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          11,
+          12,
+          16
+        ],
+        [
+          12,
+          13,
+          17
+        ],
+        [
+          13,
+          14,
+          18
+        ],
+        [
+          14,
+          15,
+          19
+        ],
+        [
+          5,
+          15,
+          16
+        ],
+        [
+          11,
+          16,
+          17
+        ],
+        [
+          12,
+          17,
+          18
+        ],
+        [
+          13,
+          18,
+          19
+        ],
+        [
+          10,
+          14,
+          19
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 4
+    },
+    {
+      "n": 20,
+      "architecture": "mobius_cross_woven",
+      "parents": [
+        [
+          0,
+          1,
+          10
+        ],
+        [
+          1,
+          2,
+          11
+        ],
+        [
+          2,
+          3,
+          12
+        ],
+        [
+          3,
+          4,
+          13
+        ],
+        [
+          4,
+          5,
+          14
+        ],
+        [
+          5,
+          6,
+          15
+        ],
+        [
+          6,
+          7,
+          16
+        ],
+        [
+          7,
+          8,
+          17
+        ],
+        [
+          8,
+          9,
+          18
+        ],
+        [
+          9,
+          10,
+          19
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          1,
+          11,
+          12
+        ],
+        [
+          2,
+          12,
+          13
+        ],
+        [
+          3,
+          13,
+          14
+        ],
+        [
+          4,
+          14,
+          15
+        ],
+        [
+          5,
+          15,
+          16
+        ],
+        [
+          6,
+          16,
+          17
+        ],
+        [
+          7,
+          17,
+          18
+        ],
+        [
+          8,
+          18,
+          19
+        ],
+        [
+          0,
+          9,
+          19
+        ]
+      ],
+      "fan_in": [
+        3
+      ],
+      "cross_bloc_links": 22
+    }
+  ],
+  "rows": [
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        1,
+        2
+      ],
+      "maximal_complex_phi": 0.14800116,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            1,
+            2
+          ],
+          "phi": 0.14800116
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 0,
+      "classification": "single_chamber_only"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        4
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            4
+          ],
+          "phi": 0.07400058
+        }
+      ],
+      "n_complexes": 2,
+      "n_cross_bloc_complexes": 0,
+      "classification": "single_chamber_only"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        1,
+        2
+      ],
+      "maximal_complex_phi": 0.11157945,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            1,
+            2
+          ],
+          "phi": 0.11157945
+        },
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07400058
+        }
+      ],
+      "n_complexes": 2,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_fragmented_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        3
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            0
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07400058
+        }
+      ],
+      "n_complexes": 2,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_fragmented_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        2
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            1
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            2
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07347871
+        }
+      ],
+      "n_complexes": 3,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_fragmented_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        4
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            0
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            1
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            4
+          ],
+          "phi": 0.07400058
+        }
+      ],
+      "n_complexes": 4,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_fragmented_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        3
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            2
+          ],
+          "phi": 0.06773074
+        },
+        {
+          "units": [
+            1
+          ],
+          "phi": 0.06652807
+        }
+      ],
+      "n_complexes": 3,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_fragmented_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "polarized",
+      "phi_s": 0.06534037,
+      "partition_score": 0.0358308154,
+      "null_partition": false,
+      "cut_connections": 16,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        2,
+        5
+      ],
+      "maximal_complex_phi": 0.14800116,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            2,
+            5
+          ],
+          "phi": 0.14800116
+        },
+        {
+          "units": [
+            1
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            4
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            0
+          ],
+          "phi": 0.00818417
+        },
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.00818417
+        }
+      ],
+      "n_complexes": 5,
+      "n_cross_bloc_complexes": 1,
+      "classification": "partial_bridge"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        5
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            3
+          ],
+          "phi": 0.07400058
+        },
+        {
+          "units": [
+            5
+          ],
+          "phi": 0.07400058
+        }
+      ],
+      "n_complexes": 2,
+      "n_cross_bloc_complexes": 0,
+      "classification": "single_chamber_only"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.22200174,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ],
+          "phi": 0.22200174
+        },
+        {
+          "units": [
+            3,
+            4,
+            5
+          ],
+          "phi": 0.22200174
+        }
+      ],
+      "n_complexes": 2,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_two_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.22200174,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ],
+          "phi": 0.22200174
+        },
+        {
+          "units": [
+            3,
+            4,
+            5
+          ],
+          "phi": 0.22200174
+        }
+      ],
+      "n_complexes": 2,
+      "n_cross_bloc_complexes": 0,
+      "classification": "split_two_chambers"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.22200174,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            3,
+            4,
+            5
+          ],
+          "phi": 0.22200174
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 0,
+      "classification": "single_chamber_only"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi": 0.22200174,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ],
+          "phi": 0.22200174
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 0,
+      "classification": "single_chamber_only"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi": 0.22200174,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2
+          ],
+          "phi": 0.22200174
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 0,
+      "classification": "single_chamber_only"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_spans_both_blocs": false,
+      "complexes": [],
+      "n_complexes": 0,
+      "n_cross_bloc_complexes": 0,
+      "classification": "no_complex"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.20777591,
+      "partition_score": 0.0122221124,
+      "null_partition": false,
+      "cut_connections": 17,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.20777591,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.20777591
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.20777591,
+      "partition_score": 0.0122221124,
+      "null_partition": false,
+      "cut_connections": 17,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.20777591,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.20777591
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.20777591,
+      "partition_score": 0.0122221124,
+      "null_partition": false,
+      "cut_connections": 17,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.20777591,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.20777591
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.44400349,
+      "partition_score": 0.0756327404,
+      "null_partition": false,
+      "cut_connections": 18,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.44400349,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.44400349
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.44400349,
+      "partition_score": 0.0756327404,
+      "null_partition": false,
+      "cut_connections": 18,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.44400349,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.44400349
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.44400349,
+      "partition_score": 0.0756327404,
+      "null_partition": false,
+      "cut_connections": 18,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.44400349,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.44400349
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "consensus",
+      "phi_s": 0.44400349,
+      "partition_score": 0.0972420948,
+      "null_partition": false,
+      "cut_connections": 21,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.44400349,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.44400349
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "polarized",
+      "phi_s": 0.44400349,
+      "partition_score": 0.0972420948,
+      "null_partition": false,
+      "cut_connections": 21,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.44400349,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.44400349
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "dissent_1",
+      "phi_s": 0.44400349,
+      "partition_score": 0.0972420948,
+      "null_partition": false,
+      "cut_connections": 21,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi": 0.44400349,
+      "maximal_complex_spans_both_blocs": true,
+      "complexes": [
+        {
+          "units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "phi": 0.44400349
+        }
+      ],
+      "n_complexes": 1,
+      "n_cross_bloc_complexes": 1,
+      "classification": "unified_public_sphere"
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 28,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 48,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 28,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 48,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "polarized",
+      "phi_s": 0.17127447,
+      "partition_score": 0.0026608661,
+      "null_partition": false,
+      "cut_connections": 129,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 28,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.40755704,
+      "partition_score": 0.0032091105,
+      "null_partition": false,
+      "cut_connections": 127,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.40755704,
+      "partition_score": 0.0032091105,
+      "null_partition": false,
+      "cut_connections": 127,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.40755704,
+      "partition_score": 0.0032091105,
+      "null_partition": false,
+      "cut_connections": 127,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.81511408,
+      "partition_score": 0.0063680787,
+      "null_partition": false,
+      "cut_connections": 128,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.81511408,
+      "partition_score": 0.0063680787,
+      "null_partition": false,
+      "cut_connections": 128,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.81511408,
+      "partition_score": 0.0063680787,
+      "null_partition": false,
+      "cut_connections": 128,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "consensus",
+      "phi_s": 1.1840093,
+      "partition_score": 0.0113210289,
+      "null_partition": false,
+      "cut_connections": 144,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "polarized",
+      "phi_s": 1.1840093,
+      "partition_score": 0.0113210289,
+      "null_partition": false,
+      "cut_connections": 144,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "dissent_1",
+      "phi_s": 1.1840093,
+      "partition_score": 0.0113210289,
+      "null_partition": false,
+      "cut_connections": 144,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "isolated_chambers",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 91,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "single_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "double_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "polarized",
+      "phi_s": 0.21409308,
+      "partition_score": 0.0013704935,
+      "null_partition": false,
+      "cut_connections": 204,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "conformist_ising",
+      "architecture": "mobius_cross_woven",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "isolated_chambers",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "consensus",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "polarized",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "one_way_propaganda_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.33195776,
+      "partition_score": 0.0016681294,
+      "null_partition": false,
+      "cut_connections": 199,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.33195776,
+      "partition_score": 0.0016681294,
+      "null_partition": false,
+      "cut_connections": 199,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "single_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.33195776,
+      "partition_score": 0.0016681294,
+      "null_partition": false,
+      "cut_connections": 199,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "consensus",
+      "phi_s": 0.66391551,
+      "partition_score": 0.0033195776,
+      "null_partition": false,
+      "cut_connections": 200,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "polarized",
+      "phi_s": 0.66391551,
+      "partition_score": 0.0033195776,
+      "null_partition": false,
+      "cut_connections": 200,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "double_reciprocal_bridge",
+      "state": "dissent_1",
+      "phi_s": 0.66391551,
+      "partition_score": 0.0033195776,
+      "null_partition": false,
+      "cut_connections": 200,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "consensus",
+      "phi_s": 1.32783102,
+      "partition_score": 0.0058238203,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "polarized",
+      "phi_s": 1.32783102,
+      "partition_score": 0.0058238203,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "mechanism": "deliberative_parity",
+      "architecture": "mobius_cross_woven",
+      "state": "dissent_1",
+      "phi_s": 1.32783102,
+      "partition_score": 0.0058238203,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    }
+  ]
+}
