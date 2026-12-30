@@ -157,7 +157,7 @@ Karsizadeh [Kasirzadeh] and Moruzzi succeed in pulling philosophy of creativity 
 
 Four items remain open for author review before publication. The accepted manuscript's first-author byline ("Atoosa Karsizadeh") conflicts with the page 1 corresponding-author note ("Atoosa Kasirzadeh") and page 11 reference ("Kasirzadeh, Atooza"), so Cambridge Core metadata should be rechecked once the issue is typeset. The reviewed file is an accepted manuscript without volume or issue numbers and should be checked against the final typeset version of record if one appears before publication. The numeracy study by Peters and colleagues remains verified from its PubMed abstract only and should not be cited beyond that abstract unless a full text is obtained (Peters et al., 2006). Finally, mapping the three adjectives of algorithmacy (opaque, cooptive, irreducible) one-to-one onto the three parallel conditions (phenomenological, cognitive, coordinative) remains an interpretive working reading rather than an established formal axiom.
 
-This review was drafted with AI assistance. [Roger to state his own review and changes]
+This review was drafted with AI assistance. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
 
 ## References
 
