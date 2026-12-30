@@ -1013,6 +1013,7 @@ Multi-experiment batteries on one theme.
 - **[Epistemic Diversity vs Cognitive Homogeneity (n = 4, 5, 6)](org_frontier/studies/pyphi2_epistemic_diversity_vs_homogeneity/README.md)**
 - **[PyPhi 2.0 Study: Epistemic Echo Chambers, Inter-Bloc Polarization & Bridge Nodes (n = 6, 16, 20)](org_frontier/studies/pyphi2_epistemic_echo_chamber_polarization/README.md)**
 - **[Exact Image-Membership Theorem (GF(2), GF(3), and Nonlinear Perturbation)](org_frontier/studies/pyphi2_exact_image_membership_theorem_gf2_gf3/README.md)**
+- **[PyPhi 2.0 Study: Exit, Voice, and Loyalty](org_frontier/studies/pyphi2_exit_voice_loyalty_hirschman_dynamics/README.md)**
 - **[Hirschman's Exit-Voice-Loyalty as Ternary Governance (n = 4, 6)](org_frontier/studies/pyphi2_exit_voice_loyalty_ternary/README.md)**
 - **[Federalism, Subsidiarity, and Nested Complexes (n = 6, 16, 20)](org_frontier/studies/pyphi2_federalism_subsidiarity_complexes/README.md)**
 - **[pyphi2 federated platform n7](org_frontier/studies/pyphi2_federated_platform_n7)** — 7-Node Federated Platform Governance and Scalability under PyPhi 2.0 (n = 7)
@@ -1026,12 +1027,14 @@ Multi-experiment batteries on one theme.
 - **[GF(5) Symmetric-Sum Tie Diagnosis and Unified GF(2, 3, 5) Algebraic Integration Proof](org_frontier/studies/pyphi2_gf5_tie_diagnosis_unified_gfp/README.md)**
 - **[Prime Field GF(7) and Composite Ring Z/4Z (Zero-Divisor) Extension of the Algebraic Integration Law](org_frontier/studies/pyphi2_gf7_and_z4_composite_ring_law/README.md)**
 - **[Clinical AI Triage and Insurer-Clinician-Patient Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_healthcare_clinical_ai_triage/README.md)**
+- **[Fast algorithmic feedback and slow human deliberation](org_frontier/studies/pyphi2_heterogeneous_timescales_fast_algo_vs_slow_delib/README.md)**
 - **[PyPhi 2.0 Study: Hierarchical Depth, Span of Control, and Matrix Links](org_frontier/studies/pyphi2_hierarchical_depth_vs_span_of_control/README.md)**
 - **[pyphi2 hierarchical oversight n7](org_frontier/studies/pyphi2_hierarchical_oversight_n7)**
 - **[pyphi2 iit2026 federated noise asymmetry n7](org_frontier/studies/pyphi2_iit2026_federated_noise_asymmetry_n7)** — Study 30 — Federated Platform Noise Asymmetry under IIT 4.0 (2026) (n = 7)
 - **[pyphi2 iit2026 noise cooptation ranking n5](org_frontier/studies/pyphi2_iit2026_noise_cooptation_ranking_n5)** — Study 27 — IIT 4.0 (2026) Noise-Cooptation Ranking and Conjunctive Suppression (n = 5)
 - **[pyphi2 iit2026 oversight rigidity collapse n6](org_frontier/studies/pyphi2_iit2026_oversight_rigidity_collapse_n6)** — Study 28 — Oversight Rigidity and Partial Determinism under IIT 4.0 (2026) (n = 6)
 - **[pyphi2 iit2026 temporal emergence n5](org_frontier/studies/pyphi2_iit2026_temporal_emergence_n5)** — Study 29 — Temporal Emergence via Timescale Differentiation under IIT 4.0 (2026) (n = 5)
+- **[PyPhi 2.0 Study: Incentive Misalignment and Goodhart Proxy Capture](org_frontier/studies/pyphi2_incentive_misalignment_goodhart_proxy_capture/README.md)**
 - **[PyPhi 2.0 Study: Information Cascades and Algorithmic Herding Collapse](org_frontier/studies/pyphi2_information_cascade_and_herding_collapse/README.md)**
 - **[Information Cascades and Sequential Herding Collapse (PyPhi 2.0)](org_frontier/studies/pyphi2_information_cascade_herding/README.md)**
 - **[Institutional Memory and Staff Turnover / Churn Collapse (n = 6, 16, 20)](org_frontier/studies/pyphi2_institutional_memory_turnover/README.md)**

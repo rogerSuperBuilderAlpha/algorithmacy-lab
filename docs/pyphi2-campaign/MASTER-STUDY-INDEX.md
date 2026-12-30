@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 3:36 PM ET (refreshed through Wave 11)
+Generated: Wednesday, December 30, 2026, 3:54 PM ET (refreshed through Wave 12)
 
-Total studies indexed: 252 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 255 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -258,3 +258,6 @@ Total studies indexed: 252 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 250 | 250 | `pyphi2_adaptive_rewiring_cooptation_trajectory` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | progressive link capture and controller accountability | partial (nonmonotonic decline under capture; losing controller feedback removes integration; 25 primary ties unresolved) | pr187-only | n/a | n/a | n/a |
 | 251 | 251 | `pyphi2_spatial_2d_lattice_vs_torus_vs_mobius` | repo | 6, 9, 16 | IIT_4_0_2023+IIT_4_0_2026 | spatial grids, tori, and Klein twist boundaries | partial (only 1D Mobius survives dissent at every size; reciprocal tori lead partition score at n=16; one primary tie unresolved) | pr187-only | n/a | n/a | n/a |
 | 252 | 252 | `pyphi2_causal_emergence_macro_vs_micro_gap` | repo | 4, 6 | IIT_4_0_2026 | causal emergence under pair coarse-graining | partial (no emergence under one-way coercion; coarse-graining integrates redundant deliberative pairs and some conformist systems) | pr187-only | n/a | n/a | n/a |
+| 253 | 253 | `pyphi2_heterogeneous_timescales_fast_algo_vs_slow_delib` | repo | 6, 16 | IIT_4_0_2023+IIT_4_0_2026 | fast algorithmic feedback and slow human deliberation | confirmed (tenfold speed mismatch separates fast units at consensus; only near-matched rates preserve unity under dissent) | pr187-only | n/a | n/a | n/a |
+| 254 | 254 | `pyphi2_exit_voice_loyalty_hirschman_dynamics` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | Hirschman exit, voice, loyalty, and counterpublic enclaves | confirmed (reciprocal voice integrates; loyalty and suppressed voice give zero; counterpublic enclaves preserve internal integration) | pr187-only | n/a | n/a | n/a |
+| 255 | 255 | `pyphi2_incentive_misalignment_goodhart_proxy_capture` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | Goodhart proxy capture and KPI bottlenecks | partial (peer backchannel restores integration with responsive KPI; captured KPI removes it; 4 dual-KPI ties unresolved) | pr187-only | n/a | n/a | n/a |
