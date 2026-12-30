@@ -1,0 +1,141 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 2.142,
+  "all_ok": true,
+  "compute_modes": [
+    {
+      "n": 3,
+      "full_phi": 0.1516187097,
+      "phi_diff_sia": 0.0,
+      "phi_diff_dense": 0.0,
+      "phi_diff_custom": 0.0,
+      "ces_len_match": true,
+      "dist_len_match": true,
+      "all_dist_ge_dist": true,
+      "n_distinctions": 7,
+      "n_all_distinctions": 7,
+      "invalid_mode_exc": "ValueError",
+      "ok": true
+    },
+    {
+      "n": 4,
+      "full_phi": 0.102701149,
+      "phi_diff_sia": 0.0,
+      "phi_diff_dense": 0.0,
+      "phi_diff_custom": 0.0,
+      "ces_len_match": true,
+      "dist_len_match": true,
+      "all_dist_ge_dist": true,
+      "n_distinctions": 15,
+      "n_all_distinctions": 15,
+      "invalid_mode_exc": "ValueError",
+      "ok": true
+    },
+    {
+      "n": 5,
+      "full_phi": 0.0690667608,
+      "phi_diff_sia": 0.0,
+      "phi_diff_dense": 0.0,
+      "phi_diff_custom": 0.0,
+      "ces_len_match": true,
+      "dist_len_match": true,
+      "all_dist_ge_dist": true,
+      "n_distinctions": 31,
+      "n_all_distinctions": 31,
+      "invalid_mode_exc": "ValueError",
+      "ok": true
+    }
+  ],
+  "edge_substrates": [
+    {
+      "case": "disconnected_2+2",
+      "n": 4,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "disconnected_3+3",
+      "n": 6,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "pure_self_loops_n4",
+      "n": 4,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "absorbing_det_n4",
+      "n": 4,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "absorbing_noisy_n4",
+      "n": 4,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "zero_weight_ising_n4",
+      "n": 4,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "zero_weight_ising_n14",
+      "n": 14,
+      "mode": "UPPER_BOUND",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": null,
+      "expected_zero": true,
+      "ok": true
+    },
+    {
+      "case": "extreme_beta50_ising_n4",
+      "n": 4,
+      "mode": "EXACT",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": 0.0,
+      "expected_zero": null,
+      "ok": true
+    },
+    {
+      "case": "extreme_beta50_ising_n14",
+      "n": 14,
+      "mode": "UPPER_BOUND",
+      "phi_factored": 0.0,
+      "finite": true,
+      "dense_diff": null,
+      "expected_zero": null,
+      "ok": true
+    }
+  ]
+}

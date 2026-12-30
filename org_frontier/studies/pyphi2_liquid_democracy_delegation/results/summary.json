@@ -1,0 +1,308 @@
+{
+  "study": "pyphi2_liquid_democracy_delegation",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "headlines": {
+    "super_delegate_capture_collapses_phi_and_macro": true,
+    "recall_restores_positive_phi_and_voter_macro": true,
+    "direct_deliberative_survives_dissent_n6": true,
+    "n6_summary_2026": {
+      "direct_deliberative": {
+        "phi_d0": 0.852018,
+        "phi_d1": 0.852018,
+        "macro_delegates_only": false,
+        "ac_asym": 0.0
+      },
+      "super_delegate_capture": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_delegates_only": true,
+        "ac_asym": 1.0
+      },
+      "competing_delegates_with_recall": {
+        "phi_d0": 0.160516,
+        "phi_d1": 0.0,
+        "macro_delegates_only": false,
+        "ac_asym": -0.1084
+      },
+      "delegation_cycle": {
+        "phi_d0": 0.716484,
+        "phi_d1": 0.842107,
+        "macro_delegates_only": false,
+        "ac_asym": 0.0
+      }
+    }
+  },
+  "part_a_n6": [
+    {
+      "architecture": "direct_deliberative",
+      "IIT_4_0_2023": {
+        "phi_s_d0": 0.852018,
+        "phi_s_d1": 0.852018,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.852018
+      },
+      "IIT_4_0_2026": {
+        "phi_s_d0": 0.852018,
+        "phi_s_d1": 0.852018,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.852018
+      },
+      "macro_win_phi": 0.922542,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "macro_delegates_only": false,
+      "macro_covers_voters": true,
+      "ac_delegate_to_voter_alpha": 0.0,
+      "ac_voter_to_delegate_alpha": 0.0,
+      "ac_asymmetry": 0.0
+    },
+    {
+      "architecture": "super_delegate_capture",
+      "IIT_4_0_2023": {
+        "phi_s_d0": 0.0,
+        "phi_s_d1": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi_s": 0.464184
+      },
+      "IIT_4_0_2026": {
+        "phi_s_d0": 0.0,
+        "phi_s_d1": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi_s": 0.250556
+      },
+      "macro_win_phi": 0.253196,
+      "macro_win_groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "macro_delegates_only": true,
+      "macro_covers_voters": false,
+      "ac_delegate_to_voter_alpha": 5.4399,
+      "ac_voter_to_delegate_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "architecture": "competing_delegates_with_recall",
+      "IIT_4_0_2023": {
+        "phi_s_d0": 0.160516,
+        "phi_s_d1": 0.0,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.160516
+      },
+      "IIT_4_0_2026": {
+        "phi_s_d0": 0.160516,
+        "phi_s_d1": 0.0,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.160516
+      },
+      "macro_win_phi": 0.160516,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "macro_delegates_only": false,
+      "macro_covers_voters": true,
+      "ac_delegate_to_voter_alpha": 3.5342,
+      "ac_voter_to_delegate_alpha": 4.3931,
+      "ac_asymmetry": -0.1084
+    },
+    {
+      "architecture": "delegation_cycle",
+      "IIT_4_0_2023": {
+        "phi_s_d0": 0.810259,
+        "phi_s_d1": 0.842107,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.810259
+      },
+      "IIT_4_0_2026": {
+        "phi_s_d0": 0.716484,
+        "phi_s_d1": 0.842107,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.716484
+      },
+      "macro_win_phi": 0.716484,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "macro_delegates_only": false,
+      "macro_covers_voters": true,
+      "ac_delegate_to_voter_alpha": 0.9085,
+      "ac_voter_to_delegate_alpha": 0.9085,
+      "ac_asymmetry": 0.0
+    }
+  ],
+  "part_b_large_n": [
+    {
+      "n": 16,
+      "architecture": "direct_deliberative",
+      "phi_s_d0": 0.313281,
+      "cert_d0": null,
+      "phi_s_d1": 0.310677,
+      "cert_d1": null,
+      "runtime_s": 0.338
+    },
+    {
+      "n": 16,
+      "architecture": "super_delegate_capture",
+      "phi_s_d0": 0.0,
+      "cert_d0": null,
+      "phi_s_d1": 0.0,
+      "cert_d1": null,
+      "runtime_s": 0.001
+    },
+    {
+      "n": 16,
+      "architecture": "competing_delegates_with_recall",
+      "phi_s_d0": 0.000343,
+      "cert_d0": null,
+      "phi_s_d1": 0.0,
+      "cert_d1": null,
+      "runtime_s": 0.2273
+    },
+    {
+      "n": 16,
+      "architecture": "delegation_cycle",
+      "phi_s_d0": 0.253052,
+      "cert_d0": null,
+      "phi_s_d1": 0.262801,
+      "cert_d1": null,
+      "runtime_s": 0.228
+    },
+    {
+      "n": 20,
+      "architecture": "direct_deliberative",
+      "phi_s_d0": 0.18402,
+      "cert_d0": null,
+      "phi_s_d1": 0.184816,
+      "cert_d1": null,
+      "runtime_s": 1.0706
+    },
+    {
+      "n": 20,
+      "architecture": "super_delegate_capture",
+      "phi_s_d0": 0.0,
+      "cert_d0": null,
+      "phi_s_d1": 0.0,
+      "cert_d1": null,
+      "runtime_s": 0.0048
+    },
+    {
+      "n": 20,
+      "architecture": "competing_delegates_with_recall",
+      "phi_s_d0": 5e-05,
+      "cert_d0": null,
+      "phi_s_d1": 0.0,
+      "cert_d1": null,
+      "runtime_s": 0.931
+    },
+    {
+      "n": 20,
+      "architecture": "delegation_cycle",
+      "phi_s_d0": 0.156219,
+      "cert_d0": null,
+      "phi_s_d1": 0.162309,
+      "cert_d1": null,
+      "runtime_s": 0.9137
+    }
+  ],
+  "elapsed_s": 8.743
+}

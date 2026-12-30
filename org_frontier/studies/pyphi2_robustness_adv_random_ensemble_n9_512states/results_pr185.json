@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 9.777,
+  "peak_mem_mb": 11.361,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "group": "oneway",
+      "pos": 0,
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "group": "reciprocal",
+      "pos": 2,
+      "mean": 0.00011100360222824094,
+      "max": 0.02841692217042968
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "group": "oneway",
+      "pos": 0,
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "group": "reciprocal",
+      "pos": 2,
+      "mean": 0.00011100360222824094,
+      "max": 0.02841692217042968
+    }
+  ]
+}

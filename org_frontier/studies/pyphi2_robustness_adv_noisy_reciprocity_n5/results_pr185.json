@@ -1,0 +1,487 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 0.3,
+  "peak_mem_mb": 1.316,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_none",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_none",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_none",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_none",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_pure_noise",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_pure_noise",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_pure_noise",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_pure_noise",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_clamped_bias",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_clamped_bias",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_clamped_bias",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_clamped_bias",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_redundant_self",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_redundant_self",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_redundant_self",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_redundant_self",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_effective_users",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5007336933516326
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_effective_users",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.5007336933516324
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_effective_users",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.5007336933516326
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "return_effective_users",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.5007336933516324
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_none",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_none",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_none",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_none",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_pure_noise",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_pure_noise",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_pure_noise",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_pure_noise",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_clamped_bias",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_clamped_bias",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_clamped_bias",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_clamped_bias",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_redundant_self",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_redundant_self",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_redundant_self",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_redundant_self",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_effective_users",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5007336933516326
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_effective_users",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.5007336933516324
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_effective_users",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.5007336933516326
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "return_effective_users",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.5007336933516324
+    }
+  ]
+}

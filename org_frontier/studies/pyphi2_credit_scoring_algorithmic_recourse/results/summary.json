@@ -1,0 +1,267 @@
+{
+  "study": "pyphi2_credit_scoring_algorithmic_recourse",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 7.709,
+  "part_a_n6_regimes": [
+    {
+      "regime": "blackbox_redlining",
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_applicant_dispute": 0.0,
+        "mc_phi": 0.115281,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.127255,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_lender_only": true,
+        "macro_includes_applicants": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_applicant_dispute": 0.0,
+        "mc_phi": 0.51264,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.726841,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_lender_only": true,
+        "macro_includes_applicants": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 5.862201,
+      "ac_total_effect_alpha": 6.975811,
+      "ac_top_down_alpha": 6.079673,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 1.0
+    },
+    {
+      "regime": "explanation_without_recourse",
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_applicant_dispute": 0.0,
+        "mc_phi": 0.115281,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.127255,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_lender_only": true,
+        "macro_includes_applicants": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_applicant_dispute": 0.0,
+        "mc_phi": 0.51264,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.726841,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_lender_only": true,
+        "macro_includes_applicants": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 5.8529,
+      "ac_total_effect_alpha": 7.395762,
+      "ac_top_down_alpha": 6.060946,
+      "ac_bottom_up_alpha": 0.543682,
+      "ac_asymmetry_index": 0.8354
+    },
+    {
+      "regime": "binding_contestation_retraining",
+      "iit4_2026": {
+        "phi_all1": 0.774987,
+        "phi_d1_applicant_dispute": 0.0,
+        "mc_phi": 0.774987,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_win_phi": 0.774987,
+        "macro_win_groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "macro_lender_only": false,
+        "macro_includes_applicants": true,
+        "macro_unifies_all_tiers": true
+      },
+      "iit4_2023": {
+        "phi_all1": 0.774987,
+        "phi_d1_applicant_dispute": 0.0,
+        "mc_phi": 0.774987,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_win_phi": 0.774987,
+        "macro_win_groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "macro_lender_only": false,
+        "macro_includes_applicants": true,
+        "macro_unifies_all_tiers": true
+      },
+      "ac_total_cause_alpha": 0.0,
+      "ac_total_effect_alpha": 0.0,
+      "ac_top_down_alpha": 0.0,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 0.0
+    }
+  ],
+  "part_b_large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "blackbox_redlining",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_applicant_dispute": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.0352
+    },
+    {
+      "n": 16,
+      "regime": "explanation_without_recourse",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_applicant_dispute": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.033
+    },
+    {
+      "n": 16,
+      "regime": "binding_contestation_retraining",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.11432,
+      "specified_state_certified_all1": false,
+      "phi_d1_applicant_dispute": 0.114309,
+      "specified_state_certified_d1": false,
+      "time_s": 0.1939
+    },
+    {
+      "n": 20,
+      "regime": "blackbox_redlining",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_applicant_dispute": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.6686
+    },
+    {
+      "n": 20,
+      "regime": "explanation_without_recourse",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_applicant_dispute": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.5209
+    },
+    {
+      "n": 20,
+      "regime": "binding_contestation_retraining",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.059062,
+      "specified_state_certified_all1": false,
+      "phi_d1_applicant_dispute": 0.059007,
+      "specified_state_certified_d1": false,
+      "time_s": 0.6416
+    }
+  ]
+}

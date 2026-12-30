@@ -1,0 +1,723 @@
+{
+  "study": "pyphi2_llm_multiagent_orchestration",
+  "patterns": [
+    "one_way_fanout_orchestrator",
+    "orchestrator_plus_critic_loop",
+    "flat_peer_swarm",
+    "mobius_heterarchical_team"
+  ],
+  "n6_exact": [
+    {
+      "pattern": "one_way_fanout_orchestrator",
+      "tiers": {
+        "orchestrators": [
+          0
+        ],
+        "critics": [
+          1
+        ],
+        "workers": [
+          2,
+          3
+        ],
+        "verifiers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.0,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.0,
+          "mc_phi": 0.763769,
+          "mc_units": [
+            0
+          ],
+          "macro": {
+            "win_phi": 0.763769,
+            "win_groups": [
+              [
+                0
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_workers_and_verifiers": true,
+            "control_only": true,
+            "tier_respecting_win_phi": 0.763769,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.0,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.0,
+          "mc_phi": 0.151603,
+          "mc_units": [
+            0
+          ],
+          "macro": {
+            "win_phi": 0.151603,
+            "win_groups": [
+              [
+                0
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_workers_and_verifiers": true,
+            "control_only": true,
+            "tier_respecting_win_phi": 0.151603,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.171043,
+        "total_effect_alpha": 7.672636,
+        "control_to_verifiers_alpha": 0.0,
+        "verifiers_to_control_alpha": 0.0,
+        "cv_asymmetry_index": 0.0,
+        "top_down_alpha": 7.421815,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 1.0
+      }
+    },
+    {
+      "pattern": "orchestrator_plus_critic_loop",
+      "tiers": {
+        "orchestrators": [
+          0
+        ],
+        "critics": [
+          1
+        ],
+        "workers": [
+          2,
+          3
+        ],
+        "verifiers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.0,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.0,
+          "mc_phi": 1.145468,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 1.145468,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_workers_and_verifiers": true,
+            "control_only": true,
+            "tier_respecting_win_phi": 1.145468,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.0,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.0,
+          "mc_phi": 0.206723,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.206723,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_workers_and_verifiers": true,
+            "control_only": true,
+            "tier_respecting_win_phi": 0.206723,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.174992,
+        "total_effect_alpha": 8.263271,
+        "control_to_verifiers_alpha": 0.0,
+        "verifiers_to_control_alpha": 0.0,
+        "cv_asymmetry_index": 0.0,
+        "top_down_alpha": 8.01245,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 1.0
+      }
+    },
+    {
+      "pattern": "flat_peer_swarm",
+      "tiers": {
+        "orchestrators": [
+          0
+        ],
+        "critics": [
+          1
+        ],
+        "workers": [
+          2,
+          3
+        ],
+        "verifiers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.250503,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.0,
+          "mc_phi": 0.250503,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.250503,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_workers_and_verifiers": false,
+            "control_only": false,
+            "tier_respecting_win_phi": 0.250503,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.250503,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.0,
+          "mc_phi": 0.250503,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.250503,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_workers_and_verifiers": false,
+            "control_only": false,
+            "tier_respecting_win_phi": 0.250503,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.017266,
+        "total_effect_alpha": 8.345046,
+        "control_to_verifiers_alpha": 1.247352,
+        "verifiers_to_control_alpha": 1.247352,
+        "cv_asymmetry_index": -0.0,
+        "top_down_alpha": 3.742056,
+        "bottom_up_alpha": 3.742056,
+        "td_asymmetry_index": -0.0
+      }
+    },
+    {
+      "pattern": "mobius_heterarchical_team",
+      "tiers": {
+        "orchestrators": [
+          0
+        ],
+        "critics": [
+          1
+        ],
+        "workers": [
+          2,
+          3
+        ],
+        "verifiers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.372129,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.361005,
+          "mc_phi": 0.372129,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.372129,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_workers_and_verifiers": false,
+            "control_only": false,
+            "tier_respecting_win_phi": 0.372129,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.372129,
+          "phi_d1_verifier": 0.0,
+          "phi_d1_worker": 0.361005,
+          "mc_phi": 0.372129,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.372129,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_workers_and_verifiers": false,
+            "control_only": false,
+            "tier_respecting_win_phi": 0.372129,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 7.340179,
+        "total_effect_alpha": 0.634068,
+        "control_to_verifiers_alpha": 0.0,
+        "verifiers_to_control_alpha": 0.0,
+        "cv_asymmetry_index": 0.0,
+        "top_down_alpha": 0.0,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 0.0
+      }
+    }
+  ],
+  "large_n_scaling": [
+    {
+      "n": 16,
+      "pattern": "one_way_fanout_orchestrator",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        2,
+        8,
+        4
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 16,
+      "pattern": "orchestrator_plus_critic_loop",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        2,
+        8,
+        4
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 16,
+      "pattern": "flat_peer_swarm",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        2,
+        8,
+        4
+      ],
+      "phi_d0": 0.020183,
+      "pscore_d0": 0.000158,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 16,
+      "pattern": "mobius_heterarchical_team",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        2,
+        8,
+        4
+      ],
+      "phi_d0": 0.344828,
+      "pscore_d0": 0.003448,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.205828,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.164734,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 20,
+      "pattern": "one_way_fanout_orchestrator",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        3,
+        10,
+        5
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 20,
+      "pattern": "orchestrator_plus_critic_loop",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        3,
+        10,
+        5
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 20,
+      "pattern": "flat_peer_swarm",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        3,
+        10,
+        5
+      ],
+      "phi_d0": 0.007385,
+      "pscore_d0": 3.7e-05,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 20,
+      "pattern": "mobius_heterarchical_team",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        2,
+        3,
+        10,
+        5
+      ],
+      "phi_d0": 0.36691,
+      "pscore_d0": 0.001522,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.112986,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.118872,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 24,
+      "pattern": "one_way_fanout_orchestrator",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        3,
+        3,
+        12,
+        6
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 24,
+      "pattern": "orchestrator_plus_critic_loop",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        3,
+        3,
+        12,
+        6
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": false,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": false
+    },
+    {
+      "n": 24,
+      "pattern": "flat_peer_swarm",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        3,
+        3,
+        12,
+        6
+      ],
+      "phi_d0": 0.002702,
+      "pscore_d0": 9e-06,
+      "certified_d0": true,
+      "phi_d1_verifier": 0.0,
+      "certified_d1_verifier": true,
+      "phi_d1_worker": 0.0,
+      "certified_d1_worker": true
+    },
+    {
+      "n": 24,
+      "pattern": "mobius_heterarchical_team",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        3,
+        3,
+        12,
+        6
+      ],
+      "phi_d0": 0.094157,
+      "pscore_d0": 0.000864,
+      "certified_d0": true,
+      "phi_d1_verifier": 0.039475,
+      "certified_d1_verifier": true,
+      "phi_d1_worker": 0.066574,
+      "certified_d1_worker": true
+    }
+  ]
+}

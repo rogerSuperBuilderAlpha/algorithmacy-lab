@@ -1,0 +1,1050 @@
+{
+  "study": "pyphi2_cross_domain_meta_analysis",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "n_domains": 24,
+    "n6_coercive_zero_phi_count": 24,
+    "n6_coercive_zero_phi_rate": 1.0,
+    "n6_coercive_macro_excludes_lower_count": 24,
+    "n6_coercive_macro_excludes_lower_rate": 1.0,
+    "n6_deliberative_positive_d0_count": 24,
+    "n6_deliberative_positive_d0_rate": 1.0,
+    "n6_nominal_zero_phi_count": 10,
+    "n6_delib_minus_nominal_mean_lift": 0.581582,
+    "n6_delib_minus_nominal_median_lift": 0.62474,
+    "n6_delib_over_nominal_median_ratio_when_pos": 15.4999,
+    "n6_d1_survival_rates": {
+      "coercive": 0.0,
+      "nominal_or_conformist": 0.0,
+      "deliberative": 0.375
+    },
+    "large_n_domains_covered": 23,
+    "large_n_coercive_zero_rate": 1.0,
+    "large_n_deliberative_positive_rate": 1.0,
+    "large_n_deliberative_d1_survival_rate": 0.5652,
+    "large_n_delib_minus_nominal_mean_lift": 0.124876,
+    "large_n_delib_minus_nominal_median_lift": 0.025968
+  },
+  "domains": [
+    {
+      "domain": "Four-Mode Cooptation (Mobius)",
+      "study": "pyphi2_cooptation_four_modes_mobius",
+      "coercive_id": "pure_threat",
+      "nominal_id": "pure_inspiration",
+      "deliberative_id": "pure_reason",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.070293,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.774987,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.002815,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.119297,
+        "phi_d1": 0.118413
+      }
+    },
+    {
+      "domain": "Gig Platform Management",
+      "study": "pyphi2_algorithmic_management_gig_platform",
+      "coercive_id": "opaque_deactivation_lock_in",
+      "nominal_id": "algorithmic_transparency_appeal",
+      "deliberative_id": "cooperative_cogoverned_dispatch",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.033055,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.639832,
+        "phi_d1": 0.281712,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.00023,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.018386,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Supply Chain Procurement",
+      "study": "pyphi2_supply_chain_algorithmic_procurement",
+      "coercive_id": "monopsony_squeeze",
+      "nominal_id": "collaborative_visibility",
+      "deliberative_id": "cooperative_risk_sharing",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.033055,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.62474,
+        "phi_d1": 0.298288,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.00023,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.019776,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Clinical AI Triage",
+      "study": "pyphi2_healthcare_clinical_ai_triage",
+      "coercive_id": "automated_prior_auth_lockin",
+      "nominal_id": "alert_fatigue_friction_override",
+      "deliberative_id": "shared_clinical_cogovernance",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.008017,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.62474,
+        "phi_d1": 0.298288,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.00038,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.019776,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Financial Clearinghouse",
+      "study": "pyphi2_financial_clearinghouse_contagion",
+      "coercive_id": "opaque_margin_cascade",
+      "nominal_id": "circuit_breaker_decoupled",
+      "deliberative_id": "multilateral_risk_clearing",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.62474,
+        "phi_d1": 0.298288,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.019776,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Recommender Ranking",
+      "study": "pyphi2_recommender_bridging_ranking",
+      "coercive_id": "engagement_echo_chamber",
+      "nominal_id": "chronological_unamplified",
+      "deliberative_id": "bridging_based_ranking",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.051632,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.62474,
+        "phi_d1": 0.298288,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.000265,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.019776,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Content Moderation & Appeals",
+      "study": "pyphi2_content_moderation_appeal_governance",
+      "coercive_id": "opaque_shadowbanning",
+      "nominal_id": "rubber_stamp_appeal_bot",
+      "deliberative_id": "deliberative_community_notes",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.756
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.774987,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 7e-06,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.058242,
+        "phi_d1": 0.05871
+      }
+    },
+    {
+      "domain": "Credit Scoring & Recourse",
+      "study": "pyphi2_credit_scoring_algorithmic_recourse",
+      "coercive_id": "blackbox_redlining",
+      "nominal_id": "explanation_without_recourse",
+      "deliberative_id": "binding_contestation_retraining",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.8354
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.774987,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.059062,
+        "phi_d1": 0.059007
+      }
+    },
+    {
+      "domain": "OSS Maintainer Bus-Factor",
+      "study": "pyphi2_oss_maintainer_bus_factor",
+      "coercive_id": "corporate_captured_oss",
+      "nominal_id": "bdfl_bottleneck",
+      "deliberative_id": "federated_rfc_governance",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.003868,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.736736,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.023669,
+        "phi_d1": 0.022238
+      }
+    },
+    {
+      "domain": "Academic Peer Review",
+      "study": "pyphi2_academic_peer_review_governance",
+      "coercive_id": "closed_editorial_gatekeeping",
+      "nominal_id": "blind_review_with_rebuttal",
+      "deliberative_id": "open_living_benchmark_review",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.076356,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.736736,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.000463,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.023669,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Smart City Governance",
+      "study": "pyphi2_smart_city_participatory_governance",
+      "coercive_id": "technocratic_sensor_control",
+      "nominal_id": "consultative_public_comment",
+      "deliberative_id": "participatory_budgeting_binding",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.003084,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.372129,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.000178,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.36691,
+        "phi_d1": 0.112986
+      }
+    },
+    {
+      "domain": "AI Human Oversight (HITL)",
+      "study": "pyphi2_ai_human_oversight_delegation",
+      "coercive_id": 0.0,
+      "nominal_id": 0.5,
+      "deliberative_id": 1.0,
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.774987,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": null,
+      "large_nominal": null,
+      "large_deliberative": null
+    },
+    {
+      "domain": "Whistleblower Protection",
+      "study": "pyphi2_whistleblower_protection_threshold",
+      "coercive_id": 0.0,
+      "nominal_id": 0.5,
+      "deliberative_id": 1.0,
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.774987,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.032785,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.058753,
+        "phi_d1": 0.05861
+      }
+    },
+    {
+      "domain": "Antitrust Breakup vs Interop",
+      "study": "pyphi2_platform_regulation_antitrust_split",
+      "coercive_id": "monopoly_capture",
+      "nominal_id": "horizontal_breakup",
+      "deliberative_id": "fiduciary_board_cogovernance",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.736736,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.023669,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Algorithmic Collusion Cartel",
+      "study": "pyphi2_algorithmic_collusion_cartel",
+      "coercive_id": "tacit_algo_collusion",
+      "nominal_id": "competitive_independent",
+      "deliberative_id": "consumer_responsive_co_market",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": -0.0391
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.774987,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.058729,
+        "phi_d1": 0.058948
+      }
+    },
+    {
+      "domain": "Federalism & Subsidiarity",
+      "study": "pyphi2_federalism_subsidiarity_complexes",
+      "coercive_id": "unitary_centralized",
+      "nominal_id": "subsidiarity_federalism",
+      "deliberative_id": "cross_cutting_mobius_federation",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.167557,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.912019,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.000377,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.000438,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Liquid Democracy Delegation",
+      "study": "pyphi2_liquid_democracy_delegation",
+      "coercive_id": "super_delegate_capture",
+      "nominal_id": "competing_delegates_with_recall",
+      "deliberative_id": "direct_deliberative",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 1.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.160516,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": -0.1084
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.852018,
+        "phi_d1": 0.852018,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 5e-05,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.18402,
+        "phi_d1": 0.184816
+      }
+    },
+    {
+      "domain": "Multi-Agent LLM Teams",
+      "study": "pyphi2_llm_multiagent_orchestration",
+      "coercive_id": "one_way_fanout_orchestrator",
+      "nominal_id": "orchestrator_plus_critic_loop",
+      "deliberative_id": "mobius_heterarchical_team",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.372129,
+        "phi_d1": 0.361005,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.36691,
+        "phi_d1": 0.112986
+      }
+    },
+    {
+      "domain": "Adaptive AI Tutoring",
+      "study": "pyphi2_adaptive_ai_tutoring_governance",
+      "coercive_id": "automated_drill_lms",
+      "nominal_id": "instructor_dashboard_only",
+      "deliberative_id": "socratic_adaptive_colearning",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.372129,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.36691,
+        "phi_d1": 0.112986
+      }
+    },
+    {
+      "domain": "DAO Plutocracy vs Bicameral",
+      "study": "pyphi2_dao_plutocracy_vs_bicameral",
+      "coercive_id": "whale_token_plutocracy",
+      "nominal_id": "passive_snapshot_signaling",
+      "deliberative_id": "bicameral_quadratic_crosscheck",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.003084,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.372129,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.000178,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.36691,
+        "phi_d1": 0.112986
+      }
+    },
+    {
+      "domain": "Smart Grid Demand Response",
+      "study": "pyphi2_smart_grid_demand_response",
+      "coercive_id": "unilateral_load_shedding",
+      "nominal_id": "price_broadcast_only",
+      "deliberative_id": "transactive_microgrid_cogov",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.62474,
+        "phi_d1": 0.298288,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.019776,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Workplace Bossware vs Autonomy",
+      "study": "pyphi2_workplace_bossware_vs_autonomy",
+      "coercive_id": "invasive_bossware_lockin",
+      "nominal_id": "kpi_dashboard_management",
+      "deliberative_id": "codetermined_autonomous_team",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.018051,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.62474,
+        "phi_d1": 0.298288,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.000341,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.019776,
+        "phi_d1": 0.0
+      }
+    },
+    {
+      "domain": "Information Cascade Herding",
+      "study": "pyphi2_information_cascade_herding",
+      "coercive_id": "sequential_herding_cascade",
+      "nominal_id": "conformist_majority_pool",
+      "deliberative_id": "deliberative_signal_crosscheck",
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.250503,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.372129,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.007385,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.36691,
+        "phi_d1": 0.112986
+      }
+    },
+    {
+      "domain": "Regulatory Capture (Revolving Door)",
+      "study": "pyphi2_regulatory_capture_revolving_door",
+      "coercive_id": 1.0,
+      "nominal_id": 0.5,
+      "deliberative_id": 0.0,
+      "n6_coercive": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": true,
+        "macro_unifies": false,
+        "ac_asymmetry": 0.0
+      },
+      "n6_nominal": {
+        "phi_d0": 0.408177,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "n6_deliberative": {
+        "phi_d0": 0.372129,
+        "phi_d1": 0.0,
+        "macro_excludes_lower": false,
+        "macro_unifies": true,
+        "ac_asymmetry": 0.0
+      },
+      "large_coercive": {
+        "n": 20,
+        "phi_d0": 0.0,
+        "phi_d1": 0.0
+      },
+      "large_nominal": {
+        "n": 20,
+        "phi_d0": 0.030219,
+        "phi_d1": 0.0
+      },
+      "large_deliberative": {
+        "n": 20,
+        "phi_d0": 0.36691,
+        "phi_d1": 0.112986
+      }
+    }
+  ]
+}

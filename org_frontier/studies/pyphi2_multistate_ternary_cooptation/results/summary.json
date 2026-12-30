@@ -1,0 +1,2501 @@
+{
+  "study": "pyphi2_multistate_ternary_cooptation",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "alphabet": 3,
+  "eps": 0.05,
+  "noise_split_per_non_target": 0.025,
+  "formalism": "IIT_4_0_2026",
+  "mip_search": "EXACT",
+  "n_values": [
+    3,
+    4,
+    5
+  ],
+  "headlines": {
+    "phi_s_table": {
+      "3": {
+        "threat": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "blackmail": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "inspiration": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "reason": {
+          "consensus": 0.17609468,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        }
+      },
+      "4": {
+        "threat": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "blackmail": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "inspiration": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "reason": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.29600233
+        }
+      },
+      "5": {
+        "threat": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "blackmail": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "inspiration": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        },
+        "reason": {
+          "consensus": 0.0,
+          "abstention_dissent": 0.0,
+          "polarized_dissent": 0.0
+        }
+      }
+    },
+    "oppose_consensus_phi_s": {
+      "3": {
+        "threat": 0.0,
+        "blackmail": 0.0,
+        "inspiration": 0.0,
+        "reason": 0.17609468
+      },
+      "4": {
+        "threat": 0.0,
+        "blackmail": 0.0,
+        "inspiration": 0.0,
+        "reason": 0.29600233
+      },
+      "5": {
+        "threat": 0.0,
+        "blackmail": 0.0,
+        "inspiration": 0.0,
+        "reason": 0.37000291
+      }
+    },
+    "all_states_scan": {
+      "3": {
+        "threat": {
+          "n_positive_phi_s": 0,
+          "n_states": 27,
+          "max_phi_s": 0.0
+        },
+        "blackmail": {
+          "n_positive_phi_s": 0,
+          "n_states": 27,
+          "max_phi_s": 0.0
+        },
+        "inspiration": {
+          "n_positive_phi_s": 6,
+          "n_states": 27,
+          "max_phi_s": 0.02383295
+        },
+        "reason": {
+          "n_positive_phi_s": 3,
+          "n_states": 27,
+          "max_phi_s": 0.17609468
+        }
+      },
+      "4": {
+        "threat": {
+          "n_positive_phi_s": 0,
+          "n_states": 81,
+          "max_phi_s": 0.0
+        },
+        "blackmail": {
+          "n_positive_phi_s": 0,
+          "n_states": 81,
+          "max_phi_s": 0.0
+        },
+        "inspiration": {
+          "n_positive_phi_s": 6,
+          "n_states": 81,
+          "max_phi_s": 0.04372538
+        },
+        "reason": {
+          "n_positive_phi_s": 27,
+          "n_states": 81,
+          "max_phi_s": 0.29600233
+        }
+      },
+      "5": {
+        "threat": {
+          "n_positive_phi_s": 0,
+          "n_states": 243,
+          "max_phi_s": 0.0
+        },
+        "blackmail": {
+          "n_positive_phi_s": 0,
+          "n_states": 243,
+          "max_phi_s": 0.0
+        },
+        "inspiration": {
+          "n_positive_phi_s": 0,
+          "n_states": 243,
+          "max_phi_s": 0.0
+        },
+        "reason": {
+          "n_positive_phi_s": 61,
+          "n_states": 243,
+          "max_phi_s": 0.37000291
+        }
+      }
+    },
+    "threat_blackmail_zero_every_state": true,
+    "reason_positive_on_some_state_every_n": true,
+    "reason_beats_inspiration_max_phi_every_n": true,
+    "support_consensus_in_reason_image": {
+      "3": true,
+      "4": false,
+      "5": false
+    },
+    "macro_complexes_supports_ternary": false
+  },
+  "rows": [
+    {
+      "n": 3,
+      "mode": "threat",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3
+      ],
+      "image_size": 3,
+      "n_total_states": 27,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 1.913885,
+        "n_distinctions": 1
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 1.913885,
+        "n_distinctions": 1
+      },
+      "all_states_scan": {
+        "n_states": 27,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 3,
+      "mode": "blackmail",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3
+      ],
+      "image_size": 9,
+      "n_total_states": 27,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          2
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 28.846427,
+        "n_distinctions": 6
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          2
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 2.811669,
+        "n_distinctions": 3
+      },
+      "all_states_scan": {
+        "n_states": 27,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 3,
+      "mode": "inspiration",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3
+      ],
+      "image_size": 9,
+      "n_total_states": 27,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 13.854292,
+        "n_distinctions": 6
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [
+          1,
+          2
+        ],
+        "mc_phi": 0.14800116,
+        "big_phi": 5.481056,
+        "n_distinctions": 3
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [
+          1,
+          2
+        ],
+        "mc_phi": 0.14800116,
+        "big_phi": 5.481056,
+        "n_distinctions": 3
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 13.854292,
+        "n_distinctions": 6
+      },
+      "all_states_scan": {
+        "n_states": 27,
+        "n_positive_phi_s": 6,
+        "max_phi_s": 0.02383295,
+        "max_phi_s_state": [
+          2,
+          0,
+          1
+        ],
+        "positive_states": [
+          {
+            "state": [
+              0,
+              1,
+              2
+            ],
+            "phi_s": 0.02383295
+          },
+          {
+            "state": [
+              0,
+              2,
+              1
+            ],
+            "phi_s": 0.02383295
+          },
+          {
+            "state": [
+              1,
+              0,
+              2
+            ],
+            "phi_s": 0.02383295
+          },
+          {
+            "state": [
+              1,
+              2,
+              0
+            ],
+            "phi_s": 0.02383295
+          },
+          {
+            "state": [
+              2,
+              0,
+              1
+            ],
+            "phi_s": 0.02383295
+          },
+          {
+            "state": [
+              2,
+              1,
+              0
+            ],
+            "phi_s": 0.02383295
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "mode": "reason",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3
+      ],
+      "image_size": 3,
+      "n_total_states": 27,
+      "gf3_rank": 1,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.17609468,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          0,
+          1,
+          2
+        ],
+        "mc_phi": 0.17609468,
+        "big_phi": 0.755453,
+        "n_distinctions": 1
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.17609468,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          0,
+          1,
+          2
+        ],
+        "mc_phi": 0.17609468,
+        "big_phi": 1.007271,
+        "n_distinctions": 1
+      },
+      "all_states_scan": {
+        "n_states": 27,
+        "n_positive_phi_s": 3,
+        "max_phi_s": 0.17609468,
+        "max_phi_s_state": [
+          0,
+          0,
+          0
+        ],
+        "positive_states": [
+          {
+            "state": [
+              0,
+              0,
+              0
+            ],
+            "phi_s": 0.17609468
+          },
+          {
+            "state": [
+              1,
+              1,
+              1
+            ],
+            "phi_s": 0.17609468
+          },
+          {
+            "state": [
+              2,
+              2,
+              2
+            ],
+            "phi_s": 0.17609468
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "mode": "threat",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 3,
+      "n_total_states": 81,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 1.794267,
+        "n_distinctions": 1
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 1.794267,
+        "n_distinctions": 1
+      },
+      "all_states_scan": {
+        "n_states": 81,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 4,
+      "mode": "blackmail",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 17,
+      "n_total_states": 81,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          3
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 550.399694,
+        "n_distinctions": 11
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          3
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 3.290574,
+        "n_distinctions": 4
+      },
+      "all_states_scan": {
+        "n_states": 81,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 4,
+      "mode": "inspiration",
+      "parents": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 45,
+      "n_total_states": 81,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 273.703057,
+        "n_distinctions": 14
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [
+          3
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 21.471183,
+        "n_distinctions": 7
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [
+          3
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 21.471183,
+        "n_distinctions": 7
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 273.703057,
+        "n_distinctions": 14
+      },
+      "all_states_scan": {
+        "n_states": 81,
+        "n_positive_phi_s": 6,
+        "max_phi_s": 0.04372538,
+        "max_phi_s_state": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "positive_states": [
+          {
+            "state": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "phi_s": 0.04372538
+          },
+          {
+            "state": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "phi_s": 0.04372538
+          },
+          {
+            "state": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "phi_s": 0.04372538
+          },
+          {
+            "state": [
+              1,
+              2,
+              1,
+              2
+            ],
+            "phi_s": 0.04372538
+          },
+          {
+            "state": [
+              2,
+              0,
+              2,
+              0
+            ],
+            "phi_s": 0.04372538
+          },
+          {
+            "state": [
+              2,
+              1,
+              2,
+              1
+            ],
+            "phi_s": 0.04372538
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "mode": "reason",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 27,
+      "n_total_states": 81,
+      "gf3_rank": 3,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 1.079551,
+        "n_distinctions": 1
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 1.079551,
+        "n_distinctions": 1
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.29600233,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mc_phi": 0.29600233,
+        "big_phi": 24.884195,
+        "n_distinctions": 5
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.29600233,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "mc_phi": 0.29600233,
+        "big_phi": 29.769436,
+        "n_distinctions": 5
+      },
+      "all_states_scan": {
+        "n_states": 81,
+        "n_positive_phi_s": 27,
+        "max_phi_s": 0.29600233,
+        "max_phi_s_state": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "positive_states": [
+          {
+            "state": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              0,
+              2,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              1,
+              0,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              1,
+              2,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              2,
+              0,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              2,
+              1,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              0,
+              2,
+              2,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              0,
+              0,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              0,
+              2,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              2,
+              0,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              2,
+              1,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              1,
+              2,
+              2,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              0,
+              0,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              0,
+              1,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              1,
+              0,
+              0
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              1,
+              2,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              2,
+              0,
+              2
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              2,
+              1,
+              1
+            ],
+            "phi_s": 0.29600233
+          },
+          {
+            "state": [
+              2,
+              2,
+              2,
+              0
+            ],
+            "phi_s": 0.29600233
+          }
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "mode": "threat",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 3,
+      "n_total_states": 243,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 1.722497,
+        "n_distinctions": 1
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 1.722497,
+        "n_distinctions": 1
+      },
+      "all_states_scan": {
+        "n_states": 243,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 5,
+      "mode": "blackmail",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 33,
+      "n_total_states": 243,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          4
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 246139.124687,
+        "n_distinctions": 20
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          4
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": false,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 0.0,
+        "n_distinctions": 0
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "not strongly connected",
+        "in_deterministic_image": true,
+        "mc_units": [
+          0
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 4.565479,
+        "n_distinctions": 5
+      },
+      "all_states_scan": {
+        "n_states": 243,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 5,
+      "mode": "inspiration",
+      "parents": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 123,
+      "n_total_states": 243,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 35339.163858,
+        "n_distinctions": 30
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          4
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 135.722861,
+        "n_distinctions": 13
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          4
+        ],
+        "mc_phi": 0.07400058,
+        "big_phi": 135.722861,
+        "n_distinctions": 13
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 35339.163858,
+        "n_distinctions": 30
+      },
+      "all_states_scan": {
+        "n_states": 243,
+        "n_positive_phi_s": 0,
+        "max_phi_s": 0.0,
+        "max_phi_s_state": null,
+        "positive_states": []
+      }
+    },
+    {
+      "n": 5,
+      "mode": "reason",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "alphabet_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "image_size": 81,
+      "n_total_states": 243,
+      "gf3_rank": 4,
+      "consensus": {
+        "state": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 1.80165,
+        "n_distinctions": 3
+      },
+      "abstention_dissent": {
+        "state": [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "NullSystemIrreducibilityAnalysis",
+        "why_phi_zero": "its tied specified states give different ?-structures",
+        "in_deterministic_image": true,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 285.847676,
+        "n_distinctions": 11
+      },
+      "polarized_dissent": {
+        "state": [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "phi_s": 0.0,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": false,
+        "mc_units": [],
+        "mc_phi": 0.0,
+        "big_phi": 1.80165,
+        "n_distinctions": 3
+      },
+      "oppose_consensus": {
+        "state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "phi_s": 0.37000291,
+        "sia_type": "SystemIrreducibilityAnalysis",
+        "why_phi_zero": null,
+        "in_deterministic_image": true,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mc_phi": 0.37000291,
+        "big_phi": 341.209994,
+        "n_distinctions": 11
+      },
+      "all_states_scan": {
+        "n_states": 243,
+        "n_positive_phi_s": 61,
+        "max_phi_s": 0.37000291,
+        "max_phi_s_state": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "positive_states": [
+          {
+            "state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              0,
+              1,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              0,
+              2,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              2,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              2,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              1,
+              2,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              0,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              1,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              1,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              1,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              2,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              0,
+              2,
+              2,
+              1,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              0,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              2,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              1,
+              0,
+              2,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              1,
+              2,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              1,
+              2,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              0,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              1,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              2,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              0,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              1,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              1,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              2,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              2,
+              1,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              0,
+              2,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              0,
+              1,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              0,
+              2,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              1,
+              0,
+              2
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              1,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              2,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              1,
+              2,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              2,
+              0,
+              1,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              2,
+              0,
+              2,
+              0
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              2,
+              1,
+              0,
+              1
+            ],
+            "phi_s": 0.37000291
+          },
+          {
+            "state": [
+              2,
+              2,
+              1,
+              1,
+              0
+            ],
+            "phi_s": 0.37000291
+          }
+        ]
+      }
+    }
+  ]
+}

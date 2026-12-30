@@ -1,0 +1,247 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.135,
+  "peak_mem_mb": 19.151,
+  "rows": [
+    {
+      "mode": "threat",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.02875607891410911,
+      "cg_phi": 0.06895196879058159,
+      "bb_phi": 0.04961443294006172
+    },
+    {
+      "mode": "inspiration",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.026606185774694292,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.026606185774694292,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "reason",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.08514378300564418,
+      "cg_phi": 0.13501943234624442,
+      "bb_phi": 0.07839275005770305
+    },
+    {
+      "mode": "reason",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.04946675704951098,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "reason",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.0,
+      "bb_phi": 0.0
+    },
+    {
+      "mode": "reason",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "cg_phi": 0.04946675704951098,
+      "bb_phi": 0.0
+    }
+  ]
+}

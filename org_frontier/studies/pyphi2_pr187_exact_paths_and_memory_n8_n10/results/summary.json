@@ -1,0 +1,45 @@
+{
+  "study": "pyphi2_pr187_exact_paths_and_memory_n8_n10",
+  "pyphi_version": "2.0.0rc5.dev1307+g7c18c4433",
+  "exact_paths": {
+    "asym_n5_ces_x3": {
+      "s": 0.9498,
+      "checksum": 4.81597638
+    },
+    "round03_n4_analyze_x8": {
+      "s": 0.046,
+      "checksum": 10.87356093
+    },
+    "det_n5_mc_x5": {
+      "s": 0.4748,
+      "checksum": 0.0
+    }
+  },
+  "memory_n8_n10": {
+    "sym_n8_mc": {
+      "dt_s": 0.3991,
+      "peak_tm_mb": 7.744,
+      "peak_rss_mb": 68.08,
+      "phi": 0.45356114
+    },
+    "sym_n10_mc": {
+      "dt_s": 0.5555,
+      "peak_tm_mb": 4.525,
+      "peak_rss_mb": 68.08,
+      "phi": 0.31382956
+    },
+    "asym_n8_sia": {
+      "dt_s": 0.0212,
+      "peak_tm_mb": 0.263,
+      "peak_rss_mb": 68.08,
+      "phi": 0.0
+    },
+    "asym_n10_sia": {
+      "dt_s": 0.0461,
+      "peak_tm_mb": 1.134,
+      "peak_rss_mb": 68.08,
+      "phi": 0.0
+    }
+  },
+  "elapsed_s": 2.5
+}

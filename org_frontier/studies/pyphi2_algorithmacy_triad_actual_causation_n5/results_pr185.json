@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 251.999,
+  "peak_mem_mb": 13.66,
+  "rows": [
+    {
+      "mode": "threat",
+      "alpha": 0.0,
+      "n_links": 6
+    },
+    {
+      "mode": "threat",
+      "alpha": 0.0,
+      "n_links": 8
+    },
+    {
+      "mode": "blackmail",
+      "alpha": 0.0,
+      "n_links": 6
+    },
+    {
+      "mode": "blackmail",
+      "alpha": 0.0,
+      "n_links": 10
+    },
+    {
+      "mode": "inspiration",
+      "alpha": 0.0,
+      "n_links": 15
+    },
+    {
+      "mode": "inspiration",
+      "alpha": 0.0,
+      "n_links": 14
+    },
+    {
+      "mode": "reason",
+      "alpha": 0.0,
+      "n_links": 27
+    },
+    {
+      "mode": "reason",
+      "alpha": 0.0,
+      "n_links": 20
+    }
+  ]
+}

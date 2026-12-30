@@ -1,0 +1,67 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 3.271,
+  "peak_mem_mb": 1.932,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "oneway",
+      "pos_phi": 0,
+      "mean_phi": 0.0,
+      "mean_big_phi": 2.364383022005575,
+      "max_big_phi": 3.8689903996454866,
+      "mean_dist": 1.3333333333333333,
+      "mean_rel": 1.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "recip_coop_add",
+      "pos_phi": 27,
+      "mean_phi": 0.45600928033514987,
+      "mean_big_phi": 1.9106125430348084,
+      "max_big_phi": 2.0061431701865486,
+      "mean_dist": 2.0,
+      "mean_rel": 1.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "mode": "recip_antag_sub",
+      "pos_phi": 27,
+      "mean_phi": 0.45600928033514987,
+      "mean_big_phi": 1.846925458266981,
+      "max_big_phi": 2.1494391109141593,
+      "mean_dist": 2.0,
+      "mean_rel": 0.6666666666666666
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "oneway",
+      "pos_phi": 0,
+      "mean_phi": 0.0,
+      "mean_big_phi": 2.364383022005575,
+      "max_big_phi": 3.8689903996454866,
+      "mean_dist": 1.3333333333333333,
+      "mean_rel": 1.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "recip_coop_add",
+      "pos_phi": 27,
+      "mean_phi": 2.0892548158085633,
+      "mean_big_phi": 1.9106125430348084,
+      "max_big_phi": 2.0061431701865486,
+      "mean_dist": 2.0,
+      "mean_rel": 1.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "mode": "recip_antag_sub",
+      "pos_phi": 27,
+      "mean_phi": 2.0892548158085633,
+      "mean_big_phi": 1.846925458266981,
+      "max_big_phi": 2.1494391109141593,
+      "mean_dist": 2.0,
+      "mean_rel": 0.6666666666666666
+    }
+  ]
+}

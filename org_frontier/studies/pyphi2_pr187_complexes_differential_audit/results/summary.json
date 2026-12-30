@@ -1,0 +1,37 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 7.422,
+  "n_substrates": 54,
+  "total_checks": 108,
+  "passed": 108,
+  "failed": 0,
+  "max_mc_phi_diff": 0.0,
+  "max_cx_phi_diff": 0.0,
+  "by_family": {
+    "asym_IIT_4_0_2023": {
+      "pass": 20,
+      "fail": 0
+    },
+    "sym_IIT_4_0_2023": {
+      "pass": 16,
+      "fail": 0
+    },
+    "mixed3222_IIT_4_0_2023": {
+      "pass": 18,
+      "fail": 0
+    },
+    "asym_IIT_4_0_2026": {
+      "pass": 20,
+      "fail": 0
+    },
+    "sym_IIT_4_0_2026": {
+      "pass": 16,
+      "fail": 0
+    },
+    "mixed3222_IIT_4_0_2026": {
+      "pass": 18,
+      "fail": 0
+    }
+  },
+  "failures": []
+}

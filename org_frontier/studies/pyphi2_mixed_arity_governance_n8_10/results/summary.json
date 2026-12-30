@@ -1,0 +1,279 @@
+{
+  "study": "pyphi2_mixed_arity_governance_n8_10",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "hypotheses": {
+    "H_B1_all_exact_and_positive": true,
+    "H_B2_unit_permutation_invariant": true,
+    "H_B3_cyclic_state_relabel_invariant": true
+  },
+  "invariance": {
+    "perm_max_diff": 0.0,
+    "relabel_max_diff": 0.0,
+    "perm_invariant": true,
+    "relabel_invariant": true
+  },
+  "elapsed_s": 0.27,
+  "rows": [
+    {
+      "n": 8,
+      "arch": "all_binary",
+      "alphabet": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.02382355373453455,
+          "normalized_phi": 0.0015882369156356366,
+          "mip_search": "EXACT",
+          "time_s": 0.0265
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.02382355373453455,
+          "normalized_phi": 0.0015882369156356366,
+          "mip_search": "EXACT",
+          "time_s": 0.009
+        }
+      }
+    },
+    {
+      "n": 8,
+      "arch": "ternary_auditor",
+      "alphabet": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.01657283575671281,
+          "normalized_phi": 0.0008014060045401676,
+          "mip_search": "EXACT",
+          "time_s": 0.0076
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.01657283575671281,
+          "normalized_phi": 0.0008014060045401676,
+          "mip_search": "EXACT",
+          "time_s": 0.0079
+        }
+      }
+    },
+    {
+      "n": 8,
+      "arch": "ternary_cohort_and_auditor",
+      "alphabet": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.00767693213190369,
+          "normalized_phi": 0.00040363374151389995,
+          "mip_search": "EXACT",
+          "time_s": 0.0078
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.00767693213190369,
+          "normalized_phi": 0.00040363374151389995,
+          "mip_search": "EXACT",
+          "time_s": 0.0076
+        }
+      }
+    },
+    {
+      "n": 9,
+      "arch": "all_binary",
+      "alphabet": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.016466580075173456,
+          "normalized_phi": 0.0008233290037586729,
+          "mip_search": "EXACT",
+          "time_s": 0.009
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.016466580075173456,
+          "normalized_phi": 0.0008233290037586729,
+          "mip_search": "EXACT",
+          "time_s": 0.0086
+        }
+      }
+    },
+    {
+      "n": 9,
+      "arch": "ternary_auditor",
+      "alphabet": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.010398702492796091,
+          "normalized_phi": 0.0004213463895576218,
+          "mip_search": "EXACT",
+          "time_s": 0.0079
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.010398702492796091,
+          "normalized_phi": 0.0004213463895576218,
+          "mip_search": "EXACT",
+          "time_s": 0.0083
+        }
+      }
+    },
+    {
+      "n": 9,
+      "arch": "ternary_cohort_and_auditor",
+      "alphabet": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.007054188118290734,
+          "normalized_phi": 0.00028194704204715114,
+          "mip_search": "EXACT",
+          "time_s": 0.0089
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.007054188118290734,
+          "normalized_phi": 0.00028194704204715114,
+          "mip_search": "EXACT",
+          "time_s": 0.0083
+        }
+      }
+    },
+    {
+      "n": 10,
+      "arch": "all_binary",
+      "alphabet": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.012758843893369872,
+          "normalized_phi": 0.0005103537557347949,
+          "mip_search": "EXACT",
+          "time_s": 0.0129
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.012758843893369872,
+          "normalized_phi": 0.0005103537557347949,
+          "mip_search": "EXACT",
+          "time_s": 0.0111
+        }
+      }
+    },
+    {
+      "n": 10,
+      "arch": "ternary_auditor",
+      "alphabet": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.008490615587972497,
+          "normalized_phi": 0.0002737182062797099,
+          "mip_search": "EXACT",
+          "time_s": 0.0108
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.008490615587972497,
+          "normalized_phi": 0.0002737182062797099,
+          "mip_search": "EXACT",
+          "time_s": 0.0106
+        }
+      }
+    },
+    {
+      "n": 10,
+      "arch": "ternary_cohort_and_auditor",
+      "alphabet": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "results": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0052624941897193855,
+          "normalized_phi": 0.00017058535358174364,
+          "mip_search": "EXACT",
+          "time_s": 0.0117
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0052624941897193855,
+          "normalized_phi": 0.00017058535358174364,
+          "mip_search": "EXACT",
+          "time_s": 0.0159
+        }
+      }
+    }
+  ]
+}

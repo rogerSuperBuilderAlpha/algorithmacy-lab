@@ -1,0 +1,1294 @@
+{
+  "study": "pyphi2_mobius_topology_gallery",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "fixed_params": {
+    "ising": {
+      "J_self": 0.5,
+      "J_total": 2.0,
+      "T": 1.0
+    },
+    "deliberative_parity": {
+      "eps": 0.12,
+      "self_blend": 0.1
+    }
+  },
+  "elapsed_s": 23.086,
+  "part_a_n6_by_dynamics": {
+    "ising": [
+      {
+        "topology": "strict_top_down_hierarchy",
+        "dynamics": "ising",
+        "directed_edge_count": 5,
+        "in_degrees": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.0,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.196729,
+            "mc_units": [
+              0
+            ],
+            "macro": {
+              "win_phi": 0.196729,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.0,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.196729,
+            "mc_units": [
+              0
+            ],
+            "macro": {
+              "win_phi": 0.196729,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 4.746982,
+          "total_effect_alpha": 5.049056,
+          "depth_top_down_alpha": 4.610782,
+          "depth_bottom_up_alpha": 0.0,
+          "depth_asymmetry_index": 1.0,
+          "half_top_down_alpha": 2.693711,
+          "half_bottom_up_alpha": 0.0,
+          "half_asymmetry_index": 1.0
+        }
+      },
+      {
+        "topology": "bidirectional_hierarchy",
+        "dynamics": "ising",
+        "directed_edge_count": 10,
+        "in_degrees": [
+          2,
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.020377,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.179965,
+            "mc_units": [
+              2,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.549063,
+              "win_groups": [
+                [
+                  2,
+                  5
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 2
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.020377,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.179965,
+            "mc_units": [
+              2,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.418496,
+              "win_groups": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  5
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 4
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 5.317117,
+          "total_effect_alpha": 6.386372,
+          "depth_top_down_alpha": 4.822836,
+          "depth_bottom_up_alpha": 5.362628,
+          "depth_asymmetry_index": -0.053,
+          "half_top_down_alpha": 3.799093,
+          "half_bottom_up_alpha": 1.563536,
+          "half_asymmetry_index": 0.4169
+        }
+      },
+      {
+        "topology": "hub_and_spoke_star",
+        "dynamics": "ising",
+        "directed_edge_count": 10,
+        "in_degrees": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.003868,
+            "phi_d1_by_unit": [
+              0.006958,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.00116,
+            "phi_d1_max": 0.006958,
+            "d1_positive_count": 1,
+            "mc_phi": 0.079177,
+            "mc_units": [
+              0
+            ],
+            "macro": {
+              "win_phi": 0.079177,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.003868,
+            "phi_d1_by_unit": [
+              0.006958,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.00116,
+            "phi_d1_max": 0.006958,
+            "d1_positive_count": 1,
+            "mc_phi": 0.079177,
+            "mc_units": [
+              0
+            ],
+            "macro": {
+              "win_phi": 0.079177,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 5.317117,
+          "total_effect_alpha": 6.114844,
+          "depth_top_down_alpha": 4.277003,
+          "depth_bottom_up_alpha": 1.837841,
+          "depth_asymmetry_index": 0.3989,
+          "half_top_down_alpha": 4.277003,
+          "half_bottom_up_alpha": 1.102704,
+          "half_asymmetry_index": 0.5901
+        }
+      },
+      {
+        "topology": "flat_peer_to_peer_ring",
+        "dynamics": "ising",
+        "directed_edge_count": 12,
+        "in_degrees": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.206404,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.206404,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.206404,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.206404,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.206404,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.206404,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 5.317117,
+          "total_effect_alpha": 6.862388,
+          "depth_top_down_alpha": 2.287463,
+          "depth_bottom_up_alpha": 3.431194,
+          "depth_asymmetry_index": -0.2,
+          "half_top_down_alpha": 2.287463,
+          "half_bottom_up_alpha": 2.287463,
+          "half_asymmetry_index": 0.0
+        }
+      },
+      {
+        "topology": "starks_mobius_heterarchy",
+        "dynamics": "ising",
+        "directed_edge_count": 24,
+        "in_degrees": [
+          5,
+          3,
+          5,
+          3,
+          5,
+          3
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.024411,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.079177,
+            "mc_units": [
+              4
+            ],
+            "macro": {
+              "win_phi": 0.079177,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.024411,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.079177,
+            "mc_units": [
+              4
+            ],
+            "macro": {
+              "win_phi": 0.079177,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 5.317117,
+          "total_effect_alpha": 7.922836,
+          "depth_top_down_alpha": 4.363628,
+          "depth_bottom_up_alpha": 6.200154,
+          "depth_asymmetry_index": -0.1739,
+          "half_top_down_alpha": 4.363628,
+          "half_bottom_up_alpha": 3.559209,
+          "half_asymmetry_index": 0.1015
+        }
+      }
+    ],
+    "deliberative_parity": [
+      {
+        "topology": "strict_top_down_hierarchy",
+        "dynamics": "deliberative_parity",
+        "directed_edge_count": 5,
+        "in_degrees": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.0,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.717706,
+            "mc_units": [
+              0
+            ],
+            "macro": {
+              "win_phi": 0.717706,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.0,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.184425,
+            "mc_units": [
+              0
+            ],
+            "macro": {
+              "win_phi": 0.184425,
+              "win_groups": [
+                [
+                  0
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 1
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 4.893453,
+          "total_effect_alpha": 5.103427,
+          "depth_top_down_alpha": 4.786392,
+          "depth_bottom_up_alpha": 0.0,
+          "depth_asymmetry_index": 1.0,
+          "half_top_down_alpha": 2.467033,
+          "half_bottom_up_alpha": 0.0,
+          "half_asymmetry_index": 1.0
+        }
+      },
+      {
+        "topology": "bidirectional_hierarchy",
+        "dynamics": "deliberative_parity",
+        "directed_edge_count": 10,
+        "in_degrees": [
+          2,
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.135704,
+            "phi_d1_by_unit": [
+              0.0,
+              0.131495,
+              0.131089,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.043764,
+            "phi_d1_max": 0.131495,
+            "d1_positive_count": 2,
+            "mc_phi": 0.306634,
+            "mc_units": [
+              0,
+              2,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.512539,
+              "win_groups": [
+                [
+                  0,
+                  2,
+                  5
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 3
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.135704,
+            "phi_d1_by_unit": [
+              0.0,
+              0.131495,
+              0.131089,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.043764,
+            "phi_d1_max": 0.131495,
+            "d1_positive_count": 2,
+            "mc_phi": 0.306634,
+            "mc_units": [
+              0,
+              2,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.326058,
+              "win_groups": [
+                [
+                  0,
+                  2,
+                  5
+                ]
+              ],
+              "covers_all_units": false,
+              "covered_count": 3
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 4.893453,
+          "total_effect_alpha": 2.889745,
+          "depth_top_down_alpha": 2.467033,
+          "depth_bottom_up_alpha": 0.0,
+          "depth_asymmetry_index": 1.0,
+          "half_top_down_alpha": 2.467033,
+          "half_bottom_up_alpha": 0.0,
+          "half_asymmetry_index": 1.0
+        }
+      },
+      {
+        "topology": "hub_and_spoke_star",
+        "dynamics": "deliberative_parity",
+        "directed_edge_count": 10,
+        "in_degrees": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.045239,
+            "phi_d1_by_unit": [
+              0.049509,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.008251,
+            "phi_d1_max": 0.049509,
+            "d1_positive_count": 1,
+            "mc_phi": 0.045239,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.045239,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.045239,
+            "phi_d1_by_unit": [
+              0.049509,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.008251,
+            "phi_d1_max": 0.049509,
+            "d1_positive_count": 1,
+            "mc_phi": 0.045239,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.045239,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 4.893453,
+          "total_effect_alpha": 4.393529,
+          "depth_top_down_alpha": 3.865139,
+          "depth_bottom_up_alpha": 0.0,
+          "depth_asymmetry_index": 1.0,
+          "half_top_down_alpha": 3.865139,
+          "half_bottom_up_alpha": 0.0,
+          "half_asymmetry_index": 1.0
+        }
+      },
+      {
+        "topology": "flat_peer_to_peer_ring",
+        "dynamics": "deliberative_parity",
+        "directed_edge_count": 12,
+        "in_degrees": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.369927,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.369927,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.369927,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.369927,
+            "phi_d1_by_unit": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phi_d1_mean": 0.0,
+            "phi_d1_max": 0.0,
+            "d1_positive_count": 0,
+            "mc_phi": 0.369927,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.369927,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 4.893453,
+          "total_effect_alpha": 0.634068,
+          "depth_top_down_alpha": 0.0,
+          "depth_bottom_up_alpha": 0.0,
+          "depth_asymmetry_index": 0.0,
+          "half_top_down_alpha": 0.0,
+          "half_bottom_up_alpha": 0.0,
+          "half_asymmetry_index": 0.0
+        }
+      },
+      {
+        "topology": "starks_mobius_heterarchy",
+        "dynamics": "deliberative_parity",
+        "directed_edge_count": 24,
+        "in_degrees": [
+          5,
+          3,
+          5,
+          3,
+          5,
+          3
+        ],
+        "formalisms": {
+          "IIT_4_0_2023": {
+            "phi_all1": 0.372129,
+            "phi_d1_by_unit": [
+              0.361005,
+              0.0,
+              0.361005,
+              0.0,
+              0.361005,
+              0.0
+            ],
+            "phi_d1_mean": 0.180503,
+            "phi_d1_max": 0.361005,
+            "d1_positive_count": 3,
+            "mc_phi": 0.372129,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.372129,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          },
+          "IIT_4_0_2026": {
+            "phi_all1": 0.372129,
+            "phi_d1_by_unit": [
+              0.361005,
+              0.0,
+              0.361005,
+              0.0,
+              0.361005,
+              0.0
+            ],
+            "phi_d1_mean": 0.180503,
+            "phi_d1_max": 0.361005,
+            "d1_positive_count": 3,
+            "mc_phi": 0.372129,
+            "mc_units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "macro": {
+              "win_phi": 0.372129,
+              "win_groups": [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ],
+              "covers_all_units": true,
+              "covered_count": 6
+            }
+          }
+        },
+        "actual_causation": {
+          "total_cause_alpha": 4.893453,
+          "total_effect_alpha": 0.634068,
+          "depth_top_down_alpha": 0.0,
+          "depth_bottom_up_alpha": 0.0,
+          "depth_asymmetry_index": 0.0,
+          "half_top_down_alpha": 0.0,
+          "half_bottom_up_alpha": 0.0,
+          "half_asymmetry_index": 0.0
+        }
+      }
+    ]
+  },
+  "part_b_large_n_scaling_by_dynamics": {
+    "ising": [
+      {
+        "n": 16,
+        "topology": "strict_top_down_hierarchy",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 1,
+        "directed_edge_count": 15,
+        "phi_all1": 0.0,
+        "pscore_all1": 0.0,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.0006
+      },
+      {
+        "n": 16,
+        "topology": "bidirectional_hierarchy",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 3,
+        "directed_edge_count": 30,
+        "phi_all1": 0.000739,
+        "pscore_all1": 1.2e-05,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.1018
+      },
+      {
+        "n": 16,
+        "topology": "hub_and_spoke_star",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 4,
+        "directed_edge_count": 30,
+        "phi_all1": 0.000511,
+        "pscore_all1": 4e-06,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.1073
+      },
+      {
+        "n": 16,
+        "topology": "flat_peer_to_peer_ring",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 2,
+        "directed_edge_count": 32,
+        "phi_all1": 0.014137,
+        "pscore_all1": 0.00011,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.0963
+      },
+      {
+        "n": 16,
+        "topology": "starks_mobius_heterarchy",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 5,
+        "directed_edge_count": 64,
+        "phi_all1": 0.002778,
+        "pscore_all1": 5e-05,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.9247
+      },
+      {
+        "n": 20,
+        "topology": "strict_top_down_hierarchy",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 1,
+        "directed_edge_count": 19,
+        "phi_all1": 0.0,
+        "pscore_all1": 0.0,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.0008
+      },
+      {
+        "n": 20,
+        "topology": "bidirectional_hierarchy",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 3,
+        "directed_edge_count": 38,
+        "phi_all1": 0.000194,
+        "pscore_all1": 2e-06,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.8065
+      },
+      {
+        "n": 20,
+        "topology": "hub_and_spoke_star",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 5,
+        "directed_edge_count": 38,
+        "phi_all1": 3.1e-05,
+        "pscore_all1": 0.0,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.4427
+      },
+      {
+        "n": 20,
+        "topology": "flat_peer_to_peer_ring",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 2,
+        "directed_edge_count": 40,
+        "phi_all1": 0.004841,
+        "pscore_all1": 2.4e-05,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.3526
+      },
+      {
+        "n": 20,
+        "topology": "starks_mobius_heterarchy",
+        "dynamics": "ising",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 5,
+        "directed_edge_count": 80,
+        "phi_all1": 0.00092,
+        "pscore_all1": 9e-06,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 2.573
+      }
+    ],
+    "deliberative_parity": [
+      {
+        "n": 16,
+        "topology": "strict_top_down_hierarchy",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 1,
+        "directed_edge_count": 15,
+        "phi_all1": 0.0,
+        "pscore_all1": 0.0,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.0006
+      },
+      {
+        "n": 16,
+        "topology": "bidirectional_hierarchy",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 3,
+        "directed_edge_count": 30,
+        "phi_all1": 0.014915,
+        "pscore_all1": 0.000117,
+        "certified_all1": false,
+        "phi_d1": 0.013927,
+        "certified_d1": false,
+        "time_s": 0.1637
+      },
+      {
+        "n": 16,
+        "topology": "hub_and_spoke_star",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 4,
+        "directed_edge_count": 30,
+        "phi_all1": 0.002087,
+        "pscore_all1": 2.2e-05,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.092
+      },
+      {
+        "n": 16,
+        "topology": "flat_peer_to_peer_ring",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 2,
+        "directed_edge_count": 32,
+        "phi_all1": 0.142389,
+        "pscore_all1": 0.00113,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.0794
+      },
+      {
+        "n": 16,
+        "topology": "starks_mobius_heterarchy",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 5,
+        "directed_edge_count": 64,
+        "phi_all1": 0.344828,
+        "pscore_all1": 0.003448,
+        "certified_all1": false,
+        "phi_d1": 0.205828,
+        "certified_d1": false,
+        "time_s": 0.577
+      },
+      {
+        "n": 20,
+        "topology": "strict_top_down_hierarchy",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 1,
+        "directed_edge_count": 19,
+        "phi_all1": 0.0,
+        "pscore_all1": 0.0,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.0007
+      },
+      {
+        "n": 20,
+        "topology": "bidirectional_hierarchy",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 3,
+        "directed_edge_count": 38,
+        "phi_all1": 0.006627,
+        "pscore_all1": 3.4e-05,
+        "certified_all1": false,
+        "phi_d1": 0.006336,
+        "certified_d1": false,
+        "time_s": 0.4162
+      },
+      {
+        "n": 20,
+        "topology": "hub_and_spoke_star",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 5,
+        "directed_edge_count": 38,
+        "phi_all1": 0.000157,
+        "pscore_all1": 1e-06,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.3179
+      },
+      {
+        "n": 20,
+        "topology": "flat_peer_to_peer_ring",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 2,
+        "directed_edge_count": 40,
+        "phi_all1": 0.084775,
+        "pscore_all1": 0.000442,
+        "certified_all1": false,
+        "phi_d1": 0.0,
+        "certified_d1": false,
+        "time_s": 0.2759
+      },
+      {
+        "n": 20,
+        "topology": "starks_mobius_heterarchy",
+        "dynamics": "deliberative_parity",
+        "formalism": "IIT_4_0_2026",
+        "max_in_degree": 5,
+        "directed_edge_count": 80,
+        "phi_all1": 0.36691,
+        "pscore_all1": 0.001522,
+        "certified_all1": false,
+        "phi_d1": 0.112986,
+        "certified_d1": false,
+        "time_s": 2.6026
+      }
+    ]
+  }
+}

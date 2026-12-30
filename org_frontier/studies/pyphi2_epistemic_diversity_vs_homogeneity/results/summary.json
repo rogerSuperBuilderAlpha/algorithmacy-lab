@@ -1,0 +1,1216 @@
+{
+  "study": "pyphi2_epistemic_diversity_vs_homogeneity",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "headlines": {
+    "homogeneous_disagreement_all_zero": true,
+    "summary_by_comp": {
+      "homogeneous_majority": {
+        "mean_phi_s_2026_all": 0.0,
+        "mean_phi_s_2026_disagreement": 0.0,
+        "frac_pos_2026_disagreement": 0.0,
+        "n4_mean_big_phi_2026_all": 946.285157,
+        "n4_mean_big_phi_2026_disagreement": 17.935731
+      },
+      "majority_plus_1_redteam": {
+        "mean_phi_s_2026_all": 0.0,
+        "mean_phi_s_2026_disagreement": 0.0,
+        "frac_pos_2026_disagreement": 0.0,
+        "n4_mean_big_phi_2026_all": 21.644248,
+        "n4_mean_big_phi_2026_disagreement": 6.469507
+      },
+      "majority_plus_parity_mix": {
+        "mean_phi_s_2026_all": 0.039455,
+        "mean_phi_s_2026_disagreement": 0.010127,
+        "frac_pos_2026_disagreement": 0.1111,
+        "n4_mean_big_phi_2026_all": 802.969927,
+        "n4_mean_big_phi_2026_disagreement": 8.702665
+      },
+      "full_epistemic_diversity": {
+        "mean_phi_s_2026_all": 0.023327,
+        "mean_phi_s_2026_disagreement": 0.036287,
+        "frac_pos_2026_disagreement": 0.5556,
+        "n4_mean_big_phi_2026_all": 10.601824,
+        "n4_mean_big_phi_2026_disagreement": 8.168791
+      }
+    }
+  },
+  "rows": [
+    {
+      "n": 4,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 4472.674824,
+        "n_distinctions": 14,
+        "sum_relation_phi": 4464.842536
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 4472.674824,
+        "n_distinctions": 14,
+        "sum_relation_phi": 4464.842536
+      }
+    },
+    {
+      "n": 4,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 38.269932,
+        "n_distinctions": 7,
+        "sum_relation_phi": 35.04803
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 38.269932,
+        "n_distinctions": 7,
+        "sum_relation_phi": 35.04803
+      }
+    },
+    {
+      "n": 4,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 1.736776,
+        "n_distinctions": 3,
+        "sum_relation_phi": 0.937259
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 1.736776,
+        "n_distinctions": 3,
+        "sum_relation_phi": 0.937259
+      }
+    },
+    {
+      "n": 4,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 13.800486,
+        "n_distinctions": 6,
+        "sum_relation_phi": 11.954967
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 13.800486,
+        "n_distinctions": 6,
+        "sum_relation_phi": 11.954967
+      }
+    },
+    {
+      "n": 4,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 4,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 204.943766,
+        "n_distinctions": 10,
+        "sum_relation_phi": 201.621417
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 204.943766,
+        "n_distinctions": 10,
+        "sum_relation_phi": 201.621417
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 61.351491,
+        "n_distinctions": 8,
+        "sum_relation_phi": 57.945245
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 61.351491,
+        "n_distinctions": 8,
+        "sum_relation_phi": 57.945245
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 3.871258,
+        "n_distinctions": 4,
+        "sum_relation_phi": 2.672836
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 3.871258,
+        "n_distinctions": 4,
+        "sum_relation_phi": 2.672836
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 1.736776,
+        "n_distinctions": 3,
+        "sum_relation_phi": 0.937259
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 1.736776,
+        "n_distinctions": 3,
+        "sum_relation_phi": 0.937259
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 13.800486,
+        "n_distinctions": 6,
+        "sum_relation_phi": 11.954967
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 13.800486,
+        "n_distinctions": 6,
+        "sum_relation_phi": 11.954967
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 4,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 27.461231,
+        "n_distinctions": 7,
+        "sum_relation_phi": 25.124912
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 27.461231,
+        "n_distinctions": 7,
+        "sum_relation_phi": 25.124912
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.475764,
+        "big_phi": 3841.621813,
+        "n_distinctions": 15,
+        "sum_relation_phi": 3835.085704
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.184486,
+        "big_phi": 3841.621813,
+        "n_distinctions": 15,
+        "sum_relation_phi": 3835.085704
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 18.261554,
+        "n_distinctions": 7,
+        "sum_relation_phi": 16.270085
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 18.261554,
+        "n_distinctions": 7,
+        "sum_relation_phi": 16.270085
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 2.368104,
+        "n_distinctions": 4,
+        "sum_relation_phi": 1.591182
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 2.368104,
+        "n_distinctions": 4,
+        "sum_relation_phi": 1.591182
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 5.478337,
+        "n_distinctions": 6,
+        "sum_relation_phi": 4.55959
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 5.478337,
+        "n_distinctions": 6,
+        "sum_relation_phi": 4.55959
+      }
+    },
+    {
+      "n": 4,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor"
+      ],
+      "weight": 4,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 147.119825,
+        "n_distinctions": 11,
+        "sum_relation_phi": 145.48986
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 147.119825,
+        "n_distinctions": 11,
+        "sum_relation_phi": 145.48986
+      }
+    },
+    {
+      "n": 4,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 16.4904,
+        "n_distinctions": 7,
+        "sum_relation_phi": 14.498931
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 16.4904,
+        "n_distinctions": 7,
+        "sum_relation_phi": 14.498931
+      }
+    },
+    {
+      "n": 4,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.240146,
+        "big_phi": 12.469942,
+        "n_distinctions": 8,
+        "sum_relation_phi": 11.563445
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.167063,
+        "big_phi": 12.469942,
+        "n_distinctions": 8,
+        "sum_relation_phi": 11.563445
+      }
+    },
+    {
+      "n": 4,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 0.781229,
+        "n_distinctions": 3,
+        "sum_relation_phi": 0.411796
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 0.781229,
+        "n_distinctions": 3,
+        "sum_relation_phi": 0.411796
+      }
+    },
+    {
+      "n": 4,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.041085,
+        "big_phi": 11.255201,
+        "n_distinctions": 7,
+        "sum_relation_phi": 10.264238
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.041085,
+        "big_phi": 11.255201,
+        "n_distinctions": 7,
+        "sum_relation_phi": 10.264238
+      }
+    },
+    {
+      "n": 4,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 4,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "big_phi": 12.012346,
+        "n_distinctions": 7,
+        "sum_relation_phi": 10.67899
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "big_phi": 12.012346,
+        "n_distinctions": 7,
+        "sum_relation_phi": 10.67899
+      }
+    },
+    {
+      "n": 5,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 5,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 5,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.229835
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.138369
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.091145
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.091145
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 5,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.229835
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.138369
+      }
+    },
+    {
+      "n": 5,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 0,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 1,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 2,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.065978
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.065978
+      }
+    },
+    {
+      "n": 5,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 3,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.042415
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.042415
+      }
+    },
+    {
+      "n": 5,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti"
+      ],
+      "weight": 5,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 6,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 5,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "homogeneous_majority",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 6,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 5,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "majority_plus_1_redteam",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "maj",
+        "anti"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 6,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 5,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "majority_plus_parity_mix",
+      "rules": [
+        "maj",
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "xor"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti",
+        "anti"
+      ],
+      "weight": 6,
+      "disagreement": false,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti",
+        "anti"
+      ],
+      "weight": 5,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.0
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0
+      }
+    },
+    {
+      "n": 6,
+      "comp": "full_epistemic_diversity",
+      "rules": [
+        "maj",
+        "maj",
+        "xor",
+        "xor",
+        "anti",
+        "anti"
+      ],
+      "weight": 4,
+      "disagreement": true,
+      "IIT_4_0_2023": {
+        "phi_s": 0.01004
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.01004
+      }
+    }
+  ],
+  "elapsed_s": 7.366
+}

@@ -1,0 +1,492 @@
+{
+  "study": "pyphi2_whistleblower_protection_threshold",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 15.953,
+  "part_a_n6_sweep": [
+    {
+      "p_protect": 0.0,
+      "retaliation_risk": 1.0,
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.140193,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.152149,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_exec_only": true,
+        "macro_includes_workers": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.503753,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.705907,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_exec_only": true,
+        "macro_includes_workers": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 5.825052,
+      "ac_total_effect_alpha": 6.92084,
+      "ac_top_down_alpha": 6.033253,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 1.0
+    },
+    {
+      "p_protect": 0.25,
+      "retaliation_risk": 0.75,
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.188902,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.285062,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_exec_only": true,
+        "macro_includes_workers": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.188902,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.392719,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_exec_only": true,
+        "macro_includes_workers": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 4.802157,
+      "ac_total_effect_alpha": 5.495165,
+      "ac_top_down_alpha": 4.76433,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 1.0
+    },
+    {
+      "p_protect": 0.5,
+      "retaliation_risk": 0.5,
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.096022,
+        "mc_units": [
+          1
+        ],
+        "macro_win_phi": 0.096022,
+        "macro_win_groups": [
+          [
+            0
+          ]
+        ],
+        "macro_exec_only": true,
+        "macro_includes_workers": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.096022,
+        "mc_units": [
+          1
+        ],
+        "macro_win_phi": 0.096022,
+        "macro_win_groups": [
+          [
+            0
+          ]
+        ],
+        "macro_exec_only": true,
+        "macro_includes_workers": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 3.552544,
+      "ac_total_effect_alpha": 3.903797,
+      "ac_top_down_alpha": 3.362187,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 1.0
+    },
+    {
+      "p_protect": 0.75,
+      "retaliation_risk": 0.25,
+      "iit4_2026": {
+        "phi_all1": 0.102393,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.110306,
+        "mc_units": [
+          1
+        ],
+        "macro_win_phi": 0.281513,
+        "macro_win_groups": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "macro_exec_only": false,
+        "macro_includes_workers": true,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.102393,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.110306,
+        "mc_units": [
+          1
+        ],
+        "macro_win_phi": 0.282155,
+        "macro_win_groups": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "macro_exec_only": false,
+        "macro_includes_workers": true,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 1.992666,
+      "ac_total_effect_alpha": 2.097501,
+      "ac_top_down_alpha": 1.791576,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 1.0
+    },
+    {
+      "p_protect": 1.0,
+      "retaliation_risk": 0.0,
+      "iit4_2026": {
+        "phi_all1": 0.774987,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.774987,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_win_phi": 0.774987,
+        "macro_win_groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "macro_exec_only": false,
+        "macro_includes_workers": true,
+        "macro_unifies_all_tiers": true
+      },
+      "iit4_2023": {
+        "phi_all1": 0.774987,
+        "phi_d1_whistleblower": 0.0,
+        "mc_phi": 0.774987,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_win_phi": 0.774987,
+        "macro_win_groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "macro_exec_only": false,
+        "macro_includes_workers": true,
+        "macro_unifies_all_tiers": true
+      },
+      "ac_total_cause_alpha": 0.0,
+      "ac_total_effect_alpha": 0.0,
+      "ac_top_down_alpha": 0.0,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 0.0
+    }
+  ],
+  "part_b_large_n_scaling": [
+    {
+      "n": 16,
+      "p_protect": 0.0,
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.2356
+    },
+    {
+      "n": 16,
+      "p_protect": 0.25,
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.00631,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.216
+    },
+    {
+      "n": 16,
+      "p_protect": 0.5,
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.073804,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.2226
+    },
+    {
+      "n": 16,
+      "p_protect": 0.75,
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.162167,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.2258
+    },
+    {
+      "n": 16,
+      "p_protect": 1.0,
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.112488,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.113471,
+      "specified_state_certified_d1": false,
+      "time_s": 0.3096
+    },
+    {
+      "n": 20,
+      "p_protect": 0.0,
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.9484
+    },
+    {
+      "n": 20,
+      "p_protect": 0.25,
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.001322,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.8515
+    },
+    {
+      "n": 20,
+      "p_protect": 0.5,
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.032785,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.6971
+    },
+    {
+      "n": 20,
+      "p_protect": 0.75,
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.077568,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.6718
+    },
+    {
+      "n": 20,
+      "p_protect": 1.0,
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.058753,
+      "specified_state_certified_all1": false,
+      "phi_d1_whistleblower": 0.05861,
+      "specified_state_certified_d1": false,
+      "time_s": 0.7
+    },
+    {
+      "n": 24,
+      "p_protect": 0.0,
+      "tier_sizes": [
+        8,
+        8,
+        8
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": true,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": true,
+      "time_s": 0.0319
+    },
+    {
+      "n": 24,
+      "p_protect": 0.25,
+      "tier_sizes": [
+        8,
+        8,
+        8
+      ],
+      "phi_all1": 0.005339,
+      "specified_state_certified_all1": true,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": true,
+      "time_s": 0.169
+    },
+    {
+      "n": 24,
+      "p_protect": 0.5,
+      "tier_sizes": [
+        8,
+        8,
+        8
+      ],
+      "phi_all1": 0.0176,
+      "specified_state_certified_all1": true,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": true,
+      "time_s": 0.1364
+    },
+    {
+      "n": 24,
+      "p_protect": 0.75,
+      "tier_sizes": [
+        8,
+        8,
+        8
+      ],
+      "phi_all1": 0.044966,
+      "specified_state_certified_all1": true,
+      "phi_d1_whistleblower": 0.0,
+      "specified_state_certified_d1": true,
+      "time_s": 0.1721
+    },
+    {
+      "n": 24,
+      "p_protect": 1.0,
+      "tier_sizes": [
+        8,
+        8,
+        8
+      ],
+      "phi_all1": 0.061345,
+      "specified_state_certified_all1": true,
+      "phi_d1_whistleblower": 0.030206,
+      "specified_state_certified_d1": true,
+      "time_s": 0.3856
+    }
+  ]
+}

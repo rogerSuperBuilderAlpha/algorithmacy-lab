@@ -1,0 +1,347 @@
+{
+  "study": "pyphi2_mobius_cooptation_n6",
+  "pr185": {
+    "pyphi_version": "2.0.0rc5.dev1306+g20f48af6b",
+    "elapsed_s": 548.359,
+    "peak_memory_mb": 20.191,
+    "n_evaluations": 320,
+    "n_invariance": 16,
+    "n_invariance_failures": 0,
+    "max_invariance_err": 0
+  },
+  "main_status": {
+    "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+    "status": "hit_unresolved_composition_on_symmetric_reason",
+    "detail": "Hit UnresolvedCompositionError on symmetric n=6 reason state-tie escalation after 418.9s; PR #185 completed all 320 grid points (314 resolved, 6 documented UnresolvedCompositionError at reason m=0.5, 0.75) in 548.4s and 20.2 MB peak memory."
+  },
+  "summary": {
+    "threat": {
+      "0.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.25": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.053005675070570815,
+          "max_phi_s": 0.4240454005645665,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.002276508413160494,
+          "max_phi_s": 0.018212067305283953,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        }
+      },
+      "0.5": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.11333224786004788,
+          "max_phi_s": 0.906657982880383,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0025255320931316647,
+          "max_phi_s": 0.020204256745053318,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        }
+      },
+      "0.75": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.1833310462200142,
+          "max_phi_s": 1.4666483697601136,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0024048402990983794,
+          "max_phi_s": 0.019238722392787035,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        }
+      },
+      "1.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.06667674888705269,
+          "max_phi_s": 0.5334139910964215,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.001913689271398008,
+          "max_phi_s": 0.015309514171184063,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 1
+        }
+      }
+    },
+    "blackmail": {
+      "0.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.25": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.5": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.75": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "1.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      }
+    },
+    "inspiration": {
+      "0.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.25": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.5": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.75": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "1.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      }
+    },
+    "reason": {
+      "0.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 0
+        }
+      },
+      "0.25": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.017311384731368538,
+          "max_phi_s": 0.06924553892547418,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 2
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.017311384731368538,
+          "max_phi_s": 0.06924553892547418,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 2
+        }
+      },
+      "0.5": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.03388889603022583,
+          "max_phi_s": 0.2372222722115808,
+          "n_resolved": 7,
+          "n_unresolved": 1,
+          "n_positive": 1
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.03388889603022583,
+          "max_phi_s": 0.2372222722115808,
+          "n_resolved": 7,
+          "n_unresolved": 1,
+          "n_positive": 1
+        }
+      },
+      "0.75": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.21542145192115272,
+          "max_phi_s": 0.4465748611557576,
+          "n_resolved": 6,
+          "n_unresolved": 2,
+          "n_positive": 4
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.21542145192115272,
+          "max_phi_s": 0.4465748611557576,
+          "n_resolved": 6,
+          "n_unresolved": 2,
+          "n_positive": 4
+        }
+      },
+      "1.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.5341720310645584,
+          "max_phi_s": 0.7122293747527445,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 6
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.5341720310645584,
+          "max_phi_s": 0.7122293747527445,
+          "n_resolved": 8,
+          "n_unresolved": 0,
+          "n_positive": 6
+        }
+      }
+    }
+  }
+}\n

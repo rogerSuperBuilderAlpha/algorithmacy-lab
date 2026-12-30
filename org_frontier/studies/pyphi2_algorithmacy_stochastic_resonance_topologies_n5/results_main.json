@@ -1,0 +1,5069 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 91.73,
+  "peak_mem_mb": 24.767,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.006041487372964626
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.006041487372964626
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.012144310691465226
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.012144310691465226
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "norm_phi": 0.024539037105653548
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "norm_phi": 0.024539037105653548
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "norm_phi": 0.03719472420711976
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "norm_phi": 0.03719472420711976
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6014711685885589,
+      "norm_phi": 0.0501225973823799
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.6014711685885589,
+      "norm_phi": 0.0501225973823799
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6866966823626929,
+      "norm_phi": 0.057224723530224404
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.6866966823626929,
+      "norm_phi": 0.057224723530224404
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4778790741067637,
+      "norm_phi": 0.03982325617556364
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4778790741067637,
+      "norm_phi": 0.03982325617556364
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.269215696354623,
+      "norm_phi": 0.022434641362885248
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.269215696354623,
+      "norm_phi": 0.022434641362885248
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0876237718174506,
+      "norm_phi": 0.00730198098478755
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0876237718174506,
+      "norm_phi": 0.00730198098478755
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.005178417748255394
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.005178417748255394
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.010409409164113051
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.010409409164113051
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2499364548944239,
+      "norm_phi": 0.017852603921030278
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.2499364548944239,
+      "norm_phi": 0.017852603921030278
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.24976918141277987,
+      "norm_phi": 0.017840655815198562
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.24976918141277987,
+      "norm_phi": 0.017840655815198562
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.24941046697073602,
+      "norm_phi": 0.01781503335505257
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.24941046697073602,
+      "norm_phi": 0.01781503335505257
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2476839831029329,
+      "norm_phi": 0.01769171307878092
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.2476839831029329,
+      "norm_phi": 0.01769171307878092
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.24017674039425557,
+      "norm_phi": 0.01715548145673254
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.24017674039425557,
+      "norm_phi": 0.01715548145673254
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.20191177226596724,
+      "norm_phi": 0.014422269447569087
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.20191177226596724,
+      "norm_phi": 0.014422269447569087
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.10165500067467824,
+      "norm_phi": 0.007261071476762731
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.10165500067467824,
+      "norm_phi": 0.007261071476762731
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.006041487372964626
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.012082974745929252
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.006041487372964626
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.07249784847557551,
+      "norm_phi": 0.006041487372964626
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.012144310691465226
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.02428862138293045
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.012144310691465226
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.1457317282975827,
+      "norm_phi": 0.012144310691465226
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "norm_phi": 0.024539037105653548
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.2944684452678426,
+      "norm_phi": 0.049078074211307096
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.2944684452678426,
+      "norm_phi": 0.024539037105653548
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.2944684452678426,
+      "norm_phi": 0.024539037105653548
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "norm_phi": 0.03719472420711976
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.417823531038814,
+      "norm_phi": 0.06963725517313565
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "norm_phi": 0.03719472420711976
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.4463366904854371,
+      "norm_phi": 0.03719472420711976
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6014711685885589,
+      "norm_phi": 0.0501225973823799
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.6014711685885589,
+      "norm_phi": 0.0501225973823799
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.38708118193083946,
+      "norm_phi": 0.06451353032180657
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.6014711685885589,
+      "norm_phi": 0.0501225973823799
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6454681488829747,
+      "norm_phi": 0.053789012406914555
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.6454681488829747,
+      "norm_phi": 0.053789012406914555
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.6454681488829748,
+      "norm_phi": 0.05378901240691456
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.6454681488829747,
+      "norm_phi": 0.053789012406914555
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4531628404080523,
+      "norm_phi": 0.03776357003400436
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.4531628404080522,
+      "norm_phi": 0.03776357003400435
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.22658142020402608,
+      "norm_phi": 0.037763570034004344
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.4531628404080522,
+      "norm_phi": 0.03776357003400435
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.08713093699332108,
+      "norm_phi": 0.00726091141611009
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.08713093699332108,
+      "norm_phi": 0.00726091141611009
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.08713093699332111,
+      "norm_phi": 0.007260911416110093
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.08713093699332107,
+      "norm_phi": 0.007260911416110089
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "majority_mesh",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "bidir_ring_and",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.9844958939125065,
+      "norm_phi": 0.08204132449270887
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.9844958939125065,
+      "norm_phi": 0.08204132449270887
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.9668260517169096,
+      "norm_phi": 0.08056883764307579
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.9668260517169096,
+      "norm_phi": 0.08056883764307579
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.925032773561029,
+      "norm_phi": 0.07708606446341908
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.925032773561029,
+      "norm_phi": 0.07708606446341908
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.8750100152409236,
+      "norm_phi": 0.07291750127007696
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.8750100152409236,
+      "norm_phi": 0.07291750127007696
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.8176462192639252,
+      "norm_phi": 0.06813718493866043
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.8176462192639252,
+      "norm_phi": 0.06813718493866043
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6866966823626929,
+      "norm_phi": 0.057224723530224404
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.6866966823626929,
+      "norm_phi": 0.057224723530224404
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4778790741067637,
+      "norm_phi": 0.03982325617556364
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4778790741067637,
+      "norm_phi": 0.03982325617556364
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.269215696354623,
+      "norm_phi": 0.022434641362885248
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.269215696354623,
+      "norm_phi": 0.022434641362885248
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0876237718174506,
+      "norm_phi": 0.00730198098478755
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0876237718174506,
+      "norm_phi": 0.00730198098478755
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "parity_ring",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.369561895768634,
+      "norm_phi": 0.026397278269188144
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.369561895768634,
+      "norm_phi": 0.026397278269188144
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.36406386824114517,
+      "norm_phi": 0.026004562017224654
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.36406386824114517,
+      "norm_phi": 0.026004562017224654
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3528627523023015,
+      "norm_phi": 0.02520448230730725
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.3528627523023015,
+      "norm_phi": 0.02520448230730725
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.34134154494554814,
+      "norm_phi": 0.02438153892468201
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.34134154494554814,
+      "norm_phi": 0.02438153892468201
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3294376055074518,
+      "norm_phi": 0.023531257536246557
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.3294376055074518,
+      "norm_phi": 0.023531257536246557
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.30419292696682537,
+      "norm_phi": 0.021728066211916097
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.30419292696682537,
+      "norm_phi": 0.021728066211916097
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2614968966470193,
+      "norm_phi": 0.018678349760501377
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.2614968966470193,
+      "norm_phi": 0.018678349760501377
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.20191177226596724,
+      "norm_phi": 0.014422269447569087
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.20191177226596724,
+      "norm_phi": 0.014422269447569087
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.10165500067467824,
+      "norm_phi": 0.007261071476762731
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_reason",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.10165500067467824,
+      "norm_phi": 0.007261071476762731
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.975048508285857,
+      "norm_phi": 0.08125404235715475
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.4875242541429286,
+      "norm_phi": 0.08125404235715476
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.9750485082858571,
+      "norm_phi": 0.08125404235715475
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.01,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.9750485082858571,
+      "norm_phi": 0.08125404235715475
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.949064742962662,
+      "norm_phi": 0.07908872858022183
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.474532371481331,
+      "norm_phi": 0.07908872858022183
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.949064742962662,
+      "norm_phi": 0.07908872858022183
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.02,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.949064742962662,
+      "norm_phi": 0.07908872858022183
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.8941453494248499,
+      "norm_phi": 0.07451211245207082
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.447072674712425,
+      "norm_phi": 0.07451211245207083
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.8941453494248499,
+      "norm_phi": 0.07451211245207082
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.04,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.8941453494248499,
+      "norm_phi": 0.07451211245207082
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.8356470620776278,
+      "norm_phi": 0.06963725517313565
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.417823531038814,
+      "norm_phi": 0.06963725517313565
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.8356470620776278,
+      "norm_phi": 0.06963725517313565
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.835647062077628,
+      "norm_phi": 0.06963725517313565
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7741623638616788,
+      "norm_phi": 0.06451353032180657
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.7741623638616788,
+      "norm_phi": 0.06451353032180657
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.38708118193083946,
+      "norm_phi": 0.06451353032180657
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.08,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.7741623638616788,
+      "norm_phi": 0.06451353032180657
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6454681488829747,
+      "norm_phi": 0.053789012406914555
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.6454681488829747,
+      "norm_phi": 0.053789012406914555
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.6454681488829748,
+      "norm_phi": 0.05378901240691456
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.12,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.6454681488829747,
+      "norm_phi": 0.053789012406914555
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4531628404080523,
+      "norm_phi": 0.03776357003400436
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.4531628404080522,
+      "norm_phi": 0.03776357003400435
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.22658142020402608,
+      "norm_phi": 0.037763570034004344
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.18,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.4531628404080522,
+      "norm_phi": 0.03776357003400435
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.26129758763831057,
+      "norm_phi": 0.021774798969859212
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.08713093699332108,
+      "norm_phi": 0.00726091141611009
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.08713093699332108,
+      "norm_phi": 0.00726091141611009
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.08713093699332111,
+      "norm_phi": 0.007260911416110093
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "topo": "mobius_inspiration",
+      "eps": 0.35,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.08713093699332107,
+      "norm_phi": 0.007260911416110089
+    }
+  ],
+  "invariance": [
+    {
+      "topo": "majority_mesh",
+      "diff": 0.0
+    },
+    {
+      "topo": "bidir_ring_and",
+      "diff": 0.0
+    },
+    {
+      "topo": "parity_ring",
+      "diff": 0.0
+    },
+    {
+      "topo": "mobius_reason",
+      "diff": 0.0
+    },
+    {
+      "topo": "mobius_inspiration",
+      "diff": 0.0
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 2.091,
+  "peak_mem_mb": 27.11,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": false,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": false,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": false,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": false,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": true,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_phi": 0.1748860866436409,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": true,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "whole_phi": 0.1748860866436409,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": true,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "close_loop": true,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": false,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": false,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": false,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": false,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": true,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_phi": 0.1748860866436409,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": true,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "whole_phi": 0.1748860866436409,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": true,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "close_loop": true,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "whole_phi": 0.0,
+      "cond_phi_no_env": 0.0
+    }
+  ]
+}

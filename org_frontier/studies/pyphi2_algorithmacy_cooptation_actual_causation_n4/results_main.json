@@ -1,0 +1,457 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 1176.111,
+  "peak_mem_mb": 37.371,
+  "rows": [
+    {
+      "mode": "threat",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 3.6605898096432004,
+      "sum_effect": 3.3919876262198
+    },
+    {
+      "mode": "threat",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.6782918113766003,
+      "sum_effect": 2.5439907196649
+    },
+    {
+      "mode": "threat",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.69599381311,
+      "sum_effect": 1.69599381311
+    },
+    {
+      "mode": "threat",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.6782918113766003,
+      "sum_effect": 2.5439907196649
+    },
+    {
+      "mode": "threat",
+      "before": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.8302949048216002,
+      "sum_effect": 1.6959938131099
+    },
+    {
+      "mode": "threat",
+      "before": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.6844981742721,
+      "sum_cause": 5.3483714075286,
+      "sum_effect": 6.5568432579838
+    },
+    {
+      "mode": "blackmail",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.6146878553324,
+      "sum_effect": 2.5033487351675
+    },
+    {
+      "mode": "blackmail",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.3398500028847,
+      "sum_effect": 2.3398500028847
+    },
+    {
+      "mode": "blackmail",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.0823825405918,
+      "sum_effect": 2.0179219079973
+    },
+    {
+      "mode": "blackmail",
+      "before": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.9276491557753,
+      "sum_effect": 1.8073549220576
+    },
+    {
+      "mode": "blackmail",
+      "before": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 8.4799690655499,
+      "sum_cause": 12.719953598325,
+      "sum_effect": 7.6319721589949
+    },
+    {
+      "mode": "inspiration",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 5.935978345885,
+      "sum_effect": 5.935978345885
+    },
+    {
+      "mode": "inspiration",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.847996906555,
+      "sum_effect": 0.847996906555
+    },
+    {
+      "mode": "inspiration",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "ac_alpha": 8.4799690655496,
+      "sum_cause": 12.7199535983247,
+      "sum_effect": 7.6319721589949
+    },
+    {
+      "mode": "inspiration",
+      "before": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "before": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 5.935978345885,
+      "sum_effect": 5.935978345885
+    },
+    {
+      "mode": "reason",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 8.47996906555,
+      "sum_cause": 12.719953598325,
+      "sum_effect": 5.9359783458849
+    },
+    {
+      "mode": "reason",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.847996906555,
+      "sum_effect": 0.847996906555
+    },
+    {
+      "mode": "reason",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "mode": "reason",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.847996906555,
+      "sum_effect": 0.847996906555
+    },
+    {
+      "mode": "reason",
+      "before": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "after": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "mode": "reason",
+      "before": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "mode": "threat",
+      "diff": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "diff": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "diff": 0.0
+    },
+    {
+      "mode": "reason",
+      "diff": 0.0
+    }
+  ]
+}

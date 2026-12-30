@@ -1,0 +1,1313 @@
+{
+  "study": "pyphi2_mobius_cooptation_exact_timescale_n5",
+  "pyphi_version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_s": 41.641942401009146,
+  "peak_mem_mb": 15.933178901672363,
+  "n_analyze": 72,
+  "total_phantom_exact": 8,
+  "pw14_ctrl": {
+    "cm_sum": 10,
+    "u0_unique": 4,
+    "n_dist": 21,
+    "n_rel": 141503,
+    "n_phantom": 5
+  },
+  "rows": [
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "big_phi": 0.4463366904854371,
+      "n_dist": 16,
+      "n_rel": 28863,
+      "min_dist_phi": 0.3555267893093652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.3555267893093652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "big_phi": 0.4463366904854371,
+      "n_dist": 16,
+      "n_rel": 28860,
+      "min_dist_phi": 0.3555267893093652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 61,
+      "min_dist_phi": 0.3555267893093653,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.549131743398107,
+      "big_phi": 0.549131743398107,
+      "n_dist": 16,
+      "n_rel": 28863,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.549131743398107,
+      "big_phi": 0.549131743398107,
+      "n_dist": 16,
+      "n_rel": 28861,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 61,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7492925620425872,
+      "big_phi": 0.7492925620425872,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.3122332951933307,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 1,
+      "n_rel": 1,
+      "min_dist_phi": 0.3122332951933307,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.7492925620425872,
+      "big_phi": 0.7492925620425872,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.3122332951933307,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 1,
+      "n_rel": 0,
+      "min_dist_phi": 0.31223329519333065,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 14,
+      "min_dist_phi": 0.23603401254717582,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 4,
+      "n_rel": 8,
+      "min_dist_phi": 0.23603401254717582,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 9,
+      "n_rel": 112,
+      "min_dist_phi": 0.22187197179434526,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 12,
+      "n_rel": 1148,
+      "min_dist_phi": 0.3782199886269844,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 8,
+      "n_rel": 94,
+      "min_dist_phi": 0.10898668883736397,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 7,
+      "n_rel": 66,
+      "min_dist_phi": 0.06830877191352382,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 11,
+      "n_rel": 437,
+      "min_dist_phi": 0.08265784938762313,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 10,
+      "n_rel": 1020,
+      "min_dist_phi": 0.028533968968809057,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 17,
+      "n_rel": 4799,
+      "min_dist_phi": 0.013043848330127207,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 12,
+      "n_rel": 786,
+      "min_dist_phi": 0.013043848330127207,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 9,
+      "n_rel": 221,
+      "min_dist_phi": 0.019647095818170392,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 7,
+      "n_rel": 82,
+      "min_dist_phi": 3.7878891036932635e-18,
+      "n_phantom": 4
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 5,
+      "n_rel": 10,
+      "min_dist_phi": 0.25110001334805937,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 4,
+      "n_rel": 7,
+      "min_dist_phi": 0.25110001334805937,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 12,
+      "min_dist_phi": 0.25110001334805937,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.031182231987800034,
+      "big_phi": 0.031182231987800034,
+      "n_dist": 21,
+      "n_rel": 2401,
+      "min_dist_phi": 0.41825063385856026,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 15,
+      "n_rel": 692,
+      "min_dist_phi": 0.006256171395356652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 4,
+      "n_rel": 11,
+      "min_dist_phi": 0.016863107808096942,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 2,
+      "n_rel": 3,
+      "min_dist_phi": 0.016863107808096942,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.010132913015392169,
+      "big_phi": 0.010132913015392169,
+      "n_dist": 31,
+      "n_rel": 2535103,
+      "min_dist_phi": 0.15928937848404365,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 20,
+      "n_rel": 34911,
+      "min_dist_phi": 0.001664525501661634,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.001664525501661634,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 3,
+      "n_rel": 7,
+      "min_dist_phi": 0.001664525501661634,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0031177585097506644,
+      "big_phi": 0.0031177585097506644,
+      "n_dist": 31,
+      "n_rel": 298254335,
+      "min_dist_phi": 0.087510483850593,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.8750100152409236,
+      "big_phi": 0.8750100152409236,
+      "n_dist": 16,
+      "n_rel": 28863,
+      "min_dist_phi": 0.3555267893093652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.3555267893093652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.8750100152409237,
+      "big_phi": 0.8750100152409237,
+      "n_dist": 16,
+      "n_rel": 28860,
+      "min_dist_phi": 0.3555267893093652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 61,
+      "min_dist_phi": 0.3555267893093653,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.549131743398107,
+      "big_phi": 0.549131743398107,
+      "n_dist": 16,
+      "n_rel": 28863,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.549131743398107,
+      "big_phi": 0.549131743398107,
+      "n_dist": 16,
+      "n_rel": 28861,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 61,
+      "min_dist_phi": 0.18728820700678178,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7637524269562892,
+      "big_phi": 0.7637524269562892,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.3122332951933307,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 1,
+      "n_rel": 1,
+      "min_dist_phi": 0.3122332951933307,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.7637524269562892,
+      "big_phi": 0.7637524269562892,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.3122332951933307,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "reason_parity_ring",
+      "t": 3,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 1,
+      "n_rel": 0,
+      "min_dist_phi": 0.31223329519333065,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 14,
+      "min_dist_phi": 0.23603401254717582,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 4,
+      "n_rel": 8,
+      "min_dist_phi": 0.23603401254717582,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 9,
+      "n_rel": 112,
+      "min_dist_phi": 0.22187197179434526,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 12,
+      "n_rel": 1148,
+      "min_dist_phi": 0.3782199886269844,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 8,
+      "n_rel": 94,
+      "min_dist_phi": 0.10898668883736397,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 7,
+      "n_rel": 66,
+      "min_dist_phi": 0.06830877191352382,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 11,
+      "n_rel": 437,
+      "min_dist_phi": 0.08265784938762313,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 10,
+      "n_rel": 1020,
+      "min_dist_phi": 0.028533968968809057,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 17,
+      "n_rel": 4799,
+      "min_dist_phi": 0.013043848330127207,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 12,
+      "n_rel": 786,
+      "min_dist_phi": 0.013043848330127207,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 9,
+      "n_rel": 221,
+      "min_dist_phi": 0.019647095818170392,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "cooptive_asymmetric_ring",
+      "t": 3,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 7,
+      "n_rel": 82,
+      "min_dist_phi": 3.7878891036932635e-18,
+      "n_phantom": 4
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 5,
+      "n_rel": 10,
+      "min_dist_phi": 0.25110001334805937,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 4,
+      "n_rel": 7,
+      "min_dist_phi": 0.25110001334805937,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 12,
+      "min_dist_phi": 0.25110001334805937,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 2.564604018043801,
+      "big_phi": 2.564604018043801,
+      "n_dist": 21,
+      "n_rel": 2401,
+      "min_dist_phi": 0.41825063385856026,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 15,
+      "n_rel": 692,
+      "min_dist_phi": 0.006256171395356652,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 4,
+      "n_rel": 11,
+      "min_dist_phi": 0.016863107808096942,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 2,
+      "n_rel": 3,
+      "min_dist_phi": 0.016863107808096942,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 1.3031717954953057,
+      "big_phi": 1.3031717954953057,
+      "n_dist": 31,
+      "n_rel": 2535103,
+      "min_dist_phi": 0.15928937848404365,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 20,
+      "n_rel": 34911,
+      "min_dist_phi": 0.001664525501661634,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 6,
+      "n_rel": 63,
+      "min_dist_phi": 0.001664525501661634,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 3,
+      "n_rel": 7,
+      "min_dist_phi": 0.001664525501661634,
+      "n_phantom": 0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "threat_conjunctive_ring",
+      "t": 3,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 2.3860063101289306,
+      "big_phi": 2.3860063101289306,
+      "n_dist": 31,
+      "n_rel": 298254335,
+      "min_dist_phi": 0.087510483850593,
+      "n_phantom": 0
+    }
+  ]
+}

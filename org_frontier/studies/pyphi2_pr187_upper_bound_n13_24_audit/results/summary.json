@@ -1,0 +1,105 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "n_diff": 62,
+  "n_nonzero_exact": 44,
+  "n_all_rec_ok": 62,
+  "n_same_state": 62,
+  "n_score_violations": 0,
+  "n_norm_violations": 0,
+  "n_phi_exact_match": 61,
+  "n_phi_ub_lower": 1,
+  "n_phi_ub_higher": 0,
+  "nonzero_phi_ub_lower": 1,
+  "nonzero_phi_ub_higher": 0,
+  "nonzero_phi_exact_match": 43,
+  "elapsed_s": 11.4,
+  "scaling_n16_24": [
+    {
+      "n": 16,
+      "phi": 0.00014646391209883206,
+      "normalized_phi": 2.441065201647201e-06,
+      "mip_search": "UPPER_BOUND",
+      "specified_state_certified": null,
+      "time_s": 0.0855
+    },
+    {
+      "n": 18,
+      "phi": 4.8881669167761026e-05,
+      "normalized_phi": 6.110208645970129e-07,
+      "mip_search": "UPPER_BOUND",
+      "specified_state_certified": null,
+      "time_s": 0.12
+    },
+    {
+      "n": 20,
+      "phi": 1.9648959343938086e-05,
+      "normalized_phi": 1.9847433680745542e-07,
+      "mip_search": "UPPER_BOUND",
+      "specified_state_certified": null,
+      "time_s": 0.3125
+    },
+    {
+      "n": 22,
+      "phi": 8.366099516859887e-06,
+      "normalized_phi": 6.971749597383239e-08,
+      "mip_search": "UPPER_BOUND",
+      "specified_state_certified": true,
+      "time_s": 0.1167
+    },
+    {
+      "n": 24,
+      "phi": 3.876554236061097e-06,
+      "normalized_phi": 2.7108770881546133e-08,
+      "mip_search": "UPPER_BOUND",
+      "specified_state_certified": true,
+      "time_s": 0.1157
+    }
+  ],
+  "misses": [
+    {
+      "n": 15,
+      "family": "ising_ring",
+      "seed": 150001,
+      "same_state": true,
+      "phi_exact": 0.010918594499006421,
+      "phi_ub": 0.004923349283128141,
+      "phi_diff": -0.00599524521587828,
+      "phi_ub_lower": true,
+      "phi_ub_higher": false,
+      "norm_exact": 8.597318503154663e-05,
+      "norm_ub": 8.791695148443108e-05,
+      "score_exact": 8.597318503154663e-05,
+      "score_ub": 8.791695148443108e-05,
+      "score_violation": false,
+      "norm_violation": false,
+      "rec_ok": true,
+      "t_exact_s": 0.5871,
+      "t_ub_s": 0.0898
+    }
+  ],
+  "iit_4_0_2023": {
+    "n_checks": 34,
+    "n_nonzero": 24,
+    "n_all_rec_ok": 34,
+    "n_score_violations": 0,
+    "n_norm_violations": 0,
+    "n_phi_exact_match": 33,
+    "n_phi_ub_lower": 1,
+    "n_phi_ub_higher": 0,
+    "misses": [
+      {
+        "n": 15,
+        "family": "ising_ring",
+        "seed": 150001,
+        "same_state": true,
+        "phi_exact": 0.010918594499006421,
+        "phi_ub": 0.004923349283128141,
+        "norm_exact": 8.597318503154663e-05,
+        "norm_ub": 8.791695148443108e-05,
+        "score_violation": false,
+        "norm_violation": false,
+        "rec_ok": true
+      }
+    ]
+  }
+}

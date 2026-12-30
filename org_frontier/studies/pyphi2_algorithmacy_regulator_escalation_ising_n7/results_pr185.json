@@ -1,0 +1,477 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.054,
+  "peak_mem_mb": 18.647,
+  "rows": [
+    {
+      "mode": "independent_regulator",
+      "reg": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.013092778179648637
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.009220174038527127
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.9,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.010786930996752937
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.9,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.9,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "independent_regulator",
+      "reg": 0.9,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.9,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.9,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.9,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "coopted_regulator",
+      "reg": 0.9,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "indep": true,
+      "reg": 0.3,
+      "diff": 0.0
+    },
+    {
+      "indep": true,
+      "reg": 0.9,
+      "diff": 0.0
+    },
+    {
+      "indep": false,
+      "reg": 0.3,
+      "diff": 0.0
+    },
+    {
+      "indep": false,
+      "reg": 0.9,
+      "diff": 0.0
+    }
+  ]
+}

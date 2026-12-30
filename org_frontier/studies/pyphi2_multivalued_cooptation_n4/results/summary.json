@@ -1,0 +1,158 @@
+{
+  "study": "pyphi2_multivalued_cooptation_n4",
+  "arities": [
+    3,
+    2,
+    2,
+    2
+  ],
+  "main": {
+    "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+    "elapsed_s": 22.569,
+    "peak_memory_mb": 21.987,
+    "n_evaluations": 480,
+    "n_invariance": 16,
+    "n_invariance_failures": 0,
+    "max_invariance_err": 0
+  },
+  "pr185": {
+    "pyphi_version": "2.0.0rc5.dev1306+g20f48af6b",
+    "elapsed_s": 8.038,
+    "peak_memory_mb": 3.883,
+    "n_evaluations": 480,
+    "n_invariance": 16,
+    "n_invariance_failures": 0,
+    "max_invariance_err": 0
+  },
+  "cross_version_parity": {
+    "n_compared": 480,
+    "n_diffs_gt_1e12": 0,
+    "max_abs_diff": 6.661338147750939e-16
+  },
+  "summary": {
+    "reciprocal_reason": {
+      "0.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        }
+      },
+      "0.25": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        }
+      },
+      "0.5": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.009328182539649411,
+          "max_phi_s": 0.22387638095158585,
+          "n_positive": 1
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.009328182539649411,
+          "max_phi_s": 0.22387638095158585,
+          "n_positive": 1
+        }
+      },
+      "0.75": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.19850409441943562,
+          "max_phi_s": 0.9694386781169556,
+          "n_positive": 19
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.19389306922776028,
+          "max_phi_s": 0.8754558739828933,
+          "n_positive": 19
+        }
+      },
+      "1.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.7716760557398502,
+          "max_phi_s": 2.358287970235091,
+          "n_positive": 19
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.36135762472655014,
+          "max_phi_s": 0.4811769348708471,
+          "n_positive": 19
+        }
+      }
+    },
+    "coercive_threat": {
+      "0.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        }
+      },
+      "0.25": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        }
+      },
+      "0.5": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0,
+          "max_phi_s": 0,
+          "n_positive": 0
+        }
+      },
+      "0.75": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.006651034121728446,
+          "max_phi_s": 0.13074750366457438,
+          "n_positive": 2
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.006651034121728446,
+          "max_phi_s": 0.13074750366457438,
+          "n_positive": 2
+        }
+      },
+      "1.0": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.03279394438770801,
+          "max_phi_s": 0.7326767448527564,
+          "n_positive": 2
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.02231478563846179,
+          "max_phi_s": 0.4811769348708471,
+          "n_positive": 2
+        }
+      }
+    }
+  }
+}

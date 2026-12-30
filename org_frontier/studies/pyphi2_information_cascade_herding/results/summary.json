@@ -1,0 +1,440 @@
+{
+  "study": "pyphi2_information_cascade_herding",
+  "regimes": [
+    "sequential_herding_cascade",
+    "conformist_majority_pool",
+    "deliberative_signal_crosscheck"
+  ],
+  "n6_exact": [
+    {
+      "regime": "sequential_herding_cascade",
+      "tiers": {
+        "early": [
+          0,
+          1
+        ],
+        "middle": [
+          2,
+          3
+        ],
+        "late": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.763769,
+          "mc_units": [
+            0
+          ],
+          "macro": {
+            "win_phi": 0.763769,
+            "win_groups": [
+              [
+                0
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "early_only": true,
+            "tier_respecting_win_phi": 0.763769,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.151603,
+          "mc_units": [
+            0
+          ],
+          "macro": {
+            "win_phi": 0.151603,
+            "win_groups": [
+              [
+                0
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "early_only": true,
+            "tier_respecting_win_phi": 0.151603,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.483782,
+        "total_effect_alpha": 5.605325,
+        "forward_alpha": 1.855578,
+        "backward_alpha": 0.0,
+        "fb_asymmetry_index": 1.0
+      }
+    },
+    {
+      "regime": "conformist_majority_pool",
+      "tiers": {
+        "early": [
+          0,
+          1
+        ],
+        "middle": [
+          2,
+          3
+        ],
+        "late": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.250503,
+          "phi_d1": 0.0,
+          "mc_phi": 0.250503,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.250503,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "early_only": false,
+            "tier_respecting_win_phi": 0.250503,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.250503,
+          "phi_d1": 0.0,
+          "mc_phi": 0.250503,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.250503,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "early_only": false,
+            "tier_respecting_win_phi": 0.250503,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.017266,
+        "total_effect_alpha": 8.345046,
+        "forward_alpha": 3.742056,
+        "backward_alpha": 3.742056,
+        "fb_asymmetry_index": -0.0
+      }
+    },
+    {
+      "regime": "deliberative_signal_crosscheck",
+      "tiers": {
+        "early": [
+          0,
+          1
+        ],
+        "middle": [
+          2,
+          3
+        ],
+        "late": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.372129,
+          "phi_d1": 0.0,
+          "mc_phi": 0.372129,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.372129,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "early_only": false,
+            "tier_respecting_win_phi": 0.372129,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.372129,
+          "phi_d1": 0.0,
+          "mc_phi": 0.372129,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.372129,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "early_only": false,
+            "tier_respecting_win_phi": 0.372129,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 7.340179,
+        "total_effect_alpha": 0.634068,
+        "forward_alpha": 0.0,
+        "backward_alpha": 0.0,
+        "fb_asymmetry_index": 0.0
+      }
+    }
+  ],
+  "large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "sequential_herding_cascade",
+      "formalism": "IIT_4_0_2026",
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "conformist_majority_pool",
+      "formalism": "IIT_4_0_2026",
+      "phi_d0": 0.020183,
+      "pscore_d0": 0.000158,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "deliberative_signal_crosscheck",
+      "formalism": "IIT_4_0_2026",
+      "phi_d0": 0.344828,
+      "pscore_d0": 0.003448,
+      "certified_d0": false,
+      "phi_d1": 0.205828,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "sequential_herding_cascade",
+      "formalism": "IIT_4_0_2026",
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "conformist_majority_pool",
+      "formalism": "IIT_4_0_2026",
+      "phi_d0": 0.007385,
+      "pscore_d0": 3.7e-05,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "deliberative_signal_crosscheck",
+      "formalism": "IIT_4_0_2026",
+      "phi_d0": 0.36691,
+      "pscore_d0": 0.001522,
+      "certified_d0": false,
+      "phi_d1": 0.112986,
+      "certified_d1": false
+    }
+  ]
+}

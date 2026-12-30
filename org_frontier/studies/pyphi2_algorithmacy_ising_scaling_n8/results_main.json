@@ -1,0 +1,561 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 19.721,
+  "peak_mem_mb": 75.92,
+  "rows": [
+    {
+      "regime": "dyadic_oracy",
+      "temp": 0.9,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.08296173832949073
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 0.9,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.08296173832949075
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 0.9,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 0.9,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.04507669836697525
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.04507669836697525
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.2,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.027514512135107295
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.02751451213510729
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.5,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "temp": 1.5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 0.9,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.03456359604352124
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 0.9,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 0.9,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 0.9,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.02791753381563126
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.2,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.021629591219222095
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.5,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "temp": 1.5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 0.9,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 0.9,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 0.9,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 0.9,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.2,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.5,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "temp": 1.5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "regime": "dyadic_oracy",
+      "diff": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "diff": 0.0
+    },
+    {
+      "regime": "opaque_algorithmacy",
+      "diff": 0.0
+    }
+  ]
+}

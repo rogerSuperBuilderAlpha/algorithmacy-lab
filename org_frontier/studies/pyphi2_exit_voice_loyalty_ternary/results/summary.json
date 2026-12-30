@@ -1,0 +1,1365 @@
+{
+  "study": "pyphi2_exit_voice_loyalty_ternary",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "state_labels": {
+    "0": "Exit",
+    "1": "Voice",
+    "2": "Loyalty"
+  },
+  "headlines": {
+    "coercive_lockin_zero_everywhere": true,
+    "full_evl_highest_mean_phi_n4_2026": true,
+    "full_evl_highest_mean_phi_n6_2026": true,
+    "summary_2026": {
+      "n4": {
+        "coercive_lockin": {
+          "mean_phi_s": 0.0,
+          "by_state_phi_s": {
+            "all_loyalty": 0.0,
+            "one_voice": 0.0,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.0
+          },
+          "n_positive_states": 0
+        },
+        "exit_only_market": {
+          "mean_phi_s": 0.015668,
+          "by_state_phi_s": {
+            "all_loyalty": 0.041778,
+            "one_voice": 0.013285,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.007607
+          },
+          "n_positive_states": 3
+        },
+        "voice_enabled": {
+          "mean_phi_s": 0.036022,
+          "by_state_phi_s": {
+            "all_loyalty": 0.057727,
+            "one_voice": 0.0,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.086363
+          },
+          "n_positive_states": 2
+        },
+        "full_evl_equilibrium": {
+          "mean_phi_s": 0.405808,
+          "by_state_phi_s": {
+            "all_loyalty": 0.0,
+            "one_voice": 0.0,
+            "one_exit": 0.811616,
+            "mixed_voice_loyalty": 0.811616
+          },
+          "n_positive_states": 2
+        }
+      },
+      "n6": {
+        "coercive_lockin": {
+          "mean_phi_s": 0.0,
+          "by_state_phi_s": {
+            "all_loyalty": 0.0,
+            "one_voice": 0.0,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.0
+          },
+          "n_positive_states": 0
+        },
+        "exit_only_market": {
+          "mean_phi_s": 0.002772,
+          "by_state_phi_s": {
+            "all_loyalty": 0.008481,
+            "one_voice": 0.002605,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.0
+          },
+          "n_positive_states": 2
+        },
+        "voice_enabled": {
+          "mean_phi_s": 0.0037,
+          "by_state_phi_s": {
+            "all_loyalty": 0.0148,
+            "one_voice": 0.0,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.0
+          },
+          "n_positive_states": 1
+        },
+        "full_evl_equilibrium": {
+          "mean_phi_s": 0.069763,
+          "by_state_phi_s": {
+            "all_loyalty": 0.279052,
+            "one_voice": 0.0,
+            "one_exit": 0.0,
+            "mixed_voice_loyalty": 0.0
+          },
+          "n_positive_states": 1
+        }
+      }
+    },
+    "n_evaluations": 64
+  },
+  "records": [
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.125506,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.051042,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.148977,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.051042,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.148977,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.051042,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.19794,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "coercive_lockin",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.19794,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.041778,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.093215,
+      "big_phi": 121.014483,
+      "n_distinctions": 15
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.041778,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.093215,
+      "big_phi": 121.014483,
+      "n_distinctions": 15
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.013285,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.104869,
+      "big_phi": 53.279881,
+      "n_distinctions": 14
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.013285,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.104869,
+      "big_phi": 53.279881,
+      "n_distinctions": 14
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1,
+        3
+      ],
+      "mc_phi_s": 0.154173,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        1,
+        3
+      ],
+      "mc_phi_s": 0.154173,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.007607,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.111448,
+      "big_phi": 1.794978,
+      "n_distinctions": 9
+    },
+    {
+      "n": 4,
+      "regime": "exit_only_market",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.007607,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.111448,
+      "big_phi": 1.794978,
+      "n_distinctions": 9
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.057727,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.189755,
+      "big_phi": 20.609615,
+      "n_distinctions": 15
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.057727,
+      "mc_units": [
+        2,
+        3
+      ],
+      "mc_phi_s": 0.187546,
+      "big_phi": 20.609615,
+      "n_distinctions": 15
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1,
+        3
+      ],
+      "mc_phi_s": 0.167664,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        1,
+        3
+      ],
+      "mc_phi_s": 0.167664,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.180832,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.117826,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.086363,
+      "mc_units": [
+        1,
+        2,
+        3
+      ],
+      "mc_phi_s": 0.118707,
+      "big_phi": 0.376933,
+      "n_distinctions": 2
+    },
+    {
+      "n": 4,
+      "regime": "voice_enabled",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.086363,
+      "mc_units": [
+        1,
+        2,
+        3
+      ],
+      "mc_phi_s": 0.118707,
+      "big_phi": 0.376933,
+      "n_distinctions": 2
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        2,
+        3
+      ],
+      "mc_phi_s": 0.027396,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        2,
+        3
+      ],
+      "mc_phi_s": 0.026755,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.014592,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.014592,
+      "big_phi": 0.0,
+      "n_distinctions": 0
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.811616,
+      "mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mc_phi_s": 0.811616,
+      "big_phi": 13.253352,
+      "n_distinctions": 5
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.811616,
+      "mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mc_phi_s": 0.811616,
+      "big_phi": 13.253352,
+      "n_distinctions": 5
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.811616,
+      "mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mc_phi_s": 0.811616,
+      "big_phi": 21.468199,
+      "n_distinctions": 7
+    },
+    {
+      "n": 4,
+      "regime": "full_evl_equilibrium",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.811616,
+      "mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mc_phi_s": 0.811616,
+      "big_phi": 21.468199,
+      "n_distinctions": 7
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.122036
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.051042
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.1225
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.051042
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.122387
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.051042
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.283823
+    },
+    {
+      "n": 6,
+      "regime": "coercive_lockin",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.283823
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.008481,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.091844
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.008481,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.091844
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.002605,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.099413
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.002605,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.099413
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        3,
+        5
+      ],
+      "mc_phi_s": 0.145183
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        3,
+        5
+      ],
+      "mc_phi_s": 0.145183
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.126857
+    },
+    {
+      "n": 6,
+      "regime": "exit_only_market",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.126857
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0148,
+      "mc_units": [
+        4,
+        5
+      ],
+      "mc_phi_s": 0.196645
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0148,
+      "mc_units": [
+        4,
+        5
+      ],
+      "mc_phi_s": 0.196645
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.179558
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.117826
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.191079
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        1
+      ],
+      "mc_phi_s": 0.117826
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.128271
+    },
+    {
+      "n": 6,
+      "regime": "voice_enabled",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0
+      ],
+      "mc_phi_s": 0.128271
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.279052,
+      "mc_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mc_phi_s": 0.279052
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "all_loyalty",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.279052,
+      "mc_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mc_phi_s": 0.279052
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        2
+      ],
+      "mc_phi_s": 0.047046
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_voice",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        2
+      ],
+      "mc_phi_s": 0.047046
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        2
+      ],
+      "mc_phi_s": 0.047046
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "one_exit",
+      "state": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        2
+      ],
+      "mc_phi_s": 0.047046
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.023759
+    },
+    {
+      "n": 6,
+      "regime": "full_evl_equilibrium",
+      "state_name": "mixed_voice_loyalty",
+      "state": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi_s": 0.023395
+    }
+  ],
+  "elapsed_s": 7.277
+}

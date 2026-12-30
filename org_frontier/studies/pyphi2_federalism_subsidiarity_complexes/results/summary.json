@@ -1,0 +1,370 @@
+{
+  "study": "pyphi2_federalism_subsidiarity_complexes",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "headlines": {
+    "n6_phi_d0_2026": {
+      "unitary_centralized": 0.0,
+      "loose_confederation": 0.0,
+      "subsidiarity_federalism": 0.167557,
+      "cross_cutting_mobius_federation": 0.912019
+    },
+    "n6_phi_d1_2026": {
+      "unitary_centralized": 0.0,
+      "loose_confederation": 0.0,
+      "subsidiarity_federalism": 0.0,
+      "cross_cutting_mobius_federation": 0.0
+    },
+    "n6_complex_counts_2026": {
+      "unitary_centralized": 1,
+      "loose_confederation": 3,
+      "subsidiarity_federalism": 3,
+      "cross_cutting_mobius_federation": 1
+    },
+    "n6_ac_asymmetry": {
+      "unitary_centralized": 1.0,
+      "loose_confederation": 0.0,
+      "subsidiarity_federalism": 0.0,
+      "cross_cutting_mobius_federation": 0.0
+    },
+    "n20_phi_s_2026": {
+      "unitary_centralized": 0.0,
+      "loose_confederation": 0.0,
+      "subsidiarity_federalism": 0.000377,
+      "cross_cutting_mobius_federation": 0.000438
+    },
+    "all_large_certified": true
+  },
+  "n6_rows": [
+    {
+      "arch": "unitary_centralized",
+      "n": 6,
+      "IIT_4_0_2023": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi": 0.837655,
+        "complexes": [
+          {
+            "units": [
+              0,
+              1
+            ],
+            "phi": 0.837655
+          }
+        ]
+      },
+      "IIT_4_0_2026": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi": 0.304006,
+        "complexes": [
+          {
+            "units": [
+              0,
+              1
+            ],
+            "phi": 0.304006
+          }
+        ]
+      },
+      "macro_winner": {
+        "phi": 0.336481,
+        "units": [
+          0,
+          1
+        ],
+        "n_records": 143
+      },
+      "ac_fed_to_states": 3.392,
+      "ac_states_to_fed": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "arch": "loose_confederation",
+      "n": 6,
+      "IIT_4_0_2023": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "mc_units": [
+          4,
+          5
+        ],
+        "mc_phi": 0.837655,
+        "complexes": [
+          {
+            "units": [
+              4,
+              5
+            ],
+            "phi": 0.837655
+          },
+          {
+            "units": [
+              2,
+              3
+            ],
+            "phi": 0.837655
+          },
+          {
+            "units": [
+              0,
+              1
+            ],
+            "phi": 0.837655
+          }
+        ]
+      },
+      "IIT_4_0_2026": {
+        "phi_d0": 0.0,
+        "phi_d1": 0.0,
+        "mc_units": [
+          4,
+          5
+        ],
+        "mc_phi": 0.304006,
+        "complexes": [
+          {
+            "units": [
+              4,
+              5
+            ],
+            "phi": 0.304006
+          },
+          {
+            "units": [
+              2,
+              3
+            ],
+            "phi": 0.304006
+          },
+          {
+            "units": [
+              0,
+              1
+            ],
+            "phi": 0.304006
+          }
+        ]
+      },
+      "macro_winner": {
+        "phi": 0.336481,
+        "units": [
+          0,
+          1
+        ],
+        "n_records": 728
+      },
+      "ac_fed_to_states": 0.0,
+      "ac_states_to_fed": 0.0,
+      "ac_asymmetry": 0.0
+    },
+    {
+      "arch": "subsidiarity_federalism",
+      "n": 6,
+      "IIT_4_0_2023": {
+        "phi_d0": 0.167557,
+        "phi_d1": 0.0,
+        "mc_units": [
+          4,
+          5
+        ],
+        "mc_phi": 0.664376,
+        "complexes": [
+          {
+            "units": [
+              4,
+              5
+            ],
+            "phi": 0.664376
+          },
+          {
+            "units": [
+              2,
+              3
+            ],
+            "phi": 0.664376
+          },
+          {
+            "units": [
+              0,
+              1
+            ],
+            "phi": 0.648077
+          }
+        ]
+      },
+      "IIT_4_0_2026": {
+        "phi_d0": 0.167557,
+        "phi_d1": 0.0,
+        "mc_units": [
+          4,
+          5
+        ],
+        "mc_phi": 0.304006,
+        "complexes": [
+          {
+            "units": [
+              4,
+              5
+            ],
+            "phi": 0.304006
+          },
+          {
+            "units": [
+              2,
+              3
+            ],
+            "phi": 0.304006
+          },
+          {
+            "units": [
+              0,
+              1
+            ],
+            "phi": 0.304006
+          }
+        ]
+      },
+      "macro_winner": {
+        "phi": 0.367295,
+        "units": [
+          2,
+          3
+        ],
+        "n_records": 728
+      },
+      "ac_fed_to_states": 0.0,
+      "ac_states_to_fed": 0.0,
+      "ac_asymmetry": 0.0
+    },
+    {
+      "arch": "cross_cutting_mobius_federation",
+      "n": 6,
+      "IIT_4_0_2023": {
+        "phi_d0": 1.071178,
+        "phi_d1": 0.0,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi": 1.071178,
+        "complexes": [
+          {
+            "units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "phi": 1.071178
+          }
+        ]
+      },
+      "IIT_4_0_2026": {
+        "phi_d0": 0.912019,
+        "phi_d1": 0.0,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi": 0.912019,
+        "complexes": [
+          {
+            "units": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "phi": 0.912019
+          }
+        ]
+      },
+      "macro_winner": {
+        "phi": 0.912019,
+        "units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "n_records": 3083
+      },
+      "ac_fed_to_states": 0.0,
+      "ac_states_to_fed": 0.0,
+      "ac_asymmetry": 0.0
+    }
+  ],
+  "large_rows": [
+    {
+      "n": 16,
+      "arch": "unitary_centralized",
+      "phi_s": 0.0,
+      "specified_state_certified": true
+    },
+    {
+      "n": 16,
+      "arch": "loose_confederation",
+      "phi_s": 0.0,
+      "specified_state_certified": true
+    },
+    {
+      "n": 16,
+      "arch": "subsidiarity_federalism",
+      "phi_s": 0.002331,
+      "specified_state_certified": true
+    },
+    {
+      "n": 16,
+      "arch": "cross_cutting_mobius_federation",
+      "phi_s": 0.002038,
+      "specified_state_certified": true
+    },
+    {
+      "n": 20,
+      "arch": "unitary_centralized",
+      "phi_s": 0.0,
+      "specified_state_certified": true
+    },
+    {
+      "n": 20,
+      "arch": "loose_confederation",
+      "phi_s": 0.0,
+      "specified_state_certified": true
+    },
+    {
+      "n": 20,
+      "arch": "subsidiarity_federalism",
+      "phi_s": 0.000377,
+      "specified_state_certified": true
+    },
+    {
+      "n": 20,
+      "arch": "cross_cutting_mobius_federation",
+      "phi_s": 0.000438,
+      "specified_state_certified": true
+    }
+  ],
+  "elapsed_s": 5.007
+}
