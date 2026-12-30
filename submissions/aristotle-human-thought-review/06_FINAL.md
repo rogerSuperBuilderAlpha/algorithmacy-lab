@@ -6,7 +6,7 @@ Most contemporary accounts of human cognition treat thinking either as internal 
 
 **Keywords:** algorithmacy, Aristotle, *De anima*, human thought, opacity, cooptation, numeracy, triadic coordination
 
-This review was drafted with AI assistance. [Roger to state his own review and changes]
+This review was drafted with AI assistance. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
 
 ## 1. Introduction
 
