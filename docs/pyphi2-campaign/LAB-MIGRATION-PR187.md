@@ -193,3 +193,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ### Round 43 (Dec 30, 2026, ~11:02 AM EST)
 - Added `org_frontier/studies/pyphi2_cooptation_four_modes_mobius/` (4-mode Threat/Blackmail/Inspiration/Reason Möbius micro/macro/AC study + `n = 14..24` certified `UPPER_BOUND` scaling) and `org_frontier/studies/pyphi2_pr187_macro_actual_causation_edge_audit/` (8/8 PASS, 0 bugs).
 - Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **175** studies.
+### Round 44 (Dec 30, 2026, ~11:12 AM EST)
+- Added `org_frontier/studies/pyphi2_cooptation_escape_interventions/`, `org_frontier/studies/pyphi2_triad_vs_higher_order_composition/`, and `org_frontier/studies/pyphi2_pr187_benchmark_suite/` (up to `26.38x` speedup over `main`, `0.00e+00` parity diff).
+- Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **178** studies.

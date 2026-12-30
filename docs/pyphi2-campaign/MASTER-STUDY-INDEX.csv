@@ -174,3 +174,6 @@ index,study_num,study_name,location,n,formalisms,hypotheses,outcome,main_vs_pr18
 173,173,pyphi2_pr187_relations_system_models_visualize_audit,repo,1-4,IIT_4_0_2026,"audit (4 suites)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a
 174,174,pyphi2_cooptation_four_modes_mobius,repo,6-24,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4-mode Mobius + scale",confirmed (n=24 cert),pr187-only,n/a,n/a,n/a
 175,175,pyphi2_pr187_macro_actual_causation_edge_audit,repo,2-4,IIT_4_0_2026+AC_2019,"audit (8 suites)",confirmed (0 bugs),pr187-only,n/a,n/a,n/a
+176,176,pyphi2_cooptation_escape_interventions,repo,6,IIT_4_0_2026+AC_2019,"8 interventions",confirmed (ctrl loop threshold),pr187-only,n/a,n/a,n/a
+177,177,pyphi2_triad_vs_higher_order_composition,repo,3-5,IIT_4_0_2026,"order k=2..5",confirmed (phi_s/big_phi inv),pr187-only,n/a,n/a,n/a
+178,178,pyphi2_pr187_benchmark_suite,repo,4-24,IIT_4_0_2026+AC_2019,"15 workloads",confirmed (up to 26.4x),pr187-only,n/a,n/a,n/a

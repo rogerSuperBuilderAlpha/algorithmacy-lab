@@ -985,6 +985,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 controls](org_frontier/studies/pyphi2_controls/README.md)** — I re-ran the lab's published PyPhi 2.0 controls on `wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760` (version `2.0.0rc5.dev338+gbffcf18e`, Python…
 - **[pyphi2 cooptation asymmetry n6](org_frontier/studies/pyphi2_cooptation_asymmetry_n6)** — 6-Node Asymmetric Cooptation Spectrum under PyPhi 2.0 (n = 6)
 - **[pyphi2 cooptation coalition scaling n6](org_frontier/studies/pyphi2_cooptation_coalition_scaling_n6)** — Study 34 Findings: Progressive Platform Capture Scaling in a 6-Unit Deliberative Ring (n = 6)
+- **[Minimal Structural Interventions to Escape Coercive Cooptation (n = 6)](org_frontier/studies/pyphi2_cooptation_escape_interventions/README.md)**
 - **[pyphi2 cooptation four factor ablation n5](org_frontier/studies/pyphi2_cooptation_four_factor_ablation_n5)** — Study 25 Findings: Four-Factor Cooptation Ablation (n = 5)
 - **[Four-Mode Cooptation & Stark's Möbius Form (n = 6 Micro/Macro/AC + n = 14..24 Scaling)](org_frontier/studies/pyphi2_cooptation_four_modes_mobius/README.md)**
 - **[pyphi2 cooptation four modes n6](org_frontier/studies/pyphi2_cooptation_four_modes_n6)** — Four-Mode Cooptation Triad under PyPhi 2.0 (n = 6)
@@ -1025,6 +1026,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
 - **[Positive-integration manifold at organizational scale: Hamming profiles & update rules (n = 16, 20)](org_frontier/studies/pyphi2_positive_manifold_hamming_mechanisms_n16_20/README.md)**
 - **[PR #187 `pyphi.analyze(..., compute=...)` Modes & Edge-Case Substrate Audit](org_frontier/studies/pyphi2_pr187_analyze_compute_modes_and_edge_substrates/README.md)**
+- **[Reproducible Benchmark Suite: main (bffcf18e) vs PR #187 (404a74b81) vs PR #187 + PW-16](org_frontier/studies/pyphi2_pr187_benchmark_suite/README.md)**
 - **[PR #187 `maximal_complex()` & `complexes()` Differential Audit](org_frontier/studies/pyphi2_pr187_complexes_differential_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 27 Audit: Other Exact-Arithmetic Paths and `n=8..10` Memory](org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/README.md)**
 - **[PR #187 (404a74b81) Round 28 Hot-Path Regression Hunt & Lab End-to-End Audit](org_frontier/studies/pyphi2_pr187_hotpath_regression_and_lab_audit/README.md)**
@@ -1072,6 +1074,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 robustness adv weak return threshold n5](org_frontier/studies/pyphi2_robustness_adv_weak_return_threshold_n5)** — Study 120 Findings: Minimum Return Coupling Threshold for Positive phi_s (n=5)
 - **[pyphi2 ternary cooptation triad n4](org_frontier/studies/pyphi2_ternary_cooptation_triad_n4)** — Study 35 Findings: Ternary (3-State) Cooptation and Triadic Deliberation (n = 4, 81 States)
 - **[pyphi2 timescale cooptation n5](org_frontier/studies/pyphi2_timescale_cooptation_n5)** — Multi-Timescale Cooptation and Full Phi-Structure Persistence (n = 5)
+- **[Triadic vs Dyadic vs Higher-Order (n >= 4) Integration & Relation Structure](org_frontier/studies/pyphi2_triad_vs_higher_order_composition/README.md)**
 - **[pyphi2 triadic mediation cooptation n6](org_frontier/studies/pyphi2_triadic_mediation_cooptation_n6)** — Triadic Mediation vs Direct Dyadic Coordination across Four Cooptation Modes (n = 6)
 - **[PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit](org_frontier/studies/pyphi_4_0_invariant_audit/README.md)** — Inside `if partitions is None:`, line 352 checks `if partitions == "GENERAL":` instead of `if partition_scheme == "GENERAL":`. That branch can never execute
 - **[pyphi ces relations partitions audit](org_frontier/studies/pyphi_ces_relations_partitions_audit)** — Top `cProfile` hotspots on `n4_K4_XOR_e0.05` (`2.092 s` under profiler): `pyphi/parallel/__init__.py:431` (`MapReduce.run`, **1,718 calls**, `2.065 s`)…

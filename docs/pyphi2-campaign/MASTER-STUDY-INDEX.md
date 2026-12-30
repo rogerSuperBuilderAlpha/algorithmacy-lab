@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 11:02 AM ET (refreshed through Round 43)
+Generated: Wednesday, December 30, 2026, 11:12 AM ET (refreshed through Round 44)
 
-Total studies indexed: 175 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 178 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -181,3 +181,6 @@ Total studies indexed: 175 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 173 | 173 | `pyphi2_pr187_relations_system_models_visualize_audit` | repo | 1-4 | IIT_4_0_2026 | audit (4 suites) | confirmed (0 bugs) | pr187-only | n/a | n/a | n/a |
 | 174 | 174 | `pyphi2_cooptation_four_modes_mobius` | repo | 6-24 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4-mode Mobius + scale | confirmed (n=24 cert) | pr187-only | n/a | n/a | n/a |
 | 175 | 175 | `pyphi2_pr187_macro_actual_causation_edge_audit` | repo | 2-4 | IIT_4_0_2026+AC_2019 | audit (8 suites) | confirmed (0 bugs) | pr187-only | n/a | n/a | n/a |
+| 176 | 176 | `pyphi2_cooptation_escape_interventions` | repo | 6 | IIT_4_0_2026+AC_2019 | 8 interventions | confirmed (ctrl loop threshold) | pr187-only | n/a | n/a | n/a |
+| 177 | 177 | `pyphi2_triad_vs_higher_order_composition` | repo | 3-5 | IIT_4_0_2026 | order k=2..5 | confirmed (phi_s/big_phi inv) | pr187-only | n/a | n/a | n/a |
+| 178 | 178 | `pyphi2_pr187_benchmark_suite` | repo | 4-24 | IIT_4_0_2026+AC_2019 | 15 workloads | confirmed (up to 26.4x) | pr187-only | n/a | n/a | n/a |
