@@ -1,0 +1,168 @@
+{
+  "study": "pyphi2_ultra_scale_n26_to_n32",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "max_n_reached": 32,
+    "max_state_space": 4294967296,
+    "n_runs": 16,
+    "n_errors": 0,
+    "all_coercive_zero": true,
+    "all_mobius_positive_d0": true,
+    "all_certified_d0": true,
+    "n32_phi_d0_by_topology": {
+      "coercive_capture": 0.0,
+      "flat_peer_ring": 9.316e-05,
+      "bidirectional_hierarchy": 2.022e-05,
+      "mobius_heterarchy": 1.758e-05
+    },
+    "n32_mobius_over_ring_ratio": 0.1887
+  },
+  "rows": [
+    {
+      "n": 26,
+      "state_space_size": 67108864,
+      "topology": "coercive_capture",
+      "phi_d0": 0.0,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 26,
+      "state_space_size": 67108864,
+      "topology": "flat_peer_ring",
+      "phi_d0": 0.00047629,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 26,
+      "state_space_size": 67108864,
+      "topology": "bidirectional_hierarchy",
+      "phi_d0": 0.0001648,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 26,
+      "state_space_size": 67108864,
+      "topology": "mobius_heterarchy",
+      "phi_d0": 0.00012283,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 28,
+      "state_space_size": 268435456,
+      "topology": "coercive_capture",
+      "phi_d0": 0.0,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 28,
+      "state_space_size": 268435456,
+      "topology": "flat_peer_ring",
+      "phi_d0": 0.00027989,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 28,
+      "state_space_size": 268435456,
+      "topology": "bidirectional_hierarchy",
+      "phi_d0": 8.098e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 28,
+      "state_space_size": 268435456,
+      "topology": "mobius_heterarchy",
+      "phi_d0": 6.157e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 30,
+      "state_space_size": 1073741824,
+      "topology": "coercive_capture",
+      "phi_d0": 0.0,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 30,
+      "state_space_size": 1073741824,
+      "topology": "flat_peer_ring",
+      "phi_d0": 0.0001618,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 30,
+      "state_space_size": 1073741824,
+      "topology": "bidirectional_hierarchy",
+      "phi_d0": 4.299e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 30,
+      "state_space_size": 1073741824,
+      "topology": "mobius_heterarchy",
+      "phi_d0": 3.365e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 32,
+      "state_space_size": 4294967296,
+      "topology": "coercive_capture",
+      "phi_d0": 0.0,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 32,
+      "state_space_size": 4294967296,
+      "topology": "flat_peer_ring",
+      "phi_d0": 9.316e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 32,
+      "state_space_size": 4294967296,
+      "topology": "bidirectional_hierarchy",
+      "phi_d0": 2.022e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 32,
+      "state_space_size": 4294967296,
+      "topology": "mobius_heterarchy",
+      "phi_d0": 1.758e-05,
+      "certified_d0": true,
+      "phi_d1": 0.0,
+      "certified_d1": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,122 @@
+{
+  "study": "pyphi2_int64_boundary_n64_n65_audit",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "tested_ns": [
+      48,
+      63,
+      64,
+      65
+    ],
+    "max_n_succeeded": 65,
+    "n_ok": 8,
+    "n_errors": 0,
+    "int64_overflow_detected": false,
+    "all_coercive_zero": true,
+    "deliberative_ring_phi_d0_by_n": {
+      "48": 0.0005247338,
+      "63": 6.9959e-06,
+      "64": 1.31824e-05,
+      "65": 3.5293e-06
+    },
+    "deliberative_ring_phi_d1_by_n": {
+      "48": 0.0,
+      "63": 0.0,
+      "64": 1.31824e-05,
+      "65": 3.5293e-06
+    },
+    "first_error": null
+  },
+  "rows": [
+    {
+      "n": 48,
+      "state_space_str": "2^48",
+      "topology": "coercive_capture",
+      "status": "ok",
+      "phi_d0": 0.0,
+      "certified_d0": null,
+      "phi_d1": 0.0,
+      "certified_d1": null,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 48,
+      "state_space_str": "2^48",
+      "topology": "deliberative_ring_3",
+      "status": "ok",
+      "phi_d0": 0.0005247338,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 63,
+      "state_space_str": "2^63",
+      "topology": "coercive_capture",
+      "status": "ok",
+      "phi_d0": 0.0,
+      "certified_d0": null,
+      "phi_d1": 0.0,
+      "certified_d1": null,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 63,
+      "state_space_str": "2^63",
+      "topology": "deliberative_ring_3",
+      "status": "ok",
+      "phi_d0": 6.9959e-06,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 64,
+      "state_space_str": "2^64",
+      "topology": "coercive_capture",
+      "status": "ok",
+      "phi_d0": 0.0,
+      "certified_d0": null,
+      "phi_d1": 0.0,
+      "certified_d1": null,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 64,
+      "state_space_str": "2^64",
+      "topology": "deliberative_ring_3",
+      "status": "ok",
+      "phi_d0": 1.31824e-05,
+      "certified_d0": true,
+      "phi_d1": 1.31824e-05,
+      "certified_d1": true,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 65,
+      "state_space_str": "2^65",
+      "topology": "coercive_capture",
+      "status": "ok",
+      "phi_d0": 0.0,
+      "certified_d0": null,
+      "phi_d1": 0.0,
+      "certified_d1": null,
+      "finite_and_nonneg": true
+    },
+    {
+      "n": 65,
+      "state_space_str": "2^65",
+      "topology": "deliberative_ring_3",
+      "status": "ok",
+      "phi_d0": 3.5293e-06,
+      "certified_d0": true,
+      "phi_d1": 3.5293e-06,
+      "certified_d1": true,
+      "finite_and_nonneg": true
+    }
+  ],
+  "errors": []
+}

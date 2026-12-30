@@ -1003,16 +1003,21 @@ Multi-experiment batteries on one theme.
 - **[Cross-Domain Governance Meta-Analysis (24 Domains, PR #187 IIT 4.0)](org_frontier/studies/pyphi2_cross_domain_meta_analysis/README.md)**
 - **[DAO Token Plutocracy vs Bicameral Quadratic Governance (PyPhi 2.0)](org_frontier/studies/pyphi2_dao_plutocracy_vs_bicameral/README.md)**
 - **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
+- **[PyPhi 2.0 Study: Hoel Effective Information (EI) and Shannon Entropy vs IIT 4.0](org_frontier/studies/pyphi2_effective_information_vs_iit4/README.md)**
 - **[Epistemic Diversity vs Cognitive Homogeneity (n = 4, 5, 6)](org_frontier/studies/pyphi2_epistemic_diversity_vs_homogeneity/README.md)**
 - **[Exact Image-Membership Theorem (GF(2), GF(3), and Nonlinear Perturbation)](org_frontier/studies/pyphi2_exact_image_membership_theorem_gf2_gf3/README.md)**
 - **[Hirschman's Exit-Voice-Loyalty as Ternary Governance (n = 4, 6)](org_frontier/studies/pyphi2_exit_voice_loyalty_ternary/README.md)**
 - **[Federalism, Subsidiarity, and Nested Complexes (n = 6, 16, 20)](org_frontier/studies/pyphi2_federalism_subsidiarity_complexes/README.md)**
 - **[pyphi2 federated platform n7](org_frontier/studies/pyphi2_federated_platform_n7)** — 7-Node Federated Platform Governance and Scalability under PyPhi 2.0 (n = 7)
 - **[Financial Clearinghouse and Algorithmic Trading Contagion (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_financial_clearinghouse_contagion/README.md)**
+- **[PyPhi 2.0 Study: Full analyze() Distinction and Relation Structure Scaling](org_frontier/studies/pyphi2_full_analyze_big_phi_scaling/README.md)**
 - **[pyphi2 full structure cooptation n5](org_frontier/studies/pyphi2_full_structure_cooptation_n5)** — Full Phi-Structure of 5-Node Möbius Cooptation under PyPhi 2.0 (n = 5)
 - **[General-Graph GF(2) Invertibility Law & Creeping Cooptation (n = 12, 16, 20)](org_frontier/studies/pyphi2_gf2_general_graphs_and_creeping_cooptation_n12_20/README.md)**
 - **[GF(2) & GF(3) Invertibility Law and Institutional Symmetry-Breaking Rescue](org_frontier/studies/pyphi2_gf2_gf3_invertibility_and_institutional_rescue/README.md)**
 - **[GF(3) FN Diagnosis, Full Structure & Maximal Complex Inside/Outside im(M), and Multi-Step M^t](org_frontier/studies/pyphi2_gf3_fn_diagnosis_bigphi_complexes_and_multistep/README.md)**
+- **[Finite-Field GF(5) Extension of the Algebraic Integration Theorem](org_frontier/studies/pyphi2_gf5_algebraic_integration_law/README.md)**
+- **[GF(5) Symmetric-Sum Tie Diagnosis and Unified GF(2, 3, 5) Algebraic Integration Proof](org_frontier/studies/pyphi2_gf5_tie_diagnosis_unified_gfp/README.md)**
+- **[Prime Field GF(7) and Composite Ring Z/4Z (Zero-Divisor) Extension of the Algebraic Integration Law](org_frontier/studies/pyphi2_gf7_and_z4_composite_ring_law/README.md)**
 - **[Clinical AI Triage and Insurer-Clinician-Patient Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_healthcare_clinical_ai_triage/README.md)**
 - **[pyphi2 hierarchical oversight n7](org_frontier/studies/pyphi2_hierarchical_oversight_n7)**
 - **[pyphi2 iit2026 federated noise asymmetry n7](org_frontier/studies/pyphi2_iit2026_federated_noise_asymmetry_n7)** — Study 30 — Federated Platform Noise Asymmetry under IIT 4.0 (2026) (n = 7)
@@ -1021,9 +1026,12 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 iit2026 temporal emergence n5](org_frontier/studies/pyphi2_iit2026_temporal_emergence_n5)** — Study 29 — Temporal Emergence via Timescale Differentiation under IIT 4.0 (2026) (n = 5)
 - **[Information Cascades and Sequential Herding Collapse (PyPhi 2.0)](org_frontier/studies/pyphi2_information_cascade_herding/README.md)**
 - **[Institutional Memory and Staff Turnover / Churn Collapse (n = 6, 16, 20)](org_frontier/studies/pyphi2_institutional_memory_turnover/README.md)**
+- **[The 64-Bit Boundary Audit (n = 48, 63, 64, 65; 2^65 = 3.69e19 States)](org_frontier/studies/pyphi2_int64_boundary_n64_n65_audit/README.md)**
 - **[pyphi2 invariance and pr185 audit](org_frontier/studies/pyphi2_invariance_and_pr185_audit)** — This study verifies PyPhi 2.0 (`bffcf18e`) and cross-checks upstream PR #185 (`review/package-2.0`, `20f48af6`) on the lab's 28 published controls, state-relabeling…
 - **[Liquid Democracy and Proxy Delegation Concentration (n = 6 exact; n = 16, 20 UPPER_BOUND)](org_frontier/studies/pyphi2_liquid_democracy_delegation/README.md)**
 - **[Multi-Agent AI Orchestration Topologies (PyPhi 2.0)](org_frontier/studies/pyphi2_llm_multiagent_orchestration/README.md)**
+- **[PyPhi 2.0 Study: Asymmetric Mixed-Grain Macro Governance and pyphi.macro Validation Audit](org_frontier/studies/pyphi2_macro_asymmetric_grain_and_audit/README.md)**
+- **[PyPhi 2.0 Study: Black-Boxing vs Spatial Coarse-Graining of Opaque Intermediaries](org_frontier/studies/pyphi2_macro_blackbox_vs_coarse_grain/README.md)**
 - **[pyphi2 macro coarse grain n6](org_frontier/studies/pyphi2_macro_coarse_grain_n6)** — Micro-to-Macro Coarse-Graining Emergence across Cooptation Regimes (n = 6 micro to n = 3 macro)
 - **[Macro Coarse-Graining Emergence & Actual Causation Across the im(M) Boundary (n = 4, 6)](org_frontier/studies/pyphi2_macro_emergence_and_actual_causation_boundary/README.md)**
 - **[pyphi2 macro timescale cooptation n4](org_frontier/studies/pyphi2_macro_timescale_cooptation_n4)** — Macro coarse-graining produces strictly larger `phi_s` than the full 4-node micro system in 12/24 state evaluations under `FAMILIES` (including `coercive_and` at…
@@ -1071,6 +1079,7 @@ Multi-experiment batteries on one theme.
 - **[PR #187 `validate`, `utils`, `convert`/`FactoredTPM`, & `timescale` Audit](org_frontier/studies/pyphi2_pr187_validate_utils_tpm_timescale_audit/README.md)**
 - **[Pivotal-Vote Boundary Study and Extremal Duality Theorem (n = 4, 5, 6 exact; n = 14, 18 UPPER_BOUND)](org_frontier/studies/pyphi2_quorum_pivotal_vote_states/README.md)**
 - **[Quorum and Veto-Rule Integration Law (n = 4, 5, 6 exact; n = 14, 18, 22 UPPER_BOUND)](org_frontier/studies/pyphi2_quorum_threshold_governance_scaling/README.md)**
+- **[High-Resolution Bifurcation and Critical-Exponent Sweep (n = 6)](org_frontier/studies/pyphi2_reciprocity_bifurcation_exponents/README.md)**
 - **[Recommender Echo Chambers vs Bridging-Based Ranking (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_recommender_bridging_ranking/README.md)**
 - **[Regulatory Capture and Revolving-Door Oversight (PyPhi 2.0)](org_frontier/studies/pyphi2_regulatory_capture_revolving_door/README.md)**
 - **[pyphi2 robustness adv antagonistic 64states n6](org_frontier/studies/pyphi2_robustness_adv_antagonistic_64states_n6)** — Study 118 Findings: Exhaustive 64-State Sweep of Antagonistic and Frustrated Reciprocity (n=6 Ising)
@@ -1111,8 +1120,11 @@ Multi-experiment batteries on one theme.
 - **[Algorithmic Supply-Chain and Procurement Governance (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_supply_chain_algorithmic_procurement/README.md)**
 - **[pyphi2 ternary cooptation triad n4](org_frontier/studies/pyphi2_ternary_cooptation_triad_n4)** — Study 35 Findings: Ternary (3-State) Cooptation and Triadic Deliberation (n = 4, 81 States)
 - **[pyphi2 timescale cooptation n5](org_frontier/studies/pyphi2_timescale_cooptation_n5)** — Multi-Timescale Cooptation and Full Phi-Structure Persistence (n = 5)
+- **[Tri-Formalism Governance Benchmark: IIT 3.0 vs IIT 4.0 (2023) vs IIT 4.0 (2026)](org_frontier/studies/pyphi2_tri_formalism_governance_benchmark/README.md)**
 - **[Triadic vs Dyadic vs Higher-Order (n >= 4) Integration & Relation Structure](org_frontier/studies/pyphi2_triad_vs_higher_order_composition/README.md)**
 - **[pyphi2 triadic mediation cooptation n6](org_frontier/studies/pyphi2_triadic_mediation_cooptation_n6)** — Triadic Mediation vs Direct Dyadic Coordination across Four Cooptation Modes (n = 6)
+- **[Ultra-Scale n = 26, 28, 30, 32 (4.29 Billion States) Frontier](org_frontier/studies/pyphi2_ultra_scale_n26_to_n32/README.md)**
+- **[Ultra-Scale n = 32, 36, 40 (1.1 Trillion States) Deliberative Frontier and int32 Audit](org_frontier/studies/pyphi2_ultra_scale_n32_to_n40_trillion/README.md)**
 - **[Whistleblower Protection & Retaliation-Risk Threshold (n = 6 Micro/Macro/AC + n = 16..24 Scaling)](org_frontier/studies/pyphi2_whistleblower_protection_threshold/README.md)**
 - **[Workplace Bossware Surveillance vs Autonomous Team Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_workplace_bossware_vs_autonomy/README.md)**
 - **[PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit](org_frontier/studies/pyphi_4_0_invariant_audit/README.md)** — Inside `if partitions is None:`, line 352 checks `if partitions == "GENERAL":` instead of `if partition_scheme == "GENERAL":`. That branch can never execute

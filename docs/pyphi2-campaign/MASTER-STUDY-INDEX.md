@@ -2,7 +2,7 @@
 
 Generated: Wednesday, December 30, 2026, 11:50 AM ET (refreshed through the parallel wave)
 
-Total studies indexed: 217 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 229 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -203,7 +203,7 @@ Total studies indexed: 217 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 195 | 195 | `pyphi2_content_moderation_appeal_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 moderation regimes | confirmed (notes 16.8x board) | pr187-only | n/a | n/a | n/a |
 | 196 | 196 | `pyphi2_credit_scoring_algorithmic_recourse` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 credit regimes | confirmed (explanation != recourse) | pr187-only | n/a | n/a | n/a |
 | 197 | 197 | `pyphi2_oss_maintainer_bus_factor` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 OSS regimes | confirmed (federated 94% retain) | pr187-only | n/a | n/a | n/a |
-| 217 | 217 | `pyphi2_academic_peer_review_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 review regimes | confirmed (open living 9.6x) | pr187-only | n/a | n/a | n/a |
+| 229 | 229 | `pyphi2_academic_peer_review_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 review regimes | confirmed (open living 9.6x) | pr187-only | n/a | n/a | n/a |
 | 199 | 199 | `pyphi2_spectral_and_cut_capacity_bounds` | repo | 4-5 | IIT_4_0_2026 | 100 SC graphs x 5 invariants | confirmed (gf2_nullity rho=-0.963) | pr187-only | n/a | n/a | n/a |
 | 200 | 200 | `pyphi2_mixed_arity_action_asymmetry` | repo | 5-6 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | mixed arity (4,2..)/(3,3,2..) | confirmed (2.66x capture / 1.74x recip) | pr187-only | n/a | n/a | n/a |
 | 201 | 201 | `pyphi2_noise_reciprocity_phase_diagram` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 6x5 eps x w phase grid | confirmed (eps*=0.10; w_c=0.75) | pr187-only | n/a | n/a | n/a |
@@ -222,4 +222,16 @@ Total studies indexed: 217 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 214 | 214 | `pyphi2_dao_plutocracy_vs_bicameral` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 DAO regimes | confirmed (bicameral quadratic) | pr187-only | n/a | n/a | n/a |
 | 215 | 215 | `pyphi2_information_cascade_herding` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 info cascade regimes | confirmed (deliberative crosscheck) | pr187-only | n/a | n/a | n/a |
 | 216 | 216 | `pyphi2_regulatory_capture_revolving_door` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | r_capture sweep | confirmed (revolving door threshold) | pr187-only | n/a | n/a | n/a |
-| 217 | 217 | `pyphi2_cross_domain_meta_analysis` | repo | 6-24 | IIT_4_0_2026 | 24 governance domains | confirmed (24/24 coercive=0; 15.5x lift) | pr187-only | n/a | n/a | n/a |
+| 229 | 229 | `pyphi2_cross_domain_meta_analysis` | repo | 6-24 | IIT_4_0_2026 | 24 governance domains | confirmed (24/24 coercive=0; 15.5x lift) | pr187-only | n/a | n/a | n/a |
+| 218 | 218 | `pyphi2_ultra_scale_n26_to_n32` | repo | 26-32 | IIT_4_0_2026 | 4 topos x n=26..32 | confirmed (4.29B states; 16/16 cert) | pr187-only | n/a | n/a | n/a |
+| 219 | 219 | `pyphi2_gf5_algebraic_integration_law` | repo | 3-4 | IIT_4_0_2026 | 12 GF(5) matrices (1378 st) | confirmed (100% prec; 98.26% acc) | pr187-only | n/a | n/a | n/a |
+| 220 | 220 | `pyphi2_ultra_scale_n32_to_n40_trillion` | repo | 32-40 | IIT_4_0_2026 | 4 topos x n=32..40 | confirmed (1.10T states; 0 int32 err) | pr187-only | n/a | n/a | n/a |
+| 221 | 221 | `pyphi2_gf5_tie_diagnosis_unified_gfp` | repo | 3-4 | IIT_4_0_2026 | GF(2,3,5) 1507 states | confirmed (1507/1507 = 100.00%) | pr187-only | n/a | n/a | n/a |
+| 222 | 222 | `pyphi2_int64_boundary_n64_n65_audit` | repo | 48-65 | IIT_4_0_2026 | n=48,63,64,65 int64 audit | confirmed (3.69e19 states; 0 int64 err) | pr187-only | n/a | n/a | n/a |
+| 223 | 223 | `pyphi2_gf7_and_z4_composite_ring_law` | repo | 3 | IIT_4_0_2026 | GF(7) + Z/4Z zero-divisors | confirmed (1756/1756 = 100.00%) | pr187-only | n/a | n/a | n/a |
+| 224 | 224 | `pyphi2_effective_information_vs_iit4` | repo | 4-6 | IIT_4_0_2026 | EI vs phi_s across 5 regimes | confirmed (coercive EI>Ising, phi_s=0) | pr187-only | n/a | n/a | n/a |
+| 225 | 225 | `pyphi2_full_analyze_big_phi_scaling` | repo | 3-6 | IIT_4_0_2023+IIT_4_0_2026 | 64 exact analyze() runs | confirmed (CES invariant; 118569x n=6) | pr187-only | n/a | n/a | n/a |
+| 226 | 226 | `pyphi2_macro_blackbox_vs_coarse_grain` | repo | 4-6 | IIT_4_0_2023+IIT_4_0_2026 | blackbox vs coarse_grain | confirmed (cg_or 3.61x bb; coercive=0) | pr187-only | n/a | n/a | n/a |
+| 227 | 227 | `pyphi2_macro_asymmetric_grain_and_audit` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 7 grain profiles + 18 audits | confirmed (6 validation quirks logged) | pr187-only | n/a | n/a | n/a |
+| 228 | 228 | `pyphi2_tri_formalism_governance_benchmark` | repo | 4 | IIT_3_0+IIT_4_0_2023+IIT_4_0_2026 | 6 archs x 3 formalisms | confirmed (2023/2026 rho=0.948) | pr187-only | n/a | n/a | n/a |
+| 229 | 229 | `pyphi2_reciprocity_bifurcation_exponents` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 26w x 21r fine bifurcation | confirmed (sharp reciprocity onset) | pr187-only | n/a | n/a | n/a |

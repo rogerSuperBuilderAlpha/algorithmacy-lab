@@ -1,0 +1,2270 @@
+{
+  "study": "pyphi2_full_analyze_big_phi_scaling",
+  "parameters": {
+    "sizes": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "formalisms": [
+      "IIT_4_0_2023",
+      "IIT_4_0_2026"
+    ],
+    "eps": 0.05,
+    "ising_beta": 1.5,
+    "architectures": [
+      "coercive_one_way",
+      "conformist_ising_ring",
+      "deliberative_parity_ring",
+      "mobius_heterarchy"
+    ],
+    "states": [
+      "d0_consensus",
+      "d1_dissent"
+    ]
+  },
+  "headline": {
+    "total_exact_analyses": 64,
+    "ces_invariant_between_2023_and_2026": true,
+    "max_big_phi_diff_2023_vs_2026": 0.0,
+    "scaling_ratios_d0_2023": {
+      "n3": {
+        "mobius_vs_ising_big_phi_ratio": 0.639,
+        "mobius_vs_ising_relation_ratio": 0.4054,
+        "parity_vs_ising_big_phi_ratio": 0.639,
+        "mobius_d0_big_phi_2023": 8.1045936748,
+        "ising_d0_big_phi_2023": 12.6838683611,
+        "parity_d0_big_phi_2023": 8.1045936748
+      },
+      "n4": {
+        "mobius_vs_ising_big_phi_ratio": 0.5462,
+        "mobius_vs_ising_relation_ratio": 1.0714,
+        "parity_vs_ising_big_phi_ratio": 0.3544,
+        "mobius_d0_big_phi_2023": 5.6928522548,
+        "ising_d0_big_phi_2023": 10.422527938,
+        "parity_d0_big_phi_2023": 3.6937656365
+      },
+      "n5": {
+        "mobius_vs_ising_big_phi_ratio": 57.9711,
+        "mobius_vs_ising_relation_ratio": 26.4398,
+        "parity_vs_ising_big_phi_ratio": 14.6344,
+        "mobius_d0_big_phi_2023": 12383.963918837,
+        "ising_d0_big_phi_2023": 213.6231444037,
+        "parity_d0_big_phi_2023": 3126.2553371271
+      },
+      "n6": {
+        "mobius_vs_ising_big_phi_ratio": 118569.0252,
+        "mobius_vs_ising_relation_ratio": 340078.527,
+        "parity_vs_ising_big_phi_ratio": 0.639,
+        "mobius_d0_big_phi_2023": 3007827.8141125725,
+        "ising_d0_big_phi_2023": 25.3677367221,
+        "parity_d0_big_phi_2023": 16.2091873496
+      }
+    },
+    "d1_dissent_n6": {
+      "coercive_one_way": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "big_phi": 4.3984972381,
+          "relation_count": 2,
+          "whole_system_is_maximal_complex": false
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "big_phi": 4.3984972381,
+          "relation_count": 2,
+          "whole_system_is_maximal_complex": false
+        }
+      },
+      "conformist_ising_ring": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "big_phi": 14.751969405,
+          "relation_count": 40,
+          "whole_system_is_maximal_complex": false
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "big_phi": 14.751969405,
+          "relation_count": 40,
+          "whole_system_is_maximal_complex": false
+        }
+      },
+      "deliberative_parity_ring": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "big_phi": 8.6617366583,
+          "relation_count": 16,
+          "whole_system_is_maximal_complex": false
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "big_phi": 8.6617366583,
+          "relation_count": 16,
+          "whole_system_is_maximal_complex": false
+        }
+      },
+      "mobius_heterarchy": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "big_phi": 159.3345013142,
+          "relation_count": 952,
+          "whole_system_is_maximal_complex": false
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "big_phi": 159.3345013142,
+          "relation_count": 952,
+          "whole_system_is_maximal_complex": false
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "n": 3,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 2.6390983429,
+      "distinction_count": 2,
+      "relation_count": 2,
+      "distinction_sum_phi": 1.7593988953,
+      "relation_sum_phi": 0.8796994476,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 3,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 2.6390983429,
+      "distinction_count": 2,
+      "relation_count": 2,
+      "distinction_sum_phi": 1.7593988953,
+      "relation_sum_phi": 0.8796994476,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 3,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 1.3195491714,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.8796994476,
+      "relation_sum_phi": 0.4398497238,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 3,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 1.3195491714,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.8796994476,
+      "relation_sum_phi": 0.4398497238,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 3,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.4714605547,
+      "big_phi": 12.6838683611,
+      "distinction_count": 7,
+      "relation_count": 37,
+      "distinction_sum_phi": 3.2008754146,
+      "relation_sum_phi": 9.4829929464,
+      "big_phi_over_phi_s": 26.90335,
+      "relations_per_distinction": 5.285714,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 7,
+        "2": 15,
+        "3": 12,
+        "4": 3
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 0.4714605547
+    },
+    {
+      "n": 3,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.010714976,
+      "big_phi": 12.6838683611,
+      "distinction_count": 7,
+      "relation_count": 37,
+      "distinction_sum_phi": 3.2008754146,
+      "relation_sum_phi": 9.4829929464,
+      "big_phi_over_phi_s": 1183.751447,
+      "relations_per_distinction": 5.285714,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 7,
+        "2": 15,
+        "3": 12,
+        "4": 3
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 0.010714976
+    },
+    {
+      "n": 3,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 2.068101044,
+      "distinction_count": 2,
+      "relation_count": 3,
+      "distinction_sum_phi": 0.9098049533,
+      "relation_sum_phi": 1.1582960907,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.5,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 2,
+        "2": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 0.3680831909
+    },
+    {
+      "n": 3,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 2.068101044,
+      "distinction_count": 2,
+      "relation_count": 3,
+      "distinction_sum_phi": 0.9098049533,
+      "relation_sum_phi": 1.1582960907,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.5,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 2,
+        "2": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 0.3680831909
+    },
+    {
+      "n": 3,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 1.3775513328,
+      "big_phi": 8.1045936748,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1719392681,
+      "relation_sum_phi": 5.9326544067,
+      "big_phi_over_phi_s": 5.883333,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 1.3775513328
+    },
+    {
+      "n": 3,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.2220017443,
+      "big_phi": 8.1045936748,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1719392681,
+      "relation_sum_phi": 5.9326544067,
+      "big_phi_over_phi_s": 36.506892,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 0.2220017443
+    },
+    {
+      "n": 3,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 0.5571429835,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.4178572376,
+      "relation_sum_phi": 0.1392857459,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 3,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 0.5571429835,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.4178572376,
+      "relation_sum_phi": 0.1392857459,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 3,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 1.3775513328,
+      "big_phi": 8.1045936748,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1719392681,
+      "relation_sum_phi": 5.9326544067,
+      "big_phi_over_phi_s": 5.883333,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 1.3775513328
+    },
+    {
+      "n": 3,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.2220017443,
+      "big_phi": 8.1045936748,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1719392681,
+      "relation_sum_phi": 5.9326544067,
+      "big_phi_over_phi_s": 36.506892,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "maximal_complex_phi_s": 0.2220017443
+    },
+    {
+      "n": 3,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 0.5571429835,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.4178572376,
+      "relation_sum_phi": 0.1392857459,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 3,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 0.5571429835,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.4178572376,
+      "relation_sum_phi": 0.1392857459,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 4,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 3.9586475143,
+      "distinction_count": 3,
+      "relation_count": 3,
+      "distinction_sum_phi": 2.6390983429,
+      "relation_sum_phi": 1.3195491714,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 4,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 3.9586475143,
+      "distinction_count": 3,
+      "relation_count": 3,
+      "distinction_sum_phi": 2.6390983429,
+      "relation_sum_phi": 1.3195491714,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 4,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 2.1992486191,
+      "distinction_count": 2,
+      "relation_count": 1,
+      "distinction_sum_phi": 1.7593988953,
+      "relation_sum_phi": 0.4398497238,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 0.5,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 4,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 2.1992486191,
+      "distinction_count": 2,
+      "relation_count": 1,
+      "distinction_sum_phi": 1.7593988953,
+      "relation_sum_phi": 0.4398497238,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 0.5,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 4,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.7332915984,
+      "big_phi": 10.422527938,
+      "distinction_count": 6,
+      "relation_count": 14,
+      "distinction_sum_phi": 3.6351367935,
+      "relation_sum_phi": 6.7873911445,
+      "big_phi_over_phi_s": 14.213347,
+      "relations_per_distinction": 2.333333,
+      "max_relation_degree": 3,
+      "degree_counts_1_to_4": {
+        "1": 6,
+        "2": 6,
+        "3": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.7332915984
+    },
+    {
+      "n": 4,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0142866347,
+      "big_phi": 10.422527938,
+      "distinction_count": 6,
+      "relation_count": 14,
+      "distinction_sum_phi": 3.6351367935,
+      "relation_sum_phi": 6.7873911445,
+      "big_phi_over_phi_s": 729.529954,
+      "relations_per_distinction": 2.333333,
+      "max_relation_degree": 3,
+      "degree_counts_1_to_4": {
+        "1": 6,
+        "2": 6,
+        "3": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.0142866347
+    },
+    {
+      "n": 4,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 5.211263969,
+      "distinction_count": 3,
+      "relation_count": 7,
+      "distinction_sum_phi": 1.8175683968,
+      "relation_sum_phi": 3.3936955722,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 2.333333,
+      "max_relation_degree": 3,
+      "degree_counts_1_to_4": {
+        "1": 3,
+        "2": 3,
+        "3": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 4,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 5.211263969,
+      "distinction_count": 3,
+      "relation_count": 7,
+      "distinction_sum_phi": 1.8175683968,
+      "relation_sum_phi": 3.3936955722,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 2.333333,
+      "max_relation_degree": 3,
+      "degree_counts_1_to_4": {
+        "1": 3,
+        "2": 3,
+        "3": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 4,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.460445233,
+      "big_phi": 3.6937656365,
+      "distinction_count": 2,
+      "relation_count": 2,
+      "distinction_sum_phi": 1.8468828182,
+      "relation_sum_phi": 1.8468828182,
+      "big_phi_over_phi_s": 8.022161,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.460445233
+    },
+    {
+      "n": 4,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.2960023258,
+      "big_phi": 3.6937656365,
+      "distinction_count": 2,
+      "relation_count": 2,
+      "distinction_sum_phi": 1.8468828182,
+      "relation_sum_phi": 1.8468828182,
+      "big_phi_over_phi_s": 12.47884,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.2960023258
+    },
+    {
+      "n": 4,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 1.8468828182,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.9234414091,
+      "relation_sum_phi": 0.9234414091,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 4,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 1.8468828182,
+      "distinction_count": 1,
+      "relation_count": 1,
+      "distinction_sum_phi": 0.9234414091,
+      "relation_sum_phi": 0.9234414091,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 1,
+      "degree_counts_1_to_4": {
+        "1": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 4,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.8334058717,
+      "big_phi": 5.6928522548,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1112239969,
+      "relation_sum_phi": 3.581628258,
+      "big_phi_over_phi_s": 6.830828,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.8334058717
+    },
+    {
+      "n": 4,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.2960023258,
+      "big_phi": 5.6928522548,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1112239969,
+      "relation_sum_phi": 3.581628258,
+      "big_phi_over_phi_s": 19.232458,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.2960023258
+    },
+    {
+      "n": 4,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.8334058717,
+      "big_phi": 4.8557987895,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1112239969,
+      "relation_sum_phi": 2.7445747927,
+      "big_phi_over_phi_s": 5.826451,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.8334058717
+    },
+    {
+      "n": 4,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.2960023258,
+      "big_phi": 4.8557987895,
+      "distinction_count": 4,
+      "relation_count": 15,
+      "distinction_sum_phi": 2.1112239969,
+      "relation_sum_phi": 2.7445747927,
+      "big_phi_over_phi_s": 16.404597,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.2960023258
+    },
+    {
+      "n": 5,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 5.2781966858,
+      "distinction_count": 4,
+      "relation_count": 4,
+      "distinction_sum_phi": 3.5187977905,
+      "relation_sum_phi": 1.7593988953,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 3
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 5,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 5.2781966858,
+      "distinction_count": 4,
+      "relation_count": 4,
+      "distinction_sum_phi": 3.5187977905,
+      "relation_sum_phi": 1.7593988953,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 3
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 5,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 3.0789480667,
+      "distinction_count": 3,
+      "relation_count": 1,
+      "distinction_sum_phi": 2.6390983429,
+      "relation_sum_phi": 0.4398497238,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 0.333333,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "2": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 5,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 3.0789480667,
+      "distinction_count": 3,
+      "relation_count": 1,
+      "distinction_sum_phi": 2.6390983429,
+      "relation_sum_phi": 0.4398497238,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 0.333333,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "2": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 5,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.6426882084,
+      "big_phi": 213.6231444037,
+      "distinction_count": 21,
+      "relation_count": 2401,
+      "distinction_sum_phi": 7.6983332473,
+      "relation_sum_phi": 205.9248111563,
+      "big_phi_over_phi_s": 332.390017,
+      "relations_per_distinction": 114.333333,
+      "max_relation_degree": 9,
+      "degree_counts_1_to_4": {
+        "1": 21,
+        "2": 130,
+        "3": 370,
+        "4": 605
+      },
+      "degree_count_ge_5": 1275,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 0.6426882084
+    },
+    {
+      "n": 5,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0178582934,
+      "big_phi": 213.6231444037,
+      "distinction_count": 21,
+      "relation_count": 2401,
+      "distinction_sum_phi": 7.6983332473,
+      "relation_sum_phi": 205.9248111563,
+      "big_phi_over_phi_s": 11962.125392,
+      "relations_per_distinction": 114.333333,
+      "max_relation_degree": 9,
+      "degree_counts_1_to_4": {
+        "1": 21,
+        "2": 130,
+        "3": 370,
+        "4": 605
+      },
+      "degree_count_ge_5": 1275,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 0.0178582934
+    },
+    {
+      "n": 5,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 18.9217816112,
+      "distinction_count": 9,
+      "relation_count": 95,
+      "distinction_sum_phi": 3.6046230559,
+      "relation_sum_phi": 15.3171585553,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 10.555556,
+      "max_relation_degree": 6,
+      "degree_counts_1_to_4": {
+        "1": 9,
+        "2": 25,
+        "3": 32,
+        "4": 21
+      },
+      "degree_count_ge_5": 8,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        2,
+        3
+      ],
+      "maximal_complex_phi_s": 0.8236038472
+    },
+    {
+      "n": 5,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 18.9217816112,
+      "distinction_count": 9,
+      "relation_count": 95,
+      "distinction_sum_phi": 3.6046230559,
+      "relation_sum_phi": 15.3171585553,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 10.555556,
+      "max_relation_degree": 6,
+      "degree_counts_1_to_4": {
+        "1": 9,
+        "2": 25,
+        "3": 32,
+        "4": 21
+      },
+      "degree_count_ge_5": 8,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 0.2059009618
+    },
+    {
+      "n": 5,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.9010062285,
+      "big_phi": 3126.2553371271,
+      "distinction_count": 16,
+      "relation_count": 28863,
+      "distinction_sum_phi": 6.8606950801,
+      "relation_sum_phi": 3119.3946420469,
+      "big_phi_over_phi_s": 3469.737764,
+      "relations_per_distinction": 1803.9375,
+      "max_relation_degree": 13,
+      "degree_counts_1_to_4": {
+        "1": 16,
+        "2": 120,
+        "3": 550,
+        "4": 1695
+      },
+      "degree_count_ge_5": 26482,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 0.9010062285
+    },
+    {
+      "n": 5,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.3700029072,
+      "big_phi": 3126.2553371271,
+      "distinction_count": 16,
+      "relation_count": 28863,
+      "distinction_sum_phi": 6.8606950801,
+      "relation_sum_phi": 3119.3946420469,
+      "big_phi_over_phi_s": 8449.27236,
+      "relations_per_distinction": 1803.9375,
+      "max_relation_degree": 13,
+      "degree_counts_1_to_4": {
+        "1": 16,
+        "2": 120,
+        "3": 550,
+        "4": 1695
+      },
+      "degree_count_ge_5": 26482,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 0.3700029072
+    },
+    {
+      "n": 5,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 13.7213870405,
+      "distinction_count": 6,
+      "relation_count": 63,
+      "distinction_sum_phi": 2.4246166213,
+      "relation_sum_phi": 11.2967704192,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 10.5,
+      "max_relation_degree": 6,
+      "degree_counts_1_to_4": {
+        "1": 6,
+        "2": 15,
+        "3": 20,
+        "4": 15
+      },
+      "degree_count_ge_5": 7,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 5,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 13.7213870405,
+      "distinction_count": 6,
+      "relation_count": 63,
+      "distinction_sum_phi": 2.4246166213,
+      "relation_sum_phi": 11.2967704192,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 10.5,
+      "max_relation_degree": 6,
+      "degree_counts_1_to_4": {
+        "1": 6,
+        "2": 15,
+        "3": 20,
+        "4": 15
+      },
+      "degree_count_ge_5": 7,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 5,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 1.3515093428,
+      "big_phi": 12383.963918837,
+      "distinction_count": 16,
+      "relation_count": 63482,
+      "distinction_sum_phi": 6.8606950801,
+      "relation_sum_phi": 12377.1032237568,
+      "big_phi_over_phi_s": 9163.062013,
+      "relations_per_distinction": 3967.625,
+      "max_relation_degree": 15,
+      "degree_counts_1_to_4": {
+        "1": 11,
+        "2": 120,
+        "3": 560,
+        "4": 1820
+      },
+      "degree_count_ge_5": 60971,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 1.3515093428
+    },
+    {
+      "n": 5,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.3700029072,
+      "big_phi": 12383.963918837,
+      "distinction_count": 16,
+      "relation_count": 63482,
+      "distinction_sum_phi": 6.8606950801,
+      "relation_sum_phi": 12377.1032237568,
+      "big_phi_over_phi_s": 33469.909769,
+      "relations_per_distinction": 3967.625,
+      "max_relation_degree": 15,
+      "degree_counts_1_to_4": {
+        "1": 11,
+        "2": 120,
+        "3": 560,
+        "4": 1820
+      },
+      "degree_count_ge_5": 60971,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "maximal_complex_phi_s": 0.3700029072
+    },
+    {
+      "n": 5,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 17.9041379891,
+      "distinction_count": 6,
+      "relation_count": 60,
+      "distinction_sum_phi": 2.4246166213,
+      "relation_sum_phi": 15.4795213678,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 10.0,
+      "max_relation_degree": 6,
+      "degree_counts_1_to_4": {
+        "1": 3,
+        "2": 15,
+        "3": 20,
+        "4": 15
+      },
+      "degree_count_ge_5": 7,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 5,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 17.9041379891,
+      "distinction_count": 6,
+      "relation_count": 60,
+      "distinction_sum_phi": 2.4246166213,
+      "relation_sum_phi": 15.4795213678,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 10.0,
+      "max_relation_degree": 6,
+      "degree_counts_1_to_4": {
+        "1": 3,
+        "2": 15,
+        "3": 20,
+        "4": 15
+      },
+      "degree_count_ge_5": 7,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 6,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 6.5977458572,
+      "distinction_count": 5,
+      "relation_count": 5,
+      "distinction_sum_phi": 4.3984972381,
+      "relation_sum_phi": 2.1992486191,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 4
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 6,
+      "architecture": "coercive_one_way",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 6.5977458572,
+      "distinction_count": 5,
+      "relation_count": 5,
+      "distinction_sum_phi": 4.3984972381,
+      "relation_sum_phi": 2.1992486191,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 1.0,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "1": 1,
+        "2": 4
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 6,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 4.3984972381,
+      "distinction_count": 4,
+      "relation_count": 2,
+      "distinction_sum_phi": 3.5187977905,
+      "relation_sum_phi": 0.8796994476,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 0.5,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "2": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.8796994476
+    },
+    {
+      "n": 6,
+      "architecture": "coercive_one_way",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 4.3984972381,
+      "distinction_count": 4,
+      "relation_count": 2,
+      "distinction_sum_phi": 3.5187977905,
+      "relation_sum_phi": 0.8796994476,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 0.5,
+      "max_relation_degree": 2,
+      "degree_counts_1_to_4": {
+        "2": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi_s": 0.0740005814
+    },
+    {
+      "n": 6,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.5370961039,
+      "big_phi": 25.3677367221,
+      "distinction_count": 14,
+      "relation_count": 74,
+      "distinction_sum_phi": 6.4017508293,
+      "relation_sum_phi": 18.9659858929,
+      "big_phi_over_phi_s": 47.23128,
+      "relations_per_distinction": 5.285714,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 14,
+        "2": 30,
+        "3": 24,
+        "4": 6
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.5370961039
+    },
+    {
+      "n": 6,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.021429952,
+      "big_phi": 25.3677367221,
+      "distinction_count": 14,
+      "relation_count": 74,
+      "distinction_sum_phi": 6.4017508293,
+      "relation_sum_phi": 18.9659858929,
+      "big_phi_over_phi_s": 1183.751447,
+      "relations_per_distinction": 5.285714,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 14,
+        "2": 30,
+        "3": 24,
+        "4": 6
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.021429952
+    },
+    {
+      "n": 6,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 14.751969405,
+      "distinction_count": 9,
+      "relation_count": 40,
+      "distinction_sum_phi": 4.1106803679,
+      "relation_sum_phi": 10.6412890371,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 4.444444,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 9,
+        "2": 16,
+        "3": 12,
+        "4": 3
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.2053918463
+    },
+    {
+      "n": 6,
+      "architecture": "conformist_ising_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 14.751969405,
+      "distinction_count": 9,
+      "relation_count": 40,
+      "distinction_sum_phi": 4.1106803679,
+      "relation_sum_phi": 10.6412890371,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 4.444444,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 9,
+        "2": 16,
+        "3": 12,
+        "4": 3
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.2053918463
+    },
+    {
+      "n": 6,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.4553992959,
+      "big_phi": 16.2091873496,
+      "distinction_count": 8,
+      "relation_count": 30,
+      "distinction_sum_phi": 4.3438785362,
+      "relation_sum_phi": 11.8653088134,
+      "big_phi_over_phi_s": 35.593352,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 8,
+        "2": 12,
+        "3": 8,
+        "4": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.4553992959
+    },
+    {
+      "n": 6,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.4440034887,
+      "big_phi": 16.2091873496,
+      "distinction_count": 8,
+      "relation_count": 30,
+      "distinction_sum_phi": 4.3438785362,
+      "relation_sum_phi": 11.8653088134,
+      "big_phi_over_phi_s": 36.506892,
+      "relations_per_distinction": 3.75,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 8,
+        "2": 12,
+        "3": 8,
+        "4": 2
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.4440034887
+    },
+    {
+      "n": 6,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 8.6617366583,
+      "distinction_count": 5,
+      "relation_count": 16,
+      "distinction_sum_phi": 2.5897965057,
+      "relation_sum_phi": 6.0719401526,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 3.2,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 5,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 6,
+      "architecture": "deliberative_parity_ring",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 8.6617366583,
+      "distinction_count": 5,
+      "relation_count": 16,
+      "distinction_sum_phi": 2.5897965057,
+      "relation_sum_phi": 6.0719401526,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 3.2,
+      "max_relation_degree": 4,
+      "degree_counts_1_to_4": {
+        "1": 5,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "degree_count_ge_5": 0,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 6,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 1.7779193931,
+      "big_phi": 3007827.8141125725,
+      "distinction_count": 25,
+      "relation_count": 25165811,
+      "distinction_sum_phi": 10.1901484131,
+      "relation_sum_phi": 3007817.6239641593,
+      "big_phi_over_phi_s": 1691768.38155,
+      "relations_per_distinction": 1006632.44,
+      "max_relation_degree": 23,
+      "degree_counts_1_to_4": {
+        "1": 13,
+        "2": 300,
+        "3": 2300,
+        "4": 12641
+      },
+      "degree_count_ge_5": 25150557,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 1.7779193931
+    },
+    {
+      "n": 6,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_consensus",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.4440034887,
+      "big_phi": 3007827.8141125725,
+      "distinction_count": 25,
+      "relation_count": 25165811,
+      "distinction_sum_phi": 10.1901484131,
+      "relation_sum_phi": 3007817.6239641593,
+      "big_phi_over_phi_s": 6774333.740422,
+      "relations_per_distinction": 1006632.44,
+      "max_relation_degree": 23,
+      "degree_counts_1_to_4": {
+        "1": 13,
+        "2": 300,
+        "3": 2300,
+        "4": 12641
+      },
+      "degree_count_ge_5": 25150557,
+      "whole_system_is_maximal_complex": true,
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "maximal_complex_phi_s": 0.4440034887
+    },
+    {
+      "n": 6,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "phi_s": 0.0,
+      "big_phi": 159.3345013142,
+      "distinction_count": 10,
+      "relation_count": 952,
+      "distinction_sum_phi": 3.9748147407,
+      "relation_sum_phi": 155.3596865735,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 95.2,
+      "max_relation_degree": 9,
+      "degree_counts_1_to_4": {
+        "1": 3,
+        "2": 45,
+        "3": 120,
+        "4": 209
+      },
+      "degree_count_ge_5": 575,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    },
+    {
+      "n": 6,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_dissent",
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "big_phi": 159.3345013142,
+      "distinction_count": 10,
+      "relation_count": 952,
+      "distinction_sum_phi": 3.9748147407,
+      "relation_sum_phi": 155.3596865735,
+      "big_phi_over_phi_s": null,
+      "relations_per_distinction": 95.2,
+      "max_relation_degree": 9,
+      "degree_counts_1_to_4": {
+        "1": 3,
+        "2": 45,
+        "3": 120,
+        "4": 209
+      },
+      "degree_count_ge_5": 575,
+      "whole_system_is_maximal_complex": false,
+      "maximal_complex_units": [],
+      "maximal_complex_phi_s": 0.0
+    }
+  ]
+}

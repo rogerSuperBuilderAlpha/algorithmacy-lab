@@ -1,0 +1,182 @@
+{
+  "study": "pyphi2_gf7_and_z4_composite_ring_law",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "GF7": {
+      "n_matrices": 4,
+      "n_states": 1372,
+      "tp": 1078,
+      "tn": 294,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "exact_100pct": true
+    },
+    "Z4_composite_ring": {
+      "n_matrices": 6,
+      "n_states": 384,
+      "tp": 224,
+      "tn": 160,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "exact_100pct": true
+    },
+    "Z4_zero_divisor_det2_only": {
+      "n_matrices": 2,
+      "n_states": 128,
+      "tp": 64,
+      "tn": 64,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "exact_100pct": true
+    },
+    "generalizes_to_composite_rings_with_zero_divisors": true
+  },
+  "gf7_rows": [
+    {
+      "name": "gf7_r3_cycle",
+      "modulus": 7,
+      "det_mod_m": 2,
+      "image_size": 343,
+      "n_states": 343,
+      "tp": 343,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.562244,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "gf7_r3_dense",
+      "modulus": 7,
+      "det_mod_m": 3,
+      "image_size": 343,
+      "n_states": 343,
+      "tp": 343,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.562632,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "gf7_r2_sum",
+      "modulus": 7,
+      "det_mod_m": 0,
+      "image_size": 49,
+      "n_states": 343,
+      "tp": 49,
+      "fp": 0,
+      "tn": 294,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.370549,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "gf7_r2_combo",
+      "modulus": 7,
+      "det_mod_m": 6,
+      "image_size": 343,
+      "n_states": 343,
+      "tp": 343,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.562551,
+      "max_phi_outside_image": 0.0
+    }
+  ],
+  "z4_rows": [
+    {
+      "name": "z4_inv_det3",
+      "modulus": 4,
+      "det_mod_m": 3,
+      "image_size": 64,
+      "n_states": 64,
+      "tp": 64,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.562393,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "z4_inv_det1",
+      "modulus": 4,
+      "det_mod_m": 1,
+      "image_size": 64,
+      "n_states": 64,
+      "tp": 64,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.56223,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "z4_zd_det2_a",
+      "modulus": 4,
+      "det_mod_m": 2,
+      "image_size": 32,
+      "n_states": 64,
+      "tp": 32,
+      "fp": 0,
+      "tn": 32,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.563089,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "z4_zd_det2_b",
+      "modulus": 4,
+      "det_mod_m": 2,
+      "image_size": 32,
+      "n_states": 64,
+      "tp": 32,
+      "fp": 0,
+      "tn": 32,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.56293,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "z4_sing_det0_a",
+      "modulus": 4,
+      "det_mod_m": 0,
+      "image_size": 16,
+      "n_states": 64,
+      "tp": 16,
+      "fp": 0,
+      "tn": 48,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.444101,
+      "max_phi_outside_image": 0.0
+    },
+    {
+      "name": "z4_sing_det0_b",
+      "modulus": 4,
+      "det_mod_m": 0,
+      "image_size": 16,
+      "n_states": 64,
+      "tp": 16,
+      "fp": 0,
+      "tn": 48,
+      "fn": 0,
+      "accuracy": 1.0,
+      "mean_phi_in_image": 0.443928,
+      "max_phi_outside_image": 0.0
+    }
+  ]
+}

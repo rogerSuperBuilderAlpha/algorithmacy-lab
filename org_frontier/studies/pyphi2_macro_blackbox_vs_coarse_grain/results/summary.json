@@ -1,0 +1,755 @@
+{
+  "study": "pyphi2_macro_blackbox_vs_coarse_grain",
+  "parameters": {
+    "sizes": [
+      4,
+      6
+    ],
+    "regimes": [
+      "coercive_capture",
+      "reciprocal_cogov",
+      "tiered_reciprocal_cogov"
+    ],
+    "formalisms": [
+      "IIT_4_0_2023",
+      "IIT_4_0_2026"
+    ],
+    "eps": 0.05,
+    "search_bounds": {
+      "max_micro_units": 2,
+      "max_update_grain": 1
+    }
+  },
+  "headline": {
+    "total_configurations": 12,
+    "coercive_capture_rescued_by_any_macro": false,
+    "n4_tiered_2023_micro_vs_bb_vs_cg_or": {
+      "micro": 0.1794935724,
+      "blackbox_out1": 0.0,
+      "coarse_grain_or": 0.2019385092,
+      "coarse_grain_and": 0.219478955
+    },
+    "n6_reciprocal_2023_raw_full_cg_or_vs_full_bb": {
+      "micro": 0.4279779586,
+      "full_blackbox": 0.0,
+      "full_coarse_grain_or": 1.8769637955,
+      "intermediary_is_intrinsic_unit": false
+    },
+    "n6_tiered_2023_emergence_winner": {
+      "micro": 1.995403492,
+      "hybrid_blackbox_out1": 0.377116157,
+      "hybrid_coarse_grain_or": 1.3613893266,
+      "global_winner": {
+        "phi_s": 2.4147230313,
+        "constituents": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "mapping_types": [
+          "coarse_grain_or",
+          "coarse_grain_or",
+          "coarse_grain_or"
+        ]
+      },
+      "cg_or_over_bb_ratio": 3.61,
+      "winner_over_micro_ratio": 1.2101
+    },
+    "n6_tiered_2026_global_winner": {
+      "phi_s": 0.3700029072,
+      "constituents": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "mapping_types": [
+        "micro",
+        "micro",
+        "micro",
+        "micro",
+        "micro"
+      ]
+    },
+    "pr187_macro_validation_note": {
+      "blackbox_update_grain_0_raises": "IndexError",
+      "expected_validation_error": "ValueError"
+    }
+  },
+  "rows": [
+    {
+      "n": 4,
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "micro_whole_phi_s": 0.0,
+      "micro_maximal_complex_units": [
+        0
+      ],
+      "micro_maximal_complex_phi_s": 0.8796994476,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.0,
+        "coarse_grain_and_phi_s": 0.0,
+        "intermediary_bb_is_intrinsic_unit": false,
+        "intermediary_bb_reason": "NOT_INTEGRATED",
+        "intermediary_cg_or_is_intrinsic_unit": false,
+        "intermediary_cg_or_reason": "NOT_INTEGRATED"
+      },
+      "full_tier_macro": null,
+      "global_macro_complexes_count": 2,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.8796994476,
+          "constituents": [
+            [
+              0
+            ]
+          ],
+          "mapping_types": [
+            "micro"
+          ]
+        },
+        {
+          "phi_s": 0.8735236282,
+          "constituents": [
+            [
+              1
+            ]
+          ],
+          "mapping_types": [
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 15
+    },
+    {
+      "n": 4,
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "micro_whole_phi_s": 0.0,
+      "micro_maximal_complex_units": [
+        1
+      ],
+      "micro_maximal_complex_phi_s": 0.0740005814,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.0,
+        "coarse_grain_and_phi_s": 0.0,
+        "intermediary_bb_is_intrinsic_unit": false,
+        "intermediary_bb_reason": "NOT_INTEGRATED",
+        "intermediary_cg_or_is_intrinsic_unit": false,
+        "intermediary_cg_or_reason": "NOT_INTEGRATED"
+      },
+      "full_tier_macro": null,
+      "global_macro_complexes_count": 2,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.0740005814,
+          "constituents": [
+            [
+              0
+            ]
+          ],
+          "mapping_types": [
+            "micro"
+          ]
+        },
+        {
+          "phi_s": 0.0740005814,
+          "constituents": [
+            [
+              1
+            ]
+          ],
+          "mapping_types": [
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 15
+    },
+    {
+      "n": 4,
+      "regime": "reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "micro_whole_phi_s": 1.3662803827,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "micro_maximal_complex_phi_s": 1.3662803827,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.4413204326,
+        "coarse_grain_and_phi_s": 0.3188341589,
+        "intermediary_bb_is_intrinsic_unit": false,
+        "intermediary_bb_reason": "NOT_INTEGRATED",
+        "intermediary_cg_or_is_intrinsic_unit": false,
+        "intermediary_cg_or_reason": "NOT_INTEGRATED"
+      },
+      "full_tier_macro": null,
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 1.3662803827,
+          "constituents": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro",
+            "micro",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 15
+    },
+    {
+      "n": 4,
+      "regime": "reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "micro_whole_phi_s": 0.2960023258,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "micro_maximal_complex_phi_s": 0.2960023258,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.2960023258,
+        "coarse_grain_and_phi_s": 0.3188341589,
+        "intermediary_bb_is_intrinsic_unit": false,
+        "intermediary_bb_reason": "NOT_INTEGRATED",
+        "intermediary_cg_or_is_intrinsic_unit": false,
+        "intermediary_cg_or_reason": "NOT_INTEGRATED"
+      },
+      "full_tier_macro": null,
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.2960023258,
+          "constituents": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro",
+            "micro",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 15
+    },
+    {
+      "n": 4,
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "micro_whole_phi_s": 0.1794935724,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "micro_maximal_complex_phi_s": 0.4224132467,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.2019385092,
+        "coarse_grain_and_phi_s": 0.219478955,
+        "intermediary_bb_is_intrinsic_unit": true,
+        "intermediary_bb_reason": "VALID",
+        "intermediary_cg_or_is_intrinsic_unit": true,
+        "intermediary_cg_or_reason": "VALID"
+      },
+      "full_tier_macro": null,
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.4571101201,
+          "constituents": [
+            [
+              0,
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          "mapping_types": [
+            "coarse_grain_or",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 55
+    },
+    {
+      "n": 4,
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "micro_whole_phi_s": 0.1794935724,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2
+      ],
+      "micro_maximal_complex_phi_s": 0.2220017443,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.1918477947,
+        "coarse_grain_and_phi_s": 0.219478955,
+        "intermediary_bb_is_intrinsic_unit": true,
+        "intermediary_bb_reason": "VALID",
+        "intermediary_cg_or_is_intrinsic_unit": true,
+        "intermediary_cg_or_reason": "VALID"
+      },
+      "full_tier_macro": null,
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.2220017443,
+          "constituents": [
+            [
+              0,
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          "mapping_types": [
+            "coarse_grain_or",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 55
+    },
+    {
+      "n": 6,
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "micro_whole_phi_s": 0.0,
+      "micro_maximal_complex_units": [
+        0,
+        1
+      ],
+      "micro_maximal_complex_phi_s": 1.6714289505,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.0,
+        "coarse_grain_and_phi_s": 0.0,
+        "intermediary_bb_is_intrinsic_unit": true,
+        "intermediary_bb_reason": "VALID",
+        "intermediary_cg_or_is_intrinsic_unit": true,
+        "intermediary_cg_or_reason": "VALID"
+      },
+      "full_tier_macro": {
+        "full_blackbox_out1_phi_s": 0.0,
+        "full_coarse_grain_or_phi_s": 0.0,
+        "full_coarse_grain_and_phi_s": 0.0
+      },
+      "global_macro_complexes_count": 2,
+      "global_macro_winners": [
+        {
+          "phi_s": 1.6714289505,
+          "constituents": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro"
+          ]
+        },
+        {
+          "phi_s": 0.8564369117,
+          "constituents": [
+            [
+              2,
+              3
+            ]
+          ],
+          "mapping_types": [
+            "coarse_grain_or"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 323
+    },
+    {
+      "n": 6,
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "micro_whole_phi_s": 0.0,
+      "micro_maximal_complex_units": [
+        2,
+        3
+      ],
+      "micro_maximal_complex_phi_s": 0.1480011629,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.0,
+        "coarse_grain_and_phi_s": 0.0,
+        "intermediary_bb_is_intrinsic_unit": true,
+        "intermediary_bb_reason": "VALID",
+        "intermediary_cg_or_is_intrinsic_unit": true,
+        "intermediary_cg_or_reason": "VALID"
+      },
+      "full_tier_macro": {
+        "full_blackbox_out1_phi_s": 0.0,
+        "full_coarse_grain_or_phi_s": 0.0,
+        "full_coarse_grain_and_phi_s": 0.0
+      },
+      "global_macro_complexes_count": 2,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.3505422888,
+          "constituents": [
+            [
+              0,
+              1
+            ]
+          ],
+          "mapping_types": [
+            "coarse_grain_and"
+          ]
+        },
+        {
+          "phi_s": 0.1480011629,
+          "constituents": [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 323
+    },
+    {
+      "n": 6,
+      "regime": "reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "micro_whole_phi_s": 0.4279779586,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "micro_maximal_complex_phi_s": 0.4279779586,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.7473990567,
+        "coarse_grain_and_phi_s": 0.0019388854,
+        "intermediary_bb_is_intrinsic_unit": false,
+        "intermediary_bb_reason": "NOT_INTEGRATED",
+        "intermediary_cg_or_is_intrinsic_unit": false,
+        "intermediary_cg_or_reason": "NOT_INTEGRATED"
+      },
+      "full_tier_macro": {
+        "full_blackbox_out1_phi_s": 0.0,
+        "full_coarse_grain_or_phi_s": 1.8769637955,
+        "full_coarse_grain_and_phi_s": 0.0
+      },
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.4279779586,
+          "constituents": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro",
+            "micro",
+            "micro",
+            "micro",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 63
+    },
+    {
+      "n": 6,
+      "regime": "reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "micro_whole_phi_s": 0.4279779586,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "micro_maximal_complex_phi_s": 0.4279779586,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.0,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.4440034887,
+        "coarse_grain_and_phi_s": 0.0019388854,
+        "intermediary_bb_is_intrinsic_unit": false,
+        "intermediary_bb_reason": "NOT_INTEGRATED",
+        "intermediary_cg_or_is_intrinsic_unit": false,
+        "intermediary_cg_or_reason": "NOT_INTEGRATED"
+      },
+      "full_tier_macro": {
+        "full_blackbox_out1_phi_s": 0.0,
+        "full_coarse_grain_or_phi_s": 0.0996587093,
+        "full_coarse_grain_and_phi_s": 0.0
+      },
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.4279779586,
+          "constituents": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro",
+            "micro",
+            "micro",
+            "micro",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 63
+    },
+    {
+      "n": 6,
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "micro_whole_phi_s": 1.995403492,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "micro_maximal_complex_phi_s": 1.995403492,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.377116157,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 1.3613893266,
+        "coarse_grain_and_phi_s": 0.1396381601,
+        "intermediary_bb_is_intrinsic_unit": true,
+        "intermediary_bb_reason": "VALID",
+        "intermediary_cg_or_is_intrinsic_unit": true,
+        "intermediary_cg_or_reason": "VALID"
+      },
+      "full_tier_macro": {
+        "full_blackbox_out1_phi_s": 0.2156241191,
+        "full_coarse_grain_or_phi_s": 2.4147230313,
+        "full_coarse_grain_and_phi_s": 0.1794717977
+      },
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 2.4147230313,
+          "constituents": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "mapping_types": [
+            "coarse_grain_or",
+            "coarse_grain_or",
+            "coarse_grain_or"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 728
+    },
+    {
+      "n": 6,
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "micro_whole_phi_s": 0.1748720841,
+      "micro_maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "micro_maximal_complex_phi_s": 0.3700029072,
+      "hybrid_intermediary": {
+        "blackbox_out1_t1_phi_s": 0.1806393172,
+        "blackbox_out0_t1_phi_s": 0.0,
+        "blackbox_out1_t2_phi_s": 0.0,
+        "coarse_grain_or_phi_s": 0.1127031155,
+        "coarse_grain_and_phi_s": 0.1396381601,
+        "intermediary_bb_is_intrinsic_unit": true,
+        "intermediary_bb_reason": "VALID",
+        "intermediary_cg_or_is_intrinsic_unit": true,
+        "intermediary_cg_or_reason": "VALID"
+      },
+      "full_tier_macro": {
+        "full_blackbox_out1_phi_s": 0.2156241191,
+        "full_coarse_grain_or_phi_s": 0.0254795953,
+        "full_coarse_grain_and_phi_s": 0.1794717977
+      },
+      "global_macro_complexes_count": 1,
+      "global_macro_winners": [
+        {
+          "phi_s": 0.3700029072,
+          "constituents": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "mapping_types": [
+            "micro",
+            "micro",
+            "micro",
+            "micro",
+            "micro"
+          ]
+        }
+      ],
+      "global_search_candidates_evaluated": 728
+    }
+  ]
+}
