@@ -175,7 +175,7 @@ A second reader may object that questioning Schnell's non-arbitrariness claim an
 
 Schnell's article succeeds as a disciplined reminder that appearance is never a raw, ready-made given and that copying surface features onto a descriptive list explains nothing about how experience is formed (Schnell, 2026, para. 6-7, para. 25). For scholars of algorithmacy, those insights sharpen why platform interfaces resist naive inspection and why surface legibility fails to solve opaque mediation. The boundary of Schnell's framework lies where pre-phenomenal constitution stops being anonymous and becomes an engineered, cooptive, triadic infrastructure. Once a third-party platform actively ranks, times, and leverages the encounters between two human counterparts, understanding what appears requires externally calibrated competencies and governance tracking rather than a sealed transcendental plane.
 
-This review was drafted with AI assistance. [Roger to state his own review and changes]
+This review was drafted with AI assistance. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
 
 ## References
 
