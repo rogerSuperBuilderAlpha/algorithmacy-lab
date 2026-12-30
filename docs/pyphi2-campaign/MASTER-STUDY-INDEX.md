@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 3:20 PM ET (refreshed through Wave 10)
+Generated: Wednesday, December 30, 2026, 3:36 PM ET (refreshed through Wave 11)
 
-Total studies indexed: 249 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 252 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -255,3 +255,6 @@ Total studies indexed: 249 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 247 | 247 | `pyphi2_scale_free_hubs_vs_regular_mobius` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | hub concentration and targeted compromise | partial (Mobius leads at n=16; hub vulnerability depends on size; some ties unresolved) | pr187-only | n/a | n/a | n/a |
 | 248 | 248 | `pyphi2_ai_human_hybrid_oversight_loop` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | human-AI oversight and reciprocal co-deliberation | confirmed (one-way regimes exclude one side; reciprocal deliberation unifies humans and AI) | pr187-only | n/a | n/a | n/a |
 | 249 | 249 | `pyphi2_modular_community_density_vs_bridges` | repo | 6, 8, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | community modularity and reciprocal bridges | partial (modularity correlates negatively with integration; intermediate bridges reach peak phi_s; some ties unresolved) | pr187-only | n/a | n/a | n/a |
+| 250 | 250 | `pyphi2_adaptive_rewiring_cooptation_trajectory` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | progressive link capture and controller accountability | partial (nonmonotonic decline under capture; losing controller feedback removes integration; 25 primary ties unresolved) | pr187-only | n/a | n/a | n/a |
+| 251 | 251 | `pyphi2_spatial_2d_lattice_vs_torus_vs_mobius` | repo | 6, 9, 16 | IIT_4_0_2023+IIT_4_0_2026 | spatial grids, tori, and Klein twist boundaries | partial (only 1D Mobius survives dissent at every size; reciprocal tori lead partition score at n=16; one primary tie unresolved) | pr187-only | n/a | n/a | n/a |
+| 252 | 252 | `pyphi2_causal_emergence_macro_vs_micro_gap` | repo | 4, 6 | IIT_4_0_2026 | causal emergence under pair coarse-graining | partial (no emergence under one-way coercion; coarse-graining integrates redundant deliberative pairs and some conformist systems) | pr187-only | n/a | n/a | n/a |

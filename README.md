@@ -900,6 +900,7 @@ Multi-experiment batteries on one theme.
 - **[Rosas Ψ, Exact CCS-ΦID, and Directional-Cut TV vs. Exact IIT-4.0 Φ (`n = 3, 4`)](org_frontier/studies/psi_phiid_vs_phi_n4_boundary/README.md)** — 1. **Directional-cut TV dominates both information-theoretic emergence families (`H1`, `H2` supported).** Across all 234 `n = 3, 4` systems (`185` irreducible, `85`…
 - **[Academic Journal and Peer-Review Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_academic_peer_review_governance/README.md)**
 - **[Adaptive AI Tutoring and Classroom Governance (PyPhi 2.0)](org_frontier/studies/pyphi2_adaptive_ai_tutoring_governance/README.md)**
+- **[PyPhi 2.0 Study: Progressive Cooptation of a Möbius Deliberative Commons](org_frontier/studies/pyphi2_adaptive_rewiring_cooptation_trajectory/README.md)**
 - **[PyPhi 2.0 Study: Adversarial Byzantine Fault Tolerance of Integrated Information (n = 6, 16, 20)](org_frontier/studies/pyphi2_adversarial_byzantine_fault_tolerance/README.md)**
 - **[Adversarial falsification at organizational scale (n = 16, 18, 20)](org_frontier/studies/pyphi2_adversarial_falsification_n16_20/README.md)**
 - **[PyPhi 2.0 Study: Human-AI Hybrid Oversight Loops](org_frontier/studies/pyphi2_ai_human_hybrid_oversight_loop/README.md)**
@@ -988,6 +989,7 @@ Multi-experiment batteries on one theme.
 - **[Dyadic (k=2) vs Triadic (k=3) vs Tetradic (k=4) local update rules (n = 12, 16)](org_frontier/studies/pyphi2_arity_order_dyadic_triadic_tetradic_n12_16/README.md)**
 - **[pyphi2 background conditioning n6](org_frontier/studies/pyphi2_background_conditioning_n6)** — Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)
 - **[pyphi2 bipartite platform 2026 n4](org_frontier/studies/pyphi2_bipartite_platform_2026_n4)** — Two major results stand out:
+- **[PyPhi 2.0 Study: Causal Emergence Gap Between Macro and Micro Grains](org_frontier/studies/pyphi2_causal_emergence_macro_vs_micro_gap/README.md)**
 - **[PyPhi 2.0 Study: Coalition Governments and Federal Bicameralism](org_frontier/studies/pyphi2_coalition_and_federal_bicameralism/README.md)**
 - **[pyphi2 coalition defection resilience n6](org_frontier/studies/pyphi2_coalition_defection_resilience_n6)** — Coalition Defection and Oversight Resilience (n = 6)
 - **[pyphi2 coalition oversight n6](org_frontier/studies/pyphi2_coalition_oversight_n6)** — 6-Node Platform Oversight and Coalition Governance under PyPhi 2.0 (n = 6)
@@ -1131,6 +1133,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 Study: Watts-Strogatz Small-World Rewiring Curve (n = 6, 16, 20)](org_frontier/studies/pyphi2_small_world_rewiring_curve/README.md)**
 - **[Smart-City Algorithmic Governance vs Participatory Budgeting (PyPhi 2.0)](org_frontier/studies/pyphi2_smart_city_participatory_governance/README.md)**
 - **[Smart Grid and Algorithmic Demand-Response Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_smart_grid_demand_response/README.md)**
+- **[PyPhi 2.0 Study: Spatial 2D Lattices, Tori, and Möbius Heterarchies](org_frontier/studies/pyphi2_spatial_2d_lattice_vs_torus_vs_mobius/README.md)**
 - **[Spectral and Cut-Capacity Predictors of IIT 4.0 phi_s (n = 4, 5; 100 Strongly Connected Graphs)](org_frontier/studies/pyphi2_spectral_and_cut_capacity_bounds/README.md)**
 - **[Stochastic Noise and Temperature Phase Diagram (PyPhi 2.0)](org_frontier/studies/pyphi2_stochastic_noise_phase_diagram/README.md)**
 - **[Algorithmic Supply-Chain and Procurement Governance (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_supply_chain_algorithmic_procurement/README.md)**
