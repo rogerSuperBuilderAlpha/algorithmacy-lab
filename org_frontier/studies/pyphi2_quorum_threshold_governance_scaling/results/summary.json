@@ -1,0 +1,1175 @@
+{
+  "study": "pyphi2_quorum_threshold_governance_scaling",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "headlines": {
+    "unilateral_veto_collapses_100pct_small_n": true,
+    "unilateral_veto_collapses_100pct_large_n": true,
+    "small_n_2026_summary": {
+      "n4": {
+        "single_trigger": {
+          "q": 1,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "simple_majority": {
+          "q": 2,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "supermajority": {
+          "q": 3,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "unanimity": {
+          "q": 4,
+          "phi_d0": 0.001237,
+          "phi_d1": 0.0,
+          "phi_piv": 0.001237
+        }
+      },
+      "n5": {
+        "single_trigger": {
+          "q": 1,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "simple_majority": {
+          "q": 3,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "supermajority": {
+          "q": 4,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "unanimity": {
+          "q": 5,
+          "phi_d0": 0.000222,
+          "phi_d1": 0.0,
+          "phi_piv": 0.000222
+        }
+      },
+      "n6": {
+        "single_trigger": {
+          "q": 1,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "simple_majority": {
+          "q": 3,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "supermajority": {
+          "q": 4,
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "phi_piv": 0.0
+        },
+        "unanimity": {
+          "q": 6,
+          "phi_d0": 3.9e-05,
+          "phi_d1": 0.0,
+          "phi_piv": 3.9e-05
+        }
+      }
+    },
+    "large_n_2026_summary": {
+      "n14": {
+        "single_trigger": {
+          "phi_d0": 0.0,
+          "cert": null
+        },
+        "simple_majority": {
+          "phi_d0": 0.0,
+          "cert": null
+        },
+        "supermajority": {
+          "phi_d0": 0.0,
+          "cert": null
+        },
+        "unanimity": {
+          "phi_d0": 0.001268,
+          "cert": null
+        }
+      },
+      "n18": {
+        "single_trigger": {
+          "phi_d0": 0.0,
+          "cert": null
+        },
+        "simple_majority": {
+          "phi_d0": 0.0,
+          "cert": null
+        },
+        "supermajority": {
+          "phi_d0": 0.0,
+          "cert": null
+        },
+        "unanimity": {
+          "phi_d0": 0.001614,
+          "cert": null
+        }
+      },
+      "n22": {
+        "single_trigger": {
+          "phi_d0": 0.0,
+          "cert": true
+        },
+        "simple_majority": {
+          "phi_d0": 0.0,
+          "cert": true
+        },
+        "supermajority": {
+          "phi_d0": 0.0,
+          "cert": true
+        },
+        "unanimity": {
+          "phi_d0": 0.001956,
+          "cert": true
+        }
+      }
+    },
+    "n_small_evals": 72,
+    "n_large_evals": 24
+  },
+  "part_a_small_n": [
+    {
+      "n": 4,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0,
+      "big_phi_best": 0.0,
+      "n_distinctions_best": 0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0,
+      "big_phi_best": 0.0,
+      "n_distinctions_best": 0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0,
+      "big_phi_best": 0.0,
+      "n_distinctions_best": 0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 6.631244,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 6.631244,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.001237,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.001237,
+      "phi_s_veto_active": 0.0,
+      "big_phi_best": 3444.584289,
+      "n_distinctions_best": 15
+    },
+    {
+      "n": 4,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 6.631244,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 6.631244,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 4,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.001237,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.001237,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0,
+      "n_distinctions_best": 0,
+      "ces_phi_sum_best": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0,
+      "n_distinctions_best": 0,
+      "ces_phi_sum_best": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0,
+      "n_distinctions_best": 0,
+      "ces_phi_sum_best": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "unanimity",
+      "q": 5,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 9.212778,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 9.212778,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "unanimity",
+      "q": 5,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.000222,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.000222,
+      "phi_s_veto_active": 0.0,
+      "n_distinctions_best": 31,
+      "ces_phi_sum_best": 21.740679
+    },
+    {
+      "n": 5,
+      "quorum_rule": "unanimity",
+      "q": 5,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "unanimity",
+      "q": 5,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "unanimity",
+      "q": 5,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 9.212778,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 9.212778,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 5,
+      "quorum_rule": "unanimity",
+      "q": 5,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.000222,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.000222,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "simple_majority",
+      "q": 3,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "supermajority",
+      "q": 4,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "unanimity",
+      "q": 6,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 11.329759,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 11.329759,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "unanimity",
+      "q": 6,
+      "veto_mode": "none",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 3.9e-05,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 3.9e-05,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "unanimity",
+      "q": 6,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "unanimity",
+      "q": 6,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 0.0,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "unanimity",
+      "q": 6,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2023",
+      "phi_s_d0": 11.329759,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 11.329759,
+      "phi_s_veto_active": 0.0
+    },
+    {
+      "n": 6,
+      "quorum_rule": "unanimity",
+      "q": 6,
+      "veto_mode": "reciprocal_council_veto",
+      "formalism": "IIT_4_0_2026",
+      "phi_s_d0": 3.9e-05,
+      "phi_s_d1": 0.0,
+      "phi_s_pivotal": 3.9e-05,
+      "phi_s_veto_active": 0.0
+    }
+  ],
+  "part_b_large_n": [
+    {
+      "n": 14,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0396
+    },
+    {
+      "n": 14,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 14,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0338
+    },
+    {
+      "n": 14,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 14,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0249
+    },
+    {
+      "n": 14,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 14,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "none",
+      "phi_s_d0": 0.001268,
+      "specified_state_certified": null,
+      "runtime_s": 0.148
+    },
+    {
+      "n": 14,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0004
+    },
+    {
+      "n": 18,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.094
+    },
+    {
+      "n": 18,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.001
+    },
+    {
+      "n": 18,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.1208
+    },
+    {
+      "n": 18,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0013
+    },
+    {
+      "n": 18,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0749
+    },
+    {
+      "n": 18,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0008
+    },
+    {
+      "n": 18,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "none",
+      "phi_s_d0": 0.001614,
+      "specified_state_certified": null,
+      "runtime_s": 0.1764
+    },
+    {
+      "n": 18,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0009
+    },
+    {
+      "n": 22,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": true,
+      "runtime_s": 0.0173
+    },
+    {
+      "n": 22,
+      "quorum_rule": "single_trigger",
+      "q": 1,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 22,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": true,
+      "runtime_s": 0.0095
+    },
+    {
+      "n": 22,
+      "quorum_rule": "simple_majority",
+      "q": 2,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 22,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "none",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": true,
+      "runtime_s": 0.0103
+    },
+    {
+      "n": 22,
+      "quorum_rule": "supermajority",
+      "q": 3,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 22,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "none",
+      "phi_s_d0": 0.001956,
+      "specified_state_certified": true,
+      "runtime_s": 0.1106
+    },
+    {
+      "n": 22,
+      "quorum_rule": "unanimity",
+      "q": 4,
+      "veto_mode": "unilateral_unaccountable_veto",
+      "phi_s_d0": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    }
+  ],
+  "elapsed_s": 2.762
+}

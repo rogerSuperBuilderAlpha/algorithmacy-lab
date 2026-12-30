@@ -179,3 +179,21 @@ index,study_num,study_name,location,n,formalisms,hypotheses,outcome,main_vs_pr18
 178,178,pyphi2_pr187_benchmark_suite,repo,4-24,IIT_4_0_2026+AC_2019,"15 workloads",confirmed (up to 26.4x),pr187-only,n/a,n/a,n/a
 179,179,pyphi2_cooptation_escape_scaling,repo,12-24,IIT_4_0_2026,"96 UB runs (siloed/ring/audit)",confirmed (f=1 vs f=1/m),pr187-only,n/a,n/a,n/a
 180,180,pyphi2_multispeed_governance_timescale,repo,4-6,IIT_4_0_2023+IIT_4_0_2026,"tau=1..4 + macro grain",confirmed (tau*=2; grain=3),pr187-only,n/a,n/a,n/a
+181,181,pyphi2_cooptation_vs_mi_transfer_entropy,repo,6,IIT_4_0_2026+AC_2019,"MI/TC/TE vs phi_s",confirmed (double dissociation),pr187-only,n/a,n/a,n/a
+182,182,pyphi2_exit_voice_loyalty_ternary,repo,4-6,IIT_4_0_2023+IIT_4_0_2026,"ternary EVL regimes",confirmed (full EVL leads),pr187-only,n/a,n/a,n/a
+183,183,pyphi2_algorithmic_capture_hysteresis,repo,6-20,IIT_4_0_2026+AC_2019,"capture vs recovery",confirmed (m:1 hysteresis),pr187-only,n/a,n/a,n/a
+184,184,pyphi2_quorum_threshold_governance_scaling,repo,4-22,IIT_4_0_2023+IIT_4_0_2026,"q-of-n + veto",confirmed (unanimity; veto collapse),pr187-only,n/a,n/a,n/a
+185,185,pyphi2_quorum_pivotal_vote_states,repo,4-18,IIT_4_0_2023+IIT_4_0_2026,"all w x q",confirmed (extremal duality),pr187-only,n/a,n/a,n/a
+186,186,pyphi2_nonmonotone_disagreement_theorem,repo,4-6,IIT_4_0_2023+IIT_4_0_2026,"5 Boolean families",confirmed (nonmonotone survival),pr187-only,n/a,n/a,n/a
+187,187,pyphi2_liquid_democracy_delegation,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4 delegation structures",confirmed (super-delegate collapse),pr187-only,n/a,n/a,n/a
+188,188,pyphi2_algorithmic_management_gig_platform,repo,6-24,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4 gig regimes",confirmed (cooperative leads),pr187-only,n/a,n/a,n/a
+189,189,pyphi2_mobius_topology_gallery,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"5 topologies x 2 dynamics",confirmed (parity Mobius dissent),pr187-only,n/a,n/a,n/a
+190,190,pyphi2_mobius_scale_and_fault_tolerance,repo,6-28,IIT_4_0_2026,"scale + k_cap shocks",confirmed (n=28; k_cap=1..3),pr187-only,n/a,n/a,n/a
+191,191,pyphi2_platform_regulation_antitrust_split,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4 remedies",confirmed (breakup stays 0),pr187-only,n/a,n/a,n/a
+192,192,pyphi2_ai_human_oversight_delegation,repo,6-24,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"alpha_human sweep",confirmed (alpha=0.75 threshold),pr187-only,n/a,n/a,n/a
+193,193,pyphi2_whistleblower_protection_threshold,repo,6-24,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"p_protect sweep",confirmed (d=1 only at p=1),pr187-only,n/a,n/a,n/a
+194,194,pyphi2_algorithmic_collusion_cartel,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"3 market regimes",confirmed (firm-only cartel),pr187-only,n/a,n/a,n/a
+195,195,pyphi2_content_moderation_appeal_governance,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4 moderation regimes",confirmed (notes 16.8x board),pr187-only,n/a,n/a,n/a
+196,196,pyphi2_credit_scoring_algorithmic_recourse,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4 credit regimes",confirmed (explanation != recourse),pr187-only,n/a,n/a,n/a
+197,197,pyphi2_oss_maintainer_bus_factor,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"4 OSS regimes",confirmed (federated 94% retain),pr187-only,n/a,n/a,n/a
+198,198,pyphi2_academic_peer_review_governance,repo,6-20,IIT_4_0_2023+IIT_4_0_2026+AC_2019,"3 review regimes",confirmed (open living 9.6x),pr187-only,n/a,n/a,n/a

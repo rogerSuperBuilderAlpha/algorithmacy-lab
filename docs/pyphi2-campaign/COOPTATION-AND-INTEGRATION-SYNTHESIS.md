@@ -78,3 +78,56 @@ Three empirical results stand out. First, high human controller inertia (p_stay_
 Every result above rests on clean software parity. Across Rounds 37 through 44, differential and edge case audits of PyPhi PR #187 (covering analyze compute modes, validate, utils, convert, timescale, maximal_complex, complexes, relations, System, models, visualize, macro, and actual) passed with 0 new upstream bugs (for example 108 of 108 exact matches in org_frontier/studies/pyphi2_pr187_complexes_differential_audit/ and 8 of 8 edge cases in org_frontier/studies/pyphi2_pr187_macro_actual_causation_edge_audit/). In org_frontier/studies/pyphi2_pr187_benchmark_suite/, PR #187 delivered 9.15x speedup on n = 8 asymmetric maximal_complex(), 26.38x on n = 8 symmetric maximal_complex(), and 2.09x on n = 5 full analyze() relative to main (bffcf18ea) with 0.00e+00 numerical difference, while our isolated PW-16 patch added a further 1.54x speedup on n = 20 UPPER_BOUND search.
 
 These studies establish exact structural laws for discrete binary and ternary organizational models up to n = 30. They do not by themselves prove that empirical platform firms obey Markovian binary transitions, and field data from real algorithmic governance systems have not yet been fitted to these transition matrices. What the campaign establishes is a clear set of falsifiable structural predictions: coercive platforms maintain strong top down actual causation while collapsing macro agency onto leadership; escaping capture requires closing upward feedback into controllers, with lateral solidarity turning an all or nothing cliff into a single link ramp; deliberative cross checking sustains integration under dissent above p_c = 0.55; and mismatched human and algorithmic speeds create distinct optimal oversight cadences that depend on the chosen IIT 4.0 formalism.
+
+
+## 8. The Parallel Wave: Applied Governance, Voting Rules, and Fault Tolerance
+
+After Round 45, three parallel streams added eighteen studies. The findings below are taken from those studies' verified result files and READMEs. Five publication figures drawn only from those files sit in docs/pyphi2-campaign/figures/: fig1_cooptation_double_dissociation.png, fig2_mobius_topology_scaling.png, fig3_accountability_threshold_and_hysteresis.png, fig4_hirschman_evl_ternary.png, and fig5_pr187_benchmark_speedups.png. The generator is docs/pyphi2-campaign/figures/generate_figures.py.
+
+### What correlation measures miss
+
+In org_frontier/studies/pyphi2_cooptation_vs_mi_transfer_entropy/, pure Threat has phi_s = 0.0000 and a controller-only macro complex, yet stationary lagged mutual information is 1.9801 bits and total correlation is 1.7296 bits, 142.8 times pure Reason's 0.0121 bits. Pure Blackmail likewise has phi_s = 0.0000, with total correlation 0.7174 bits and the highest controller-to-worker transfer entropy of the four modes, 0.2453 bits, while worker-to-controller transfer entropy is 0.0000. Pure Reason has the highest phi_s, 0.7750, while its tier-to-tier transfer entropy is 0.0000 in both directions. Figure 1 shows this double dissociation. High observational dependence can coexist with zero whole-system integration, and the deliberative rule that integrates best can look nearly empty to total correlation and transfer entropy.
+
+### Ternary Exit, Voice, and Loyalty
+
+In org_frontier/studies/pyphi2_exit_voice_loyalty_ternary/, each unit has three states, Exit, Voice, and Loyalty. Under IIT 4.0 (2026), coercive lock-in has mean phi_s = 0.000000 at n = 4 and n = 6. Exit-only competition reaches mean 0.015668 at n = 4, Voice-enabled governance reaches 0.036022, and full Exit plus Voice plus Loyalty reaches 0.405808, 25.9 times exit-only and 11.3 times Voice-enabled. At n = 6 the same order holds, with full equilibrium at 0.069763, 25.2 times exit-only. Figure 4 plots this hierarchy.
+
+### Gig platforms, antitrust, and related applied models
+
+In org_frontier/studies/pyphi2_algorithmic_management_gig_platform/, opaque deactivation and surge-pricing manipulation both have phi_s = 0.0000 at n = 6. Transparency with appeal reaches 0.0331, and cooperative co-governed dispatch reaches 0.6398, 19.3 times transparency with appeal, and keeps 0.2817 under single-driver dissent. At n = 24, cooperative dispatch is 0.0091 against 0.0001 for transparency with appeal.
+
+In org_frontier/studies/pyphi2_platform_regulation_antitrust_split/, monopoly capture and horizontal breakup both stay at phi_s = 0.0000 at n = 6, 16, and 20. Interoperability and portability restore 0.1234 at n = 6, and fiduciary board co-governance reaches 0.7367, 6.0 times interoperability. Breakup without interoperability does not restore whole-system integration.
+
+In org_frontier/studies/pyphi2_ai_human_oversight_delegation/, human oversight weight alpha_human at or below 0.50 leaves phi_s = 0.0000 and AI-only macro capture. The sharp threshold is alpha_human = 0.75, where phi_s becomes 0.1024 and the macro winner becomes a router-human coalition. At alpha_human = 1.00, phi_s is 0.7750.
+
+In org_frontier/studies/pyphi2_whistleblower_protection_threshold/, protection probabilities 0.00, 0.25, and 0.50 leave phi_s = 0.0000 at n = 6. At p_protect = 0.75, phi_s becomes 0.1024. Only p_protect = 1.00, zero retaliation, survives single-whistleblower dissent at n = 16, 20, and 24 (0.1135, 0.0586, and 0.0302).
+
+In org_frontier/studies/pyphi2_algorithmic_collusion_cartel/, tacit algorithmic collusion has whole-market phi_s = 0.0000 at n = 6, 16, and 20, and the maximal complex is the firm-only pair [0, 1], with actual-causation asymmetry +1.00. A consumer-responsive co-market unifies all six units at 0.7750.
+
+In org_frontier/studies/pyphi2_content_moderation_appeal_governance/, opaque shadowbanning and a rubber-stamp appeal bot both have phi_s = 0.0000. A binding oversight board reaches 0.0462. Deliberative community notes reach 0.7750, 16.8 times the board.
+
+In org_frontier/studies/pyphi2_credit_scoring_algorithmic_recourse/, black-box redlining and explanation without recourse are equivalent at phi_s = 0.0000. Binding contestation with retraining unifies all six units at 0.7750 and survives applicant dispute at n = 16 and n = 20.
+
+In org_frontier/studies/pyphi2_oss_maintainer_bus_factor/, corporate-captured open source has phi_s = 0.0000, and a BDFL bottleneck has 0.0039 and falls to 0.0000 after losing the lead. Federated RFC governance reaches 0.7367 and keeps 0.1847 after losing unit 0. At n = 16 and n = 20 it retains 94 percent of integration after that loss.
+
+In org_frontier/studies/pyphi2_academic_peer_review_governance/, closed editorial gatekeeping has phi_s = 0.0000 and asymmetry +1.00. Blind review with rebuttal reaches 0.0764. Open living-benchmark review reaches 0.7367, 9.6 times blind review, and unifies all six units with asymmetry 0.00.
+
+### Mobius topology, scale, and capture shocks
+
+In org_frontier/studies/pyphi2_mobius_topology_gallery/, under deliberative parity at n = 6, Stark's Mobius heterarchy has phi_s = 0.3721 at consensus and mean 0.1805 under single-unit dissent, while the flat ring has 0.3699 at consensus and 0.0000 under dissent. Under conformist Ising dynamics the ranking reverses at consensus because a fixed coupling budget is spread across more Mobius neighbors. Figure 2 shows the deliberative comparison across n = 6, 16, and 20.
+
+In org_frontier/studies/pyphi2_mobius_scale_and_fault_tolerance/, at certified n = 28 the Mobius heterarchy reaches 0.1312 at consensus, 4.6 times the flat ring and 262 times the bidirectional hierarchy, and keeps 0.0346 under single-unit dissent while the flat ring falls to 0.0000. Under hard node capture, the bidirectional hierarchy collapses at k_cap = 1, the flat ring collapses at k_cap = 2, and the Mobius heterarchy is the only topology whose surviving subnetwork stays integrated through k_cap = 3 at n = 12, 16, and 20.
+
+### Hysteresis, voting, and liquid democracy
+
+In org_frontier/studies/pyphi2_algorithmic_capture_hysteresis/, cutting one worker upward link on the n = 6 reciprocal platform drops phi_s from 0.05643 to 0.00000. Transparency without upward feedback and lateral solidarity alone do not recover it. One restored channel plus solidarity recovers 0.01708, and full reciprocal recovery restores 0.05643. On siloed platforms, one cut collapses integration, while recovery from full capture needs all m channels: 4 to 1 at n = 16 and 5 to 1 at n = 20. Figure 3 shows the accountability sweep and this hysteresis.
+
+In org_frontier/studies/pyphi2_quorum_threshold_governance_scaling/, every sub-unanimous threshold is zero at consensus, and only unanimity is positive, decaying under IIT 4.0 (2026) from 0.001237 at n = 4 to 0.000039 at n = 6. A unilateral unaccountable veto collapses phi_s to 0.000000 for every quorum rule and every tested size from n = 4 through n = 22.
+
+In org_frontier/studies/pyphi2_quorum_pivotal_vote_states/, across 184 exact evaluations at n = 4, 5, and 6, whole-system phi_s is positive if and only if the rule is single-trigger at the all-zero state or unanimity at the all-one state. Every mixed weight, including the pivotal boundaries w = q and w = q - 1, is zero. The same extremal duality appears for local four-input councils at n = 14 and n = 18.
+
+In org_frontier/studies/pyphi2_nonmonotone_disagreement_theorem/, identical all-to-all rules leave every mixed state at zero. In leave-one-out peer assemblies, monotone thresholds survive on 4.44 percent of mixed states on average, exact-weight band-pass rules on 43.89 percent, and parity on 83.33 percent, with 100 percent of disagreement states on even n = 4 and n = 6. Non-monotonicity is what lets a voting rule stay integrated under disagreement, within these models.
+
+In org_frontier/studies/pyphi2_liquid_democracy_delegation/, direct deliberation has phi_s = 0.852018 at n = 6 for both consensus and dissent. Super-delegate capture has 0.000000, delegate-only macro capture, and asymmetry +1.0000, and stays zero at n = 16 and n = 20. Competing delegates with recall restore 0.160516 at consensus but not under dissent. A circular delegation cycle keeps 0.716484 at consensus and 0.842107 under dissent.
+
+These applied models are discrete and small or medium in size. They give structural comparisons inside PyPhi, and they have not been fitted to field data from real platforms, journals, or voting bodies.

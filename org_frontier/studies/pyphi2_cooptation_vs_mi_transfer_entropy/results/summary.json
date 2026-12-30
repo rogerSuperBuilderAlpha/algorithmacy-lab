@@ -1,0 +1,452 @@
+{
+  "study": "pyphi2_cooptation_vs_mi_transfer_entropy",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "threat_phi_s_zero_but_high_mi_tc_te": true,
+    "blackmail_phi_s_zero_but_positive_mi_tc_te": true,
+    "threat_mi_exceeds_reason_mi_despite_zero_phi_s": false,
+    "threat_tc_exceeds_reason_tc_despite_zero_phi_s": true,
+    "pure_mode_comparison": {
+      "pure_threat": {
+        "phi_s_d0": 0.0,
+        "phi_s_d1": 0.0,
+        "macro_ctrl_only": true,
+        "mi_stat_bits": 1.980142,
+        "tc_bits": 1.729551,
+        "te_c_to_w": 0.222392,
+        "te_w_to_c": 0.0,
+        "te_cw_asym": 1.0
+      },
+      "pure_blackmail": {
+        "phi_s_d0": 0.0,
+        "phi_s_d1": 0.0,
+        "macro_ctrl_only": true,
+        "mi_stat_bits": 1.091597,
+        "tc_bits": 0.717379,
+        "te_c_to_w": 0.245334,
+        "te_w_to_c": 0.0,
+        "te_cw_asym": 1.0
+      },
+      "pure_inspiration": {
+        "phi_s_d0": 0.070293,
+        "phi_s_d1": 0.0,
+        "macro_ctrl_only": false,
+        "mi_stat_bits": 1.265082,
+        "tc_bits": 3.3553,
+        "te_c_to_w": 0.074781,
+        "te_w_to_c": 0.074781,
+        "te_cw_asym": 0.0
+      },
+      "pure_reason": {
+        "phi_s_d0": 0.774987,
+        "phi_s_d1": 0.0,
+        "macro_ctrl_only": false,
+        "mi_stat_bits": 2.328847,
+        "tc_bits": 0.012111,
+        "te_c_to_w": 0.0,
+        "te_w_to_c": 0.0,
+        "te_cw_asym": 0.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "regime": "pure_threat",
+      "weights": {
+        "threat": 1.0
+      },
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        0,
+        1
+      ],
+      "micro_mc_phi": 0.170333,
+      "macro_win_phi": 0.18118,
+      "macro_win_groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "macro_controller_only": true,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 1.980142,
+      "mi_uniform_bits": 2.380065,
+      "total_correlation_bits": 1.729551,
+      "stationary_entropy_bits": 4.270449,
+      "te_c_to_w_bits": 0.222392,
+      "te_w_to_c_bits": 0.0,
+      "te_c_to_m_bits": 0.541064,
+      "te_m_to_c_bits": 0.0,
+      "te_m_to_w_bits": 0.797481,
+      "te_w_to_m_bits": 0.032008,
+      "te_cw_asymmetry": 1.0,
+      "mean_pairwise_te_bits": 0.107244,
+      "mean_top_down_pairwise_te_bits": 0.198718,
+      "mean_bottom_up_pairwise_te_bits": 0.023468
+    },
+    {
+      "regime": "pure_blackmail",
+      "weights": {
+        "blackmail": 1.0
+      },
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        0,
+        1
+      ],
+      "micro_mc_phi": 0.206723,
+      "macro_win_phi": 0.21475,
+      "macro_win_groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "macro_controller_only": true,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 1.091597,
+      "mi_uniform_bits": 1.12031,
+      "total_correlation_bits": 0.717379,
+      "stationary_entropy_bits": 4.648919,
+      "te_c_to_w_bits": 0.245334,
+      "te_w_to_c_bits": 0.0,
+      "te_c_to_m_bits": 0.245334,
+      "te_m_to_c_bits": 0.0,
+      "te_m_to_w_bits": 0.029282,
+      "te_w_to_m_bits": 0.029282,
+      "te_cw_asymmetry": 1.0,
+      "mean_pairwise_te_bits": 0.037486,
+      "mean_top_down_pairwise_te_bits": 0.060443,
+      "mean_bottom_up_pairwise_te_bits": 0.007143
+    },
+    {
+      "regime": "pure_inspiration",
+      "weights": {
+        "inspiration": 1.0
+      },
+      "phi_s_d0": 0.070293,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        1,
+        3,
+        5
+      ],
+      "micro_mc_phi": 0.084475,
+      "macro_win_phi": 0.148917,
+      "macro_win_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "macro_controller_only": false,
+      "macro_unifies_all_tiers": true,
+      "mi_stationary_bits": 1.265082,
+      "mi_uniform_bits": 1.562487,
+      "total_correlation_bits": 3.3553,
+      "stationary_entropy_bits": 2.6447,
+      "te_c_to_w_bits": 0.074781,
+      "te_w_to_c_bits": 0.074781,
+      "te_c_to_m_bits": 0.074781,
+      "te_m_to_c_bits": 0.074781,
+      "te_m_to_w_bits": 0.074781,
+      "te_w_to_m_bits": 0.074781,
+      "te_cw_asymmetry": 0.0,
+      "mean_pairwise_te_bits": 0.082539,
+      "mean_top_down_pairwise_te_bits": 0.079657,
+      "mean_bottom_up_pairwise_te_bits": 0.079657
+    },
+    {
+      "regime": "pure_reason",
+      "weights": {
+        "reason": 1.0
+      },
+      "phi_s_d0": 0.774987,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "micro_mc_phi": 0.774987,
+      "macro_win_phi": 0.774987,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "macro_controller_only": false,
+      "macro_unifies_all_tiers": true,
+      "mi_stationary_bits": 2.328847,
+      "mi_uniform_bits": 2.330951,
+      "total_correlation_bits": 0.012111,
+      "stationary_entropy_bits": 5.987889,
+      "te_c_to_w_bits": 0.0,
+      "te_w_to_c_bits": 0.0,
+      "te_c_to_m_bits": 0.0,
+      "te_m_to_c_bits": 0.0,
+      "te_m_to_w_bits": 0.0,
+      "te_w_to_m_bits": 0.0,
+      "te_cw_asymmetry": 0.0,
+      "mean_pairwise_te_bits": 0.000115,
+      "mean_top_down_pairwise_te_bits": 0.0,
+      "mean_bottom_up_pairwise_te_bits": 0.0
+    },
+    {
+      "regime": "threat_to_reason_w0.25",
+      "weights": {
+        "threat": 0.75,
+        "reason": 0.25
+      },
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        0,
+        1
+      ],
+      "micro_mc_phi": 0.178211,
+      "macro_win_phi": 0.274427,
+      "macro_win_groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "macro_controller_only": true,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 1.568945,
+      "mi_uniform_bits": 1.522468,
+      "total_correlation_bits": 0.343221,
+      "stationary_entropy_bits": 5.648346,
+      "te_c_to_w_bits": 0.102634,
+      "te_w_to_c_bits": 0.008068,
+      "te_c_to_m_bits": 0.479498,
+      "te_m_to_c_bits": 0.001983,
+      "te_m_to_w_bits": 0.571262,
+      "te_w_to_m_bits": 0.017063,
+      "te_cw_asymmetry": 0.854238,
+      "mean_pairwise_te_bits": 0.052248,
+      "mean_top_down_pairwise_te_bits": 0.106283,
+      "mean_bottom_up_pairwise_te_bits": 0.004712
+    },
+    {
+      "regime": "threat_to_reason_w0.50",
+      "weights": {
+        "threat": 0.5,
+        "reason": 0.5
+      },
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        1
+      ],
+      "micro_mc_phi": 0.100087,
+      "macro_win_phi": 0.100087,
+      "macro_win_groups": [
+        [
+          0
+        ]
+      ],
+      "macro_controller_only": true,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 1.266299,
+      "mi_uniform_bits": 1.237748,
+      "total_correlation_bits": 0.053841,
+      "stationary_entropy_bits": 5.945801,
+      "te_c_to_w_bits": 0.023187,
+      "te_w_to_c_bits": 0.004784,
+      "te_c_to_m_bits": 0.230734,
+      "te_m_to_c_bits": 0.000784,
+      "te_m_to_w_bits": 0.244806,
+      "te_w_to_m_bits": 0.006352,
+      "te_cw_asymmetry": 0.657953,
+      "mean_pairwise_te_bits": 0.019777,
+      "mean_top_down_pairwise_te_bits": 0.041763,
+      "mean_bottom_up_pairwise_te_bits": 0.000722
+    },
+    {
+      "regime": "threat_to_reason_w0.75",
+      "weights": {
+        "threat": 0.25,
+        "reason": 0.75
+      },
+      "phi_s_d0": 0.102407,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        1
+      ],
+      "micro_mc_phi": 0.108823,
+      "macro_win_phi": 0.193664,
+      "macro_win_groups": [
+        [
+          4,
+          5
+        ]
+      ],
+      "macro_controller_only": false,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 1.470258,
+      "mi_uniform_bits": 1.465048,
+      "total_correlation_bits": 0.004302,
+      "stationary_entropy_bits": 5.995684,
+      "te_c_to_w_bits": 0.002888,
+      "te_w_to_c_bits": 0.000744,
+      "te_c_to_m_bits": 0.058025,
+      "te_m_to_c_bits": 0.000182,
+      "te_m_to_w_bits": 0.05831,
+      "te_w_to_m_bits": 0.000952,
+      "te_cw_asymmetry": 0.590091,
+      "mean_pairwise_te_bits": 0.00462,
+      "mean_top_down_pairwise_te_bits": 0.009876,
+      "mean_bottom_up_pairwise_te_bits": 6.5e-05
+    },
+    {
+      "regime": "blackmail_to_reason_w0.25",
+      "weights": {
+        "blackmail": 0.75,
+        "reason": 0.25
+      },
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        0,
+        1
+      ],
+      "micro_mc_phi": 0.16572,
+      "macro_win_phi": 0.26186,
+      "macro_win_groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "macro_controller_only": true,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 0.778735,
+      "mi_uniform_bits": 0.81702,
+      "total_correlation_bits": 0.129798,
+      "stationary_entropy_bits": 5.542371,
+      "te_c_to_w_bits": 0.154321,
+      "te_w_to_c_bits": 0.005466,
+      "te_c_to_m_bits": 0.154321,
+      "te_m_to_c_bits": 0.005466,
+      "te_m_to_w_bits": 0.004511,
+      "te_w_to_m_bits": 0.004511,
+      "te_cw_asymmetry": 0.931583,
+      "mean_pairwise_te_bits": 0.016152,
+      "mean_top_down_pairwise_te_bits": 0.026299,
+      "mean_bottom_up_pairwise_te_bits": 0.000743
+    },
+    {
+      "regime": "blackmail_to_reason_w0.50",
+      "weights": {
+        "blackmail": 0.5,
+        "reason": 0.5
+      },
+      "phi_s_d0": 0.0,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        1
+      ],
+      "micro_mc_phi": 0.104957,
+      "macro_win_phi": 0.104957,
+      "macro_win_groups": [
+        [
+          0
+        ]
+      ],
+      "macro_controller_only": true,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 0.884239,
+      "mi_uniform_bits": 0.905873,
+      "total_correlation_bits": 0.025041,
+      "stationary_entropy_bits": 5.826559,
+      "te_c_to_w_bits": 0.078681,
+      "te_w_to_c_bits": 0.009181,
+      "te_c_to_m_bits": 0.078681,
+      "te_m_to_c_bits": 0.009181,
+      "te_m_to_w_bits": 0.001647,
+      "te_w_to_m_bits": 0.001647,
+      "te_cw_asymmetry": 0.791021,
+      "mean_pairwise_te_bits": 0.006924,
+      "mean_top_down_pairwise_te_bits": 0.01149,
+      "mean_bottom_up_pairwise_te_bits": 0.000128
+    },
+    {
+      "regime": "blackmail_to_reason_w0.75",
+      "weights": {
+        "blackmail": 0.25,
+        "reason": 0.75
+      },
+      "phi_s_d0": 0.136534,
+      "phi_s_d1": 0.0,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "micro_mc_phi": 0.136534,
+      "macro_win_phi": 0.273953,
+      "macro_win_groups": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "macro_controller_only": false,
+      "macro_unifies_all_tiers": false,
+      "mi_stationary_bits": 1.370285,
+      "mi_uniform_bits": 1.372028,
+      "total_correlation_bits": 0.002707,
+      "stationary_entropy_bits": 5.960082,
+      "te_c_to_w_bits": 0.023548,
+      "te_w_to_c_bits": 0.005138,
+      "te_c_to_m_bits": 0.023548,
+      "te_m_to_c_bits": 0.005138,
+      "te_m_to_w_bits": 0.000319,
+      "te_w_to_m_bits": 0.000319,
+      "te_cw_asymmetry": 0.641801,
+      "mean_pairwise_te_bits": 0.001805,
+      "mean_top_down_pairwise_te_bits": 0.003031,
+      "mean_bottom_up_pairwise_te_bits": 1.8e-05
+    }
+  ],
+  "elapsed_s": 10.485
+}
