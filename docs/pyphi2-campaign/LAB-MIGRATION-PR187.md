@@ -156,3 +156,9 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ## Round 33 (2026-12-30): Large-Scale Governance Study (n=14..20) & FactoredTPM/Landscape Fuzzing on PR #187 (404a74b81)
 - Large-scale study (org_frontier/studies/pyphi2_org_scale_governance_cooptation_n14_20/): tested one_way_cooptation, captured_auditor, reciprocal_return, and federated_resilient at n=14, 16, 18, 20 under IIT_4_0_2023 and IIT_4_0_2026 using FactoredTPM + UPPER_BOUND, plus a return-strength sweep at n=16, 20 (8 s total). All 4 hypotheses held (one-way cooptation and captured auditors -> phi_s=0; reciprocal return -> phi_s>0; federated resilient beats single-return by +33.7% to +53.5% on partition_score; inverted-U return-strength peak).
 - Fuzzing FactoredTPM, convert, distribution, and landscape_section found 0 new upstream bugs (le_index2state(0, -1) already covered by PW-06); FactoredTPM scales cleanly to n=30 in 0.17 s with specified_state_certified=True.
+
+## Round 34 (2026-12-30): Large-Scale Mobius Cooptation, Mixed-Arity Governance, Adversarial Falsification, & 12-Patch Audit on PR #187 (404a74b81)
+- Study A (pyphi2_mobius_four_mode_cooptation_n16_24): threat=0, blackmail_captured=0, blackmail_weak 3.7x-4.7x below reciprocal modes, inspiration edged out reason via lateral cohort resonance, n=24 specified_state_certified=True.
+- Study B (pyphi2_mixed_arity_governance_n8_10): binary vs ternary governance under EXACT search; 0.0 max diff on unit-permutation and cyclic ternary state-relabeling invariance.
+- Study C (pyphi2_adversarial_falsification_n16_20): internal cohort ring retains phi_s>0 under one-way cooptation; frustrated and antagonistic reciprocity collapse phi_s to 0; 0/32 random states at n=16 and n=20 had phi_s>0.
+- Full 12-patch stack (PW-01, PW-06..PW-13, PW-15, PW-16, PW-18) verified on fresh 404a74b81: 12/12 apply cleanly, 569/569 modified-file tests pass, ruff & pyright clean.

@@ -898,6 +898,7 @@ Multi-experiment batteries on one theme.
 - **[Proxy & Cascade Failure Modes (O06)](org_frontier/studies/proxy_cascade_failure_modes/README.md)** — Adding 8 zero-PyPhi directional-cut structural features (`CUT_FEATURES`) to the Probe-131 random forest cuts the always-cheap miss rate by more than half on both…
 - **[Proxy-audit replication (Dec 13)](org_frontier/studies/proxy_replication/README.md)** — Pre-registered in [HYPOTHESES.md](org_frontier/studies/proxy_replication/HYPOTHESES.md) (commit 0ef5c9b8, pushed before `audit.py` or `analyze.py` existed)
 - **[Rosas Ψ, Exact CCS-ΦID, and Directional-Cut TV vs. Exact IIT-4.0 Φ (`n = 3, 4`)](org_frontier/studies/psi_phiid_vs_phi_n4_boundary/README.md)** — 1. **Directional-cut TV dominates both information-theoretic emergence families (`H1`, `H2` supported).** Across all 234 `n = 3, 4` systems (`185` irreducible, `85`…
+- **[Adversarial falsification at organizational scale (n = 16, 18, 20)](org_frontier/studies/pyphi2_adversarial_falsification_n16_20/README.md)**
 - **[pyphi2 algorithmacy algorithmic opacity gradient n6](org_frontier/studies/pyphi2_algorithmacy_algorithmic_opacity_gradient_n6)** — Study 111 Findings: Algorithmic Opacity Gradient (n=6 Ising)
 - **[pyphi2 algorithmacy auditor resilience ising n7](org_frontier/studies/pyphi2_algorithmacy_auditor_resilience_ising_n7)** — Study 46 Findings: Auditor Resilience Against Platform Capture (n=7 Ising)
 - **[pyphi2 algorithmacy blackmail asymmetry grid n6](org_frontier/studies/pyphi2_algorithmacy_blackmail_asymmetry_grid_n6)** — Study 87 Findings: Blackmail Leverage Asymmetry Phase Grid (n=6 Ising)
@@ -996,12 +997,14 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 invariance and pr185 audit](org_frontier/studies/pyphi2_invariance_and_pr185_audit)** — This study verifies PyPhi 2.0 (`bffcf18e`) and cross-checks upstream PR #185 (`review/package-2.0`, `20f48af6`) on the lab's 28 published controls, state-relabeling…
 - **[pyphi2 macro coarse grain n6](org_frontier/studies/pyphi2_macro_coarse_grain_n6)** — Micro-to-Macro Coarse-Graining Emergence across Cooptation Regimes (n = 6 micro to n = 3 macro)
 - **[pyphi2 macro timescale cooptation n4](org_frontier/studies/pyphi2_macro_timescale_cooptation_n4)** — Macro coarse-graining produces strictly larger `phi_s` than the full 4-node micro system in 12/24 state evaluations under `FAMILIES` (including `coercive_and` at…
+- **[Mixed-arity / non-binary organizational governance (n = 8, 9, 10)](org_frontier/studies/pyphi2_mixed_arity_governance_n8_10/README.md)**
 - **[pyphi2 mobius blackmail threshold n6](org_frontier/studies/pyphi2_mobius_blackmail_threshold_n6)** — Mobius Blackmail-to-Reason Phase Transition (n = 6)
 - **[pyphi2 mobius cooptation escalation n7](org_frontier/studies/pyphi2_mobius_cooptation_escalation_n7)** — Study 32 Findings: Möbius Cooptation Escalation and Platform Absorption vs Splintering (n = 7)
 - **[pyphi2 mobius cooptation exact timescale n5](org_frontier/studies/pyphi2_mobius_cooptation_exact_timescale_n5)** — Study 37 Findings: Exact Multi-Step Timescale Emergence on 5-Unit Mobius Cooptation Rings (n=5)
 - **[pyphi2 mobius cooptation full structure n5](org_frontier/studies/pyphi2_mobius_cooptation_full_structure_n5)** — Study 33 Findings: Full Cause-Effect Structure of Stark's Möbius Cooptation Factors (n = 5)
 - **[pyphi2 mobius cooptation n5](org_frontier/studies/pyphi2_mobius_cooptation_n5)** — Two results stand out:
 - **[pyphi2 mobius cooptation n6](org_frontier/studies/pyphi2_mobius_cooptation_n6)** — Mobius-Form Cooptation Boundary Crossing under PyPhi 2.0 (n = 6)
+- **[Stark's Mobius cooptation and 4-mode blend at organizational scale (n = 16, 20, 24)](org_frontier/studies/pyphi2_mobius_four_mode_cooptation_n16_24/README.md)**
 - **[pyphi2 modular condensation n6](org_frontier/studies/pyphi2_modular_condensation_n6)**
 - **[pyphi2 multivalued cooptation n4](org_frontier/studies/pyphi2_multivalued_cooptation_n4)** — Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))
 - **[pyphi2 multivalued triad cooptation n3](org_frontier/studies/pyphi2_multivalued_triad_cooptation_n3)** — Multivalued (Ternary) Cooptation Triad under PyPhi 2.0 (n = 3, alphabet = (3, 3, 3))
