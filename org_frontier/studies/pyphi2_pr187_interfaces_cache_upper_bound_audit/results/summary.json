@@ -1,0 +1,158 @@
+{
+  "study": "pyphi2_pr187_interfaces_cache_upper_bound_audit",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "disk_cache_isolation": {
+    "cases": 7,
+    "values": {
+      "whole_11111": 0.08371629509234049,
+      "whole_11111_n_distinctions": 31,
+      "sub012_bg11": 0.04114061044036305,
+      "sub012_bg11_n_distinctions": 7,
+      "sub012_bg00": 0.0824173072377344,
+      "sub012_bg00_n_distinctions": 7,
+      "sub012_bg01": 0.051701809470093,
+      "sub012_bg01_n_distinctions": 7,
+      "sub234_bg11": 0.029752603630500706,
+      "sub234_bg11_n_distinctions": 7,
+      "sub01_bg111": 0.05059587268873073,
+      "sub01_bg111_n_distinctions": 3,
+      "sub01_bg100": 0.11632465985252663,
+      "sub01_bg100_n_distinctions": 3
+    },
+    "mismatches": [],
+    "files": 14,
+    "warnings": []
+  },
+  "mip_search_under_formalism": {
+    "n13": {
+      "override_only": {
+        "phi": 0.020810076583598038,
+        "mip_search": "UPPER_BOUND"
+      },
+      "override_then_formalism_kwarg": {
+        "phi": 0.02081007658359805,
+        "mip_search": "EXACT"
+      },
+      "preset_then_option": {
+        "phi": 0.020810076583598038,
+        "mip_search": "UPPER_BOUND"
+      }
+    },
+    "n22": {
+      "sia": {
+        "ok": true,
+        "phi": 0.0,
+        "mip_search": "UPPER_BOUND"
+      },
+      "sia_formalism_2026": {
+        "ok": false,
+        "error": "comparing all 2.6e+20 partitions of these 22 units is infeasible. The exact search ends at 20 units. With mip_search='UPPER_BOUND', PyPhi looks at some of the partitions only, and may miss the minimum partition"
+      },
+      "analyze_formalism_2026": {
+        "ok": false,
+        "error": "comparing all 2.6e+20 partitions of these 22 units is infeasible. The exact search ends at 20 units. With mip_search='UPPER_BOUND', PyPhi looks at some of the partitions only, and may miss the minimum partition"
+      }
+    }
+  },
+  "macro_nonbinary": {
+    "raised": true,
+    "error": "each history entry must be a binary universe state of length 3; got (2, 1, 0)"
+  },
+  "mcp_parity": {
+    "n_tools": 22,
+    "mcp": {
+      "IIT_4_0_2026": [
+        {
+          "summary": {
+            "type": "Analysis",
+            "formalism": "IIT_4_0_2026",
+            "system_fingerprint": "3331a95896ef78a83df0ca1f9ea4d5d645e47cbbbfc74b6f3f0099fd899954af",
+            "search_domain": "configured",
+            "precision": 13,
+            "mip_search": "EXACT",
+            "system_phi_symbol": "\u03c6\u209b",
+            "system_phi": 0.05346610845319044,
+            "cause_phi": 0.21296408963061209,
+            "effect_phi": 0.05346610845319044,
+            "mip": "2 parts: u0 | u1,u2; cut u0\u2192u1,u2",
+            "intrinsic_information": 0.3673641331644106,
+            "requirement_binding": null,
+            "sum_phi_distinctions": 0.37217400211521706,
+            "num_distinctions": 1,
+            "reading_selection": "unique",
+            "reading_status": "unique",
+            "composition_certified": true,
+            "big_phi_is_lower_bound": false,
+            "big_phi": 0.37217400211521706,
+            "sum_phi_relations": 0.0,
+            "num_relations": 0,
+            "subset": null
+          },
+          "reused": false
+        },
+        {
+          "summary": {
+            "type": "Analysis",
+            "formalism": "IIT_4_0_2026",
+            "system_fingerprint": "3331a95896ef78a83df0ca1f9ea4d5d645e47cbbbfc74b6f3f0099fd899954af",
+            "search_domain": "configured",
+            "precision": 13,
+            "mip_search": "EXACT",
+            "system_phi_symbol": "\u03c6\u209b",
+            "system_phi": 0.05346610845319044,
+            "cause_phi": 0.21296408963061209,
+            "effect_phi": 0.05346610845319044,
+            "mip": "2 parts: u0 | u1,u2; cut u0\u2192u1,u2",
+            "intrinsic_information": 0.3673641331644106,
+            "requirement_binding": null,
+            "sum_phi_distinctions": 0.37217400211521706,
+            "num_distinctions": 1,
+            "reading_selection": "unique",
+            "reading_status": "unique",
+            "composition_certified": true,
+            "big_phi_is_lower_bound": false,
+            "big_phi": 0.37217400211521706,
+            "sum_phi_relations": 0.0,
+            "num_relations": 0,
+            "subset": null
+          },
+          "reused": true
+        }
+      ],
+      "IIT_4_0_2023": [
+        {
+          "summary": {
+            "type": "Analysis",
+            "formalism": "IIT_4_0_2023",
+            "system_fingerprint": "3331a95896ef78a83df0ca1f9ea4d5d645e47cbbbfc74b6f3f0099fd899954af",
+            "search_domain": "configured",
+            "precision": 13,
+            "mip_search": "EXACT",
+            "system_phi_symbol": "\u03c6\u209b",
+            "system_phi": 0.05346610845319044,
+            "cause_phi": 0.21296408963061209,
+            "effect_phi": 0.05346610845319044,
+            "mip": "2 parts: u0 | u1,u2; cut u0\u2192u1,u2",
+            "sum_phi_distinctions": 0.37217400211521706,
+            "num_distinctions": 1,
+            "reading_selection": "unique",
+            "reading_status": "unique",
+            "composition_certified": true,
+            "big_phi_is_lower_bound": false,
+            "big_phi": 0.37217400211521706,
+            "sum_phi_relations": 0.0,
+            "num_relations": 0,
+            "subset": null
+          },
+          "reused": false
+        }
+      ]
+    },
+    "bad_state_is_error": true,
+    "direct_phi_s": {
+      "IIT_4_0_2026": 0.05346610845319044,
+      "IIT_4_0_2023": 0.05346610845319044
+    }
+  },
+  "elapsed_s": 8.3
+}

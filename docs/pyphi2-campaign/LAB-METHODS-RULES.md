@@ -30,7 +30,7 @@ Floating-point rounding when forming multi-step Markov powers P^t or symmetric T
 
 ## Rule 7. Pin PyPhi Version, Commit Hash, and Formalism Preset in Every Result Artifact
 
-Record pyphi.__version__, the git commit hash, the full pyphi.config.iit preset name (IIT_4_0_2023 or IIT_4_0_2026), mip_search (EXACT or UPPER_BOUND), and relation_computation (ANALYTICAL or CONCRETE) inside every results JSON. Do not mix results across PyPhi 1.x, main (bffcf18e), and PR #185 (20f48af6) without an explicit parity note, especially on edge cases affected by PW-10, PW-11, or PW-12.
+Record pyphi.__version__, the git commit hash, the full pyphi.config.iit preset name (IIT_4_0_2023 or IIT_4_0_2026), mip_search (EXACT or UPPER_BOUND), and relation_computation (ANALYTICAL or CONCRETE) inside every results JSON. Do not mix results across PyPhi 1.x, main (bffcf18e), and PR #185 (20f48af6) without an explicit parity note, especially on edge cases affected by PW-10, PW-11, or PW-12. mip_search="UPPER_BOUND" only takes effect above 12 units, and passing formalism= to sia() or analyze() resets it to EXACT; set it after the preset, as in pyphi.config.override(pyphi.iit4_2026, mip_search="UPPER_BOUND"), and check the mip_search field of the result.
 
 ## Rule 8. State Relation Counts as Analytical Combinatorial Counts
 

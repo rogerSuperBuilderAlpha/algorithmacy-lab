@@ -137,3 +137,12 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 - Added `ci/run_pyphi2_campaign.py` (one-command runner and numerical parity gate against stored reference JSON, supporting `--fast`, `--pattern`, `--studies`, `--workers`, `--tol`, and `--json-out`, restoring `results/` cleanly with zero repo pollution). Tested `--fast` on PR #187 `404a74b81`: 11/11 passed, 0 parity diffs, wall `33.831s`.
 - Audited branch hygiene against `origin/contrib` (`2e6ab157`): 0 files > 1 MB, 0 generated junk files, clean local test merge in `/tmp` with 0 conflicts.
 - Drafted PR description at `/workspace/pyphi-campaign-2026-12/drafts/lab-pr-description.md`.
+
+## Round 31 (2026-12-30): CI fix, interfaces, caching, and mip_search on PR #187 (404a74b81)
+- CI: reproduce-the-numbers failed on 039b2b0c because the campaign commits added study directories without regenerating README.md, MAP.md, catalog.json, and research-atlas/snapshot.json. The bot commits dc39cbb7 and 44d25583 regenerated them. After merging origin/contrib (5711f970) all index checks pass, and ci/reproduce.py passes 9 of 9 checks on the branch diff.
+- Disk cache: 7 subset and background cases gave identical results with the cache off, cold, and warm.
+- MCP server: analyze over stdio equals the Python API under both 4.0 formalisms. Reuse and errors behave as documented.
+- mip_search: formalism= on sia() or analyze() resets an override of mip_search to EXACT without a warning (PW-18). Set the option after the preset instead: pyphi.config.override(pyphi.iit4_2026, mip_search="UPPER_BOUND").
+- Correction: systems of 12 units or fewer are always searched exactly, so earlier UPPER_BOUND checks at those sizes (including the 210 checks at n=4..10 above) compared the exact search with itself. First real checks at n=13..15: 17 of 18 agree; the one miss understated phi_s by half (PW-19 candidate).
+- Macro analysis rejects units with more than two states, with a clear error.
+- Study: org_frontier/studies/pyphi2_pr187_interfaces_cache_upper_bound_audit/.
