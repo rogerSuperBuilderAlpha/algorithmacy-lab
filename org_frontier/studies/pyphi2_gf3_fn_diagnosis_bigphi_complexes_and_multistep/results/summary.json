@@ -1,0 +1,343 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 21.053,
+  "part_a_gf3_fn_diagnosis": {
+    "total_fn": 18,
+    "total_fn_with_jitter": 0,
+    "graphs_with_fn": [
+      {
+        "gid": 10,
+        "nullity": 1,
+        "in_im_count": 27,
+        "fn_count": 18,
+        "fn_count_with_jitter": 0,
+        "proportional_rows": [],
+        "proportional_cols": [
+          [
+            1,
+            2
+          ]
+        ],
+        "M": [
+          [
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            1
+          ]
+        ],
+        "sample_mip": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      }
+    ],
+    "sample_cases": [
+      {
+        "gid": 10,
+        "s": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "phi": 0.0,
+        "phi_jitter": 0.41058222264906913,
+        "cause_phi": 0.0,
+        "effect_phi": 0.0,
+        "partition": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      },
+      {
+        "gid": 10,
+        "s": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "phi": 0.0,
+        "phi_jitter": 0.8191267015108259,
+        "cause_phi": 0.0,
+        "effect_phi": 0.0,
+        "partition": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      },
+      {
+        "gid": 10,
+        "s": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "phi": 0.0,
+        "phi_jitter": 0.8208295336543385,
+        "cause_phi": 0.0,
+        "effect_phi": 0.0,
+        "partition": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      },
+      {
+        "gid": 10,
+        "s": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "phi": 0.0,
+        "phi_jitter": 0.41035834317490155,
+        "cause_phi": 0.0,
+        "effect_phi": 0.0,
+        "partition": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      },
+      {
+        "gid": 10,
+        "s": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "phi": 0.0,
+        "phi_jitter": 0.8215531995939791,
+        "cause_phi": 0.0,
+        "effect_phi": 0.0,
+        "partition": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      },
+      {
+        "gid": 10,
+        "s": [
+          0,
+          2,
+          1,
+          2
+        ],
+        "phi": 0.0,
+        "phi_jitter": 0.8227235707645184,
+        "cause_phi": 0.0,
+        "effect_phi": 0.0,
+        "partition": "\u256d\u2500 NullCut \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 NullCut(u0,u1,u2,u3)  \u2502\n\u251c\u2500 Severed connections \u2500\u2524\n\u2502 Connections cut   0   \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f"
+      }
+    ]
+  },
+  "part_b_bigphi_and_complexes": {
+    "in_im": {
+      "count": 40,
+      "mean_phi_s": 0.441554,
+      "mean_big_phi": 21.395853,
+      "mean_distinctions": 6.0,
+      "mean_relations": 181.3,
+      "mc_whole_frac": 0.8,
+      "mc_proper_sub_frac": 0.2,
+      "mc_mean_size": 4.2,
+      "mc_mean_phi": 0.484403
+    },
+    "out_im": {
+      "count": 48,
+      "mean_phi_s": 0.0,
+      "mean_big_phi": 2.000483,
+      "mean_distinctions": 2.354,
+      "mean_relations": 13.188,
+      "mc_whole_frac": 0.0,
+      "mc_proper_sub_frac": 0.7083,
+      "mc_mean_size": 1.083,
+      "mc_mean_phi": 0.150512
+    }
+  },
+  "part_c_multistep_markov_powers": [
+    {
+      "gid": 0,
+      "t": 1,
+      "rank_Mt": 4,
+      "nullity_Mt": 1,
+      "sc_Mt": true,
+      "im_size": 16,
+      "confusion_im_Mt": {
+        "TP": 16,
+        "FP": 0,
+        "TN": 16,
+        "FN": 0
+      },
+      "accuracy": 1.0
+    },
+    {
+      "gid": 0,
+      "t": 2,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": false,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 8
+      },
+      "accuracy": 0.75
+    },
+    {
+      "gid": 0,
+      "t": 3,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": false,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 8
+      },
+      "accuracy": 0.75
+    },
+    {
+      "gid": 1,
+      "t": 1,
+      "rank_Mt": 4,
+      "nullity_Mt": 1,
+      "sc_Mt": true,
+      "im_size": 16,
+      "confusion_im_Mt": {
+        "TP": 16,
+        "FP": 0,
+        "TN": 16,
+        "FN": 0
+      },
+      "accuracy": 1.0
+    },
+    {
+      "gid": 1,
+      "t": 2,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": false,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 8
+      },
+      "accuracy": 0.75
+    },
+    {
+      "gid": 1,
+      "t": 3,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": false,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 8
+      },
+      "accuracy": 0.75
+    },
+    {
+      "gid": 2,
+      "t": 1,
+      "rank_Mt": 4,
+      "nullity_Mt": 1,
+      "sc_Mt": true,
+      "im_size": 16,
+      "confusion_im_Mt": {
+        "TP": 16,
+        "FP": 0,
+        "TN": 16,
+        "FN": 0
+      },
+      "accuracy": 1.0
+    },
+    {
+      "gid": 2,
+      "t": 2,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": false,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 8
+      },
+      "accuracy": 0.75
+    },
+    {
+      "gid": 2,
+      "t": 3,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": false,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 24,
+        "FN": 8
+      },
+      "accuracy": 0.75
+    },
+    {
+      "gid": 3,
+      "t": 1,
+      "rank_Mt": 4,
+      "nullity_Mt": 1,
+      "sc_Mt": true,
+      "im_size": 16,
+      "confusion_im_Mt": {
+        "TP": 16,
+        "FP": 0,
+        "TN": 16,
+        "FN": 0
+      },
+      "accuracy": 1.0
+    },
+    {
+      "gid": 3,
+      "t": 2,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": true,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 24,
+        "FN": 0
+      },
+      "accuracy": 1.0
+    },
+    {
+      "gid": 3,
+      "t": 3,
+      "rank_Mt": 3,
+      "nullity_Mt": 2,
+      "sc_Mt": true,
+      "im_size": 8,
+      "confusion_im_Mt": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 24,
+        "FN": 0
+      },
+      "accuracy": 1.0
+    }
+  ]
+}

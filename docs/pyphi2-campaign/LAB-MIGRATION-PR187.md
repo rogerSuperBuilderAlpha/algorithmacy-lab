@@ -184,3 +184,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ### Round 40 (Dec 30, 2026, ~10:42 AM EST)
 - Added `org_frontier/studies/pyphi2_exact_image_membership_theorem_gf2_gf3/` (3,584/3,584 = 100.00% exact `s in im(M)` equivalence over `GF(2)`; 0 FP / 98.15% over `GF(3)`; 0/48 nonlinear `AND`/`OR` rescue) and wrote synthesis doc `docs/pyphi2-campaign/ALGEBRAIC-INTEGRATION-LAW.md`.
 - Refreshed `docs/pyphi2-campaign/MASTER-STUDY-INDEX.{csv,md}` to **169** studies.
+### Round 41 (Dec 30, 2026, ~10:51 AM EST)
+- Added `org_frontier/studies/pyphi2_gf3_fn_diagnosis_bigphi_complexes_and_multistep/` (18/18 `GF(3)` FNs eliminated by `0.002` jitter → 972/972; 10.7x `big_phi` & 13.7x relations drop outside `im(M)` with 70.8% tiny sub-complex survival; 100% `im(M^t)` tracking when strongly connected) and `org_frontier/studies/pyphi2_pr187_complexes_differential_audit/` (108/108 PASS, `0.00e+00` diff, 0 bugs).
+- Updated `docs/pyphi2-campaign/ALGEBRAIC-INTEGRATION-LAW.md` and refreshed `MASTER-STUDY-INDEX.{csv,md}` to **171** studies.

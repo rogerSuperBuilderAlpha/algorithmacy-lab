@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 10:42 AM ET (refreshed through Round 40)
+Generated: Wednesday, December 30, 2026, 10:51 AM ET (refreshed through Round 41)
 
-Total studies indexed: 169 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 171 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -175,3 +175,5 @@ Total studies indexed: 169 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 167 | 167 | `pyphi2_gf2_general_graphs_and_creeping_cooptation_n12_20` | repo | 12-20 | IIT_4_0_2026 | 3 (H1-H3) | confirmed (r=0.9484) | pr187-only | n/a | n/a | n/a |
 | 168 | 168 | `pyphi2_pr187_validate_utils_tpm_timescale_audit` | repo | 2-3 | core+timescale | audit (5 suites) | confirmed (0 bugs) | pr187-only | n/a | n/a | n/a |
 | 169 | 169 | `pyphi2_exact_image_membership_theorem_gf2_gf3` | repo | 4-6 | IIT_4_0_2023+IIT_4_0_2026 | 3 (H1-H3) | confirmed (3584/3584 exact) | pr187-only | n/a | n/a | n/a |
+| 170 | 170 | `pyphi2_gf3_fn_diagnosis_bigphi_complexes_and_multistep` | repo | 4-5 | IIT_4_0_2026 | 3 (A,B,C) | confirmed (GF3 0 FN + M^t) | pr187-only | n/a | n/a | n/a |
+| 171 | 171 | `pyphi2_pr187_complexes_differential_audit` | repo | 4-6 | IIT_4_0_2023+IIT_4_0_2026 | audit (108 checks) | confirmed (108/108, 0.0 diff) | pr187-only | n/a | n/a | n/a |
