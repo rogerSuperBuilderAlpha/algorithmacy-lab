@@ -1014,10 +1014,12 @@ Multi-experiment batteries on one theme.
 - **[Certified large-scale governance frontier (n = 26, 28, 30; up to 1.07 billion states)](org_frontier/studies/pyphi2_org_scale_n26_30_certified_frontier/README.md)**
 - **[pyphi2 oversight bandwidth bottleneck n7](org_frontier/studies/pyphi2_oversight_bandwidth_bottleneck_n7)** — Study 26 Findings: Oversight Bandwidth Bottleneck (n = 7)
 - **[pyphi2 platform capture asymmetry n7](org_frontier/studies/pyphi2_platform_capture_asymmetry_n7)** — Platform Capture and Regulatory Asymmetry (n = 7)
+- **[Positive-integration manifold at organizational scale: Hamming profiles & update rules (n = 16, 20)](org_frontier/studies/pyphi2_positive_manifold_hamming_mechanisms_n16_20/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 27 Audit: Other Exact-Arithmetic Paths and `n=8..10` Memory](org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/README.md)**
 - **[PR #187 (404a74b81) Round 28 Hot-Path Regression Hunt & Lab End-to-End Audit](org_frontier/studies/pyphi2_pr187_hotpath_regression_and_lab_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) interfaces, caching, and mip_search audit](org_frontier/studies/pyphi2_pr187_interfaces_cache_upper_bound_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 24 Deep Audit: Macro, `n=6` Relations, and Non-Binary IIT 3.0](org_frontier/studies/pyphi2_pr187_macro_rel6_nonbin_iit3_audit/README.md)**
+- **[Non-binary FactoredTPM + mip_search="UPPER_BOUND" audit (n = 13..18)](org_frontier/studies/pyphi2_pr187_nonbinary_upper_bound_n13_18/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 25 Audit: Performance, Parallel Determinism, and Config Edge Cases](org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Under-Tested Areas Verification Audit](org_frontier/studies/pyphi2_pr187_under_tested_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) real UPPER_BOUND vs EXACT audit at n=13..24](org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/README.md)**
