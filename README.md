@@ -1002,6 +1002,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 iit2026 temporal emergence n5](org_frontier/studies/pyphi2_iit2026_temporal_emergence_n5)** — Study 29 — Temporal Emergence via Timescale Differentiation under IIT 4.0 (2026) (n = 5)
 - **[pyphi2 invariance and pr185 audit](org_frontier/studies/pyphi2_invariance_and_pr185_audit)** — This study verifies PyPhi 2.0 (`bffcf18e`) and cross-checks upstream PR #185 (`review/package-2.0`, `20f48af6`) on the lab's 28 published controls, state-relabeling…
 - **[pyphi2 macro coarse grain n6](org_frontier/studies/pyphi2_macro_coarse_grain_n6)** — Micro-to-Macro Coarse-Graining Emergence across Cooptation Regimes (n = 6 micro to n = 3 macro)
+- **[Macro Coarse-Graining Emergence & Actual Causation Across the im(M) Boundary (n = 4, 6)](org_frontier/studies/pyphi2_macro_emergence_and_actual_causation_boundary/README.md)**
 - **[pyphi2 macro timescale cooptation n4](org_frontier/studies/pyphi2_macro_timescale_cooptation_n4)** — Macro coarse-graining produces strictly larger `phi_s` than the full 4-node micro system in 12/24 state evaluations under `FAMILIES` (including `coercive_and` at…
 - **[Mixed-arity / non-binary organizational governance (n = 8, 9, 10)](org_frontier/studies/pyphi2_mixed_arity_governance_n8_10/README.md)**
 - **[pyphi2 mobius blackmail threshold n6](org_frontier/studies/pyphi2_mobius_blackmail_threshold_n6)** — Mobius Blackmail-to-Reason Phase Transition (n = 6)
@@ -1031,6 +1032,7 @@ Multi-experiment batteries on one theme.
 - **[Non-binary FactoredTPM + mip_search="UPPER_BOUND" audit (n = 13..18)](org_frontier/studies/pyphi2_pr187_nonbinary_upper_bound_n13_18/README.md)**
 - **[Option-matrix stress test and Actual Causation FactoredTPM parity (PR #187)](org_frontier/studies/pyphi2_pr187_option_matrix_and_ac_factored/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Round 25 Audit: Performance, Parallel Determinism, and Config Edge Cases](org_frontier/studies/pyphi2_pr187_perf_parallel_config_audit/README.md)**
+- **[PR #187 `relations`, `System`, `models`, & `visualize` Code-Path Audit](org_frontier/studies/pyphi2_pr187_relations_system_models_visualize_audit/README.md)**
 - **[PyPhi 2.0 PR #187 (`404a74b81`) Under-Tested Areas Verification Audit](org_frontier/studies/pyphi2_pr187_under_tested_audit/README.md)**
 - **[PyPhi 2.0 (PR #187) real UPPER_BOUND vs EXACT audit at n=13..24](org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/README.md)**
 - **[PR #187 `validate`, `utils`, `convert`/`FactoredTPM`, & `timescale` Audit](org_frontier/studies/pyphi2_pr187_validate_utils_tpm_timescale_audit/README.md)**

@@ -1,0 +1,516 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 7.294,
+  "part_a_macro_emergence": [
+    {
+      "label": "xor_n4_in_im",
+      "n": 4,
+      "state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.644487,
+      "micro_mc_phi": 0.644487,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "macro_winner_phi": 0.644487,
+      "macro_winner_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "macro_coarse_best_phi": 0.0,
+      "macro_coarse_best_groups": [],
+      "causal_emergence_over_whole": false,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 15
+    },
+    {
+      "label": "xor_n4_out_im",
+      "n": 4,
+      "state": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "micro_whole_phi": 0.0,
+      "micro_mc_phi": 0.0,
+      "micro_mc_units": [],
+      "macro_winner_phi": 0.0,
+      "macro_winner_groups": [],
+      "macro_coarse_best_phi": 0.0,
+      "macro_coarse_best_groups": [],
+      "causal_emergence_over_whole": false,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 15
+    },
+    {
+      "label": "xor_n6_in_im",
+      "n": 6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_whole_phi": 0.335664,
+      "micro_mc_phi": 0.335664,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "macro_winner_phi": 0.335664,
+      "macro_winner_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "macro_coarse_best_phi": 0.0,
+      "macro_coarse_best_groups": [],
+      "causal_emergence_over_whole": false,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 63
+    },
+    {
+      "label": "xor_n6_out_im",
+      "n": 6,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_whole_phi": 0.0,
+      "micro_mc_phi": 0.0,
+      "micro_mc_units": [],
+      "macro_winner_phi": 0.0,
+      "macro_winner_groups": [],
+      "macro_coarse_best_phi": 0.0,
+      "macro_coarse_best_groups": [],
+      "causal_emergence_over_whole": false,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 63
+    },
+    {
+      "label": "ising_n4_d0",
+      "n": 4,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.230524,
+      "micro_mc_phi": 0.230524,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "macro_winner_phi": 0.230524,
+      "macro_winner_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "macro_coarse_best_phi": 0.376122,
+      "macro_coarse_best_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 145
+    },
+    {
+      "label": "ising_n4_d1",
+      "n": 4,
+      "state": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.0,
+      "micro_mc_phi": 0.206749,
+      "micro_mc_units": [
+        3
+      ],
+      "macro_winner_phi": 0.206749,
+      "macro_winner_groups": [
+        [
+          1
+        ]
+      ],
+      "macro_coarse_best_phi": 0.0,
+      "macro_coarse_best_groups": [],
+      "causal_emergence_over_whole": false,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 15
+    },
+    {
+      "label": "ising_n6_d0",
+      "n": 6,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.133213,
+      "micro_mc_phi": 0.133213,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "macro_winner_phi": 0.133213,
+      "macro_winner_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "macro_coarse_best_phi": 0.376122,
+      "macro_coarse_best_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 1693
+    },
+    {
+      "label": "ising_n6_d1",
+      "n": 6,
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.0,
+      "micro_mc_phi": 0.205926,
+      "micro_mc_units": [
+        0
+      ],
+      "macro_winner_phi": 0.205926,
+      "macro_winner_groups": [
+        [
+          0
+        ]
+      ],
+      "macro_coarse_best_phi": 0.166845,
+      "macro_coarse_best_groups": [
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": true,
+      "n_macro_evals": 223
+    },
+    {
+      "label": "coopt_oneway_n4",
+      "n": 4,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.0,
+      "micro_mc_phi": 0.303206,
+      "micro_mc_units": [
+        0,
+        1
+      ],
+      "macro_winner_phi": 0.303206,
+      "macro_winner_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "macro_coarse_best_phi": 0.116225,
+      "macro_coarse_best_groups": [
+        [
+          2,
+          3
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": true,
+      "n_macro_evals": 80
+    },
+    {
+      "label": "gov_reciprocal_n4",
+      "n": 4,
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.209013,
+      "micro_mc_phi": 0.209013,
+      "micro_mc_units": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "macro_winner_phi": 0.209013,
+      "macro_winner_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "macro_coarse_best_phi": 0.394819,
+      "macro_coarse_best_groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 145
+    },
+    {
+      "label": "coopt_oneway_n6",
+      "n": 6,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.0,
+      "micro_mc_phi": 0.357474,
+      "micro_mc_units": [
+        0,
+        1,
+        2
+      ],
+      "macro_winner_phi": 0.420399,
+      "macro_winner_groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "macro_coarse_best_phi": 0.420399,
+      "macro_coarse_best_groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": true,
+      "n_macro_evals": 440
+    },
+    {
+      "label": "gov_reciprocal_n6",
+      "n": 6,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_whole_phi": 0.130776,
+      "micro_mc_phi": 0.155621,
+      "micro_mc_units": [
+        3,
+        4,
+        5
+      ],
+      "macro_winner_phi": 0.31352,
+      "macro_winner_groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "macro_coarse_best_phi": 0.402604,
+      "macro_coarse_best_groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "causal_emergence_over_whole": true,
+      "rescues_micro_zero": false,
+      "n_macro_evals": 1105
+    }
+  ],
+  "part_b_actual_causation": {
+    "xor_n4_in_im": {
+      "count": 8,
+      "mean_phi_s": 0.644487,
+      "mean_n_causes": 3.625,
+      "mean_n_effects": 3.125,
+      "mean_cause_alpha": 2.736256,
+      "mean_effect_alpha": 2.487988,
+      "all_ac_nonzero": false
+    },
+    "xor_n4_out_im": {
+      "count": 8,
+      "mean_phi_s": 0.0,
+      "mean_n_causes": 3.5,
+      "mean_n_effects": 3.5,
+      "mean_cause_alpha": 2.679371,
+      "mean_effect_alpha": 2.679371,
+      "all_ac_nonzero": true
+    },
+    "coopt_oneway_n4": {
+      "after": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "n_causes": 15,
+      "n_effects": 15,
+      "sum_cause_alpha": 6.443628,
+      "sum_effect_alpha": 9.363682,
+      "irreducible_ac_phi": 15.807309
+    },
+    "gov_reciprocal_n4": {
+      "after": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.209013,
+      "n_causes": 15,
+      "n_effects": 15,
+      "sum_cause_alpha": 7.573307,
+      "sum_effect_alpha": 13.221241,
+      "irreducible_ac_phi": 20.794547
+    }
+  }
+}

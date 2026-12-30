@@ -187,3 +187,6 @@ Committed as `org_frontier/studies/pyphi2_pr187_exact_paths_and_memory_n8_n10/`:
 ### Round 41 (Dec 30, 2026, ~10:51 AM EST)
 - Added `org_frontier/studies/pyphi2_gf3_fn_diagnosis_bigphi_complexes_and_multistep/` (18/18 `GF(3)` FNs eliminated by `0.002` jitter → 972/972; 10.7x `big_phi` & 13.7x relations drop outside `im(M)` with 70.8% tiny sub-complex survival; 100% `im(M^t)` tracking when strongly connected) and `org_frontier/studies/pyphi2_pr187_complexes_differential_audit/` (108/108 PASS, `0.00e+00` diff, 0 bugs).
 - Updated `docs/pyphi2-campaign/ALGEBRAIC-INTEGRATION-LAW.md` and refreshed `MASTER-STUDY-INDEX.{csv,md}` to **171** studies.
+### Round 42 (Dec 30, 2026, ~10:55 AM EST)
+- Added `org_frontier/studies/pyphi2_macro_emergence_and_actual_causation_boundary/` (macro causal emergence `0.3135` on reciprocal governance vs elite-only `0.4204` on one-way cooptation; 0 macro rescue outside `im(M)`; AC stays nonzero when `phi_s = 0`) and `org_frontier/studies/pyphi2_pr187_relations_system_models_visualize_audit/` (4/4 PASS, 0 bugs).
+- Updated `docs/pyphi2-campaign/ALGEBRAIC-INTEGRATION-LAW.md` and refreshed `MASTER-STUDY-INDEX.{csv,md}` to **173** studies.
