@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 2:44 PM ET (refreshed through Wave 8)
+Generated: Wednesday, December 30, 2026, 3:07 PM ET (refreshed through Wave 9)
 
-Total studies indexed: 244 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 247 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -250,3 +250,6 @@ Total studies indexed: 244 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 242 | 242 | `pyphi2_hierarchical_depth_vs_span_of_control` | repo | 7, 15 | IIT_4_0_2023+IIT_4_0_2026 | hierarchical depth, span of control and matrix links | partial (Mobius leads at n=15; reciprocal tree leads at n=7; two matrix cases unresolved) | pr187-only | n/a | n/a | n/a |
 | 243 | 243 | `pyphi2_voting_rules_condorcet_vs_borda_vs_parity` | repo | 5, 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | binary voting rules and pivotal voters | partial (three-parent parity leads under IIT 2026; average pivotality alone is insufficient) | pr187-only | n/a | n/a | n/a |
 | 244 | 244 | `pyphi2_quorum_sensing_and_critical_mass` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | critical mass and placement of deliberative reformers | confirmed (sharp rise near 60 percent on large Mobius networks; placement trade-off) | pr187-only | n/a | n/a | n/a |
+| 245 | 245 | `pyphi2_coalition_and_federal_bicameralism` | repo | 6, 15, 18 | IIT_4_0_2023+IIT_4_0_2026 | separation of powers and bicameral legislatures | partial (unicameral Mobius leads at n=18; directed check cycle beats reciprocal checks; seven primary n=15 ties unresolved) | pr187-only | n/a | n/a | n/a |
+| 246 | 246 | `pyphi2_information_cascade_and_herding_collapse` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | information cascades and algorithmic herding | confirmed (one-way cascades collapse; larger networks lose integration with less herding) | pr187-only | n/a | n/a | n/a |
+| 247 | 247 | `pyphi2_scale_free_hubs_vs_regular_mobius` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | hub concentration and targeted compromise | partial (Mobius leads at n=16; hub vulnerability depends on size; some ties unresolved) | pr187-only | n/a | n/a | n/a |

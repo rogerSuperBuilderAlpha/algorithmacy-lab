@@ -987,6 +987,7 @@ Multi-experiment batteries on one theme.
 - **[Dyadic (k=2) vs Triadic (k=3) vs Tetradic (k=4) local update rules (n = 12, 16)](org_frontier/studies/pyphi2_arity_order_dyadic_triadic_tetradic_n12_16/README.md)**
 - **[pyphi2 background conditioning n6](org_frontier/studies/pyphi2_background_conditioning_n6)** — Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)
 - **[pyphi2 bipartite platform 2026 n4](org_frontier/studies/pyphi2_bipartite_platform_2026_n4)** — Two major results stand out:
+- **[PyPhi 2.0 Study: Coalition Governments and Federal Bicameralism](org_frontier/studies/pyphi2_coalition_and_federal_bicameralism/README.md)**
 - **[pyphi2 coalition defection resilience n6](org_frontier/studies/pyphi2_coalition_defection_resilience_n6)** — Coalition Defection and Oversight Resilience (n = 6)
 - **[pyphi2 coalition oversight n6](org_frontier/studies/pyphi2_coalition_oversight_n6)** — 6-Node Platform Oversight and Coalition Governance under PyPhi 2.0 (n = 6)
 - **[pyphi2 coalition scaling n5 n6 n7](org_frontier/studies/pyphi2_coalition_scaling_n5_n6_n7)** — Cross-Scale Cooptation Integration from n = 5 to n = 7 under PyPhi 2.0
@@ -1028,6 +1029,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 iit2026 noise cooptation ranking n5](org_frontier/studies/pyphi2_iit2026_noise_cooptation_ranking_n5)** — Study 27 — IIT 4.0 (2026) Noise-Cooptation Ranking and Conjunctive Suppression (n = 5)
 - **[pyphi2 iit2026 oversight rigidity collapse n6](org_frontier/studies/pyphi2_iit2026_oversight_rigidity_collapse_n6)** — Study 28 — Oversight Rigidity and Partial Determinism under IIT 4.0 (2026) (n = 6)
 - **[pyphi2 iit2026 temporal emergence n5](org_frontier/studies/pyphi2_iit2026_temporal_emergence_n5)** — Study 29 — Temporal Emergence via Timescale Differentiation under IIT 4.0 (2026) (n = 5)
+- **[PyPhi 2.0 Study: Information Cascades and Algorithmic Herding Collapse](org_frontier/studies/pyphi2_information_cascade_and_herding_collapse/README.md)**
 - **[Information Cascades and Sequential Herding Collapse (PyPhi 2.0)](org_frontier/studies/pyphi2_information_cascade_herding/README.md)**
 - **[Institutional Memory and Staff Turnover / Churn Collapse (n = 6, 16, 20)](org_frontier/studies/pyphi2_institutional_memory_turnover/README.md)**
 - **[The 64-Bit Boundary Audit (n = 48, 63, 64, 65; 2^65 = 3.69e19 States)](org_frontier/studies/pyphi2_int64_boundary_n64_n65_audit/README.md)**
@@ -1123,6 +1125,7 @@ Multi-experiment batteries on one theme.
 - **[pyphi2 robustness adv random ensemble n9 512states](org_frontier/studies/pyphi2_robustness_adv_random_ensemble_n9_512states)** — Study 144 Findings: Exhaustive 512-State Coverage on Nine-Unit Ising Governance Graphs
 - **[pyphi2 robustness adv random ensemble replication n5](org_frontier/studies/pyphi2_robustness_adv_random_ensemble_replication_n5)** — Study 130 Findings: 50-Graph Random Ensemble Replication (n=5 Ising)
 - **[pyphi2 robustness adv weak return threshold n5](org_frontier/studies/pyphi2_robustness_adv_weak_return_threshold_n5)** — Study 120 Findings: Minimum Return Coupling Threshold for Positive phi_s (n=5)
+- **[PyPhi 2.0 Study: Hub-Dominated Graphs versus Regular and Möbius Graphs](org_frontier/studies/pyphi2_scale_free_hubs_vs_regular_mobius/README.md)**
 - **[PyPhi 2.0 Study: Watts-Strogatz Small-World Rewiring Curve (n = 6, 16, 20)](org_frontier/studies/pyphi2_small_world_rewiring_curve/README.md)**
 - **[Smart-City Algorithmic Governance vs Participatory Budgeting (PyPhi 2.0)](org_frontier/studies/pyphi2_smart_city_participatory_governance/README.md)**
 - **[Smart Grid and Algorithmic Demand-Response Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_smart_grid_demand_response/README.md)**
