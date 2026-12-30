@@ -985,6 +985,7 @@ Multi-experiment batteries on one theme.
 - **[Capture vs Recovery Asymmetry and Institutional Hysteresis (n = 6, 16, 20)](org_frontier/studies/pyphi2_algorithmic_capture_hysteresis/README.md)**
 - **[Algorithmic Pricing Collusion vs Regulated Competition (n = 6 Micro/Macro/AC + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_algorithmic_collusion_cartel/README.md)**
 - **[Algorithmic Management on a Gig Platform (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_algorithmic_management_gig_platform/README.md)**
+- **[Algorithmic personalization and filter bubble divergence](org_frontier/studies/pyphi2_algorithmic_personalization_filter_bubble_divergence/README.md)**
 - **[PyPhi 2.0 Study: Algorithmic Platform Intermediation, Federated Co-governance & Peer Commons](org_frontier/studies/pyphi2_algorithmic_platform_intermediation/README.md)**
 - **[Dyadic (k=2) vs Triadic (k=3) vs Tetradic (k=4) local update rules (n = 12, 16)](org_frontier/studies/pyphi2_arity_order_dyadic_triadic_tetradic_n12_16/README.md)**
 - **[pyphi2 background conditioning n6](org_frontier/studies/pyphi2_background_conditioning_n6)** — Background Regulatory Conditioning of a Cooptation Core under PyPhi 2.0 (n = 6)
@@ -1009,6 +1010,7 @@ Multi-experiment batteries on one theme.
 - **[Algorithmic Credit Scoring & Adverse-Action Recourse (n = 6 Micro/Macro/AC + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_credit_scoring_algorithmic_recourse/README.md)**
 - **[Cross-Domain Governance Meta-Analysis (24 Domains, PR #187 IIT 4.0)](org_frontier/studies/pyphi2_cross_domain_meta_analysis/README.md)**
 - **[DAO Token Plutocracy vs Bicameral Quadratic Governance (PyPhi 2.0)](org_frontier/studies/pyphi2_dao_plutocracy_vs_bicameral/README.md)**
+- **[Independent jurors, groupthink, and reciprocal deliberation](org_frontier/studies/pyphi2_deliberative_jury_condorcet_vs_mobius_accuracy/README.md)**
 - **[Dissent collapse mechanism and continuous phase diagram (n = 12, 16)](org_frontier/studies/pyphi2_dissent_collapse_and_mechanism_phase_diagram_n16/README.md)**
 - **[PyPhi 2.0 Study: Hoel Effective Information (EI) and Shannon Entropy vs IIT 4.0](org_frontier/studies/pyphi2_effective_information_vs_iit4/README.md)**
 - **[Epistemic Diversity vs Cognitive Homogeneity (n = 4, 5, 6)](org_frontier/studies/pyphi2_epistemic_diversity_vs_homogeneity/README.md)**

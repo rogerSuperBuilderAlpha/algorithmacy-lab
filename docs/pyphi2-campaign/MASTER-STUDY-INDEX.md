@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 4:20 PM ET (refreshed through Wave 13)
+Generated: Wednesday, December 30, 2026, 4:36 PM ET (refreshed through Wave 14)
 
-Total studies indexed: 258 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 260 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -264,3 +264,5 @@ Total studies indexed: 258 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 256 | 256 | `pyphi2_coalition_formation_and_veto_players` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | Tsebelis unilateral and suspensive vetoes and coalition blocks | confirmed (unilateral veto collapses whole-system integration even when unused; co-signed vetoes preserve some integration; reciprocal coalitions remain positive) | pr187-only | n/a | n/a | n/a |
 | 257 | 257 | `pyphi2_reputation_and_shaming_feedback_loops` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | algorithmic reputation ledgers, public shaming, and right of reply | partial (one-way shaming excludes target in 32/32; right of reply restores unity in 28/32; 1 majority-sanction tie unresolved) | pr187-only | n/a | n/a | n/a |
 | 258 | 258 | `pyphi2_ostrom_polycentric_commons_governance` | repo | 8, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | Ostrom polycentric nested commons and reciprocal bridges | partial (two-bridge nested commons tie flat Mobius at n = 20; atomism, Leviathan, and unaccountable federation give zero; 6 ties unresolved) | pr187-only | n/a | n/a | n/a |
+| 259 | 259 | `pyphi2_algorithmic_personalization_filter_bubble_divergence` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | algorithmic feed personalization and serendipity between filter bubbles | confirmed (large systems lose integration with little personalization; one-way serendipity gives zero in 24/24; reciprocal serendipity restores integration in 20/24) | pr187-only | n/a | n/a | n/a |
+| 260 | 260 | `pyphi2_deliberative_jury_condorcet_vs_mobius_accuracy` | repo | 6, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | accuracy and integration of independent, conformist, and reciprocal juries | partial (independent jurors are accurate with zero integration; larger Mobius juries combine accuracy and integration under single dissent; small or collectively mistaken Mobius juries can fail) | pr187-only | n/a | n/a | n/a |
