@@ -1,0 +1,414 @@
+{
+  "study": "pyphi2_smart_grid_demand_response",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "part_a_n6_exact": [
+    {
+      "regime": "unilateral_load_shedding",
+      "tiers": {
+        "iso": [
+          0,
+          1
+        ],
+        "aggregators": [
+          2,
+          3
+        ],
+        "prosumers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 1.052653,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 1.052653,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_prosumers": true,
+            "iso_only": true,
+            "tier_respecting_win_phi": 1.052653,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.206723,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.206723,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_prosumers": true,
+            "iso_only": true,
+            "tier_respecting_win_phi": 0.206723,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.050817,
+        "total_effect_alpha": 6.76136,
+        "iso_to_prosumers_alpha": 2.890109,
+        "prosumers_to_iso_alpha": 0.0,
+        "ip_asymmetry_index": 1.0,
+        "top_down_alpha": 6.198612,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 1.0
+      }
+    },
+    {
+      "regime": "price_broadcast_only",
+      "tiers": {
+        "iso": [
+          0,
+          1
+        ],
+        "aggregators": [
+          2,
+          3
+        ],
+        "prosumers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.252986,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.590894,
+            "win_groups": [
+              [
+                0,
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_prosumers": true,
+            "iso_only": true,
+            "tier_respecting_win_phi": 0.590894,
+            "tier_respecting_win_groups": [
+              [
+                0,
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.183911,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.32672,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_prosumers": true,
+            "iso_only": false,
+            "tier_respecting_win_phi": 0.046516,
+            "tier_respecting_win_groups": [
+              [
+                4
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.972943,
+        "total_effect_alpha": 6.750188,
+        "iso_to_prosumers_alpha": 3.121153,
+        "prosumers_to_iso_alpha": 0.0,
+        "ip_asymmetry_index": 1.0,
+        "top_down_alpha": 6.248673,
+        "bottom_up_alpha": 1.06033,
+        "td_asymmetry_index": 0.7099
+      }
+    },
+    {
+      "regime": "transactive_microgrid_cogov",
+      "tiers": {
+        "iso": [
+          0,
+          1
+        ],
+        "aggregators": [
+          2,
+          3
+        ],
+        "prosumers": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.62474,
+          "phi_d1": 0.298288,
+          "mc_phi": 0.62474,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 1.294842,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_prosumers": false,
+            "iso_only": false,
+            "tier_respecting_win_phi": 0.0,
+            "tier_respecting_win_groups": [],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.62474,
+          "phi_d1": 0.298288,
+          "mc_phi": 0.62474,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 1.134433,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_prosumers": false,
+            "iso_only": false,
+            "tier_respecting_win_phi": 1.134433,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.763906,
+        "total_effect_alpha": 2.291358,
+        "iso_to_prosumers_alpha": 0.402703,
+        "prosumers_to_iso_alpha": 0.63748,
+        "ip_asymmetry_index": -0.2257,
+        "top_down_alpha": 1.27496,
+        "bottom_up_alpha": 1.27496,
+        "td_asymmetry_index": 0.0
+      }
+    }
+  ],
+  "part_b_large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "unilateral_load_shedding",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "price_broadcast_only",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "transactive_microgrid_cogov",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.039474,
+      "pscore_all1": 0.000627,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "unilateral_load_shedding",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "price_broadcast_only",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "transactive_microgrid_cogov",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.019776,
+      "pscore_all1": 0.0002,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Generated: Wednesday, December 30, 2026, 11:50 AM ET (refreshed through the parallel wave)
 
-Total studies indexed: 198 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 217 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -203,4 +203,23 @@ Total studies indexed: 198 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 195 | 195 | `pyphi2_content_moderation_appeal_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 moderation regimes | confirmed (notes 16.8x board) | pr187-only | n/a | n/a | n/a |
 | 196 | 196 | `pyphi2_credit_scoring_algorithmic_recourse` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 credit regimes | confirmed (explanation != recourse) | pr187-only | n/a | n/a | n/a |
 | 197 | 197 | `pyphi2_oss_maintainer_bus_factor` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 OSS regimes | confirmed (federated 94% retain) | pr187-only | n/a | n/a | n/a |
-| 198 | 198 | `pyphi2_academic_peer_review_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 review regimes | confirmed (open living 9.6x) | pr187-only | n/a | n/a | n/a |
+| 217 | 217 | `pyphi2_academic_peer_review_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 review regimes | confirmed (open living 9.6x) | pr187-only | n/a | n/a | n/a |
+| 199 | 199 | `pyphi2_spectral_and_cut_capacity_bounds` | repo | 4-5 | IIT_4_0_2026 | 100 SC graphs x 5 invariants | confirmed (gf2_nullity rho=-0.963) | pr187-only | n/a | n/a | n/a |
+| 200 | 200 | `pyphi2_mixed_arity_action_asymmetry` | repo | 5-6 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | mixed arity (4,2..)/(3,3,2..) | confirmed (2.66x capture / 1.74x recip) | pr187-only | n/a | n/a | n/a |
+| 201 | 201 | `pyphi2_noise_reciprocity_phase_diagram` | repo | 6 | IIT_4_0_2023+IIT_4_0_2026 | 6x5 eps x w phase grid | confirmed (eps*=0.10; w_c=0.75) | pr187-only | n/a | n/a | n/a |
+| 202 | 202 | `pyphi2_federalism_subsidiarity_complexes` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 constitutional archs | confirmed (subsidiarity exclusion; 5.44x) | pr187-only | n/a | n/a | n/a |
+| 203 | 203 | `pyphi2_institutional_memory_turnover` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | p_churn sweep x 2 dynamics | confirmed (Mobius holds p=0.75) | pr187-only | n/a | n/a | n/a |
+| 204 | 204 | `pyphi2_epistemic_diversity_vs_homogeneity` | repo | 4-6 | IIT_4_0_2023+IIT_4_0_2026 | 4 rule compositions | confirmed (55.6% vs 0% disagreement) | pr187-only | n/a | n/a | n/a |
+| 205 | 205 | `pyphi2_supply_chain_algorithmic_procurement` | repo | 6-24 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 procurement regimes | confirmed (cooperative risk sharing) | pr187-only | n/a | n/a | n/a |
+| 206 | 206 | `pyphi2_healthcare_clinical_ai_triage` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 clinical AI regimes | confirmed (shared clinical cogov) | pr187-only | n/a | n/a | n/a |
+| 207 | 207 | `pyphi2_financial_clearinghouse_contagion` | repo | 6-24 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 clearinghouse regimes | confirmed (multilateral clearing) | pr187-only | n/a | n/a | n/a |
+| 208 | 208 | `pyphi2_recommender_bridging_ranking` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 ranking regimes | confirmed (bridging rank leads) | pr187-only | n/a | n/a | n/a |
+| 209 | 209 | `pyphi2_smart_grid_demand_response` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 grid regimes | confirmed (transactive microgrid) | pr187-only | n/a | n/a | n/a |
+| 210 | 210 | `pyphi2_workplace_bossware_vs_autonomy` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 workplace regimes | confirmed (codetermined team) | pr187-only | n/a | n/a | n/a |
+| 211 | 211 | `pyphi2_smart_city_participatory_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 civic regimes | confirmed (participatory budgeting) | pr187-only | n/a | n/a | n/a |
+| 212 | 212 | `pyphi2_llm_multiagent_orchestration` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 LLM team patterns | confirmed (Mobius team leads) | pr187-only | n/a | n/a | n/a |
+| 213 | 213 | `pyphi2_adaptive_ai_tutoring_governance` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 tutoring regimes | confirmed (Socratic colearning) | pr187-only | n/a | n/a | n/a |
+| 214 | 214 | `pyphi2_dao_plutocracy_vs_bicameral` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 4 DAO regimes | confirmed (bicameral quadratic) | pr187-only | n/a | n/a | n/a |
+| 215 | 215 | `pyphi2_information_cascade_herding` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | 3 info cascade regimes | confirmed (deliberative crosscheck) | pr187-only | n/a | n/a | n/a |
+| 216 | 216 | `pyphi2_regulatory_capture_revolving_door` | repo | 6-20 | IIT_4_0_2023+IIT_4_0_2026+AC_2019 | r_capture sweep | confirmed (revolving door threshold) | pr187-only | n/a | n/a | n/a |
+| 217 | 217 | `pyphi2_cross_domain_meta_analysis` | repo | 6-24 | IIT_4_0_2026 | 24 governance domains | confirmed (24/24 coercive=0; 15.5x lift) | pr187-only | n/a | n/a | n/a |

@@ -1,0 +1,611 @@
+{
+  "study": "pyphi2_financial_clearinghouse_contagion",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "part_a_n6_exact": [
+    {
+      "regime": "opaque_margin_cascade",
+      "tiers": {
+        "clearinghouse": [
+          0,
+          1
+        ],
+        "market_makers": [
+          2,
+          3
+        ],
+        "participants": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 1.052653,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 1.052653,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_participants": true,
+            "clearinghouse_only": true,
+            "tier_respecting_win_phi": 1.052653,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.206723,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.206723,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_participants": true,
+            "clearinghouse_only": true,
+            "tier_respecting_win_phi": 0.206723,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.050817,
+        "total_effect_alpha": 6.76136,
+        "clearinghouse_to_participants_alpha": 2.890109,
+        "participants_to_clearinghouse_alpha": 0.0,
+        "cp_asymmetry_index": 1.0,
+        "top_down_alpha": 6.198612,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 1.0
+      }
+    },
+    {
+      "regime": "hft_herd_momentum",
+      "tiers": {
+        "clearinghouse": [
+          0,
+          1
+        ],
+        "market_makers": [
+          2,
+          3
+        ],
+        "participants": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.075117,
+          "phi_d1": 0.0,
+          "mc_phi": 0.175287,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.530448,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_participants": false,
+            "clearinghouse_only": false,
+            "tier_respecting_win_phi": 0.023829,
+            "tier_respecting_win_groups": [
+              [
+                4
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.075117,
+          "phi_d1": 0.0,
+          "mc_phi": 0.170268,
+          "mc_units": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.530448,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_participants": false,
+            "clearinghouse_only": false,
+            "tier_respecting_win_phi": 0.023829,
+            "tier_respecting_win_groups": [
+              [
+                4
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.214778,
+        "total_effect_alpha": 8.373208,
+        "clearinghouse_to_participants_alpha": 2.001093,
+        "participants_to_clearinghouse_alpha": 1.32801,
+        "cp_asymmetry_index": 0.2022,
+        "top_down_alpha": 5.5148,
+        "bottom_up_alpha": 3.545018,
+        "td_asymmetry_index": 0.2174
+      }
+    },
+    {
+      "regime": "circuit_breaker_decoupled",
+      "tiers": {
+        "clearinghouse": [
+          0,
+          1
+        ],
+        "market_makers": [
+          2,
+          3
+        ],
+        "participants": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.906106,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.906106,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_participants": true,
+            "clearinghouse_only": true,
+            "tier_respecting_win_phi": 0.906106,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.366237,
+          "mc_units": [
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.366237,
+            "win_groups": [
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_participants": false,
+            "clearinghouse_only": false,
+            "tier_respecting_win_phi": 0.366237,
+            "tier_respecting_win_groups": [
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.489203,
+        "total_effect_alpha": 6.936981,
+        "clearinghouse_to_participants_alpha": 0.0,
+        "participants_to_clearinghouse_alpha": 0.0,
+        "cp_asymmetry_index": 0.0,
+        "top_down_alpha": 0.0,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 0.0
+      }
+    },
+    {
+      "regime": "multilateral_risk_clearing",
+      "tiers": {
+        "clearinghouse": [
+          0,
+          1
+        ],
+        "market_makers": [
+          2,
+          3
+        ],
+        "participants": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.62474,
+          "phi_d1": 0.298288,
+          "mc_phi": 0.62474,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 1.294842,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_participants": false,
+            "clearinghouse_only": false,
+            "tier_respecting_win_phi": 0.0,
+            "tier_respecting_win_groups": [],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.62474,
+          "phi_d1": 0.298288,
+          "mc_phi": 0.62474,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 1.134433,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_participants": false,
+            "clearinghouse_only": false,
+            "tier_respecting_win_phi": 1.134433,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.763906,
+        "total_effect_alpha": 2.291358,
+        "clearinghouse_to_participants_alpha": 0.402703,
+        "participants_to_clearinghouse_alpha": 0.63748,
+        "cp_asymmetry_index": -0.2257,
+        "top_down_alpha": 1.27496,
+        "bottom_up_alpha": 1.27496,
+        "td_asymmetry_index": 0.0
+      }
+    }
+  ],
+  "part_b_large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "opaque_margin_cascade",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "hft_herd_momentum",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.001453,
+      "pscore_all1": 3e-05,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "circuit_breaker_decoupled",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "multilateral_risk_clearing",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_all1": 0.039474,
+      "pscore_all1": 0.000627,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "opaque_margin_cascade",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "hft_herd_momentum",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.000445,
+      "pscore_all1": 6e-06,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "circuit_breaker_decoupled",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "multilateral_risk_clearing",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_all1": 0.019776,
+      "pscore_all1": 0.0002,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 24,
+      "regime": "opaque_margin_cascade",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        6,
+        6,
+        12
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 24,
+      "regime": "hft_herd_momentum",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        6,
+        6,
+        12
+      ],
+      "phi_all1": 0.000147,
+      "pscore_all1": 1e-06,
+      "certified_all1": true,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": true
+    },
+    {
+      "n": 24,
+      "regime": "circuit_breaker_decoupled",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        6,
+        6,
+        12
+      ],
+      "phi_all1": 0.0,
+      "pscore_all1": 0.0,
+      "certified_all1": false,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 24,
+      "regime": "multilateral_risk_clearing",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        6,
+        6,
+        12
+      ],
+      "phi_all1": 0.009898,
+      "pscore_all1": 6.9e-05,
+      "certified_all1": true,
+      "phi_d1": 0.0,
+      "pscore_d1": 0.0,
+      "certified_d1": true
+    }
+  ]
+}
