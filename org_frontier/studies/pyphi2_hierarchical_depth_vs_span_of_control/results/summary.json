@@ -1,0 +1,8199 @@
+{
+  "study": "pyphi2_hierarchical_depth_vs_span_of_control",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "pyphi_commit": "404a74b810f2932712740ac0c82c6d6b4fb93b7a",
+  "formalism": "IIT_4_0_2026",
+  "comparison_formalism": "IIT_4_0_2023",
+  "mip_search": {
+    "n7": "EXACT",
+    "n15": "UPPER_BOUND"
+  },
+  "relation_computation": "ANALYTICAL",
+  "epsilon": 0.05,
+  "architectures": [
+    "deep_tree_one_way",
+    "deep_tree_two_way",
+    "wide_span_two_way",
+    "matrix_tree_with_peer_ring",
+    "pure_mobius_heterarchy"
+  ],
+  "mechanisms": [
+    "deliberative_parity",
+    "conformist_majority"
+  ],
+  "majority_tie_rule": "retain own current state",
+  "states": {
+    "consensus": "all units 1",
+    "root_dissent": "unit 0 is 0; all other units are 1",
+    "leaf_dissent": "unit n - 1 is 0; all other units are 1"
+  },
+  "state_coverage": "three selected states at each size; not the full state space",
+  "complex_scope": "n = 7, all architectures, both mechanisms, all three states, IIT_4_0_2026",
+  "headlines": {
+    "n_evaluations": 60,
+    "n_comparison_2023_evaluations": 60,
+    "n_supplementary_evaluations": 8,
+    "positive_primary": 15,
+    "n_upper_bound_evaluations": 30,
+    "upper_bound_completed": 28,
+    "upper_bound_certified_or_exhaustive": 28,
+    "unresolved": [
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "state_label": "consensus",
+        "formalism": "IIT_4_0_2026"
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "state_label": "root_dissent",
+        "formalism": "IIT_4_0_2026"
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "state_label": "consensus",
+        "formalism": "IIT_4_0_2023"
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "state_label": "root_dissent",
+        "formalism": "IIT_4_0_2023"
+      }
+    ],
+    "n_maximal_complex_evaluations": 30,
+    "n7_unified_maximal_complexes": 9,
+    "n7_no_maximal_complex": 4,
+    "n7_singleton_maximal_complexes": 17,
+    "formalism_positive_zero_disagreements": [],
+    "phi_s": {
+      "n7_deliberative_parity_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.51800407,
+        "wide_span_two_way": 0.51800407,
+        "matrix_tree_with_peer_ring": 0.43571063,
+        "pure_mobius_heterarchy": 0.46250286
+      },
+      "n7_deliberative_parity_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.51800407,
+        "wide_span_two_way": 0.51800407,
+        "matrix_tree_with_peer_ring": 0.43571063,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_deliberative_parity_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.51800407,
+        "wide_span_two_way": 0.51800407,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_deliberative_parity_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.42900741,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": null,
+        "pure_mobius_heterarchy": 1.11000872
+      },
+      "n15_deliberative_parity_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.42900741,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": null,
+        "pure_mobius_heterarchy": 1.11000872
+      },
+      "n15_deliberative_parity_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.42900741,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 1.11000872
+      },
+      "n15_conformist_majority_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_conformist_majority_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_conformist_majority_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      }
+    },
+    "partition_score": {
+      "n7_deliberative_parity_consensus": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": 0.0269441638,
+        "wide_span_two_way": 0.0269441638,
+        "matrix_tree_with_peer_ring": 0.0217855315,
+        "pure_mobius_heterarchy": 0.014919447
+      },
+      "n7_deliberative_parity_root_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": 0.0269441638,
+        "wide_span_two_way": 0.0269441638,
+        "matrix_tree_with_peer_ring": 0.0217855315,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_deliberative_parity_leaf_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": 0.0269441638,
+        "wide_span_two_way": 0.0269441638,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_consensus": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": null,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_root_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": null,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_leaf_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": null,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_deliberative_parity_consensus": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": 0.0038304233,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": null,
+        "pure_mobius_heterarchy": 0.014793359
+      },
+      "n15_deliberative_parity_root_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": 0.0038304233,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": null,
+        "pure_mobius_heterarchy": 0.014793359
+      },
+      "n15_deliberative_parity_leaf_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": 0.0038304233,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.014793359
+      },
+      "n15_conformist_majority_consensus": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": null,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_conformist_majority_root_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": null,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_conformist_majority_leaf_dissent": {
+        "deep_tree_one_way": null,
+        "deep_tree_two_way": null,
+        "wide_span_two_way": null,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      }
+    },
+    "phi_s_2023": {
+      "n7_deliberative_parity_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.64665993,
+        "wide_span_two_way": 0.64665993,
+        "matrix_tree_with_peer_ring": 0.43571063,
+        "pure_mobius_heterarchy": 0.46250286
+      },
+      "n7_deliberative_parity_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.64665993,
+        "wide_span_two_way": 0.64665993,
+        "matrix_tree_with_peer_ring": 0.43571063,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_deliberative_parity_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.64665993,
+        "wide_span_two_way": 0.64665993,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n7_conformist_majority_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_deliberative_parity_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.42900741,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": null,
+        "pure_mobius_heterarchy": 1.71602964
+      },
+      "n15_deliberative_parity_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.42900741,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": null,
+        "pure_mobius_heterarchy": 1.71602964
+      },
+      "n15_deliberative_parity_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.42900741,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 1.71602964
+      },
+      "n15_conformist_majority_consensus": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_conformist_majority_root_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      },
+      "n15_conformist_majority_leaf_dissent": {
+        "deep_tree_one_way": 0.0,
+        "deep_tree_two_way": 0.0,
+        "wide_span_two_way": 0.0,
+        "matrix_tree_with_peer_ring": 0.0,
+        "pure_mobius_heterarchy": 0.0
+      }
+    },
+    "condition_summaries": [
+      {
+        "n": 7,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 3,
+        "zero": 0,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.51800407
+      },
+      {
+        "n": 7,
+        "architecture": "wide_span_two_way",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 3,
+        "zero": 0,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.51800407
+      },
+      {
+        "n": 7,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 2,
+        "zero": 1,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.29047375
+      },
+      {
+        "n": 7,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 1,
+        "zero": 2,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.15416762
+      },
+      {
+        "n": 7,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "wide_span_two_way",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 3,
+        "zero": 0,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.42900741
+      },
+      {
+        "n": 15,
+        "architecture": "wide_span_two_way",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 1,
+        "positive": 0,
+        "zero": 1,
+        "unresolved": 2,
+        "mean_computed_phi_s": null
+      },
+      {
+        "n": 15,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "deliberative_parity",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 3,
+        "zero": 0,
+        "unresolved": 0,
+        "mean_computed_phi_s": 1.11000872
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "wide_span_two_way",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "conformist_majority",
+        "evaluations": 3,
+        "computed": 3,
+        "positive": 0,
+        "zero": 3,
+        "unresolved": 0,
+        "mean_computed_phi_s": 0.0
+      }
+    ],
+    "dissent_asymmetry": [
+      {
+        "n": 7,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.51800407,
+        "root_dissent_phi_s": 0.51800407,
+        "leaf_dissent_phi_s": 0.51800407,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "wide_span_two_way",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.51800407,
+        "root_dissent_phi_s": 0.51800407,
+        "leaf_dissent_phi_s": 0.51800407,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.43571063,
+        "root_dissent_phi_s": 0.43571063,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": -0.43571063,
+        "root_minus_leaf": 0.43571063
+      },
+      {
+        "n": 7,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.46250286,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": -0.46250286,
+        "leaf_minus_consensus": -0.46250286,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "wide_span_two_way",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 7,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.42900741,
+        "root_dissent_phi_s": 0.42900741,
+        "leaf_dissent_phi_s": 0.42900741,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "wide_span_two_way",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": null,
+        "root_dissent_phi_s": null,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": null,
+        "leaf_minus_consensus": null,
+        "root_minus_leaf": null
+      },
+      {
+        "n": 15,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "deliberative_parity",
+        "consensus_phi_s": 1.11000872,
+        "root_dissent_phi_s": 1.11000872,
+        "leaf_dissent_phi_s": 1.11000872,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_one_way",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "deep_tree_two_way",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "wide_span_two_way",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "matrix_tree_with_peer_ring",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      },
+      {
+        "n": 15,
+        "architecture": "pure_mobius_heterarchy",
+        "mechanism": "conformist_majority",
+        "consensus_phi_s": 0.0,
+        "root_dissent_phi_s": 0.0,
+        "leaf_dissent_phi_s": 0.0,
+        "root_minus_consensus": 0.0,
+        "leaf_minus_consensus": 0.0,
+        "root_minus_leaf": 0.0
+      }
+    ],
+    "architecture_changes": [
+      {
+        "n": 7,
+        "mechanism": "deliberative_parity",
+        "state_label": "consensus",
+        "matrix_minus_deep_two_way_phi_s": -0.08229344,
+        "matrix_minus_deep_two_way_partition_score": -0.0051586323,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "mechanism": "deliberative_parity",
+        "state_label": "root_dissent",
+        "matrix_minus_deep_two_way_phi_s": -0.08229344,
+        "matrix_minus_deep_two_way_partition_score": -0.0051586323,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "mechanism": "deliberative_parity",
+        "state_label": "leaf_dissent",
+        "matrix_minus_deep_two_way_phi_s": -0.51800407,
+        "matrix_minus_deep_two_way_partition_score": -0.0269441638,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "mechanism": "conformist_majority",
+        "state_label": "consensus",
+        "matrix_minus_deep_two_way_phi_s": 0.0,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "mechanism": "conformist_majority",
+        "state_label": "root_dissent",
+        "matrix_minus_deep_two_way_phi_s": 0.0,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 7,
+        "mechanism": "conformist_majority",
+        "state_label": "leaf_dissent",
+        "matrix_minus_deep_two_way_phi_s": 0.0,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "mechanism": "deliberative_parity",
+        "state_label": "consensus",
+        "matrix_minus_deep_two_way_phi_s": null,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": -0.42900741
+      },
+      {
+        "n": 15,
+        "mechanism": "deliberative_parity",
+        "state_label": "root_dissent",
+        "matrix_minus_deep_two_way_phi_s": null,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": -0.42900741
+      },
+      {
+        "n": 15,
+        "mechanism": "deliberative_parity",
+        "state_label": "leaf_dissent",
+        "matrix_minus_deep_two_way_phi_s": -0.42900741,
+        "matrix_minus_deep_two_way_partition_score": -0.0038304233,
+        "wide_minus_deep_two_way_phi_s": -0.42900741
+      },
+      {
+        "n": 15,
+        "mechanism": "conformist_majority",
+        "state_label": "consensus",
+        "matrix_minus_deep_two_way_phi_s": 0.0,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "mechanism": "conformist_majority",
+        "state_label": "root_dissent",
+        "matrix_minus_deep_two_way_phi_s": 0.0,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      },
+      {
+        "n": 15,
+        "mechanism": "conformist_majority",
+        "state_label": "leaf_dissent",
+        "matrix_minus_deep_two_way_phi_s": 0.0,
+        "matrix_minus_deep_two_way_partition_score": null,
+        "wide_minus_deep_two_way_phi_s": 0.0
+      }
+    ],
+    "warnings": []
+  },
+  "architecture_structure": [
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "hierarchical_levels": 3,
+      "fan_in_by_unit": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_fan_in": 2,
+      "directed_edges_including_self": 13,
+      "directed_edges_between_units": 6,
+      "downward_edges": 6,
+      "upward_edges": 0,
+      "horizontal_edges": 0,
+      "declared_strongly_connected_components": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "hierarchical_levels": 3,
+      "fan_in_by_unit": [
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_fan_in": 4,
+      "directed_edges_including_self": 19,
+      "directed_edges_between_units": 12,
+      "downward_edges": 6,
+      "upward_edges": 6,
+      "horizontal_edges": 0,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "hierarchical_levels": 3,
+      "fan_in_by_unit": [
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_fan_in": 4,
+      "directed_edges_including_self": 19,
+      "directed_edges_between_units": 12,
+      "downward_edges": 6,
+      "upward_edges": 6,
+      "horizontal_edges": 0,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "hierarchical_levels": 3,
+      "fan_in_by_unit": [
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_fan_in": 4,
+      "directed_edges_including_self": 23,
+      "directed_edges_between_units": 16,
+      "downward_edges": 6,
+      "upward_edges": 6,
+      "horizontal_edges": 4,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "parents": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ],
+      "hierarchical_levels": 1,
+      "fan_in_by_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_fan_in": 3,
+      "directed_edges_including_self": 21,
+      "directed_edges_between_units": 14,
+      "downward_edges": 0,
+      "upward_edges": 0,
+      "horizontal_edges": 14,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "parents": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "hierarchical_levels": 4,
+      "fan_in_by_unit": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_fan_in": 2,
+      "directed_edges_including_self": 29,
+      "directed_edges_between_units": 14,
+      "downward_edges": 14,
+      "upward_edges": 0,
+      "horizontal_edges": 0,
+      "declared_strongly_connected_components": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          9,
+          10
+        ],
+        [
+          2,
+          5,
+          11,
+          12
+        ],
+        [
+          2,
+          6,
+          13,
+          14
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          14
+        ]
+      ],
+      "hierarchical_levels": 4,
+      "fan_in_by_unit": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_fan_in": 4,
+      "directed_edges_including_self": 43,
+      "directed_edges_between_units": 28,
+      "downward_edges": 14,
+      "upward_edges": 14,
+      "horizontal_edges": 0,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          9,
+          10
+        ],
+        [
+          2,
+          5,
+          11,
+          12
+        ],
+        [
+          2,
+          6,
+          13,
+          14
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "hierarchical_levels": 3,
+      "fan_in_by_unit": [
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_fan_in": 4,
+      "directed_edges_including_self": 35,
+      "directed_edges_between_units": 20,
+      "downward_edges": 14,
+      "upward_edges": 6,
+      "horizontal_edges": 0,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          9,
+          10
+        ],
+        [
+          2,
+          5,
+          11,
+          12
+        ],
+        [
+          2,
+          6,
+          13,
+          14
+        ],
+        [
+          3,
+          7,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          4,
+          9,
+          10
+        ],
+        [
+          4,
+          10,
+          11
+        ],
+        [
+          5,
+          11,
+          12
+        ],
+        [
+          5,
+          12,
+          13
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          6,
+          7,
+          14
+        ]
+      ],
+      "hierarchical_levels": 4,
+      "fan_in_by_unit": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_fan_in": 4,
+      "directed_edges_including_self": 51,
+      "directed_edges_between_units": 36,
+      "downward_edges": 14,
+      "upward_edges": 14,
+      "horizontal_edges": 8,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          9,
+          10
+        ],
+        [
+          2,
+          5,
+          11,
+          12
+        ],
+        [
+          2,
+          6,
+          13,
+          14
+        ],
+        [
+          3,
+          7,
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          4,
+          9,
+          10
+        ],
+        [
+          4,
+          10,
+          11
+        ],
+        [
+          5,
+          11,
+          12
+        ],
+        [
+          5,
+          12,
+          13
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          6,
+          7,
+          14
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "parents": [
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          2,
+          8
+        ],
+        [
+          2,
+          3,
+          9
+        ],
+        [
+          3,
+          4,
+          10
+        ],
+        [
+          4,
+          5,
+          11
+        ],
+        [
+          5,
+          6,
+          12
+        ],
+        [
+          6,
+          7,
+          13
+        ],
+        [
+          7,
+          8,
+          14
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          2,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          4,
+          12,
+          13
+        ],
+        [
+          5,
+          13,
+          14
+        ],
+        [
+          0,
+          6,
+          14
+        ]
+      ],
+      "hierarchical_levels": 1,
+      "fan_in_by_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_fan_in": 3,
+      "directed_edges_including_self": 45,
+      "directed_edges_between_units": 30,
+      "downward_edges": 0,
+      "upward_edges": 0,
+      "horizontal_edges": 30,
+      "declared_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "majority_effective_parents": [
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          2,
+          8
+        ],
+        [
+          2,
+          3,
+          9
+        ],
+        [
+          3,
+          4,
+          10
+        ],
+        [
+          4,
+          5,
+          11
+        ],
+        [
+          5,
+          6,
+          12
+        ],
+        [
+          6,
+          7,
+          13
+        ],
+        [
+          7,
+          8,
+          14
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          2,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          4,
+          12,
+          13
+        ],
+        [
+          5,
+          13,
+          14
+        ],
+        [
+          0,
+          6,
+          14
+        ]
+      ],
+      "majority_effective_strongly_connected_components": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.51800407,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 4
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.51800407,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 4
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.51800407,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 9
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.51800407,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 4
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.51800407,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 4
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.51800407,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 9
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.43571063,
+      "partition_score": 0.0217855315,
+      "null_partition": false,
+      "cut_connections": 20,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.43571063,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 3
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.43571063,
+      "partition_score": 0.0217855315,
+      "null_partition": false,
+      "cut_connections": 20,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.43571063,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 3
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.46250286,
+      "partition_score": 0.014919447,
+      "null_partition": false,
+      "cut_connections": 31,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "maximal_complex_phi": 0.46250286,
+      "maximal_complex_size": 7,
+      "state_tie_escalations": 2
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_size": 0,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_size": 0,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_size": 0,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        2
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        5
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [],
+      "maximal_complex_phi": 0.0,
+      "maximal_complex_size": 0,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        6
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "maximal_complex_units": [
+        5
+      ],
+      "maximal_complex_phi": 0.07400058,
+      "maximal_complex_size": 1,
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.42900741,
+      "partition_score": 0.0038304233,
+      "null_partition": false,
+      "cut_connections": 112,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.42900741,
+      "partition_score": 0.0038304233,
+      "null_partition": false,
+      "cut_connections": 112,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.42900741,
+      "partition_score": 0.0038304233,
+      "null_partition": false,
+      "cut_connections": 112,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "unresolved_state_tie",
+      "phi_s": null,
+      "partition_score": null,
+      "null_partition": null,
+      "cut_connections": null,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": false,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "pre_escalation_phi_values": [
+        0.28827681
+      ],
+      "pre_escalation_partition_scores": [
+        0.002528744
+      ],
+      "pre_escalation_candidates": [
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        }
+      ],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "unresolved_state_tie",
+      "phi_s": null,
+      "partition_score": null,
+      "null_partition": null,
+      "cut_connections": null,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": false,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "pre_escalation_phi_values": [
+        0.28827681
+      ],
+      "pre_escalation_partition_scores": [
+        0.002528744
+      ],
+      "pre_escalation_candidates": [
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        }
+      ],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 1.11000872,
+      "partition_score": 0.014793359,
+      "null_partition": false,
+      "cut_connections": 116,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 1.11000872,
+      "partition_score": 0.014793359,
+      "null_partition": false,
+      "cut_connections": 116,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 1.11000872,
+      "partition_score": 0.014793359,
+      "null_partition": false,
+      "cut_connections": 116,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 26,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 50,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 26,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    }
+  ],
+  "comparison_2023_rows": [
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.64665993,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.64665993,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.64665993,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.64665993,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.64665993,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.64665993,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.43571063,
+      "partition_score": 0.0217855315,
+      "null_partition": false,
+      "cut_connections": 20,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.43571063,
+      "partition_score": 0.0217855315,
+      "null_partition": false,
+      "cut_connections": 20,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.46250286,
+      "partition_score": 0.014919447,
+      "null_partition": false,
+      "cut_connections": 31,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 7,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.42900741,
+      "partition_score": 0.0038304233,
+      "null_partition": false,
+      "cut_connections": 112,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.42900741,
+      "partition_score": 0.0038304233,
+      "null_partition": false,
+      "cut_connections": 112,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.42900741,
+      "partition_score": 0.0038304233,
+      "null_partition": false,
+      "cut_connections": 112,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "unresolved_state_tie",
+      "phi_s": null,
+      "partition_score": null,
+      "null_partition": null,
+      "cut_connections": null,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": false,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "pre_escalation_phi_values": [
+        0.28827681
+      ],
+      "pre_escalation_partition_scores": [
+        0.002528744
+      ],
+      "pre_escalation_candidates": [
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "effect": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        }
+      ],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "unresolved_state_tie",
+      "phi_s": null,
+      "partition_score": null,
+      "null_partition": null,
+      "cut_connections": null,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": false,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "pre_escalation_phi_values": [
+        0.28827681
+      ],
+      "pre_escalation_partition_scores": [
+        0.002528744
+      ],
+      "pre_escalation_candidates": [
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        },
+        {
+          "cause": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "effect": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "phi_s": 0.28827681,
+          "partition_score": 0.002528744,
+          "null_partition": false,
+          "cut_connections": 114,
+          "partition_parts": 5,
+          "specified_state_certified": null,
+          "certified_or_exhaustive": true,
+          "specified_state_tie": false,
+          "null_reasons": []
+        }
+      ],
+      "state_tie_escalations": 1
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 1.71602964,
+      "partition_score": 0.014793359,
+      "null_partition": false,
+      "cut_connections": 116,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 1.71602964,
+      "partition_score": 0.014793359,
+      "null_partition": false,
+      "cut_connections": 116,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 1.71602964,
+      "partition_score": 0.014793359,
+      "null_partition": false,
+      "cut_connections": 116,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_one_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "deep_tree_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 26,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "matrix_tree_with_peer_ring",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 50,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 26,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    },
+    {
+      "n": 15,
+      "architecture": "pure_mobius_heterarchy",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2023",
+      "status": "computed",
+      "phi_s": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": true,
+      "null_reasons": [],
+      "state_tie_escalations": 0
+    }
+  ],
+  "wide_core_controls": [
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": []
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": []
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.51800407,
+      "partition_score": 0.0269441638,
+      "null_partition": false,
+      "cut_connections": 24,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": []
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "consensus",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "root_dissent",
+      "state": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "leaf_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "subset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solver": "EXACT",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ]
+    }
+  ],
+  "delegate_dissent_controls": [
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "deliberative_parity",
+      "state_label": "delegate_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ]
+    },
+    {
+      "n": 15,
+      "architecture": "wide_span_two_way",
+      "mechanism": "conformist_majority",
+      "state_label": "delegate_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "solver": "UPPER_BOUND",
+      "formalism": "IIT_4_0_2026",
+      "phi_s": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "specified_state_tie": false,
+      "null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ]
+    }
+  ]
+}

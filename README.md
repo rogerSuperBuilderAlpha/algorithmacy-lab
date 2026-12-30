@@ -1022,6 +1022,7 @@ Multi-experiment batteries on one theme.
 - **[GF(5) Symmetric-Sum Tie Diagnosis and Unified GF(2, 3, 5) Algebraic Integration Proof](org_frontier/studies/pyphi2_gf5_tie_diagnosis_unified_gfp/README.md)**
 - **[Prime Field GF(7) and Composite Ring Z/4Z (Zero-Divisor) Extension of the Algebraic Integration Law](org_frontier/studies/pyphi2_gf7_and_z4_composite_ring_law/README.md)**
 - **[Clinical AI Triage and Insurer-Clinician-Patient Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_healthcare_clinical_ai_triage/README.md)**
+- **[PyPhi 2.0 Study: Hierarchical Depth, Span of Control, and Matrix Links](org_frontier/studies/pyphi2_hierarchical_depth_vs_span_of_control/README.md)**
 - **[pyphi2 hierarchical oversight n7](org_frontier/studies/pyphi2_hierarchical_oversight_n7)**
 - **[pyphi2 iit2026 federated noise asymmetry n7](org_frontier/studies/pyphi2_iit2026_federated_noise_asymmetry_n7)** — Study 30 — Federated Platform Noise Asymmetry under IIT 4.0 (2026) (n = 7)
 - **[pyphi2 iit2026 noise cooptation ranking n5](org_frontier/studies/pyphi2_iit2026_noise_cooptation_ranking_n5)** — Study 27 — IIT 4.0 (2026) Noise-Cooptation Ranking and Conjunctive Suppression (n = 5)
@@ -1085,6 +1086,7 @@ Multi-experiment batteries on one theme.
 - **[PyPhi 2.0 (PR #187) real UPPER_BOUND vs EXACT audit at n=13..24](org_frontier/studies/pyphi2_pr187_upper_bound_n13_24_audit/README.md)**
 - **[PR #187 `validate`, `utils`, `convert`/`FactoredTPM`, & `timescale` Audit](org_frontier/studies/pyphi2_pr187_validate_utils_tpm_timescale_audit/README.md)**
 - **[Pivotal-Vote Boundary Study and Extremal Duality Theorem (n = 4, 5, 6 exact; n = 14, 18 UPPER_BOUND)](org_frontier/studies/pyphi2_quorum_pivotal_vote_states/README.md)**
+- **[PyPhi 2.0 Study: Quorum Sensing and the Critical Mass of Deliberation](org_frontier/studies/pyphi2_quorum_sensing_and_critical_mass/README.md)**
 - **[Quorum and Veto-Rule Integration Law (n = 4, 5, 6 exact; n = 14, 18, 22 UPPER_BOUND)](org_frontier/studies/pyphi2_quorum_threshold_governance_scaling/README.md)**
 - **[High-Resolution Bifurcation and Critical-Exponent Sweep (n = 6)](org_frontier/studies/pyphi2_reciprocity_bifurcation_exponents/README.md)**
 - **[Recommender Echo Chambers vs Bridging-Based Ranking (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_recommender_bridging_ranking/README.md)**
@@ -1137,6 +1139,7 @@ Multi-experiment batteries on one theme.
 - **[Ultra-Scale n = 26, 28, 30, 32 (4.29 Billion States) Frontier](org_frontier/studies/pyphi2_ultra_scale_n26_to_n32/README.md)**
 - **[Ultra-Scale n = 32, 36, 40 (1.1 Trillion States) Deliberative Frontier and int32 Audit](org_frontier/studies/pyphi2_ultra_scale_n32_to_n40_trillion/README.md)**
 - **[PR #187 UPPER_BOUND vs EXACT Tightness Audit at n = 13](org_frontier/studies/pyphi2_upper_bound_exact_tightness_n13/README.md)**
+- **[PyPhi 2.0 Study: Constitutional Voting Rules and Pivotal Voters](org_frontier/studies/pyphi2_voting_rules_condorcet_vs_borda_vs_parity/README.md)**
 - **[Whistleblower Protection & Retaliation-Risk Threshold (n = 6 Micro/Macro/AC + n = 16..24 Scaling)](org_frontier/studies/pyphi2_whistleblower_protection_threshold/README.md)**
 - **[Workplace Bossware Surveillance vs Autonomous Team Governance (n = 6 Exact + n = 16, 20 Scaling)](org_frontier/studies/pyphi2_workplace_bossware_vs_autonomy/README.md)**
 - **[PyPhi 4.0 (`b78d0e342`) Invariant, Correctness, and Performance Audit](org_frontier/studies/pyphi_4_0_invariant_audit/README.md)** — Inside `if partitions is None:`, line 352 checks `if partitions == "GENERAL":` instead of `if partition_scheme == "GENERAL":`. That branch can never execute

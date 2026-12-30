@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 2:27 PM ET (refreshed through Wave 7)
+Generated: Wednesday, December 30, 2026, 2:44 PM ET (refreshed through Wave 8)
 
-Total studies indexed: 241 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 244 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -247,3 +247,6 @@ Total studies indexed: 241 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 239 | 239 | `pyphi2_adversarial_byzantine_fault_tolerance` | repo | 6, 16, 20 | IIT_4_0_2026 | censorship, behavioral faults and degraded noise | confirmed (fault-type-dependent collapse) | pr187-only | n/a | n/a | n/a |
 | 240 | 240 | `pyphi2_multilayer_network_coupling` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | multilayer coupling between market and oversight | confirmed (reciprocal deliberative layers unify; conformist market prevents unification) | pr187-only | n/a | n/a | n/a |
 | 241 | 241 | `pyphi2_temporal_delay_memory_integration` | repo | 4-6, 8-10, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | write-only logs and feedback memory | partial (write-only logs collapse; feedback depends on size and formalism) | pr187-only | n/a | n/a | n/a |
+| 242 | 242 | `pyphi2_hierarchical_depth_vs_span_of_control` | repo | 7, 15 | IIT_4_0_2023+IIT_4_0_2026 | hierarchical depth, span of control and matrix links | partial (Mobius leads at n=15; reciprocal tree leads at n=7; two matrix cases unresolved) | pr187-only | n/a | n/a | n/a |
+| 243 | 243 | `pyphi2_voting_rules_condorcet_vs_borda_vs_parity` | repo | 5, 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | binary voting rules and pivotal voters | partial (three-parent parity leads under IIT 2026; average pivotality alone is insufficient) | pr187-only | n/a | n/a | n/a |
+| 244 | 244 | `pyphi2_quorum_sensing_and_critical_mass` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | critical mass and placement of deliberative reformers | confirmed (sharp rise near 60 percent on large Mobius networks; placement trade-off) | pr187-only | n/a | n/a | n/a |
