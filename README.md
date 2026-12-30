@@ -1051,6 +1051,7 @@ Multi-experiment batteries on one theme.
 - **[Mobius Heterarchy Scale and Fault-Tolerance Curve (n = 6 to 28)](org_frontier/studies/pyphi2_mobius_scale_and_fault_tolerance/README.md)**
 - **[Organizational Topology Gallery: Stark's Mobius Heterarchy vs Hierarchy, Flat Ring, and Hub-and-Spoke](org_frontier/studies/pyphi2_mobius_topology_gallery/README.md)**
 - **[pyphi2 modular condensation n6](org_frontier/studies/pyphi2_modular_condensation_n6)**
+- **[PyPhi 2.0 Study: Multilayer Network Coupling between Market and Democratic Oversight](org_frontier/studies/pyphi2_multilayer_network_coupling/README.md)**
 - **[Multi-Speed Governance and Optimal Cadence (tau = 1, 2, 3, 4)](org_frontier/studies/pyphi2_multispeed_governance_timescale/README.md)**
 - **[Multistate Ternary Cooptation (q = 3)](org_frontier/studies/pyphi2_multistate_ternary_cooptation/README.md)**
 - **[pyphi2 multivalued cooptation n4](org_frontier/studies/pyphi2_multivalued_cooptation_n4)** — Mixed-Arity Ternary Platform Cooptation under PyPhi 2.0 (n = 4, alphabet (3, 2, 2, 2))
@@ -1126,6 +1127,7 @@ Multi-experiment batteries on one theme.
 - **[Spectral and Cut-Capacity Predictors of IIT 4.0 phi_s (n = 4, 5; 100 Strongly Connected Graphs)](org_frontier/studies/pyphi2_spectral_and_cut_capacity_bounds/README.md)**
 - **[Stochastic Noise and Temperature Phase Diagram (PyPhi 2.0)](org_frontier/studies/pyphi2_stochastic_noise_phase_diagram/README.md)**
 - **[Algorithmic Supply-Chain and Procurement Governance (n = 6 Exact + n = 16, 20, 24 Scaling)](org_frontier/studies/pyphi2_supply_chain_algorithmic_procurement/README.md)**
+- **[PyPhi 2.0 Study: Institutional Memory and Delayed Feedback](org_frontier/studies/pyphi2_temporal_delay_memory_integration/README.md)**
 - **[pyphi2 ternary cooptation triad n4](org_frontier/studies/pyphi2_ternary_cooptation_triad_n4)** — Study 35 Findings: Ternary (3-State) Cooptation and Triadic Deliberation (n = 4, 81 States)
 - **[pyphi2 timescale cooptation n5](org_frontier/studies/pyphi2_timescale_cooptation_n5)** — Multi-Timescale Cooptation and Full Phi-Structure Persistence (n = 5)
 - **[Tri-Formalism Governance Benchmark: IIT 3.0 vs IIT 4.0 (2023) vs IIT 4.0 (2026)](org_frontier/studies/pyphi2_tri_formalism_governance_benchmark/README.md)**

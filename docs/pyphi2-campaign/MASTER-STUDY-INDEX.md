@@ -1,8 +1,8 @@
 # Algorithmacy-Lab Master Study Index (PyPhi 2.0 Campaign)
 
-Generated: Wednesday, December 30, 2026, 2:17 PM ET (refreshed through Wave 6)
+Generated: Wednesday, December 30, 2026, 2:27 PM ET (refreshed through Wave 7)
 
-Total studies indexed: 239 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
+Total studies indexed: 241 (25 in algorithmacy-lab repo, 121 staged in lab-pending; 88 dual-formalism 2023+2026; 104 with main vs PR #185 parity).
 
 | # | Study ID | Study Directory | Loc | n | Formalisms | Hypotheses | Outcome | main vs PR #185 maxDiff | PR #185 Speedup | Time (s) | Peak MB |
 |---:|---:|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -245,3 +245,5 @@ Total studies indexed: 239 (25 in algorithmacy-lab repo, 121 staged in lab-pendi
 | 237 | 237 | `pyphi2_triadic_vs_dyadic_primitive_integration` | repo | 4-6, 16, 20 | IIT_4_0_2026 | dyadic, triadic and tetradic relational primitives | partial (triadic Mobius leads at n=16, 20; small-n ties) | pr187-only | n/a | n/a | n/a |
 | 238 | 238 | `pyphi2_algorithmic_platform_intermediation` | repo | 5, 6, 17, 21 | IIT_4_0_2023+IIT_4_0_2026 | platform intermediation and peer autonomy | confirmed (federated co-governance and peer commons integrate) | pr187-only | n/a | n/a | n/a |
 | 239 | 239 | `pyphi2_adversarial_byzantine_fault_tolerance` | repo | 6, 16, 20 | IIT_4_0_2026 | censorship, behavioral faults and degraded noise | confirmed (fault-type-dependent collapse) | pr187-only | n/a | n/a | n/a |
+| 240 | 240 | `pyphi2_multilayer_network_coupling` | repo | 6, 16, 20 | IIT_4_0_2023+IIT_4_0_2026 | multilayer coupling between market and oversight | confirmed (reciprocal deliberative layers unify; conformist market prevents unification) | pr187-only | n/a | n/a | n/a |
+| 241 | 241 | `pyphi2_temporal_delay_memory_integration` | repo | 4-6, 8-10, 12, 16 | IIT_4_0_2023+IIT_4_0_2026 | write-only logs and feedback memory | partial (write-only logs collapse; feedback depends on size and formalism) | pr187-only | n/a | n/a | n/a |
