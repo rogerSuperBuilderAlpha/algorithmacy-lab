@@ -4,11 +4,12 @@
 
 Per-paper annotation cards: summary, key facts, critical notes, and topics, each grounded in the paper's open-access full text. PDFs are gitignored; see [`pdfs.manifest.json`](pdfs.manifest.json) for acquisition status of every reference.
 
-**31 cards.**
+**36 cards.**
 
 | citekey | title | year | status | verified | card |
 |---|---|---|---|---|---|
 | bishop2019gossip | Managing visibility on YouTube through algorithmic gossip | 2019 | ACQUIRED | true | [card](cards/bishop2019gossip.md) |
+| campagner2026complement | "When Do Humans and Machines Truly Complement Each Other? Formal Conditions and Empiric… | 2026 | ACQUIRED | true | [card](cards/campagner2026complement.md) |
 | clark2013whatever | Whatever Next? Predictive Brains, Situated Agents, and the Future of Cognitive Science | 2013 | ACQUIRED | true | [card](cards/clark2013whatever.md) |
 | cotter2019playing | Playing the Visibility Game: How Digital Influencers and Algorithms Negotiate Influence… | 2019 | ACQUIRED | true | [card](cards/cotter2019playing.md) |
 | dacosta2020active | Active inference on discrete state-spaces: A synthesis | 2020 | ACQUIRED | true | [card](cards/dacosta2020active.md) |
@@ -16,10 +17,14 @@ Per-paper annotation cards: summary, key facts, critical notes, and topics, each
 | fortunati2021moving | Moving Ahead With Human-Machine Communication | 2021 | ACQUIRED | true | [card](cards/fortunati2021moving.md) |
 | friston2010free | The Free-Energy Principle: A Unified Brain Theory? | 2010 | ACQUIRED | true | [card](cards/friston2010free.md) |
 | friston2024federated | Federated inference and belief sharing | 2024 | ACQUIRED | true | [card](cards/friston2024federated.md) |
+| guo2024decision | "A Decision Theoretic Framework for Measuring AI Reliance" | 2024 | ACQUIRED | true | [card](cards/guo2024decision.md) |
 | hennighausen2025ecommerce | {AI}-Mediated Communication in E-Commerce: Implications for Customer Trust | 2025 | ACQUIRED | true | [card](cards/hennighausen2025ecommerce.md) |
 | heyselaar2023casa | The CASA theory no longer applies to desktop computers | 2023 | ACQUIRED | true | [card](cards/heyselaar2023casa.md) |
 | hohenstein2023artificial | Artificial Intelligence in Communication Impacts Language and Social Relationships | 2023 | ACQUIRED | true | [card](cards/hohenstein2023artificial.md) |
 | hohenstein2023language | Artificial intelligence in communication impacts language and social relationships | 2023 | ACQUIRED | true | [card](cards/hohenstein2023language.md) |
+| hunt2026beyond | "Beyond the Epistemic Customs Officer: Josiah Royce's System Sigma and the Interpretive… | 2026 | ACQUIRED | true | [card](cards/hunt2026beyond.md) |
+| hunt2026guards | "Who Guards the Border? The Verificationist Account of Human Judgment over AI Outputs, … | 2026 | ACQUIRED | true | [card](cards/hunt2026guards.md) |
+| kong2026correlation | "AI-Assisted Classification under Correlation Neglect and Trust" | 2026 | ACQUIRED | true | [card](cards/kong2026correlation.md) |
 | lin2025oscillation | Oscillation Between Resist and to Not? Users' Folk Theories and Resistance to Algorithm… | 2025 | ACQUIRED | true | [card](cards/lin2025oscillation.md) |
 | loock2025extracted | The Extracted Mind | 2025 | ACQUIRED | true | [card](cards/loock2025extracted.md) |
 | luppi2022synergistic | A synergistic core for human brain evolution and cognition | 2022 | ACQUIRED | true | [card](cards/luppi2022synergistic.md) |
