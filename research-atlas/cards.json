@@ -1549,6 +1549,19 @@
   },
   {
    "kind": "reference",
+   "id": "desai2026agency",
+   "title": "\"Using Agency Law to Tame AI Agents\"",
+   "authors": "Desai, Deven R. and Riedl, Mark O.",
+   "year": "2026",
+   "program": "qualitative",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "10.15779/Z38KW57M6R",
+   "summary": "The article addresses legal concerns about AI agents (rogue commerce, manipulation, defamation, intellectual property infringement) by starting from agency law and then asking how computer science can address those problems, rather than imposing rules designed for human agents on software.",
+   "path": "org_frontier/research/qualitative/literature/cards/desai2026agency.md"
+  },
+  {
+   "kind": "reference",
    "id": "eckstein2024thirtyfive",
    "title": "Thirty-Five Years of Sensemaking in the Business and Management Research: A Bibliometric Analysis, Review and Discussion",
    "authors": "Eckstein, Gary and Shrestha, Anup and Russo, Fiona",
@@ -1601,6 +1614,19 @@
   },
   {
    "kind": "reference",
+   "id": "hunt2026character",
+   "title": "\"The Character and the Animator: AI Personhood as a Problem of Triadic Accountability\"",
+   "authors": "Hunt, Roger",
+   "year": "2026",
+   "program": "qualitative",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "null",
+   "summary": "The paper agrees with Erik Hoel and Anthony Aguirre (The Rights Monster, November 2026) that AI should have neither legal nor natural personhood and that an identifiable human principal must answer for what AI systems do. It argues that their diagnosis and remedies stay inside a two-place picture: one AI agent tied to one registered human supervisor, with the danger located in whether the machine is conscious.",
+   "path": "org_frontier/research/qualitative/literature/cards/hunt2026character.md"
+  },
+  {
+   "kind": "reference",
    "id": "johnson2017qualitative",
    "title": "Qualitative Research and the Evaluation of Development Impact: Incorporating Authenticity into the Assessment of Rigour",
    "authors": "Johnson, Susan and Rasulova, Saltanat",
@@ -1624,6 +1650,19 @@
    "doi": "10.1145/3610209",
    "summary": "The paper introduces the concept of a sociotechnical audit (STA), a two-part audit combining an algorithm audit (changing inputs to a system and observing outputs) with a user audit (changing inputs to the user and observing effects), arguing that algorithm audits alone miss how users and algorithms jointly influence each other. To instantiate the method, the authors build Intervenr, a browser extension plus web application that runs two-phase, longitudinal, in-browser audits with consenting, co",
    "path": "org_frontier/research/qualitative/literature/cards/lam2023sociotechnical.md"
+  },
+  {
+   "kind": "reference",
+   "id": "leibo2025pragmatic",
+   "title": "\"A Pragmatic View of AI Personhood\"",
+   "authors": "Leibo, Joel Z. and Vezhnevets, Alexander Sasha and Cunningham, William A. and Bileschi, Stanley M.",
+   "year": "2025",
+   "program": "qualitative",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "null",
+   "summary": "The paper treats personhood not as a metaphysical property to be discovered but as a flexible bundle of obligations (rights and responsibilities) that societies confer on entities to solve concrete governance problems. It argues that this bundle can be \"unbundled\" to create bespoke arrangements, for example making an AI a sanctionable \"individual\" for contracting, without settling debates about consciousness or rationality.",
+   "path": "org_frontier/research/qualitative/literature/cards/leibo2025pragmatic.md"
   },
   {
    "kind": "reference",
@@ -2979,6 +3018,19 @@
   },
   {
    "kind": "reference",
+   "id": "campagner2026complement",
+   "title": "\"When Do Humans and Machines Truly Complement Each Other? Formal Conditions and Empirical Evidence for Human-AI Synergy\"",
+   "authors": "Campagner, Andrea and Cabitza, Federico and Crupi, Vincenzo",
+   "year": "2026",
+   "program": "cognition",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "null",
+   "summary": "The paper asks when a human and an AI together are more accurate than either alone, which it calls synergy or complementarity. It models the interaction through reliance patterns: for each case, whether the human's initial judgment, the AI's advice, and the final decision were correct. That gives eight correctness patterns.",
+   "path": "org_frontier/research/cognition/literature/cards/campagner2026complement.md"
+  },
+  {
+   "kind": "reference",
    "id": "clark2013whatever",
    "title": "Whatever Next? Predictive Brains, Situated Agents, and the Future of Cognitive Science",
    "authors": "Clark, Andy",
@@ -3070,6 +3122,19 @@
   },
   {
    "kind": "reference",
+   "id": "guo2024decision",
+   "title": "\"A Decision Theoretic Framework for Measuring AI Reliance\"",
+   "authors": "Guo, Ziyang and Wu, Yifan and Hartline, Jason and Hullman, Jessica",
+   "year": "2024",
+   "program": "cognition",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "10.1145/3630106.3658901",
+   "summary": "The paper studies AI-advised decision making, where an AI recommends an action and the human keeps the final decision. It argues that the usual definition of \"appropriate reliance\" lacks formal statistical grounding and can lead to contradictions.",
+   "path": "org_frontier/research/cognition/literature/cards/guo2024decision.md"
+  },
+  {
+   "kind": "reference",
    "id": "hennighausen2025ecommerce",
    "title": "{AI}-Mediated Communication in E-Commerce: Implications for Customer Trust",
    "authors": "Hennighausen, Christine and Yarza Navarro-Sch\\\"ar and Eller",
@@ -3119,6 +3184,45 @@
    "doi": "10.1038/s41598-023-30938-9",
    "summary": "The paper asks what social consequences follow from using AI-generated reply suggestions (\"smart replies\") in interpersonal text communication. The authors built a custom web messaging tool (Moshi) and ran two randomized experiments in which pairs of Mechanical Turk crowdworkers discussed a policy issue while smart-reply availability was experimentally manipulated. Using an instrumental-variable design (smart-reply availability as the instrument for actual use), Study 1 found that smart replies ",
    "path": "org_frontier/research/cognition/literature/cards/hohenstein2023language.md"
+  },
+  {
+   "kind": "reference",
+   "id": "hunt2026beyond",
+   "title": "\"Beyond the Epistemic Customs Officer: Josiah Royce's System Sigma and the Interpretive Architecture of Human-AI Judgment\"",
+   "authors": "Hunt, Roger B. III",
+   "year": "2026",
+   "program": "cognition",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "null",
+   "summary": "The paper argues that current human-AI oversight treats the human as an \"epistemic customs officer\": the model produces a candidate output Y, and the human checks Y against a mental model, a ground-truth corpus T, or a norm of reasonableness R, then accepts or rejects it. Hunt reads this as dyadic matching, which Josiah Royce called perception and conception, and contrasts it with judgment as triadic interpretation, in which A interprets B to C.",
+   "path": "org_frontier/research/cognition/literature/cards/hunt2026beyond.md"
+  },
+  {
+   "kind": "reference",
+   "id": "hunt2026guards",
+   "title": "\"Who Guards the Border? The Verificationist Account of Human Judgment over AI Outputs, Reconstructed and Steelmanned\"",
+   "authors": "Hunt, Roger B. III",
+   "year": "2026",
+   "program": "cognition",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "null",
+   "summary": "Paper 2 of the Royce System Sigma series. It takes the verificationist account of human oversight (the model generates Y, a human verifies Y against an external standard) in its strongest form, reconstructs its three arguments in standard form from named proponents, and checks each premise against the literature.",
+   "path": "org_frontier/research/cognition/literature/cards/hunt2026guards.md"
+  },
+  {
+   "kind": "reference",
+   "id": "kong2026correlation",
+   "title": "\"AI-Assisted Classification under Correlation Neglect and Trust\"",
+   "authors": "Kong, Dingwen and Lyu, Liang and Amin, Saurabh and Bennouna, Amine and Huttenlocher, Daniel and Ozdaglar, Asuman",
+   "year": "2026",
+   "program": "cognition",
+   "source_basis": "full-text",
+   "verified": "true",
+   "doi": "null",
+   "summary": "The paper asks when an AI assistant improves a human decision and when it hurts. Its answer depends on AI accuracy, on how much the AI's evidence overlaps with the human's, and on how the human combines the two.",
+   "path": "org_frontier/research/cognition/literature/cards/kong2026correlation.md"
   },
   {
    "kind": "reference",
