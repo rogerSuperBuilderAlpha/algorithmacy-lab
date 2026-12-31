@@ -46,7 +46,7 @@
 
 The original intake tables above are retained unchanged. This record supersedes their pending states.
 
-Current state: Stage 6b ACCEPT; repository packaging in progress.
+Current state: Stage 6b ACCEPT; packaging complete, awaiting Roger's review.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), December 31, 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -59,6 +59,7 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 | 6a | Research Writer | pipeline/04_MANUSCRIPT_REV1.md | da5ffda5 | PASS: all 4 Stage 5 findings addressed | 10:16 AM ET |
 | 6b | Manuscript Auditor | pipeline/05b_RECHECK.md | 79d751ba | ACCEPT: 0 CRITICAL, 0 MAJOR, 0 MINOR; all 4 Stage 5 findings resolved | 10:20 AM ET |
 | Final manuscript | Academia Pipeline Coordinator | pipeline/06_FINAL.md | da5ffda5 | PASS: exact copy of 04_MANUSCRIPT_REV1.md | 10:20 AM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | da5ffda5 | PASS | 10:28 AM ET |
 
 | Artifact | State |
 | --- | --- |
@@ -68,9 +69,9 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Branch | submissions/leibo-ai-personhood-review off contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Repository path | submissions/leibo-ai-personhood-review/ |
-| Commit | Initial packaging commit in progress |
-| Byte verification | Pending initial push |
-| Pull request number and state | Pending initial push |
+| Commit | Initial packaging commit: 00ad0f121d642bc70dd5944f14f9e8650edba072. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 11 of 11 files matched local git hash-object blob SHAs before the PR opened; status update verified after pushing |
+| Pull request number and state | #1922, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1922, into contrib, OPEN, unmerged |
 | Disclosure | Placeholder [Roger to state his own review and changes] on L166, to be completed by Roger |
 | Not pushed | source/, HANDOFF_*, packaging/; source PDF kept local under CC BY 4.0 per standing pipeline rules; dissertation/ untouched |
 | Merged | no |
@@ -82,3 +83,4 @@ Final pass, figures and publishing by Review Desk.
 
 - December 31, 2026, 10:20 AM ET: 06_FINAL.md copied after Stage 6b ACCEPT (0 CRITICAL, 0 MAJOR, 0 MINOR).
 - December 31, 2026, 10:26 AM ET: Google Doc created and read back successfully.
+- December 31, 2026, 10:28 AM ET: Packaging complete. 11 files pushed and verified 11/11; PR #1922 opened into contrib, open and unmerged.
