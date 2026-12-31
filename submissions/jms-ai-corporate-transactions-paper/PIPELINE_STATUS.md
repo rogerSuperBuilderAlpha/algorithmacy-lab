@@ -2,7 +2,7 @@
 
 - New Google Doc: https://docs.google.com/document/d/12x4YEQZGwPxtyryrZ_jJPIRMrYM_uCel9czkEEy-i5Y/edit
 - Old Google Doc (first version): https://docs.google.com/document/d/14lHU0FuOys_V7cCk6NqpW9E6a78PuiDHge6arH_2-UM/edit
-- Current packaging state: Stage 6b ACCEPT; Google Doc verified; repository packaging in progress.
+- Current packaging state: Stage 6b ACCEPT; Google Doc and Markdown files packaged and verified. The four JPG files remain local pending a binary upload to GitHub.
 - Previous version: commit 383b3b913fa7f583588dcae8090a331181c51fc5 on submissions/jms-ai-corporate-transactions-paper.
 
 The intake record below is retained as written. The Completion Record supersedes its pending states and earlier open items.
@@ -79,7 +79,7 @@ PDF and text hashes for the 17 corpus articles are recorded in style_corpus/CORP
 
 ## Completion Record
 
-Current state: Stage 6b ACCEPT; Google Doc verified; repository packaging in progress.
+Current state: Stage 6b ACCEPT; Google Doc and Markdown files packaged and verified. The four JPG files remain local pending a binary upload to GitHub.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), December 31, 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -92,25 +92,25 @@ Current state: Stage 6b ACCEPT; Google Doc verified; repository packaging in pro
 | 6a | Research Writer | pipeline/04_MANUSCRIPT_REV1.md | 8adc6955 | PASS: all 8 Stage 5 findings addressed | 10:47 AM ET |
 | 6b | Manuscript Auditor | pipeline/05b_RECHECK.md | e2b28a47 | ACCEPT: 0 CRITICAL, 0 MAJOR, 0 MINOR; all 8 Stage 5 findings resolved | 10:52 AM ET |
 | Final manuscript | Academia Pipeline Coordinator | pipeline/06_FINAL.md | 8adc6955 | PASS: exact copy of 04_MANUSCRIPT_REV1.md; 12,196 words including references, 64:64 references, 192-word abstract | 10:53 AM ET |
-| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | 8adc6955 | Google Doc PASS; GitHub pending | 10:55 AM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | 8adc6955 | PARTIAL: image upload to GitHub pending | 10:56 AM ET |
 
 ## Local artifacts
 
 | Local file | SHA-256 | Git blob SHA | Path under repository folder | State |
 | --- | --- | --- | --- | --- |
-| /workspace/jms-corporate-transactions-redo/pipeline/00_BRIEF.md | a370811ea086901d27e20dd1a25f109f8e56634148e443d6bd757f32445c4ecb | 7786a4ee972d3f262a8623a6cde6fb3ffb4e1ad6 | 00_BRIEF.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/01_DECONSTRUCTION.md | 43ecb24846dbf98f39c8ea0cb6b3418a32e398a47248d5322da052d6f9d53536 | aa654a7d5d3548d6d855f98f52b9384e53b476a9 | 01_DECONSTRUCTION.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/02_RESEARCH_SYNTHESIS.md | fe95e5dd9e32f5eb6386bc24776896e4471a77be2f821f495e3813fa7cf197aa | d772ba23f5faf6eb4b3e89a678c93077c2513469 | 02_RESEARCH_SYNTHESIS.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/03_ALGORITHMACY_ANALYSIS.md | 7a16d886837ac890cf98ee9effd4f713b3271db82807eca4ac9d998ce77d033e | 4fa23b0cf83e32c5ef3ca13aefc68e20fca5a776 | 03_ALGORITHMACY_ANALYSIS.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/03b_OUTLINE.md | 86e1c281c489fe63f5eafa194b03b48b492e873c873fee24c6aabdb815005c2d | 72d09a2a1cf25254fe9571f7e10878e1a36c8260 | 03b_OUTLINE.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/04_MANUSCRIPT.md | 8cfb0b9d975f865ae0774458da860e166ee1d3670ab0698d464a66e68388d08f | 283166e6c699f79ce46423d98868182e9a9b0c8c | 04_MANUSCRIPT.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/04_MANUSCRIPT_REV1.md | 8adc6955820b4741381a6031552626e549a67b7f49c8d0b8fb4275296881d4c3 | 6a16e5e8d65fadde73ae50fee529fa7cbf9f75ef | 04_MANUSCRIPT_REV1.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/05_AUDIT_AND_REDTEAM.md | 8a073ffcc79623e8d7858423e1676d14875a420633d3a27ba8a5e6cb42ac6c2e | a2ea30be73bc9e20a6148852df0f12fd16e0f8b0 | 05_AUDIT_AND_REDTEAM.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/05b_RECHECK.md | e2b28a47f1c5bca779f5e0e479d133c2791e6f1a8651f721df62719dda184134 | 483f2cf3fa621d8f9d79236cce7d2f162b1dbe14 | 05b_RECHECK.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/pipeline/06_FINAL.md | 8adc6955820b4741381a6031552626e549a67b7f49c8d0b8fb4275296881d4c3 | 6a16e5e8d65fadde73ae50fee529fa7cbf9f75ef | 06_FINAL.md | Ready to push |
+| /workspace/jms-corporate-transactions-redo/pipeline/00_BRIEF.md | a370811ea086901d27e20dd1a25f109f8e56634148e443d6bd757f32445c4ecb | 7786a4ee972d3f262a8623a6cde6fb3ffb4e1ad6 | 00_BRIEF.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/01_DECONSTRUCTION.md | 43ecb24846dbf98f39c8ea0cb6b3418a32e398a47248d5322da052d6f9d53536 | aa654a7d5d3548d6d855f98f52b9384e53b476a9 | 01_DECONSTRUCTION.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/02_RESEARCH_SYNTHESIS.md | fe95e5dd9e32f5eb6386bc24776896e4471a77be2f821f495e3813fa7cf197aa | d772ba23f5faf6eb4b3e89a678c93077c2513469 | 02_RESEARCH_SYNTHESIS.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/03_ALGORITHMACY_ANALYSIS.md | 7a16d886837ac890cf98ee9effd4f713b3271db82807eca4ac9d998ce77d033e | 4fa23b0cf83e32c5ef3ca13aefc68e20fca5a776 | 03_ALGORITHMACY_ANALYSIS.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/03b_OUTLINE.md | 86e1c281c489fe63f5eafa194b03b48b492e873c873fee24c6aabdb815005c2d | 72d09a2a1cf25254fe9571f7e10878e1a36c8260 | 03b_OUTLINE.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/04_MANUSCRIPT.md | 8cfb0b9d975f865ae0774458da860e166ee1d3670ab0698d464a66e68388d08f | 283166e6c699f79ce46423d98868182e9a9b0c8c | 04_MANUSCRIPT.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/04_MANUSCRIPT_REV1.md | 8adc6955820b4741381a6031552626e549a67b7f49c8d0b8fb4275296881d4c3 | 6a16e5e8d65fadde73ae50fee529fa7cbf9f75ef | 04_MANUSCRIPT_REV1.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/05_AUDIT_AND_REDTEAM.md | 8a073ffcc79623e8d7858423e1676d14875a420633d3a27ba8a5e6cb42ac6c2e | a2ea30be73bc9e20a6148852df0f12fd16e0f8b0 | 05_AUDIT_AND_REDTEAM.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/05b_RECHECK.md | e2b28a47f1c5bca779f5e0e479d133c2791e6f1a8651f721df62719dda184134 | 483f2cf3fa621d8f9d79236cce7d2f162b1dbe14 | 05b_RECHECK.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/pipeline/06_FINAL.md | 8adc6955820b4741381a6031552626e549a67b7f49c8d0b8fb4275296881d4c3 | 6a16e5e8d65fadde73ae50fee529fa7cbf9f75ef | 06_FINAL.md | Pushed and verified |
 | /workspace/jms-corporate-transactions-redo/pipeline/PIPELINE_STATUS.md | this file | this file | PIPELINE_STATUS.md | Current status file |
-| /workspace/jms-corporate-transactions-redo/JMS_STYLE_GUIDE.md | 96eefaa587f048de996bc0cf456e9dc7ae9c5089987aeb14e4f99a8d97a7fe88 | 4a8e8455f44d2bee56fbf29452f6721b86f31373 | JMS_STYLE_GUIDE.md | Ready to push |
-| /workspace/jms-corporate-transactions-redo/DIAGNOSIS.md | e775df50ad70e5c2745d1020670cc65747aec130622a2bfc8fcdc13a02635992 | 2156dccf69d9a13dfd26da8e3a4ad7c08dde3406 | DIAGNOSIS.md | Ready to push |
+| /workspace/jms-corporate-transactions-redo/JMS_STYLE_GUIDE.md | 96eefaa587f048de996bc0cf456e9dc7ae9c5089987aeb14e4f99a8d97a7fe88 | 4a8e8455f44d2bee56fbf29452f6721b86f31373 | JMS_STYLE_GUIDE.md | Pushed and verified |
+| /workspace/jms-corporate-transactions-redo/DIAGNOSIS.md | e775df50ad70e5c2745d1020670cc65747aec130622a2bfc8fcdc13a02635992 | 2156dccf69d9a13dfd26da8e3a4ad7c08dde3406 | DIAGNOSIS.md | Pushed and verified |
 | /workspace/jms-corporate-transactions-redo/roger_inputs/fig1_dyadic_literacy_to_triadic_algorithmacy.jpg | 1920edc78e9fd18d80e6e342e5028d32999926fa2c2878f75f2aecc25056850d | 16f5d9a390f0f0c59f8c93244678e366cec687ce | figures/fig1_dyadic_literacy_to_triadic_algorithmacy.jpg | Not pushed to GitHub; embedded in new Google Doc |
 | /workspace/jms-corporate-transactions-redo/roger_inputs/fig2_four_cooptation_modalities.jpg | 81b7d632a8f9c9137e7dab7c398aa70041dcd2b3b4e11ff526cf78d87d6a0289 | 9d2af094b565cfe0afc1ac9e691411b3f35fc97d | figures/fig2_four_cooptation_modalities.jpg | Not pushed to GitHub; embedded in new Google Doc |
 | /workspace/jms-corporate-transactions-redo/roger_inputs/fig3_boundary_topologies.jpg | 3368779d6aaab95d32428524761a4592e297e6f17557bd0c46321e59771f7147 | 5de36777ac53f98ac9e4499a7e9febf0e7efac43 | figures/fig3_boundary_topologies.jpg | Not pushed to GitHub; embedded in new Google Doc |
@@ -127,8 +127,8 @@ Current state: Stage 6b ACCEPT; Google Doc verified; repository packaging in pro
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib |
 | Branch | submissions/jms-ai-corporate-transactions-paper, existing branch updated from 383b3b913fa7f583588dcae8090a331181c51fc5 |
 | Repository path | submissions/jms-ai-corporate-transactions-paper/ |
-| Commit | Pending. Previous version: 383b3b913fa7f583588dcae8090a331181c51fc5. |
-| Byte verification | Pending |
+| Commit | Initial redo packaging commit: 5e226e21495d252adb18636dd7902341de466c62. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 13 of 13 Markdown files matched local git hash-object blob SHAs at the initial redo packaging commit. The follow-up status commit is checked separately against the local git hash-object blob SHA after pushing. Four JPG files were not pushed and could not be verified on GitHub. |
 | Pull request number and state | #1919, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1919, into contrib, OPEN, unmerged |
 | Leftover old files | None; all 11 first-version files have redo counterparts at the same paths |
 | Disclosure | Placeholder [AI-use disclosure placeholder for author sign-off] in Note 3, L285, to be completed by Roger |
@@ -150,3 +150,6 @@ Current state: Stage 6b ACCEPT; Google Doc verified; repository packaging in pro
 
 - December 31, 2026, 10:53 AM ET: 06_FINAL.md copied after Stage 6b ACCEPT (0 CRITICAL, 0 MAJOR, 0 MINOR).
 - December 31, 2026, 10:54 AM ET: New native Google Doc created and read back successfully.
+- December 31, 2026, 10:55 AM ET: 13 Markdown files pushed to the existing branch; 13 of 13 matched local git blob SHAs. The four JPG files could not be pushed because the GitHub MCP commit tools accept text only.
+- December 31, 2026, 10:56 AM ET: PR #1919 description updated with the redo note, old commit and new Google Doc.
+- December 31, 2026, 10:56 AM ET: Final status update prepared for the existing branch. PR #1919 remains open and unmerged; paper not submitted.
