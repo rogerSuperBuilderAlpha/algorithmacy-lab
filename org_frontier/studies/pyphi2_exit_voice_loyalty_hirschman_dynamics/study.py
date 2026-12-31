@@ -532,7 +532,7 @@ def run() -> dict[str, Any]:
             "IIT_4_0_2022": "No such preset exists in the installed PyPhi; no substitute was evaluated."
         },
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": PYPHI_COMMIT,
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "formalisms": {
             "n6": ["IIT_4_0_2026", "IIT_4_0_2023"],

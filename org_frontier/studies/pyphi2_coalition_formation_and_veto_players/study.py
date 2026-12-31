@@ -533,8 +533,8 @@ def verify_rules(s: dict[str, Any]) -> None:
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed != PYPHI_COMMIT:
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT}, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
     structures = [structure_for(n, c[0]) for n in NS for c in CONDITIONS]
     primary: list[dict[str, Any]] = []
     comparison: list[dict[str, Any]] = []

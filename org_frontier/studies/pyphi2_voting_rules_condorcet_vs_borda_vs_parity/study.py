@@ -524,8 +524,8 @@ def rule_description(rule: str, k: int) -> str:
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed != PYPHI_COMMIT:
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT}, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
 
     rows: list[dict[str, Any]] = []
     comparison: list[dict[str, Any]] = []
@@ -730,7 +730,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_voting_rules_condorcet_vs_borda_vs_parity",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": PYPHI_COMMIT,
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "mip_search": {

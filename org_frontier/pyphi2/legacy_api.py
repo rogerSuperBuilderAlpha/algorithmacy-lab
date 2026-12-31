@@ -11,7 +11,7 @@ system φ to 0 on ``phi`` and keeps the signed value on ``signed_phi``. The
 ``sia().phi`` here.
 
 ``install()`` does nothing when ``pyphi.Network`` is already present. On
-PyPhi 2.0 at ``bffcf18e``, ``Substrate`` takes ``unit_labels``. The shim
+PyPhi 2.0 at ``4abcfc99``, ``Substrate`` takes ``unit_labels``. The shim
 still accepts the legacy ``node_labels`` argument and passes it through as
 ``unit_labels``. The same commit renamed
 ``pyphi.convert.state_by_node2state_by_state`` to
@@ -56,7 +56,7 @@ def install() -> bool:
     import pyphi.convert as convert
     import pyphi.exceptions as exceptions
 
-    # PyPhi 2.0 at bffcf18e renamed the state-by-node converter.
+    # PyPhi 2.0 at 4abcfc99 renamed the state-by-node converter.
     if not hasattr(convert, "state_by_node2state_by_state") and hasattr(
         convert, "state_by_unit2state_by_state"
     ):
@@ -70,7 +70,7 @@ def install() -> bool:
             if cm is not None:
                 kwargs["cm"] = cm
             if node_labels is not None:
-                # PyPhi 2.0 at bffcf18e renamed Substrate node_labels to unit_labels.
+                # PyPhi 2.0 at 4abcfc99 renamed Substrate node_labels to unit_labels.
                 kwargs["unit_labels"] = node_labels
             self.tpm = tpm
             self.cm = cm
@@ -115,6 +115,29 @@ def install() -> bool:
         )
 
     tpm.simulate = simulate
+
+    # The shared classifier still writes the PyPhi 1.x configuration names.
+    # Map only those two names when this PyPhi 2.0 shim is installed.
+    config_type = type(pyphi.config)
+    aliases = (("PROGRESS_BARS", "progress_bars"), ("PARALLEL", "parallel"))
+    mapped = {
+        old: new
+        for old, new in aliases
+        if isinstance(getattr(config_type, new, None), property)
+        and not hasattr(config_type, old)
+    }
+
+    if mapped:
+        original_setattr = config_type.__setattr__
+
+        def compatible_setattr(self, name, value):
+            original_setattr(self, mapped.get(name, name), value)
+
+        config_type.__setattr__ = compatible_setattr
+        for old, new in mapped.items():
+            def reader(self, new=new):
+                return getattr(self, new)
+            setattr(config_type, old, property(reader))
 
     pyphi.Network = Network
     pyphi.Subsystem = Subsystem

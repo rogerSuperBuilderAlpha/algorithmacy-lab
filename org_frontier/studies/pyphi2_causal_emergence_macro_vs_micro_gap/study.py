@@ -249,7 +249,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_causal_emergence_macro_vs_micro_gap",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": PYPHI_COMMIT,
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
         "formalism": pyphi.config.iit_version,
         "mip_search": pyphi.config.mip_search,
         "background_conditioning": pyphi.config.background_conditioning,

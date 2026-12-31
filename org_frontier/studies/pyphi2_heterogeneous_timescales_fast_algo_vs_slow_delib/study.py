@@ -359,8 +359,8 @@ def joint_check(c: dict[str, Any]) -> dict[str, Any]:
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed != PYPHI_COMMIT:
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT}, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
     t0 = time.perf_counter()
     rows: list[dict[str, Any]] = []
     structures = []
@@ -429,7 +429,7 @@ def run() -> dict[str, Any]:
     return {
         "study": STUDY,
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": PYPHI_COMMIT,
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "requested_formalisms": ["IIT_4_0_2026", "IIT_4_0_2023", "IIT_4_0_2022"],

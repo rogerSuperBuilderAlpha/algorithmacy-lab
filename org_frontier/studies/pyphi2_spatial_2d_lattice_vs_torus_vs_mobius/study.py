@@ -519,8 +519,8 @@ def center_capital_control(
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed != PYPHI_COMMIT:
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT}, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
 
     structures = [structural_record(n, a) for n in NS for a in ARCHITECTURES]
     directed_structures = [

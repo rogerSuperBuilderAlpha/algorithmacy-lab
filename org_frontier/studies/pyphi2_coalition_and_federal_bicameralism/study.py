@@ -620,7 +620,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_coalition_and_federal_bicameralism",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": PYPHI_COMMIT,
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "mip_search": {"n6": "EXACT", "n15": "UPPER_BOUND", "n18": "UPPER_BOUND"},

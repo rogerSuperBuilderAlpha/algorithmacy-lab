@@ -493,8 +493,8 @@ def evaluate(
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed != PYPHI_COMMIT:
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT}, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
     structures = [model(n, regime) for n in NS for regime in REGIMES]
     rows: list[dict[str, Any]] = []
     with warnings.catch_warnings(record=True) as ws:

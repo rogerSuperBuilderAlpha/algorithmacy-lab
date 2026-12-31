@@ -23,10 +23,10 @@ pip install -r requirements.txt
 ```
 
 A new study installs PyPhi 2.0 from `requirements-pyphi2.txt` on Python ≥ 3.13. That pin is
-`wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760` (version `2.0.0rc5.dev338+gbffcf18e`):
+`wmayner/pyphi` `main` at `4abcfc99e42f031baabc8cd5a02ba70f744b9402` (version `2.0.0rc5.dev1400+g4abcfc99e`):
 `Substrate` / `System` / `analyze`, with `pyphi.iit4_2023()` matching the published controls and
 `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026) default. The control table is unchanged
-from `0b1f8d5f` (`2.0.0rc5.dev335`), from `a52dde98` (`2.0.0rc5.dev334`), from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (tag `v2.0.0rc4`). Confirm it with
+from `bffcf18e` (`2.0.0rc5.dev338`), from `0b1f8d5f` (`2.0.0rc5.dev335`), from `a52dde98` (`2.0.0rc5.dev334`), from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (tag `v2.0.0rc4`). Confirm it with
 `python -m org_frontier.pyphi2.controls` and `python -m org_frontier.pyphi2.run_instrument`.
 Archived reproduction stays on `requirements.txt`: `wmayner/pyphi` `feature/iit-4.0` at
 `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` (`1.2.1.dev1470+gb78d0e342`, 26 December 2025).

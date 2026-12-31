@@ -70,10 +70,10 @@ The instrument is the shared base; the four programs build around it.
   `Subsystem`, `new_big_phi`). Ternary and mixed-radix forms in that corpus use
   [`third_party/pyphi_iit4_mv`](third_party/pyphi_iit4_mv/), also packaged on
   `rogerSuperBuilderAlpha/pyphi@feat/multivalued-iit4-radix-k`. New studies use upstream PyPhi 2.0,
-  `wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760` (version `2.0.0rc5.dev338+gbffcf18e`):
+  `wmayner/pyphi` `main` at `4abcfc99e42f031baabc8cd5a02ba70f744b9402` (version `2.0.0rc5.dev1400+g4abcfc99e`):
   `pyphi.iit4_2023()` reproduces the published controls, and `pyphi.iit4_2026()` is the Mayner,
-  Marshall, and Tononi (2026) default. The control table is unchanged from `0b1f8d5f` (`2.0.0rc5.dev335`), from `a52dde98` (`2.0.0rc5.dev334`), from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from
-  `134a8f31` (tag `v2.0.0rc4`). Install that line from `requirements-pyphi2.txt`.
+  Marshall, and Tononi (2026) default. The control table is unchanged from `bffcf18e` (`2.0.0rc5.dev338`), from `0b1f8d5f` (`2.0.0rc5.dev335`), from `a52dde98` (`2.0.0rc5.dev334`), from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from
+  `134a8f31` (tag `v2.0.0rc4`). Install that line from `requirements-pyphi2.txt`. This pin includes upstream #185, #186, and #187, merged on December 31, 2026. Roger Hunt's #190, #191, #192, and #193 and his input-validation fixes, which replaced #189, reached main through #187. See the [migration notes](docs/pyphi2-campaign/LAB-MIGRATION-PR187.md).
 
 The **computational program** — exact Φ on Boolean models, the structural reading and the prior catalog:
 
