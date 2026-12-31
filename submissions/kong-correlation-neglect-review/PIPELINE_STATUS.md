@@ -41,7 +41,7 @@
 
 The original intake tables above are retained unchanged. This record supersedes their pending states.
 
-Current state: Stage 6b ACCEPT; repository packaging in progress.
+Current state: Stage 6b ACCEPT; packaging complete, awaiting Roger's review.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), December 31, 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 | 6a | Research Writer | pipeline/04_MANUSCRIPT_REV1.md | 1631392a | PASS: all 6 Stage 5 findings addressed and four additional grading words revised; 6,940 words before References | 1:03 PM ET |
 | 6b | Manuscript Auditor | pipeline/05b_RECHECK.md | 26ec274a | ACCEPT: 0 CRITICAL, 0 MAJOR, 0 MINOR; all six Stage 5 findings resolved; final 1631392a | 1:16 PM ET |
 | Final manuscript | Academia Pipeline Coordinator | pipeline/06_FINAL.md | 1631392a | PASS: exact copy of 04_MANUSCRIPT_REV1.md | 1:17 PM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | 1631392a | PASS | 1:24 PM ET |
 
 | Artifact | State |
 | --- | --- |
@@ -63,9 +64,9 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Branch | submissions/kong-correlation-neglect-review off contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Repository path | submissions/kong-correlation-neglect-review/ |
-| Commit | Initial packaging commit in progress |
-| Byte verification | Pending initial push |
-| Pull request number and state | Pending initial push |
+| Commit | Initial packaging commit: bc1eb2e741f2442fbf52810b8bf8d2bb43cc610a. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 11 of 11 files matched local git hash-object blob SHAs before the PR opened; status update verified after pushing |
+| Pull request number and state | #1924, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1924, into contrib, OPEN, unmerged |
 | Disclosure | Placeholder [Roger to state his own review and changes] on L167, to be completed by Roger |
 | Not pushed | source/, HANDOFF_*, packaging/; source PDF kept local under CC BY 4.0 per standing pipeline rules; dissertation/ untouched |
 | Merged | no |
@@ -76,5 +77,6 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 - December 31, 2026, 1:16 PM ET: Stage 6b returned ACCEPT (0 CRITICAL, 0 MAJOR, 0 MINOR).
 - December 31, 2026, 1:17 PM ET: 06_FINAL.md copied from the accepted 04_MANUSCRIPT_REV1.md (1631392a).
 - December 31, 2026, 1:20 PM ET: Google Doc created and read back successfully.
+- December 31, 2026, 1:24 PM ET: Packaging complete. 11 files pushed and verified 11/11; PR #1924 opened into contrib, open and unmerged.
 
 Final pass, figures and publishing by Review Desk.
