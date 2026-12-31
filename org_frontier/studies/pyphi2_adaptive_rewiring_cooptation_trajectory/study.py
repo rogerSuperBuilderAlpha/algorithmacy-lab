@@ -585,7 +585,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_adaptive_rewiring_cooptation_trajectory",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "comparison_scope": "All conditions at n = 6. At n = 16 and 20, trajectory A steps listed in comparison_2023_steps and all trajectory B conditions, including B_reverse, for every included mechanism and state.",

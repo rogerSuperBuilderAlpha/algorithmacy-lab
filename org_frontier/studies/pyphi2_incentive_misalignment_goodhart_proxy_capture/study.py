@@ -587,7 +587,7 @@ def metric_compression(n: int) -> dict[str, Any]:
 
 def run() -> dict[str, Any]:
     version = str(pyphi.__version__)
-    if not any(commit in version for commit in (PYPHI_COMMIT[:9], "4abcfc99e")):
+    if not any(commit in version for commit in (PYPHI_COMMIT[:9], "+g4abcfc99e", "+g4abcfc99")):
         raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT}, found {version}")
     rows: list[dict[str, Any]] = []
     structures = []
@@ -685,7 +685,7 @@ def run() -> dict[str, Any]:
     return {
         "study": NAME,
         "pyphi_version": version,
-        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "formalisms": {

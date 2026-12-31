@@ -35,6 +35,8 @@ import sys
 PIN_COMMIT = "4abcfc99e42f031baabc8cd5a02ba70f744b9402"
 VERSION_PREFIX = "2.0.0rc5.dev1400"
 VERSION = "2.0.0rc5.dev1400+g4abcfc99e"
+# A pip install directly from Git abbreviates the same commit to eight characters.
+ACCEPTED_VERSIONS = (VERSION, "2.0.0rc5.dev1400+g4abcfc99")
 
 REFERENCE = f"pyphi2 reference: {PIN_COMMIT} version {VERSION}"
 
@@ -73,7 +75,7 @@ EXPECTED = [
 
 def _installed_pin_ok(version: str) -> bool:
     """True when this process is the pinned PyPhi 2.0 commit and version."""
-    if version != VERSION:
+    if version not in ACCEPTED_VERSIONS:
         return False
     short = PIN_COMMIT[:8]
     if short in version:

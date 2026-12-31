@@ -52,6 +52,7 @@ IGNORE_KEYS: frozenset[str] = frozenset(
     {
         "version",
         "pyphi_version",
+        "pyphi_commit",
         "elapsed_sec",
         "elapsed_s",
         "runtime_s",

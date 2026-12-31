@@ -23,6 +23,8 @@ The published PyPhi 2.0 controls were recomputed on `4abcfc99e` and every printe
 
 Twelve studies enforce a specific PyPhi commit before running. They now accept both the original #187 commit `404a74b81` and the merged main commit `4abcfc99e`. Studies that previously wrote the #187 commit into every result now record the merged main commit when they run on it. Committed results from earlier runs retain their original version records.
 
+The local source checkout reports `2.0.0rc5.dev1400+g4abcfc99e`, while a direct Git install with pip reports `2.0.0rc5.dev1400+g4abcfc99`. Both strings identify the same pinned commit, and the controls accept both.
+
 ## Earlier migration history
 
 Updated: Tuesday, December 29, 2026, 9:45 AM ET

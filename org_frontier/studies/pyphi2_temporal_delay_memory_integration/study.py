@@ -345,7 +345,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_temporal_delay_memory_integration",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if "+g4abcfc99e" in str(pyphi.__version__) else PYPHI_COMMIT),
+        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else PYPHI_COMMIT),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "mip_search": {"m4": "EXACT", "m8_n8": "EXACT", "m8_n9_to_n16": "UPPER_BOUND"},
