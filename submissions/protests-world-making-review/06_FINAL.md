@@ -157,7 +157,7 @@ Four open questions remain for formal and empirical research. Formally, small Bo
 
 Dror and Hirji give political philosophy a sharper vocabulary for why embodied disruption matters to people standing inside an oppressive routine, and they rightly insist that protest cannot substitute for durable organization. The boundary of their account lies at the edge of the physical perimeter. Once a world-making project enters an opaque, cooptive, irreducibly triadic platform feed, material contestation no longer speaks for itself, and any theory of protest that ignores the intermediary mistakes what participants feel on the street for what distant publics learn on the screen.
 
-This review was drafted with AI assistance. [Roger to state his own review and changes]
+This review was drafted with AI assistance. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
 
 ## References
 
