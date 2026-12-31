@@ -148,7 +148,7 @@ Within the Algorithmacy Lab, future work must formalize semantic intent specific
 
 Rodd gives cognitive science a unified dyadic account of why human word meanings stay both shareable and adaptable across a lifetime, and she rightly insists that comprehension builds meaning dynamically from stored features, context, and episodic traces rather than consulting a static mental dictionary. The boundary of her framework lies at the edge of the cooperative human dyad. Once words arrive through an opaque, cooptive, irreducibly triadic generative platform, smooth predictability and inspectable chat logs stop guaranteeing shared understanding, and readers must refactor literacy into gist verification, intent specification, idempotent interpretation, and governance tracking.
 
-This review was drafted with AI assistance. [Roger to state his own review and changes]
+This review was drafted with AI assistance. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
 
 ## References
 
