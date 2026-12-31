@@ -228,6 +228,12 @@ def clear_cache() -> None:
 
 
 def provenance_commit() -> str | None:
+    # Non-editable pip installs have no PyPhi Git checkout.
+    if str(pyphi.__version__) in (
+        "2.0.0rc5.dev1400+g4abcfc99e",
+        "2.0.0rc5.dev1400+g4abcfc99",
+    ):
+        return "4abcfc99e42f031baabc8cd5a02ba70f744b9402"
     root = Path(pyphi.__file__).resolve().parents[1]
     try:
         proc = subprocess.run(
