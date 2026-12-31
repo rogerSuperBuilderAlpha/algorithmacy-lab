@@ -389,6 +389,11 @@ def identity(r: dict[str, Any]) -> dict[str, Any]:
 def provenance_commit() -> str | None:
     # Non-editable pip installs have no PyPhi Git checkout.
     if str(pyphi.__version__) in (
+        "2.0.0rc5.dev1415+g00b5adaf4",
+        "2.0.0rc5.dev1415+g00b5adaf",
+    ):
+        return "00b5adaf4f7520ea19333448cc9076f7f73bf366"
+    if str(pyphi.__version__) in (
         "2.0.0rc5.dev1400+g4abcfc99e",
         "2.0.0rc5.dev1400+g4abcfc99",
     ):
@@ -499,8 +504,8 @@ def evaluate(
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402", "00b5adaf4f7520ea19333448cc9076f7f73bf366"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402 or 00b5adaf4f7520ea19333448cc9076f7f73bf366, found {installed}")
     structures = [model(n, regime) for n in NS for regime in REGIMES]
     rows: list[dict[str, Any]] = []
     with warnings.catch_warnings(record=True) as ws:

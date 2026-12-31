@@ -388,7 +388,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_adversarial_byzantine_fault_tolerance",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else "404a74b810f2932712740ac0c82c6d6b4fb93b7a"),
+        "pyphi_commit": ("00b5adaf4f7520ea19333448cc9076f7f73bf366" if str(pyphi.__version__).partition("+")[2] in ("g00b5adaf4", "g00b5adaf") else ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else "404a74b810f2932712740ac0c82c6d6b4fb93b7a")),
         "formalism": "IIT_4_0_2026",
         "epsilon": EPS,
         "epsilon_fault": EPS_FAULT,

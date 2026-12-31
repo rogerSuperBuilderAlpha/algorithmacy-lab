@@ -1,10 +1,20 @@
 # Lab Migration Notes for PyPhi PR #186 and PR #187
 
+## Current pin: upstream main 00b5adaf4 (December 31, 2026)
+
+`requirements-pyphi2.txt` now pins `wmayner/pyphi` `main` at `00b5adaf4f7520ea19333448cc9076f7f73bf366` (`2.0.0rc5.dev1415+g00b5adaf4`), fifteen commits after `4abcfc99e`. `requirements.txt` remains on `feature/iit-4.0` at `b78d0e342d37175cbd55cf35a6d52ae035b4c50f`.
+
+These commits complete the tables of old and new names in PyPhi's migration guide. Accessing a removed name now gives an ordinary `AttributeError`, and setting an unknown configuration option raises `ConfigurationError`. The examples `pqr_substrate` and `pqr_system` were removed. Their replacements are `pyphi.examples.basic_substrate` and `pyphi.examples.basic_system`. No lab code uses the removed example names.
+
+PyPhi removed its MCP server (`pyphi.mcp`, the `pyphi-mcp` command, and the `mcp` extra) and now includes an agent skill in `pyphi/.agents/skills/pyphi`. The audit `pyphi2_pr187_interfaces_cache_upper_bound_audit` still runs the MCP check on older commits that provide the server. On the current pin, it records the skipped server check and computes the direct Python values. Its archived results are unchanged.
+
+The published controls were recomputed on `00b5adaf4`, and every printed figure matches `4abcfc99e`. The twelve studies that enforce a specific commit accept `404a74b81`, `4abcfc99e`, and `00b5adaf4`. New runs record the installed commit when saving provenance. The controls and CI accept both the nine-character and eight-character suffixes of the current commit.
+
 ## Merged into upstream main (December 31, 2026)
 
 On December 31, 2026, at 1:52 PM ET, Will Mayner merged [PyPhi #185](https://github.com/wmayner/pyphi/pull/185), [#186](https://github.com/wmayner/pyphi/pull/186), and [#187](https://github.com/wmayner/pyphi/pull/187) into upstream `main`, at `4abcfc99e42f031baabc8cd5a02ba70f744b9402` (`2.0.0rc5.dev1400+g4abcfc99e`).
 
-Roger Hunt's upstream changes [#190](https://github.com/wmayner/pyphi/pull/190), [#191](https://github.com/wmayner/pyphi/pull/191), [#192](https://github.com/wmayner/pyphi/pull/192), and [#193](https://github.com/wmayner/pyphi/pull/193) landed on `main` through #187. The same merge includes his input-validation fixes, prepared for #187 to replace [#189](https://github.com/wmayner/pyphi/pull/189), with the additional macro-level validation and further checks added by Will Mayner. The lab's `requirements-pyphi2.txt` now pins this commit for new studies. `requirements.txt` remains on `feature/iit-4.0` at `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` for archived reproduction.
+Roger Hunt's upstream changes [#190](https://github.com/wmayner/pyphi/pull/190), [#191](https://github.com/wmayner/pyphi/pull/191), [#192](https://github.com/wmayner/pyphi/pull/192), and [#193](https://github.com/wmayner/pyphi/pull/193) landed on `main` through #187. The same merge includes his input-validation fixes, prepared for #187 to replace [#189](https://github.com/wmayner/pyphi/pull/189), with the additional macro-level validation and further checks added by Will Mayner. The lab's `requirements-pyphi2.txt` pinned this commit for new studies after that merge. `requirements.txt` remains on `feature/iit-4.0` at `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` for archived reproduction.
 
 `pyphi.analyze(substrate, state)` takes a `Substrate` and the current state of every unit. Configuration is flat: use `pyphi.config.iit_version`, `pyphi.config.progress_bars`, and `pyphi.config.parallel`. The presets `pyphi.iit4_2023` and `pyphi.iit4_2026` still work with `pyphi.config.override`.
 

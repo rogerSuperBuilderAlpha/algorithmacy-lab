@@ -17,7 +17,7 @@ Written before the runs.
     python study.py               # writes results/summary.json, about 10 s
     python upper_bound_parity.py  # writes the parity rows, about 5 s
 
-The MCP part needs the optional pyphi[mcp] dependencies and is skipped without them.
+The MCP part needs the optional pyphi[mcp] dependencies and is skipped without them. Upstream main at 00b5adaf4 no longer includes the MCP server; PyPhi now ships an agent skill in pyphi/.agents/skills/pyphi. On that commit, this study records that the server check was skipped and computes direct_phi_s through the Python API under both formalisms. The campaign runner compares those values and the other audit results with the archived run, excluding only the fields that the removed server produced. The archived results/summary.json retains the original MCP results.
 
 ## Results
 

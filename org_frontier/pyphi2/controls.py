@@ -1,7 +1,7 @@
 """Recompute the lab's published PyPhi 2.0 controls.
 
 Reference build: ``wmayner/pyphi`` ``main`` at
-``4abcfc99e42f031baabc8cd5a02ba70f744b9402`` (version ``2.0.0rc5.dev1400+g4abcfc99e``).
+``00b5adaf4f7520ea19333448cc9076f7f73bf366`` (version ``2.0.0rc5.dev1415+g00b5adaf4``).
 The table below was first recorded at ``134a8f31`` (tag ``v2.0.0rc4``)
 and again at ``799c4e67`` (``2.0.0rc5.dev78``), at ``e2085e6e``
 (``2.0.0rc5.dev170``), at ``bfaef1f1`` (``2.0.0rc5.dev191``), at
@@ -11,8 +11,9 @@ and again at ``799c4e67`` (``2.0.0rc5.dev78``), at ``e2085e6e``
 (``2.0.0rc5.dev332``), at ``f796ecdd``
 (``2.0.0rc5.dev333``), at ``a52dde98``
 (``2.0.0rc5.dev334``), at ``0b1f8d5f``
-(``2.0.0rc5.dev335``), and at ``bffcf18e``
-(``2.0.0rc5.dev338``). On this re-run the printed figures
+(``2.0.0rc5.dev335``), at ``bffcf18e``
+(``2.0.0rc5.dev338``), and at ``4abcfc99``
+(``2.0.0rc5.dev1400``). On this re-run the printed figures
 were unchanged.
 
 Binary noise is an independent output bit-flip: if the gate would emit
@@ -32,15 +33,15 @@ from __future__ import annotations
 
 import sys
 
-PIN_COMMIT = "4abcfc99e42f031baabc8cd5a02ba70f744b9402"
-VERSION_PREFIX = "2.0.0rc5.dev1400"
-VERSION = "2.0.0rc5.dev1400+g4abcfc99e"
+PIN_COMMIT = "00b5adaf4f7520ea19333448cc9076f7f73bf366"
+VERSION_PREFIX = "2.0.0rc5.dev1415"
+VERSION = "2.0.0rc5.dev1415+g00b5adaf4"
 # A pip install directly from Git abbreviates the same commit to eight characters.
-ACCEPTED_VERSIONS = (VERSION, "2.0.0rc5.dev1400+g4abcfc99")
+ACCEPTED_VERSIONS = (VERSION, "2.0.0rc5.dev1415+g00b5adaf")
 
 REFERENCE = f"pyphi2 reference: {PIN_COMMIT} version {VERSION}"
 
-# Reconfirmed on 4abcfc99 under Python 3.13. Same figures as bffcf18e, 0b1f8d5f, a52dde98, f796ecdd, ce6ca31e, edbc1750, 07793e66, 929093f0, bfaef1f1, e2085e6e, 799c4e67, and 134a8f31.
+# Reconfirmed on 00b5adaf under Python 3.13. Same figures as 4abcfc99, bffcf18e, 0b1f8d5f, a52dde98, f796ecdd, ce6ca31e, edbc1750, 07793e66, 929093f0, bfaef1f1, e2085e6e, 799c4e67, and 134a8f31.
 EXPECTED = [
     REFERENCE,
     "iit4_2023 binary conjunctive (1,1,1) p=0.00 phi_s=2.000000 phi_c=2.000000 phi_e=2.000000 structure_phi=12.000000 distinctions=4 sum_phi_d=5.000000 relations=8 sum_phi_r=7.000000",

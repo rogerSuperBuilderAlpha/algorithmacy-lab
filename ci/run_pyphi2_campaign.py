@@ -300,6 +300,29 @@ def run_single_study(
             and isinstance(ref_payload["pr185"], dict)
         ):
             ref_payload = ref_payload["pr185"]
+        # The upstream server was removed before 00b5adaf4. Keep comparing the
+        # direct Python results and every other part of this archived audit.
+        if (
+            study_dir.name == "pyphi2_pr187_interfaces_cache_upper_bound_audit"
+            and isinstance(ref_payload, dict)
+            and isinstance(actual_payload, dict)
+        ):
+            old_mcp = ref_payload.get("mcp_parity")
+            new_mcp = actual_payload.get("mcp_parity")
+            if (
+                isinstance(old_mcp, dict)
+                and isinstance(new_mcp, dict)
+                and new_mcp.get("skipped") == "PyPhi no longer provides the MCP server"
+            ):
+                server_keys = {"n_tools", "mcp", "bad_state_is_error"}
+                ref_payload = {
+                    **ref_payload,
+                    "mcp_parity": {k: v for k, v in old_mcp.items() if k not in server_keys},
+                }
+                actual_payload = {
+                    **actual_payload,
+                    "mcp_parity": {k: v for k, v in new_mcp.items() if k != "skipped"},
+                }
         mismatches, md, samples = compare_json(ref_payload, actual_payload, tol=tol)
         parity_ok = mismatches == 0
         max_diff = None if math.isinf(md) else md

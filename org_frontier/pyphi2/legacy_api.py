@@ -11,7 +11,7 @@ system φ to 0 on ``phi`` and keeps the signed value on ``signed_phi``. The
 ``sia().phi`` here.
 
 ``install()`` does nothing when ``pyphi.Network`` is already present. On
-PyPhi 2.0 at ``4abcfc99``, ``Substrate`` takes ``unit_labels``. The shim
+PyPhi 2.0 at ``00b5adaf``, ``Substrate`` takes ``unit_labels``. The shim
 still accepts the legacy ``node_labels`` argument and passes it through as
 ``unit_labels``. The same commit renamed
 ``pyphi.convert.state_by_node2state_by_state`` to

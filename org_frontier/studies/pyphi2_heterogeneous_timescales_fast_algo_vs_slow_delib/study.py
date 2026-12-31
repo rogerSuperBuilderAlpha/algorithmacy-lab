@@ -323,6 +323,11 @@ def evaluate(sub: pyphi.Substrate, c: dict[str, Any], label: str, formalism: str
 def provenance_commit() -> str | None:
     # Non-editable pip installs have no PyPhi Git checkout.
     if str(pyphi.__version__) in (
+        "2.0.0rc5.dev1415+g00b5adaf4",
+        "2.0.0rc5.dev1415+g00b5adaf",
+    ):
+        return "00b5adaf4f7520ea19333448cc9076f7f73bf366"
+    if str(pyphi.__version__) in (
         "2.0.0rc5.dev1400+g4abcfc99e",
         "2.0.0rc5.dev1400+g4abcfc99",
     ):
@@ -365,8 +370,8 @@ def joint_check(c: dict[str, Any]) -> dict[str, Any]:
 
 def run() -> dict[str, Any]:
     installed = provenance_commit()
-    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402"):
-        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402, found {installed}")
+    if installed is not None and installed not in (PYPHI_COMMIT, "4abcfc99e42f031baabc8cd5a02ba70f744b9402", "00b5adaf4f7520ea19333448cc9076f7f73bf366"):
+        raise RuntimeError(f"Expected PyPhi commit {PYPHI_COMMIT} or 4abcfc99e42f031baabc8cd5a02ba70f744b9402 or 00b5adaf4f7520ea19333448cc9076f7f73bf366, found {installed}")
     t0 = time.perf_counter()
     rows: list[dict[str, Any]] = []
     structures = []
@@ -435,7 +440,7 @@ def run() -> dict[str, Any]:
     return {
         "study": STUDY,
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else PYPHI_COMMIT),
+        "pyphi_commit": ("00b5adaf4f7520ea19333448cc9076f7f73bf366" if str(pyphi.__version__).partition("+")[2] in ("g00b5adaf4", "g00b5adaf") else ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else PYPHI_COMMIT)),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "requested_formalisms": ["IIT_4_0_2026", "IIT_4_0_2023", "IIT_4_0_2022"],
