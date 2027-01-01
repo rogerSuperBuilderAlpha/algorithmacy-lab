@@ -171,7 +171,7 @@ Methodologically, re-analyzing Jaeger and Bosten's open dataset requires resolvi
 
 Jaeger and Bosten expand cross-cultural moral psychology beyond North American and European student pools and show that across six diverse samples, harm-wrongness ratings track perceived sentience closely while entity rankings align strongly across countries. The boundary of their framework lies where a standalone literate checklist meets an opaque, cooptive, irreducibly triadic platform. Once people encounter fluent algorithmic intermediaries embedded in commercial governance rather than a static text label beside a tree and a rock, moral inquiry can no longer stop at measuring attributed sentience; it must refactor literacy into categorical gist checking, intent specification, idempotent interpretation, and governance tracking over who retains the terms of the triad.
 
-This review was drafted with AI assistance. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
+I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own.
 
 ## References
 
