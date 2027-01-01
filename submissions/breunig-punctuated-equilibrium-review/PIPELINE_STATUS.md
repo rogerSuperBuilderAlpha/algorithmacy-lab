@@ -36,7 +36,7 @@
 
 The original intake tables above are retained unchanged. This record supersedes their pending states.
 
-Current state: Stage 6b line corrections confirmed; repository packaging in progress.
+Current state: Stage 6b line corrections confirmed; packaging complete, awaiting Roger's review.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), December 31, 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Current state: Stage 6b line corrections confirmed; repository packaging in prog
 | 6a | Research Writer | pipeline/04_MANUSCRIPT_REV1.md | f716fc2a | PASS: original revision def3bb6e; current file f716fc2a includes the three exact auditor swaps applied in place after Stage 6b; 7,084 words before References, 35:35 APA 7 references, 16 quotations | 8:54 PM ET |
 | 6b | Manuscript Auditor | pipeline/05b_RECHECK.md | 7fcd3143 | REVISE: 0 CRITICAL, 2 MAJOR, 0 MINOR on def3bb6e; all earlier findings resolved; three exact auditor swaps applied in place at L10, L134 and L145; f716fc2a confirmed by Academia Pipeline Coordinator per the auditor's line-confirmation instruction | 8:53 PM ET |
 | Final manuscript | Academia Pipeline Coordinator | pipeline/06_FINAL.md | f716fc2a | PASS: exact copy of corrected 04_MANUSCRIPT_REV1.md | 8:55 PM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | f716fc2a | PASS | 8:56 PM ET |
 
 | Artifact | State |
 | --- | --- |
@@ -58,9 +59,9 @@ Current state: Stage 6b line corrections confirmed; repository packaging in prog
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Branch | submissions/breunig-punctuated-equilibrium-review off contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Repository path | submissions/breunig-punctuated-equilibrium-review/ |
-| Commit | Initial packaging commit in progress |
-| Byte verification | Pending initial push |
-| Pull request number and state | Pending initial push |
+| Commit | Initial packaging commit: 52ad5ed11b6d3ec335a26a4f444fafe52c0389c2. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 11 of 11 files matched local git hash-object blob SHAs through list_pull_request_files on PR #1931; this status update is verified against the PR files after pushing |
+| Pull request number and state | #1931, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1931, into contrib, OPEN, unmerged |
 | Disclosure | Roger's review statement on L169, matching the Kernohan final disclosure |
 | Not pushed | source/, HANDOFF_*, packaging/, scratch/; source PDF and extracted text kept local under CC BY-NC-ND 4.0; dissertation/ untouched |
 | Merged | no |
@@ -72,5 +73,6 @@ Current state: Stage 6b line corrections confirmed; repository packaging in prog
 - December 31, 2026, 8:54 PM ET: Three exact auditor swaps applied in place; Academia Pipeline Coordinator confirmed f716fc2a per the auditor's line-confirmation instruction.
 - December 31, 2026, 8:55 PM ET: 06_FINAL.md copied from the corrected 04_MANUSCRIPT_REV1.md (f716fc2a).
 - December 31, 2026, 8:55 PM ET: Google Doc created and read back successfully.
+- December 31, 2026, 8:56 PM ET: Completing packaging. 11 files pushed and verified 11/11; PR #1931 opened into contrib, open and unmerged.
 
 Final pass, figures and publishing by Review Desk.
