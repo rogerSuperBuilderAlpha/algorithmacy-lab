@@ -37,7 +37,7 @@
 
 The original intake tables above are retained unchanged. This record supersedes their pending states.
 
-Current state: Stage 6b ACCEPT; repository packaging in progress.
+Current state: Stage 6b ACCEPT; packaging complete, awaiting Roger's review.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), December 31, 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 | 6a | Research Writer | pipeline/04_MANUSCRIPT_REV1.md | d85f4bdd | PASS: revision addressed all nine Stage 5 findings; 6,715 words before References, 30:30 APA 7 references, 15 quotations | 7:02 PM ET |
 | 6b | Manuscript Auditor | pipeline/05b_RECHECK.md | 6be658c5 | ACCEPT: 0 CRITICAL, 0 MAJOR, 0 MINOR; all nine findings resolved; no replacement text needed | 7:08 PM ET |
 | Final manuscript | Academia Pipeline Coordinator | pipeline/06_FINAL.md | d85f4bdd | PASS: exact copy of 04_MANUSCRIPT_REV1.md | 7:08 PM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | d85f4bdd | PASS | 7:10 PM ET |
 
 | Artifact | State |
 | --- | --- |
@@ -59,9 +60,9 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Branch | submissions/kernohan-surething-review off contrib at 1e41b0c3669844f88dad537db72a54a21f74d71d |
 | Repository path | submissions/kernohan-surething-review/ |
-| Commit | Initial packaging commit in progress |
-| Byte verification | Pending initial push |
-| Pull request number and state | Pending initial push |
+| Commit | Initial packaging commit: a8ee87e2e0b62771de322109d2823b50de6801bd. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 11 of 11 files matched local git hash-object blob SHAs through list_pull_request_files on PR #1928; this status update is verified against the PR files after pushing |
+| Pull request number and state | #1928, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1928, into contrib, OPEN, unmerged |
 | Disclosure | Roger's review statement on L168, matching the Macomber final disclosure |
 | Not pushed | source/, HANDOFF_*, packaging/, scratch/; source PDF and extracted texts kept local under CC BY 4.0 per standing pipeline rules; dissertation/ untouched |
 | Merged | no |
@@ -72,5 +73,6 @@ Current state: Stage 6b ACCEPT; repository packaging in progress.
 - December 31, 2026, 7:08 PM ET: Stage 6b returned ACCEPT (0 CRITICAL, 0 MAJOR, 0 MINOR).
 - December 31, 2026, 7:08 PM ET: 06_FINAL.md copied from 04_MANUSCRIPT_REV1.md (d85f4bdd).
 - December 31, 2026, 7:09 PM ET: Google Doc created and read back successfully.
+- December 31, 2026, 7:10 PM ET: Completing packaging. 11 files pushed and verified 11/11; PR #1928 opened into contrib, open and unmerged.
 
 Final pass, figures and publishing by Review Desk.
