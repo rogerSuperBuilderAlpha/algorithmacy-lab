@@ -9,8 +9,8 @@ I have left the term, dates, meeting times, room and office hours blank so that 
 
 | Item | Details |
 |------------|------------------------------------------------|
-| Course code | [Course code to be added] |
-| Credit hours | [Credit hours to be added] |
+| Course code | CSC-0101 |
+| Credit hours | 3.0 |
 | Term | [Term to be added]. The term runs for 15 weeks. |
 | Dates | [Dates to be added] |
 | Meeting days and times | [Days and times to be added]. We meet twice a week, for 30 classes in all. |
@@ -19,9 +19,13 @@ I have left the term, dates, meeting times, room and office hours blank so that 
 | Email | [Email to be added] |
 | Office hours | [Office hours to be added] |
 | Prerequisites | [Prerequisites to be added] |
-| Course website | myCourses, Hult's learning platform: [link to be added] |
+| Course website | myCourses (Canvas), Hult's learning platform: [link to be added] |
 
 # What this course is
+
+## Course description from the Program Catalog
+
+> A core computer science course focused on how to design efficient solutions and reason about performance at scale. Students learn foundational data structures (arrays, linked lists, stacks, queues, hash tables, trees, heaps, graphs) and the algorithms that operate on them (searching, sorting, recursion, traversal, greedy strategies, and dynamic programming). The course emphasizes computational thinking and tradeoffs: choosing the right structure for the right problem, understanding time and space complexity, and evaluating algorithmic efficiency using Big-O notation. Students build implementations, analyze real-world examples, and learn how these concepts directly power modern software systems and AI-enabled applications. Languages used: Java, Python
 
 In this course you learn the critical algorithms and data structures of computer science, and every class works on them in two ways. In the first half of each class you solve two problems from LeetCode, a public website of programming problems, at the chalkboard: first an easier problem and then a harder one. You write each solution in Python, in chalk, without a computer or a phone, and you state how its running time grows with the size of its input, how much extra memory it needs, and roughly how many bytes of memory it uses in total. The problems start at LeetCode's Easy level. The first Medium problem arrives in week 4, and the first Hard problem in week 12.
 
@@ -34,6 +38,16 @@ A word that this course uses constantly is *pattern*. A pattern is a family of p
 By the end of the term you should be able to read a new problem, recognize its pattern, choose a data structure that fits, plan your solution before you write code, measure what your solution costs in time and in memory, and build the structure in working code. The board work uses Python only and is done by hand: you write Python in chalk and then copy it onto a paper answer sheet. The project work in the second half uses Java and Python with AI coding tools.
 
 # What you will be able to do
+
+## Learning outcomes from the Program Catalog
+
+- CLO 1: Algorithmic Problem Solving. Design algorithms that solve computational problems using structured logic.
+- CLO 2: Data Structure Selection. Choose appropriate data structures based on problem requirements and system constraints.
+- CLO 3: Complexity Analysis. Analyze algorithm performance using time and space complexity and Big-O notation.
+- CLO 4: Implementation of Core Algorithms. Implement common algorithms and data structures in code.
+- CLO 5: Scalable System Reasoning. Evaluate algorithmic solutions in terms of scalability and efficiency in real-world software systems.
+
+## Course objectives
 
 By the end of the course, you will be able to do the following ten things.
 
@@ -162,15 +176,22 @@ I give out the problems in class. Each take-home tells you only the pattern, and
 
 ## The rule
 
-Every class counts toward your grade. If you are present and go to the board, you score 100 for that class, which is an A. If you miss a class, you score 0 for it. Your course grade is the average of your 30 class scores, converted to a letter grade on Hult's undergraduate scale.
+Every class counts toward your grade. If you are present and go to the board, you score 100 for that class, which is an A. If you miss a class, you score 0 for it. Your course grade combines in-class effort (14%), A1: Weekly LinkedIn Posts (40%), A2: Midterm & Final Exams (40%, with 20% for the midterm and 20% for the final), and three Applied Exploration Assignments (2% each, 6% in total), converted to a letter grade on Hult's undergraduate scale. Your in-class effort score is the average of your 30 class scores.
 
-## Extra credit makes up for missed classes
+| Component | Share of final grade |
+|---|---|
+| Participation: in-class effort | 14% |
+| A1: Weekly LinkedIn Posts | 40% |
+| A2: Midterm & Final Exams | 40% (20% midterm, 20% final) |
+| Applied Exploration 1: paper that makes me love computers more | 2% |
+| Applied Exploration 2: serve a local open-weight model with Hermes Agent | 2% |
+| Applied Exploration 3: get merged into an open-source project | 2% |
 
-A correct answer earns extra credit, and extra credit makes up for missed classes. Each correct board problem earns 50 points. An answer counts as correct when the solution works, its time and space analysis is right, and its memory estimate falls within about 30 percent of the key's figure. Every 100 points of extra credit turn one missed class from 0 into 100, so two correct answers make up one missed class. Extra credit only makes up for missed classes; it cannot raise your grade above 100. [Extra credit for extension problems to be set.]
+Both exams are in class, on paper, with no multiple-choice questions. All graded work in this course is individual.
 
-For example, a student who misses two classes and answers four board problems correctly during the term has 200 points of extra credit. Those points turn both zeros into 100s, and the student's course grade is 100.
+## Correct answers and extra credit
 
-Extra credit makes up for an absence only in your grade for this course. Hult still counts the absence under its own attendance rules, which the section on Hult policies explains.
+An answer counts as correct when the solution works, its time and space analysis is right, and its memory estimate falls within about 30 percent of the key's figure. Hult does not permit extra credit points or assignments, so correct answers do not make up for missed classes. Hult counts every absence under its own attendance rules, which the section on Hult policies explains.
 
 # Using AI
 
@@ -180,7 +201,7 @@ Use AI to prepare for class. Ask it to explain the pattern, to walk you through 
 
 Treat whatever an AI tool gives you as a draft. AI tools often produce code that runs but gives wrong answers, or that is slower than the tool claims, so check every claim about complexity yourself, by hand. If I ask which tools you used and how you used them, be ready to show me.
 
-The one requirement is that you can explain and defend your work in class, at the board and in the projects. If I ask why an answer is correct, how it works, or what you would change under different conditions, you need to answer on the spot. An answer you cannot explain does not count as a correct answer for extra credit.
+The one requirement is that you can explain and defend your work in class, at the board and in the projects. If I ask why an answer is correct, how it works, or what you would change under different conditions, you need to answer on the spot. An answer you cannot explain does not count as a correct answer.
 
 # Research and coauthorship track
 
@@ -221,6 +242,14 @@ The textbook does not cover every pattern in this course. It has no sections on 
 # Hult policies
 
 Hult's official documents govern the policies below, and where this syllabus and an official Hult policy differ, the Hult policy applies. The references below are to the 2026–27 editions of Hult's *Academic Regulations* and *Undergraduate Student Handbook*. Hult publishes new editions each year, so check the section numbers against the current edition.
+
+## Deadlines, extensions and feedback
+
+Every assignment has a due date and closes two days after it (Available Until). Work submitted more than two days after the due date receives 0 unless the Academic Team has approved Mitigating Circumstances. I can extend a deadline or excuse missed work only when the Academic Team has approved Mitigating Circumstances. I grade submitted assignments no later than two weeks after the original deadline and give written feedback using the assignment's rubric.
+
+## Second grading
+
+Under Hult's Sample Grade Review policy, a second grader reviews a sample of graded work, including in-class effort, so I photograph each board before it is erased and keep your answer sheets. A1 and A2 each receive this review. I post A1 grades only after the second grader approves them.
 
 ## Academic integrity
 
