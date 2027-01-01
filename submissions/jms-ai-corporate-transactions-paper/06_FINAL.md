@@ -282,7 +282,7 @@ Artificial intelligence reshapes corporate transactions by inserting an opaque, 
 
 2. Population-level interorganizational imitation and board-interlock diffusion across acquisition waves sit outside Propositions 1 through 7 so the framework stays focused on governance inside deal platforms. Shared commercial VDR taxonomies and standardized AI screening templates provide a natural bridge for future empirical studies linking capability rebuilding (Proposition 5) and recursive market feedback (Proposition 7) to cross-firm convergence.
 
-3. [AI-use disclosure placeholder for author sign-off] Note for cover letter and pre-submission check: reconcile journal and publisher AI-disclosure formatting guidelines (including whether version dates are required) and insert the finalized anonymized disclosure statement prior to submission.
+3. I chose the work under review, set the argument and the algorithmacy framework it applies, and directed the research and drafting. I read the final text, checked it against the sources I rely on, and approved the corrections raised in the audit before publishing. The views, and any remaining errors, are my own. Note for cover letter and pre-submission check: reconcile journal and publisher AI-disclosure formatting guidelines (including whether version dates are required) and insert the finalized anonymized disclosure statement prior to submission.
 ## REFERENCES
 
 Akerlof, G. A. (1970). 'The Market for "Lemons": Quality Uncertainty and the Market Mechanism'. The Quarterly Journal of Economics, 84, 488-500.
