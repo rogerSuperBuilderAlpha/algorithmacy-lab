@@ -1,0 +1,46 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 0.063,
+  "all_ok": true,
+  "checks": [
+    {
+      "check": "relations_0_1_multi_analytical_vs_concrete",
+      "ok": true,
+      "detail": {
+        "n_0": 0,
+        "n_1": 1,
+        "n_dists": 3,
+        "n_an": 3,
+        "n_co": 3,
+        "phi_diff": 0.0
+      }
+    },
+    {
+      "check": "system_1unit_background_empty",
+      "ok": true,
+      "detail": {
+        "phi_1u_selfloop": 0.152003,
+        "phi_1u_const": 0.0,
+        "phi_bg_1u": 0.234465,
+        "phi_empty_subset": 0.0
+      }
+    },
+    {
+      "check": "models_eq_hash_repr_pickle",
+      "ok": true,
+      "detail": {
+        "sia_eq": true,
+        "hash_eq": true,
+        "pickle_eq": true
+      }
+    },
+    {
+      "check": "visualize_non_plotly_helpers",
+      "ok": true,
+      "detail": {
+        "theme_type": "Theme",
+        "proj_type": "CESProjection"
+      }
+    }
+  ]
+}

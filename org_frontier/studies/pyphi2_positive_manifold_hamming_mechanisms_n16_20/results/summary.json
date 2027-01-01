@@ -1,0 +1,603 @@
+{
+  "study": "pyphi2_positive_manifold_hamming_mechanisms_n16_20",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 91.79,
+  "hamming_profiles": [
+    {
+      "n": 16,
+      "mode": "blackmail_weak",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.00018462914626042295,
+          "max_phi": 0.00018462914626042295,
+          "mean_score": 6.5938980807293906e-06
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 8,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "mode": "inspiration",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.001055952917346015,
+          "max_phi": 0.001055952917346015,
+          "mean_score": 3.771260419092911e-05
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 8,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "mode": "reason",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.0014820030736191132,
+          "max_phi": 0.0014820030736191132,
+          "mean_score": 3.087506403373152e-05
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 8,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "mode": "federated_resilient",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.0016052888970130763,
+          "max_phi": 0.0016052888970130763,
+          "mean_score": 3.344351868777242e-05
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 8,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "mode": "blackmail_weak",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 5.136190795483445e-05,
+          "max_phi": 5.136190795483445e-05,
+          "mean_score": 1.426719665412068e-06
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 10,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "mode": "inspiration",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.0005048422631049215,
+          "max_phi": 0.0005048422631049215,
+          "mean_score": 6.010026941725255e-06
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 10,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "mode": "reason",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.000355624834039044,
+          "max_phi": 0.000355624834039044,
+          "mean_score": 4.2336289766552855e-06
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 10,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "mode": "federated_resilient",
+      "profile": [
+        {
+          "d": 0,
+          "n_samples": 1,
+          "n_positive": 1,
+          "frac_positive": 1.0,
+          "mean_phi": 0.0003923661663580517,
+          "max_phi": 0.0003923661663580517,
+          "mean_score": 4.671025789976805e-06
+        },
+        {
+          "d": 1,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 2,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 3,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 4,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        },
+        {
+          "d": 10,
+          "n_samples": 8,
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0,
+          "mean_score": 0.0
+        }
+      ]
+    }
+  ],
+  "mechanism_comparison": [
+    {
+      "n": 16,
+      "mechanism": "logistic_ising",
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        }
+      }
+    },
+    {
+      "n": 16,
+      "mechanism": "threshold_majority",
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        }
+      }
+    },
+    {
+      "n": 16,
+      "mechanism": "noisy_xor",
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 32,
+          "frac_positive": 1.0,
+          "mean_phi": 0.11044567390970288,
+          "max_phi": 0.12102597403604724
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 32,
+          "frac_positive": 1.0,
+          "mean_phi": 0.11044567390970288,
+          "max_phi": 0.12102597403604724
+        }
+      }
+    },
+    {
+      "n": 20,
+      "mechanism": "logistic_ising",
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        }
+      }
+    },
+    {
+      "n": 20,
+      "mechanism": "threshold_majority",
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "mean_phi": 0.0,
+          "max_phi": 0.0
+        }
+      }
+    },
+    {
+      "n": 20,
+      "mechanism": "noisy_xor",
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 32,
+          "frac_positive": 1.0,
+          "mean_phi": 0.057231598634394726,
+          "max_phi": 0.06527466434741394
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 32,
+          "frac_positive": 1.0,
+          "mean_phi": 0.057231598634394726,
+          "max_phi": 0.06527466434741394
+        }
+      }
+    }
+  ]
+}

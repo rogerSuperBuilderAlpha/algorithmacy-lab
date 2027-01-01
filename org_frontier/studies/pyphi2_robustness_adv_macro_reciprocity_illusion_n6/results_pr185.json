@@ -1,0 +1,119 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.133,
+  "peak_mem_mb": 11.749,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.08089547283331501
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.08089547283331501
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.08089547283331501
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.08089547283331501
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.08089547283331501
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "micro_phi": 0.0,
+      "tier_macro_phi": 0.0,
+      "cross_tier_macro_phi": 0.08089547283331501
+    }
+  ]
+}

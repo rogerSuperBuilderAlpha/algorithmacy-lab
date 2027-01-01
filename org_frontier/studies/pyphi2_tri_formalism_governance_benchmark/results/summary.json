@@ -1,0 +1,1698 @@
+{
+  "study": "pyphi2_tri_formalism_governance_benchmark",
+  "architectures": [
+    "pure_threat",
+    "pure_blackmail",
+    "pure_inspiration",
+    "pure_reason",
+    "majority_consensus",
+    "mobius_heterarchy"
+  ],
+  "sizes": [
+    4
+  ],
+  "formalisms": [
+    "IIT_3_0",
+    "IIT_4_0_2023",
+    "IIT_4_0_2026"
+  ],
+  "n_cases": 12,
+  "pooled_spearman_rho": {
+    "sys_phi": {
+      "IIT_3_0_vs_IIT_4_0_2023": 0.601718,
+      "IIT_3_0_vs_IIT_4_0_2026": 0.52999,
+      "IIT_4_0_2023_vs_IIT_4_0_2026": 0.947598
+    },
+    "mc_phi": {
+      "IIT_3_0_vs_IIT_4_0_2023": 0.024735,
+      "IIT_3_0_vs_IIT_4_0_2026": 0.385159,
+      "IIT_4_0_2023_vs_IIT_4_0_2026": 0.632509
+    },
+    "an_big_phi": {
+      "IIT_3_0_vs_IIT_4_0_2023": null,
+      "IIT_3_0_vs_IIT_4_0_2026": null,
+      "IIT_4_0_2023_vs_IIT_4_0_2026": 1.0
+    }
+  },
+  "slice_comparisons": {
+    "n4_d0_unanimous": {
+      "rankings": {
+        "sys_phi": {
+          "IIT_3_0": [
+            "majority_consensus",
+            "mobius_heterarchy",
+            "pure_inspiration",
+            "pure_reason",
+            "pure_blackmail",
+            "pure_threat"
+          ],
+          "IIT_4_0_2023": [
+            "mobius_heterarchy",
+            "pure_reason",
+            "pure_inspiration",
+            "majority_consensus",
+            "pure_blackmail",
+            "pure_threat"
+          ],
+          "IIT_4_0_2026": [
+            "pure_reason",
+            "mobius_heterarchy",
+            "pure_inspiration",
+            "majority_consensus",
+            "pure_blackmail",
+            "pure_threat"
+          ]
+        },
+        "mc_phi": {
+          "IIT_3_0": [
+            "majority_consensus",
+            "mobius_heterarchy",
+            "pure_inspiration",
+            "pure_reason",
+            "pure_blackmail",
+            "pure_threat"
+          ],
+          "IIT_4_0_2023": [
+            "mobius_heterarchy",
+            "pure_reason",
+            "pure_threat",
+            "pure_blackmail",
+            "pure_inspiration",
+            "majority_consensus"
+          ],
+          "IIT_4_0_2026": [
+            "pure_reason",
+            "mobius_heterarchy",
+            "pure_inspiration",
+            "pure_blackmail",
+            "pure_threat",
+            "majority_consensus"
+          ]
+        },
+        "an_big_phi": {
+          "IIT_3_0": [
+            "majority_consensus",
+            "mobius_heterarchy",
+            "pure_blackmail",
+            "pure_inspiration",
+            "pure_reason",
+            "pure_threat"
+          ],
+          "IIT_4_0_2023": [
+            "pure_inspiration",
+            "majority_consensus",
+            "mobius_heterarchy",
+            "pure_reason",
+            "pure_threat",
+            "pure_blackmail"
+          ],
+          "IIT_4_0_2026": [
+            "pure_inspiration",
+            "majority_consensus",
+            "mobius_heterarchy",
+            "pure_reason",
+            "pure_threat",
+            "pure_blackmail"
+          ]
+        }
+      },
+      "spearman_rho": {
+        "sys_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": 0.338823,
+          "IIT_3_0_vs_IIT_4_0_2026": 0.215614,
+          "IIT_4_0_2023_vs_IIT_4_0_2026": 0.935484
+        },
+        "mc_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": -0.257143,
+          "IIT_3_0_vs_IIT_4_0_2026": -0.028571,
+          "IIT_4_0_2023_vs_IIT_4_0_2026": 0.714286
+        },
+        "an_big_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": null,
+          "IIT_3_0_vs_IIT_4_0_2026": null,
+          "IIT_4_0_2023_vs_IIT_4_0_2026": 1.0
+        }
+      },
+      "inversions": {
+        "sys_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": [
+            {
+              "pair": [
+                "pure_inspiration",
+                "pure_reason"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                1.703087
+              ],
+              "IIT_4_0_2023": [
+                0.23609,
+                0.799228
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                2.00688
+              ],
+              "IIT_4_0_2023": [
+                0.23609,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                2.00688
+              ],
+              "IIT_4_0_2023": [
+                0.799228,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "majority_consensus",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                2.00688,
+                1.972473
+              ],
+              "IIT_4_0_2023": [
+                0.0,
+                1.550215
+              ]
+            }
+          ],
+          "IIT_3_0_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_inspiration",
+                "pure_reason"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                1.703087
+              ],
+              "IIT_4_0_2026": [
+                0.23609,
+                0.799228
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                2.00688
+              ],
+              "IIT_4_0_2026": [
+                0.23609,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                2.00688
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                1.972473
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                0.737698
+              ]
+            },
+            {
+              "pair": [
+                "majority_consensus",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                2.00688,
+                1.972473
+              ],
+              "IIT_4_0_2026": [
+                0.0,
+                0.737698
+              ]
+            }
+          ],
+          "IIT_4_0_2023_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_4_0_2023": [
+                0.799228,
+                1.550215
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                0.737698
+              ]
+            }
+          ]
+        },
+        "mc_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": [
+            {
+              "pair": [
+                "pure_threat",
+                "pure_blackmail"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                0.18859
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.479928
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "pure_inspiration"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                1.949532
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.23609
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                2.00688
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "pure_inspiration"
+              ],
+              "IIT_3_0": [
+                0.18859,
+                1.949532
+              ],
+              "IIT_4_0_2023": [
+                0.479928,
+                0.23609
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.18859,
+                2.00688
+              ],
+              "IIT_4_0_2023": [
+                0.479928,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "pure_reason"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                1.703087
+              ],
+              "IIT_4_0_2023": [
+                0.23609,
+                0.799228
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                2.00688
+              ],
+              "IIT_4_0_2023": [
+                0.23609,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                2.00688
+              ],
+              "IIT_4_0_2023": [
+                0.799228,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "majority_consensus",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                2.00688,
+                1.972473
+              ],
+              "IIT_4_0_2023": [
+                0.0,
+                1.550215
+              ]
+            }
+          ],
+          "IIT_3_0_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_threat",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                2.00688
+              ],
+              "IIT_4_0_2026": [
+                0.170333,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.18859,
+                2.00688
+              ],
+              "IIT_4_0_2026": [
+                0.206723,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "pure_reason"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                1.703087
+              ],
+              "IIT_4_0_2026": [
+                0.23609,
+                0.799228
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.949532,
+                2.00688
+              ],
+              "IIT_4_0_2026": [
+                0.23609,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                2.00688
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                0.0
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                1.972473
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                0.737698
+              ]
+            },
+            {
+              "pair": [
+                "majority_consensus",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                2.00688,
+                1.972473
+              ],
+              "IIT_4_0_2026": [
+                0.0,
+                0.737698
+              ]
+            }
+          ],
+          "IIT_4_0_2023_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_threat",
+                "pure_blackmail"
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.479928
+              ],
+              "IIT_4_0_2026": [
+                0.170333,
+                0.206723
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "pure_inspiration"
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.23609
+              ],
+              "IIT_4_0_2026": [
+                0.170333,
+                0.23609
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "pure_inspiration"
+              ],
+              "IIT_4_0_2023": [
+                0.479928,
+                0.23609
+              ],
+              "IIT_4_0_2026": [
+                0.206723,
+                0.23609
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_4_0_2023": [
+                0.799228,
+                1.550215
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                0.737698
+              ]
+            }
+          ]
+        },
+        "an_big_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": [],
+          "IIT_3_0_vs_IIT_4_0_2026": [],
+          "IIT_4_0_2023_vs_IIT_4_0_2026": []
+        }
+      }
+    },
+    "n4_d1_worker_dissent": {
+      "rankings": {
+        "sys_phi": {
+          "IIT_3_0": [
+            "pure_reason",
+            "mobius_heterarchy",
+            "pure_inspiration",
+            "majority_consensus",
+            "pure_blackmail",
+            "pure_threat"
+          ],
+          "IIT_4_0_2023": [
+            "mobius_heterarchy",
+            "pure_reason",
+            "majority_consensus",
+            "pure_blackmail",
+            "pure_inspiration",
+            "pure_threat"
+          ],
+          "IIT_4_0_2026": [
+            "mobius_heterarchy",
+            "pure_reason",
+            "majority_consensus",
+            "pure_blackmail",
+            "pure_inspiration",
+            "pure_threat"
+          ]
+        },
+        "mc_phi": {
+          "IIT_3_0": [
+            "pure_reason",
+            "mobius_heterarchy",
+            "pure_inspiration",
+            "majority_consensus",
+            "pure_blackmail",
+            "pure_threat"
+          ],
+          "IIT_4_0_2023": [
+            "mobius_heterarchy",
+            "pure_reason",
+            "pure_threat",
+            "pure_blackmail",
+            "majority_consensus",
+            "pure_inspiration"
+          ],
+          "IIT_4_0_2026": [
+            "mobius_heterarchy",
+            "pure_reason",
+            "pure_inspiration",
+            "pure_blackmail",
+            "majority_consensus",
+            "pure_threat"
+          ]
+        },
+        "an_big_phi": {
+          "IIT_3_0": [
+            "majority_consensus",
+            "mobius_heterarchy",
+            "pure_blackmail",
+            "pure_inspiration",
+            "pure_reason",
+            "pure_threat"
+          ],
+          "IIT_4_0_2023": [
+            "majority_consensus",
+            "pure_inspiration",
+            "pure_reason",
+            "mobius_heterarchy",
+            "pure_threat",
+            "pure_blackmail"
+          ],
+          "IIT_4_0_2026": [
+            "majority_consensus",
+            "pure_inspiration",
+            "pure_reason",
+            "mobius_heterarchy",
+            "pure_threat",
+            "pure_blackmail"
+          ]
+        }
+      },
+      "spearman_rho": {
+        "sys_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": 0.788893,
+          "IIT_3_0_vs_IIT_4_0_2026": 0.788893,
+          "IIT_4_0_2023_vs_IIT_4_0_2026": 1.0
+        },
+        "mc_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": 0.371429,
+          "IIT_3_0_vs_IIT_4_0_2026": 0.885714,
+          "IIT_4_0_2023_vs_IIT_4_0_2026": 0.485714
+        },
+        "an_big_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": null,
+          "IIT_3_0_vs_IIT_4_0_2026": null,
+          "IIT_4_0_2023_vs_IIT_4_0_2026": 1.0
+        }
+      },
+      "inversions": {
+        "sys_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": [
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                1.678325
+              ],
+              "IIT_4_0_2023": [
+                0.799228,
+                1.335966
+              ]
+            }
+          ],
+          "IIT_3_0_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                1.678325
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                1.109354
+              ]
+            }
+          ],
+          "IIT_4_0_2023_vs_IIT_4_0_2026": []
+        },
+        "mc_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": [
+            {
+              "pair": [
+                "pure_threat",
+                "pure_blackmail"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                0.18859
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.479928
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "pure_inspiration"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                0.869871
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.206848
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.185848,
+                0.691901
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.226277
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "pure_inspiration"
+              ],
+              "IIT_3_0": [
+                0.18859,
+                0.869871
+              ],
+              "IIT_4_0_2023": [
+                0.479928,
+                0.206848
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.18859,
+                0.691901
+              ],
+              "IIT_4_0_2023": [
+                0.479928,
+                0.226277
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.869871,
+                0.691901
+              ],
+              "IIT_4_0_2023": [
+                0.206848,
+                0.226277
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                1.678325
+              ],
+              "IIT_4_0_2023": [
+                0.799228,
+                1.335966
+              ]
+            }
+          ],
+          "IIT_3_0_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_blackmail",
+                "majority_consensus"
+              ],
+              "IIT_3_0": [
+                0.18859,
+                0.691901
+              ],
+              "IIT_4_0_2026": [
+                0.206723,
+                0.184425
+              ]
+            },
+            {
+              "pair": [
+                "pure_reason",
+                "mobius_heterarchy"
+              ],
+              "IIT_3_0": [
+                1.703087,
+                1.678325
+              ],
+              "IIT_4_0_2026": [
+                0.799228,
+                1.109354
+              ]
+            }
+          ],
+          "IIT_4_0_2023_vs_IIT_4_0_2026": [
+            {
+              "pair": [
+                "pure_threat",
+                "pure_blackmail"
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.479928
+              ],
+              "IIT_4_0_2026": [
+                0.170333,
+                0.206723
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "pure_inspiration"
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.206848
+              ],
+              "IIT_4_0_2026": [
+                0.170333,
+                0.206848
+              ]
+            },
+            {
+              "pair": [
+                "pure_threat",
+                "majority_consensus"
+              ],
+              "IIT_4_0_2023": [
+                0.492974,
+                0.226277
+              ],
+              "IIT_4_0_2026": [
+                0.170333,
+                0.184425
+              ]
+            },
+            {
+              "pair": [
+                "pure_blackmail",
+                "pure_inspiration"
+              ],
+              "IIT_4_0_2023": [
+                0.479928,
+                0.206848
+              ],
+              "IIT_4_0_2026": [
+                0.206723,
+                0.206848
+              ]
+            },
+            {
+              "pair": [
+                "pure_inspiration",
+                "majority_consensus"
+              ],
+              "IIT_4_0_2023": [
+                0.206848,
+                0.226277
+              ],
+              "IIT_4_0_2026": [
+                0.206848,
+                0.184425
+              ]
+            }
+          ]
+        },
+        "an_big_phi": {
+          "IIT_3_0_vs_IIT_4_0_2023": [],
+          "IIT_3_0_vs_IIT_4_0_2026": [],
+          "IIT_4_0_2023_vs_IIT_4_0_2026": []
+        }
+      }
+    }
+  },
+  "n_qualitative_divergences": 3,
+  "qualitative_divergences": [
+    {
+      "n": 4,
+      "architecture": "pure_inspiration",
+      "state_label": "d1_worker_dissent",
+      "sys_phi": {
+        "IIT_3_0": 0.869871,
+        "IIT_4_0_2023": 0.0,
+        "IIT_4_0_2026": 0.0
+      },
+      "mc_units": {
+        "IIT_3_0": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "IIT_4_0_2023": [
+          3
+        ],
+        "IIT_4_0_2026": [
+          3
+        ]
+      },
+      "mc_whole_system": {
+        "IIT_3_0": true,
+        "IIT_4_0_2023": false,
+        "IIT_4_0_2026": false
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "majority_consensus",
+      "state_label": "d0_unanimous",
+      "sys_phi": {
+        "IIT_3_0": 2.00688,
+        "IIT_4_0_2023": 0.0,
+        "IIT_4_0_2026": 0.0
+      },
+      "mc_units": {
+        "IIT_3_0": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "IIT_4_0_2023": [],
+        "IIT_4_0_2026": []
+      },
+      "mc_whole_system": {
+        "IIT_3_0": true,
+        "IIT_4_0_2023": false,
+        "IIT_4_0_2026": false
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "majority_consensus",
+      "state_label": "d1_worker_dissent",
+      "sys_phi": {
+        "IIT_3_0": 0.5303,
+        "IIT_4_0_2023": 0.0,
+        "IIT_4_0_2026": 0.0
+      },
+      "mc_units": {
+        "IIT_3_0": [
+          0,
+          1,
+          2
+        ],
+        "IIT_4_0_2023": [
+          2
+        ],
+        "IIT_4_0_2026": [
+          2
+        ]
+      },
+      "mc_whole_system": {
+        "IIT_3_0": false,
+        "IIT_4_0_2023": false,
+        "IIT_4_0_2026": false
+      }
+    }
+  ],
+  "cases": [
+    {
+      "n": 4,
+      "architecture": "pure_threat",
+      "state_label": "d0_unanimous",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.185848,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 0.0,
+          "n_distinctions": 10,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.492974,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 14.124834,
+          "n_distinctions": 10,
+          "n_relations": 441
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.170333,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 14.124834,
+          "n_distinctions": 10,
+          "n_relations": 441
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_threat",
+      "state_label": "d1_worker_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.185848,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 0.0,
+          "n_distinctions": 10,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.492974,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 1.599085,
+          "n_distinctions": 4,
+          "n_relations": 13
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.170333,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 1.599085,
+          "n_distinctions": 4,
+          "n_relations": 13
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_blackmail",
+      "state_label": "d0_unanimous",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.18859,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 0.0,
+          "n_distinctions": 5,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.479928,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 4.391837,
+          "n_distinctions": 5,
+          "n_relations": 21
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.206723,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 4.391837,
+          "n_distinctions": 5,
+          "n_relations": 21
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_blackmail",
+      "state_label": "d1_worker_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.18859,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 0.0,
+          "n_distinctions": 5,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.479928,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 1.122284,
+          "n_distinctions": 2,
+          "n_relations": 2
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [
+            0,
+            1
+          ],
+          "mc_phi": 0.206723,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 1.122284,
+          "n_distinctions": 2,
+          "n_relations": 2
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_inspiration",
+      "state_label": "d0_unanimous",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 1.949532,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.949532,
+          "mc_whole_system": true,
+          "an_phi": 1.949532,
+          "an_big_phi": 0.0,
+          "n_distinctions": 15,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.23609,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.23609,
+          "mc_whole_system": true,
+          "an_phi": 0.23609,
+          "an_big_phi": 854.217427,
+          "n_distinctions": 15,
+          "n_relations": 6879
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.23609,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.23609,
+          "mc_whole_system": true,
+          "an_phi": 0.23609,
+          "an_big_phi": 854.217427,
+          "n_distinctions": 15,
+          "n_relations": 6879
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_inspiration",
+      "state_label": "d1_worker_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 0.869871,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.869871,
+          "mc_whole_system": true,
+          "an_phi": 0.869871,
+          "an_big_phi": 0.0,
+          "n_distinctions": 12,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [
+            3
+          ],
+          "mc_phi": 0.206848,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 22.566478,
+          "n_distinctions": 7,
+          "n_relations": 127
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [
+            3
+          ],
+          "mc_phi": 0.206848,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 22.566478,
+          "n_distinctions": 7,
+          "n_relations": 127
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_reason",
+      "state_label": "d0_unanimous",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 1.703087,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.703087,
+          "mc_whole_system": true,
+          "an_phi": 1.703087,
+          "an_big_phi": 0.0,
+          "n_distinctions": 5,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.799228,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.799228,
+          "mc_whole_system": true,
+          "an_phi": 0.799228,
+          "an_big_phi": 16.971838,
+          "n_distinctions": 5,
+          "n_relations": 31
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.799228,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.799228,
+          "mc_whole_system": true,
+          "an_phi": 0.799228,
+          "an_big_phi": 16.971838,
+          "n_distinctions": 5,
+          "n_relations": 31
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "pure_reason",
+      "state_label": "d1_worker_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 1.703087,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.703087,
+          "mc_whole_system": true,
+          "an_phi": 1.703087,
+          "an_big_phi": 0.0,
+          "n_distinctions": 5,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.799228,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.799228,
+          "mc_whole_system": true,
+          "an_phi": 0.799228,
+          "an_big_phi": 16.971838,
+          "n_distinctions": 5,
+          "n_relations": 31
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.799228,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.799228,
+          "mc_whole_system": true,
+          "an_phi": 0.799228,
+          "an_big_phi": 16.971838,
+          "n_distinctions": 5,
+          "n_relations": 31
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "majority_consensus",
+      "state_label": "d0_unanimous",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 2.00688,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 2.00688,
+          "mc_whole_system": true,
+          "an_phi": 2.00688,
+          "an_big_phi": 0.0,
+          "n_distinctions": 14,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [],
+          "mc_phi": 0.0,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 496.126697,
+          "n_distinctions": 14,
+          "n_relations": 3435
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [],
+          "mc_phi": 0.0,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 496.126697,
+          "n_distinctions": 14,
+          "n_relations": 3435
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "majority_consensus",
+      "state_label": "d1_worker_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 0.5303,
+          "mc_units": [
+            0,
+            1,
+            2
+          ],
+          "mc_phi": 0.691901,
+          "mc_whole_system": false,
+          "an_phi": 0.5303,
+          "an_big_phi": 0.0,
+          "n_distinctions": 8,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 0.0,
+          "mc_units": [
+            2
+          ],
+          "mc_phi": 0.226277,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 23.623941,
+          "n_distinctions": 7,
+          "n_relations": 126
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.0,
+          "mc_units": [
+            2
+          ],
+          "mc_phi": 0.184425,
+          "mc_whole_system": false,
+          "an_phi": 0.0,
+          "an_big_phi": 23.623941,
+          "n_distinctions": 7,
+          "n_relations": 126
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d0_unanimous",
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 1.972473,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.972473,
+          "mc_whole_system": true,
+          "an_phi": 1.972473,
+          "an_big_phi": 0.0,
+          "n_distinctions": 9,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 1.550215,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.550215,
+          "mc_whole_system": true,
+          "an_phi": 1.550215,
+          "an_big_phi": 47.933541,
+          "n_distinctions": 9,
+          "n_relations": 507
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 0.737698,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 0.737698,
+          "mc_whole_system": true,
+          "an_phi": 0.737698,
+          "an_big_phi": 47.933541,
+          "n_distinctions": 9,
+          "n_relations": 507
+        }
+      }
+    },
+    {
+      "n": 4,
+      "architecture": "mobius_heterarchy",
+      "state_label": "d1_worker_dissent",
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "formalisms": {
+        "IIT_3_0": {
+          "formalism": "IIT_3_0",
+          "sys_phi": 1.678325,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.678325,
+          "mc_whole_system": true,
+          "an_phi": 1.678325,
+          "an_big_phi": 0.0,
+          "n_distinctions": 9,
+          "n_relations": 0
+        },
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "sys_phi": 1.335966,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.335966,
+          "mc_whole_system": true,
+          "an_phi": 1.335966,
+          "an_big_phi": 1.66237,
+          "n_distinctions": 1,
+          "n_relations": 1
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "sys_phi": 1.109354,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mc_phi": 1.109354,
+          "mc_whole_system": true,
+          "an_phi": 1.109354,
+          "an_big_phi": 1.66237,
+          "n_distinctions": 1,
+          "n_relations": 1
+        }
+      }
+    }
+  ]
+}

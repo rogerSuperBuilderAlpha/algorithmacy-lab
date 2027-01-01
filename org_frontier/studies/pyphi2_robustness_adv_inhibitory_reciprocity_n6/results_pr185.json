@@ -1,0 +1,903 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.427,
+  "peak_mem_mb": 12.358,
+  "rows": [
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.007001119174688311
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.007754316764047565
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2026",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "oneway_inhibitory",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.007001119174688311
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.007754316764047565
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_excitatory",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_antagonistic",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 0.85,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "form": "IIT_4_0_2023",
+      "regime": "recip_frustrated_mixed",
+      "T": 1.25,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    }
+  ]
+}

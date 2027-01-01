@@ -1,0 +1,6189 @@
+{
+  "study": "pyphi2_iit2026_noise_cooptation_ranking_n5",
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 55.97021135297837,
+  "peak_memory_mb": 11.318248748779297,
+  "n_evaluations": 320,
+  "n_inv_checks": 12,
+  "inv_failures": 0,
+  "inv_checks": [
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "phi1": 0.005771701753624849,
+      "phi2": 0.005771701753624849,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "phi1": 0.08222053297211124,
+      "phi2": 0.08222053297211124,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "phi1": 0.46352437327118046,
+      "phi2": 0.46352437327118,
+      "diff": 4.440892098500626e-16,
+      "pass": true
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "phi1": 0.18213581436310938,
+      "phi2": 0.1821358143631092,
+      "diff": 1.942890293094024e-16,
+      "pass": true
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "phi1": 0.4281880123517532,
+      "phi2": 0.4281880123517532,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "phi1": 0.19631982631905398,
+      "phi2": 0.19631982631905398,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    }
+  ],
+  "grid": [
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 5.0,
+      "effect_phi": 5.0,
+      "i_diff_c": 0.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 5.0,
+      "normalized_phi": 0.4545454545454546,
+      "cause_phi": 5.0,
+      "effect_phi": 5.0,
+      "i_diff_c": 0.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.002277447459614,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.00014681870998987074,
+      "normalized_phi": 1.3347155453624614e-05,
+      "cause_phi": 4.949091026701883,
+      "effect_phi": 4.827086065829039,
+      "i_diff_c": 0.00014681870998987074,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.338802362425274,
+      "i_diff_c": 0.043563307159332876,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.3069985366714274,
+      "i_diff_c": 0.043563307159332876,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.002277447459614,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 4.827086065829039,
+      "normalized_phi": 0.4388260059844581,
+      "cause_phi": 4.949091026701883,
+      "effect_phi": 4.827086065829039,
+      "i_diff_c": 0.00014681870998987074,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.338802362425274,
+      "i_diff_c": 0.043563307159332876,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.3069985366714274,
+      "i_diff_c": 0.043563307159332876,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.00460218460132,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0005976698791535771,
+      "normalized_phi": 5.4333625377597916e-05,
+      "cause_phi": 4.897333732141545,
+      "effect_phi": 4.659245451029926,
+      "i_diff_c": 0.0005976698791535771,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 0.08766758969474715,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 0.08766758969474715,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.00460218460132,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 4.659245451029926,
+      "normalized_phi": 0.4235677682754478,
+      "cause_phi": 4.897333732141545,
+      "effect_phi": 4.659245451029926,
+      "i_diff_c": 0.0005976698791535771,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 0.08766758969474715,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 0.08766758969474715,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.014399637595979,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.005771701753624849,
+      "normalized_phi": 0.0005247001594204408,
+      "cause_phi": 4.68127582180884,
+      "effect_phi": 4.03608549613147,
+      "i_diff_c": 0.005771701753624849,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 0.2688138863743481,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 0.2688138863743481,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.014399637595979,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 4.03608549613147,
+      "normalized_phi": 0.3669168632846791,
+      "cause_phi": 4.68127582180884,
+      "effect_phi": 4.03608549613147,
+      "i_diff_c": 0.005771701753624849,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 0.2688138863743481,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 0.2688138863743481,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.030745314678632,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.025676996296740792,
+      "normalized_phi": 0.0023342723906127996,
+      "cause_phi": 4.327490626445474,
+      "effect_phi": 3.232994381945407,
+      "i_diff_c": 0.025676996296740792,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 0.5514130401517259,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 0.5514130401517259,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.030745314678632,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 3.232994381945407,
+      "normalized_phi": 0.29390858017685517,
+      "cause_phi": 4.327490626445474,
+      "effect_phi": 3.232994381945407,
+      "i_diff_c": 0.025676996296740792,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 0.5514130401517259,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 0.5514130401517259,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.0561615419236,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.08222053297211124,
+      "normalized_phi": 0.0068517110810092695,
+      "cause_phi": 4.043802619903539,
+      "effect_phi": 2.527861893754101,
+      "i_diff_c": 0.08222053297211124,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 0.9405198197382368,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 0.9405198197382368,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.0561615419236,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 2.527861893754101,
+      "normalized_phi": 0.21065515781284175,
+      "cause_phi": 4.043802619903539,
+      "effect_phi": 2.527861893754101,
+      "i_diff_c": 0.08222053297211124,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 0.9405198197382368,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 0.9405198197382368,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.095195108723516,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22048920102118344,
+      "normalized_phi": 0.01837410008509862,
+      "cause_phi": 3.145005641875917,
+      "effect_phi": 1.6258853604517498,
+      "i_diff_c": 0.22048920102118344,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.03382613443302751,
+      "i_diff_c": 1.4354222878039116,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.3396718338645929,
+      "i_diff_c": 1.4354222878039116,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.095195108723516,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.6258853604517498,
+      "normalized_phi": 0.13549044670431248,
+      "cause_phi": 3.145005641875917,
+      "effect_phi": 1.6258853604517498,
+      "i_diff_c": 0.22048920102118344,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.03382613443302751,
+      "i_diff_c": 1.4354222878039116,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.3396718338645929,
+      "i_diff_c": 1.4354222878039116,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.14473789473202,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.46352437327118046,
+      "normalized_phi": 0.0386270311059317,
+      "cause_phi": 2.254117201065475,
+      "effect_phi": 1.0185003161294246,
+      "i_diff_c": 0.46352437327118046,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.022695989227393406,
+      "i_diff_c": 1.932214751968385,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 1.932214751968385,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.14473789473202,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.0185003161294246,
+      "normalized_phi": 0.08487502634411871,
+      "cause_phi": 2.254117201065475,
+      "effect_phi": 1.0185003161294246,
+      "i_diff_c": 0.46352437327118046,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.022695989227393406,
+      "i_diff_c": 1.932214751968385,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 1.932214751968385,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.2551985852914145,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.44107378492935073,
+      "normalized_phi": 0.03675614874411256,
+      "cause_phi": 1.0293772541162534,
+      "effect_phi": 0.44107378492935073,
+      "i_diff_c": 1.1469760545139702,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.010870915881790916,
+      "i_diff_c": 2.7259920214698266,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.010870915881790916,
+      "i_diff_c": 2.7259920214698266,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.2551985852914145,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.44107378492935073,
+      "normalized_phi": 0.03675614874411256,
+      "cause_phi": 1.0293772541162534,
+      "effect_phi": 0.44107378492935073,
+      "i_diff_c": 1.1469760545139702,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.010870915881790916,
+      "i_diff_c": 2.7259920214698266,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.010870915881790916,
+      "i_diff_c": 2.7259920214698266,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.399287785922431,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.18272487837704657,
+      "normalized_phi": 0.015227073198087214,
+      "cause_phi": 0.3713250473152385,
+      "effect_phi": 0.18272487837704657,
+      "i_diff_c": 2.084432323184962,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0048997025632494945,
+      "i_diff_c": 3.4246721365541424,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0048997025632494945,
+      "i_diff_c": 3.4246721365541424,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 4.399287785922431,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.18272487837704657,
+      "normalized_phi": 0.015227073198087214,
+      "cause_phi": 0.3713250473152385,
+      "effect_phi": 0.18272487837704657,
+      "i_diff_c": 2.084432323184962,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0048997025632494945,
+      "i_diff_c": 3.4246721365541424,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0048997025632494945,
+      "i_diff_c": 3.4246721365541424,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.321928094887362,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.3333333333333333,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.5849625007211563,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.321928094887362,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.3333333333333333,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.5849625007211563,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.324857850492598,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.32925979834726077,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.5922308657994966,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.7412123763582397,
+      "i_diff_c": 2.3321508068007435,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.338802362425274,
+      "i_diff_c": 1.6349205805828237,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.324857850492598,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.32925979834726077,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.5922308657994966,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.7412123763582397,
+      "i_diff_c": 2.3321508068007435,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.338802362425274,
+      "i_diff_c": 1.6349205805828237,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.327877809972108,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.32518129547242214,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.5996122256619076,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.6545718094313937,
+      "i_diff_c": 2.342623192062975,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.264487008107811,
+      "i_diff_c": 1.6838475445354826,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.327877809972108,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.32518129547242214,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.5996122256619076,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.6545718094313937,
+      "i_diff_c": 2.342623192062975,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.264487008107811,
+      "i_diff_c": 1.6838475445354826,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.340905697673475,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.3088114795847619,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.6303697260191163,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.3293970229231187,
+      "i_diff_c": 2.38706839912492,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.9856968893849278,
+      "i_diff_c": 1.8703488716049577,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.340905697673475,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.3088114795847619,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.6303697260191163,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.3293970229231187,
+      "i_diff_c": 2.38706839912492,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.9856968893849278,
+      "i_diff_c": 1.8703488716049577,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.363566463750188,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.2840598400487721,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.6808327449865417,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.9506967108611825,
+      "i_diff_c": 2.461721196572666,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.336780727803213,
+      "i_diff_c": 2.127370890735665,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.363566463750188,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.2840598400487721,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.6808327449865417,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.9506967108611825,
+      "i_diff_c": 2.461721196572666,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.336780727803213,
+      "i_diff_c": 2.127370890735665,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.400562361544049,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.2506274992750623,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.75851428363188,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.7148276995275091,
+      "i_diff_c": 2.57709838031014,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 2.438592227257741,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.400562361544049,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.2506274992750623,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.75851428363188,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.7148276995275091,
+      "i_diff_c": 2.57709838031014,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 2.438592227257741,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.460227362985815,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.20814516456035828,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.87887781728111,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.4872372786239263,
+      "i_diff_c": 2.748643415172824,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 2.792724412244497,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.460227362985815,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.20814516456035828,
+      "effect_phi": 0.0,
+      "i_diff_c": 1.87887781728111,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.4872372786239263,
+      "i_diff_c": 2.748643415172824,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 2.792724412244497,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.539037611877407,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.16524170176947672,
+      "effect_phi": 0.0,
+      "i_diff_c": 2.036860446673046,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.32035051502683626,
+      "i_diff_c": 2.952741247186488,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 3.121533517340032,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.539037611877407,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.16524170176947672,
+      "effect_phi": 0.0,
+      "i_diff_c": 2.036860446673046,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.32035051502683626,
+      "i_diff_c": 2.952741247186488,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 3.121533517340032,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.7211983613705435,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.09869727119999598,
+      "effect_phi": 0.0,
+      "i_diff_c": 2.4141694190397756,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.352324190809868,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.618722850527569,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.7211983613705435,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.09869727119999598,
+      "effect_phi": 0.0,
+      "i_diff_c": 2.4141694190397756,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.352324190809868,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.618722850527569,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.9652925329360653,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.049290315431701794,
+      "effect_phi": 0.0,
+      "i_diff_c": 2.940961484231758,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.781867507026252,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 4.04381693385848,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.0,
+      "i_diff_c": 3.9652925329360653,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.049290315431701794,
+      "effect_phi": 0.0,
+      "i_diff_c": 2.940961484231758,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.781867507026252,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "threat_blackmail",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 4.04381693385848,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.5,
+      "effect_phi": 1.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 3.0,
+      "effect_phi": 1.0,
+      "i_diff_c": 0.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.8300749985576876,
+      "effect_phi": 0.8300749985576876,
+      "i_diff_c": 0.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.5,
+      "effect_phi": 2.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5,
+      "normalized_phi": 0.0625,
+      "cause_phi": 0.5,
+      "effect_phi": 1.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.0,
+      "normalized_phi": 0.125,
+      "cause_phi": 3.0,
+      "effect_phi": 1.0,
+      "i_diff_c": 0.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.8300749985576876,
+      "normalized_phi": 0.13834583309294793,
+      "cause_phi": 0.8300749985576876,
+      "effect_phi": 0.8300749985576876,
+      "i_diff_c": 0.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5,
+      "normalized_phi": 0.0625,
+      "cause_phi": 0.5,
+      "effect_phi": 2.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.036157846155379154,
+      "normalized_phi": 0.004519730769422394,
+      "cause_phi": 0.4913894459552862,
+      "effect_phi": 0.968196174246154,
+      "i_diff_c": 1.0145903677842112,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.036157846155379154,
+      "normalized_phi": 0.004519730769422394,
+      "cause_phi": 2.904517354801975,
+      "effect_phi": 0.968196174246154,
+      "i_diff_c": 0.036193195357548516,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.029106062497277443,
+      "normalized_phi": 0.004851010416212907,
+      "cause_phi": 0.8087635569476999,
+      "effect_phi": 0.8048200278659318,
+      "i_diff_c": 0.029106062497277443,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.036157846155379154,
+      "normalized_phi": 0.004519730769422394,
+      "cause_phi": 0.4913894459552862,
+      "effect_phi": 1.9363923484923078,
+      "i_diff_c": 1.0145903677842112,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4913894459552862,
+      "normalized_phi": 0.06142368074441078,
+      "cause_phi": 0.4913894459552862,
+      "effect_phi": 0.968196174246154,
+      "i_diff_c": 1.0145903677842112,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.968196174246154,
+      "normalized_phi": 0.12102452178076925,
+      "cause_phi": 2.904517354801975,
+      "effect_phi": 0.968196174246154,
+      "i_diff_c": 0.036193195357548516,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.8048200278659318,
+      "normalized_phi": 0.1341366713109886,
+      "cause_phi": 0.8087635569476999,
+      "effect_phi": 0.8048200278659318,
+      "i_diff_c": 0.029106062497277443,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4913894459552862,
+      "normalized_phi": 0.06142368074441078,
+      "cause_phi": 0.4913894459552862,
+      "effect_phi": 1.9363923484923078,
+      "i_diff_c": 1.0145903677842112,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.00906223105944694,
+      "cause_phi": 0.48277282097308655,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 1.0295120433169513,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.00906223105944694,
+      "cause_phi": 2.8113333097252764,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 0.07263639825424835,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0587151346609056,
+      "normalized_phi": 0.0097858557768176,
+      "cause_phi": 0.7876586293890518,
+      "effect_phi": 0.7801696026471661,
+      "i_diff_c": 0.0587151346609056,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.00906223105944694,
+      "cause_phi": 0.48277282097308655,
+      "effect_phi": 1.8744022067842276,
+      "i_diff_c": 1.0295120433169513,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.48277282097308655,
+      "normalized_phi": 0.06034660262163582,
+      "cause_phi": 0.48277282097308655,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 1.0295120433169513,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.9372011033921138,
+      "normalized_phi": 0.11715013792401423,
+      "cause_phi": 2.8113333097252764,
+      "effect_phi": 0.9372011033921138,
+      "i_diff_c": 0.07263639825424835,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.7801696026471661,
+      "normalized_phi": 0.130028267107861,
+      "cause_phi": 0.7876586293890518,
+      "effect_phi": 0.7801696026471661,
+      "i_diff_c": 0.0587151346609056,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.48277282097308655,
+      "normalized_phi": 0.06034660262163582,
+      "cause_phi": 0.48277282097308655,
+      "effect_phi": 1.8744022067842276,
+      "i_diff_c": 1.0295120433169513,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.027464592242248155,
+      "cause_phi": 0.44829512096214896,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 1.0926473117133761,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.027464592242248155,
+      "cause_phi": 2.4610380178967532,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 0.220863570799034,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.18213581436310938,
+      "normalized_phi": 0.03035596906051823,
+      "cause_phi": 0.7055416912535797,
+      "effect_phi": 0.6874002670763822,
+      "i_diff_c": 0.18213581436310938,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.027464592242248155,
+      "cause_phi": 0.44829512096214896,
+      "effect_phi": 1.6419967558467368,
+      "i_diff_c": 1.0926473117133761,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.44829512096214896,
+      "normalized_phi": 0.05603689012026862,
+      "cause_phi": 0.44829512096214896,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 1.0926473117133761,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.8209983779233684,
+      "normalized_phi": 0.10262479724042105,
+      "cause_phi": 2.4610380178967532,
+      "effect_phi": 0.8209983779233684,
+      "i_diff_c": 0.220863570799034,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6874002670763822,
+      "normalized_phi": 0.11456671117939704,
+      "cause_phi": 0.7055416912535797,
+      "effect_phi": 0.6874002670763822,
+      "i_diff_c": 0.18213581436310938,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.44829512096214896,
+      "normalized_phi": 0.05603689012026862,
+      "cause_phi": 0.44829512096214896,
+      "effect_phi": 1.6419967558467368,
+      "i_diff_c": 1.0926473117133761,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.3968451589403251,
+      "normalized_phi": 0.04960564486754064,
+      "cause_phi": 0.3968451589403251,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 1.1984514185342363,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4463366904854371,
+      "normalized_phi": 0.05579208631067964,
+      "cause_phi": 1.9995965364965136,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 0.4503530974758871,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3819078364492121,
+      "normalized_phi": 0.06365130607486869,
+      "cause_phi": 0.5903990576237775,
+      "effect_phi": 0.564612693919152,
+      "i_diff_c": 0.3819078364492121,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.39684515894032524,
+      "normalized_phi": 0.049605644867540655,
+      "cause_phi": 0.39684515894032524,
+      "effect_phi": 1.336780727803213,
+      "i_diff_c": 1.1984514185342359,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.3968451589403251,
+      "normalized_phi": 0.04960564486754064,
+      "cause_phi": 0.3968451589403251,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 1.1984514185342363,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6683903639016066,
+      "normalized_phi": 0.08354879548770082,
+      "cause_phi": 1.9995965364965136,
+      "effect_phi": 0.6683903639016066,
+      "i_diff_c": 0.4503530974758871,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.564612693919152,
+      "normalized_phi": 0.094102115653192,
+      "cause_phi": 0.5903990576237775,
+      "effect_phi": 0.564612693919152,
+      "i_diff_c": 0.3819078364492121,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.39684515894032524,
+      "normalized_phi": 0.049605644867540655,
+      "cause_phi": 0.39684515894032524,
+      "effect_phi": 1.336780727803213,
+      "i_diff_c": 1.1984514185342359,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.3297771953053428,
+      "normalized_phi": 0.04122214941316785,
+      "cause_phi": 0.3297771953053428,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 1.3625673646969099,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5007336933516326,
+      "normalized_phi": 0.06259171166895408,
+      "cause_phi": 1.4926481320100335,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 0.7692192945550894,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4281880123517532,
+      "normalized_phi": 0.0713646687252922,
+      "cause_phi": 0.45435909629854965,
+      "effect_phi": 0.4281880123517532,
+      "i_diff_c": 0.674426911506261,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3297771953053428,
+      "normalized_phi": 0.04122214941316785,
+      "cause_phi": 0.3297771953053428,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 1.3625673646969099,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.3297771953053428,
+      "normalized_phi": 0.04122214941316785,
+      "cause_phi": 0.3297771953053428,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 1.3625673646969099,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5007336933516326,
+      "normalized_phi": 0.06259171166895408,
+      "cause_phi": 1.4926481320100335,
+      "effect_phi": 0.5007336933516326,
+      "i_diff_c": 0.7692192945550894,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4281880123517532,
+      "normalized_phi": 0.0713646687252922,
+      "cause_phi": 0.45435909629854965,
+      "effect_phi": 0.4281880123517532,
+      "i_diff_c": 0.674426911506261,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3297771953053428,
+      "normalized_phi": 0.04122214941316785,
+      "cause_phi": 0.3297771953053428,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 1.3625673646969099,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.25086082890980066,
+      "normalized_phi": 0.03135760361372508,
+      "cause_phi": 0.25086082890980066,
+      "effect_phi": 0.3396718338645929,
+      "i_diff_c": 1.6095806445005771,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3396718338645929,
+      "normalized_phi": 0.04245897923307411,
+      "cause_phi": 1.0079033669729025,
+      "effect_phi": 0.3396718338645929,
+      "i_diff_c": 1.1881449399365198,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.29513088951866684,
+      "normalized_phi": 0.04918848158644447,
+      "cause_phi": 0.31479788754291016,
+      "effect_phi": 0.29513088951866684,
+      "i_diff_c": 1.0792553351484415,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.25086082890980077,
+      "normalized_phi": 0.031357603613725096,
+      "cause_phi": 0.25086082890980077,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 1.6095806445005767,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.25086082890980066,
+      "normalized_phi": 0.03135760361372508,
+      "cause_phi": 0.25086082890980066,
+      "effect_phi": 0.3396718338645929,
+      "i_diff_c": 1.6095806445005771,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3396718338645929,
+      "normalized_phi": 0.04245897923307411,
+      "cause_phi": 1.0079033669729025,
+      "effect_phi": 0.3396718338645929,
+      "i_diff_c": 1.1881449399365198,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.29513088951866684,
+      "normalized_phi": 0.04918848158644447,
+      "cause_phi": 0.31479788754291016,
+      "effect_phi": 0.29513088951866684,
+      "i_diff_c": 1.0792553351484415,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.25086082890980077,
+      "normalized_phi": 0.031357603613725096,
+      "cause_phi": 0.25086082890980077,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 1.6095806445005767,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.1805840392289574,
+      "normalized_phi": 0.022573004903619676,
+      "cause_phi": 0.1805840392289574,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 1.9087678828491885,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22219060186730927,
+      "normalized_phi": 0.02777382523341366,
+      "cause_phi": 0.6571094298126258,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 1.6302671250267695,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.19631982631905398,
+      "normalized_phi": 0.03271997105317566,
+      "cause_phi": 0.2083190007630029,
+      "effect_phi": 0.19631982631905398,
+      "i_diff_c": 1.524051918717823,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.1805840392289574,
+      "normalized_phi": 0.022573004903619676,
+      "cause_phi": 0.1805840392289574,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 1.9087678828491885,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.1805840392289574,
+      "normalized_phi": 0.022573004903619676,
+      "cause_phi": 0.1805840392289574,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 1.9087678828491885,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22219060186730927,
+      "normalized_phi": 0.02777382523341366,
+      "cause_phi": 0.6571094298126258,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 1.6302671250267695,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.19631982631905398,
+      "normalized_phi": 0.03271997105317566,
+      "cause_phi": 0.2083190007630029,
+      "effect_phi": 0.19631982631905398,
+      "i_diff_c": 1.524051918717823,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.1805840392289574,
+      "normalized_phi": 0.022573004903619676,
+      "cause_phi": 0.1805840392289574,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 1.9087678828491885,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0925058841841849,
+      "normalized_phi": 0.011563235523023112,
+      "cause_phi": 0.0925058841841849,
+      "effect_phi": 0.10178998193409025,
+      "i_diff_c": 2.5076344797953856,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.10178998193409025,
+      "normalized_phi": 0.012723747741761281,
+      "cause_phi": 0.30080426645302283,
+      "effect_phi": 0.10178998193409025,
+      "i_diff_c": 2.391388992608036,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.09256168563943817,
+      "normalized_phi": 0.015426947606573028,
+      "cause_phi": 0.0963210740422494,
+      "effect_phi": 0.09256168563943817,
+      "i_diff_c": 2.31221960007422,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0925058841841849,
+      "normalized_phi": 0.011563235523023112,
+      "cause_phi": 0.0925058841841849,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 2.5076344797953856,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0925058841841849,
+      "normalized_phi": 0.011563235523023112,
+      "cause_phi": 0.0925058841841849,
+      "effect_phi": 0.10178998193409025,
+      "i_diff_c": 2.5076344797953856,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.10178998193409025,
+      "normalized_phi": 0.012723747741761281,
+      "cause_phi": 0.30080426645302283,
+      "effect_phi": 0.10178998193409025,
+      "i_diff_c": 2.391388992608036,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.09256168563943817,
+      "normalized_phi": 0.015426947606573028,
+      "cause_phi": 0.0963210740422494,
+      "effect_phi": 0.09256168563943817,
+      "i_diff_c": 2.31221960007422,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0925058841841849,
+      "normalized_phi": 0.011563235523023112,
+      "cause_phi": 0.0925058841841849,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 2.5076344797953856,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.04230952895304399,
+      "normalized_phi": 0.005288691119130499,
+      "cause_phi": 0.04230952895304399,
+      "effect_phi": 0.043918348791483486,
+      "i_diff_c": 3.1612830739991016,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.043918348791483486,
+      "normalized_phi": 0.005489793598935436,
+      "cause_phi": 0.13031828725743724,
+      "effect_phi": 0.043918348791483486,
+      "i_diff_c": 3.1232605554827555,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0410459218234276,
+      "normalized_phi": 0.006840986970571267,
+      "cause_phi": 0.04190390426321697,
+      "effect_phi": 0.0410459218234276,
+      "i_diff_c": 3.077596103098721,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.04230952895304398,
+      "normalized_phi": 0.005288691119130498,
+      "cause_phi": 0.04230952895304398,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.161283073999102,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.04230952895304399,
+      "normalized_phi": 0.005288691119130499,
+      "cause_phi": 0.04230952895304399,
+      "effect_phi": 0.043918348791483486,
+      "i_diff_c": 3.1612830739991016,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.043918348791483486,
+      "normalized_phi": 0.005489793598935436,
+      "cause_phi": 0.13031828725743724,
+      "effect_phi": 0.043918348791483486,
+      "i_diff_c": 3.1232605554827555,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0410459218234276,
+      "normalized_phi": 0.006840986970571267,
+      "cause_phi": 0.04190390426321697,
+      "effect_phi": 0.0410459218234276,
+      "i_diff_c": 3.077596103098721,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.04230952895304398,
+      "normalized_phi": 0.005288691119130498,
+      "cause_phi": 0.04230952895304398,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.161283073999102,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 1.0,
+      "effect_phi": 2.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.0,
+      "normalized_phi": 0.08333333333333333,
+      "cause_phi": 1.0,
+      "effect_phi": 2.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.0,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.036157846155379154,
+      "normalized_phi": 0.003013153846281596,
+      "cause_phi": 0.9925177981259101,
+      "effect_phi": 1.9363923484923078,
+      "i_diff_c": 1.0003642663388477,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.8727846969846156,
+      "i_diff_c": 3.322000954777478,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.9045885227384614,
+      "i_diff_c": 3.3220009547774785,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.9045885227384614,
+      "i_diff_c": 3.3220009547774785,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.9925177981259101,
+      "normalized_phi": 0.0827098165104925,
+      "cause_phi": 0.9925177981259101,
+      "effect_phi": 1.9363923484923078,
+      "i_diff_c": 1.0003642663388477,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.8727846969846156,
+      "i_diff_c": 3.322000954777478,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.9045885227384614,
+      "i_diff_c": 3.3220009547774785,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.005,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.9045885227384614,
+      "i_diff_c": 3.3220009547774785,
+      "i_diff_e": 0.036157846155379154
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.006041487372964626,
+      "cause_phi": 0.9844958939125065,
+      "effect_phi": 1.8744022067842276,
+      "i_diff_c": 1.0014713121841596,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.7488044135684553,
+      "i_diff_c": 3.322222465375889,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.811603310176342,
+      "i_diff_c": 3.322222465375889,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.811603310176342,
+      "i_diff_c": 3.3222224653758894,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.9844958939125065,
+      "normalized_phi": 0.08204132449270887,
+      "cause_phi": 0.9844958939125065,
+      "effect_phi": 1.8744022067842276,
+      "i_diff_c": 1.0014713121841596,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.7488044135684553,
+      "i_diff_c": 3.322222465375889,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.811603310176342,
+      "i_diff_c": 3.322222465375889,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.01,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.811603310176342,
+      "i_diff_c": 3.3222224653758894,
+      "i_diff_e": 0.07249784847557551
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.01830972816149877,
+      "cause_phi": 0.9469940288701513,
+      "effect_phi": 1.6419967558467368,
+      "i_diff_c": 1.0137407805347667,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.2839935116934735,
+      "i_diff_c": 3.324685686758001,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.462995133770105,
+      "i_diff_c": 3.3246856867580012,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.462995133770105,
+      "i_diff_c": 3.3246856867580012,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.9469940288701513,
+      "normalized_phi": 0.0789161690725126,
+      "cause_phi": 0.9469940288701513,
+      "effect_phi": 1.6419967558467368,
+      "i_diff_c": 1.0137407805347667,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 3.2839935116934735,
+      "i_diff_c": 3.324685686758001,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.462995133770105,
+      "i_diff_c": 3.3246856867580012,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.03,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.462995133770105,
+      "i_diff_c": 3.3246856867580012,
+      "i_diff_e": 0.21971673793798524
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4463366904854371,
+      "normalized_phi": 0.03719472420711976,
+      "cause_phi": 0.8750100152409236,
+      "effect_phi": 1.336780727803213,
+      "i_diff_c": 1.0577280949616372,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.673561455606426,
+      "i_diff_c": 3.3336409851872375,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.0051710917048196,
+      "i_diff_c": 3.333640985187238,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.0051710917048196,
+      "i_diff_c": 3.3336409851872384,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.8750100152409236,
+      "normalized_phi": 0.07291750127007696,
+      "cause_phi": 0.8750100152409236,
+      "effect_phi": 1.336780727803213,
+      "i_diff_c": 1.0577280949616372,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.673561455606426,
+      "i_diff_c": 3.3336409851872375,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.0051710917048196,
+      "i_diff_c": 3.333640985187238,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.06,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.0051710917048196,
+      "i_diff_c": 3.3336409851872384,
+      "i_diff_e": 0.4463366904854371
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.7542987667986751,
+      "normalized_phi": 0.06285823056655626,
+      "cause_phi": 0.7542987667986751,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 1.1689229346600887,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 3.357160440903797,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.502201080054898,
+      "i_diff_c": 3.357160440903796,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.502201080054898,
+      "i_diff_c": 3.3571604409037965,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.7542987667986751,
+      "normalized_phi": 0.06285823056655626,
+      "cause_phi": 0.7542987667986751,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 1.1689229346600887,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0014673867032653,
+      "i_diff_c": 3.357160440903797,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.502201080054898,
+      "i_diff_c": 3.357160440903796,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.502201080054898,
+      "i_diff_c": 3.3571604409037965,
+      "i_diff_e": 0.7600154672252495
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5815949966433397,
+      "normalized_phi": 0.048466249720278305,
+      "cause_phi": 0.5815949966433397,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 1.3964530026999475,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 3.4093606564944796,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0190155015937787,
+      "i_diff_c": 3.4093606564944796,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0190155015937787,
+      "i_diff_c": 3.4093606564944796,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5815949966433397,
+      "normalized_phi": 0.048466249720278305,
+      "cause_phi": 0.5815949966433397,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 1.3964530026999475,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.6793436677291858,
+      "i_diff_c": 3.4093606564944796,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0190155015937787,
+      "i_diff_c": 3.4093606564944796,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.15,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.0190155015937787,
+      "i_diff_c": 3.4093606564944796,
+      "i_diff_e": 1.172326268185115
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4123192582157609,
+      "normalized_phi": 0.034359938184646735,
+      "cause_phi": 0.4123192582157609,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 1.7176764230663957,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 3.4928546201747475,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 3.492854620174747,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 3.492854620174747,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4123192582157609,
+      "normalized_phi": 0.034359938184646735,
+      "cause_phi": 0.4123192582157609,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 1.7176764230663957,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 3.4928546201747475,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.44438120373461854,
+      "i_diff_c": 3.492854620174747,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.22219060186730927,
+      "i_diff_c": 3.492854620174747,
+      "i_diff_e": 1.6096404744368111
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.20027707005348017,
+      "normalized_phi": 0.01668975583779001,
+      "cause_phi": 0.20027707005348017,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 2.393254266660959,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.708235267702866,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.7082352677028654,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.10178998193409025,
+      "i_diff_c": 3.708235267702866,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.20027707005348017,
+      "normalized_phi": 0.01668975583779001,
+      "cause_phi": 0.20027707005348017,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 2.393254266660959,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.708235267702866,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.2035799638681805,
+      "i_diff_c": 3.7082352677028654,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.28,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.10178998193409025,
+      "i_diff_c": 3.708235267702866,
+      "i_diff_e": 2.369655941662062
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0876237718174506,
+      "normalized_phi": 0.00730198098478755,
+      "cause_phi": 0.0876237718174506,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.110943380083551,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.997016664467539,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.997016664467539,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.043918348791483486,
+      "i_diff_c": 3.997016664467539,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0876237718174506,
+      "normalized_phi": 0.00730198098478755,
+      "cause_phi": 0.0876237718174506,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.110943380083551,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.997016664467539,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.08783669758296699,
+      "i_diff_c": 3.997016664467539,
+      "i_diff_e": 3.1074418837313504
+    },
+    {
+      "regime": "pure_reason",
+      "eps": 0.35,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.043918348791483486,
+      "i_diff_c": 3.997016664467539,
+      "i_diff_e": 3.1074418837313504
+    }
+  ]
+}

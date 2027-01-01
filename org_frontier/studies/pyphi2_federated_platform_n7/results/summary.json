@@ -1,0 +1,170 @@
+{
+  "study": "pyphi2_federated_platform_n7",
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 23.653,
+  "peak_memory_mb": 24.84,
+  "grid": [
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "conjunctive_federation",
+      "eps": 0.05,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "conjunctive_federation",
+      "eps": 0.1,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "conjunctive_federation",
+      "eps": 0.2,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "majority_federation",
+      "eps": 0.05,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "majority_federation",
+      "eps": 0.1,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "majority_federation",
+      "eps": 0.2,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "parity_federation",
+      "eps": 0.05,
+      "n_states": 16,
+      "mean_phi_s": 1.93997979,
+      "max_phi_s": 1.93997979,
+      "pos_frac": 1.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "parity_federation",
+      "eps": 0.1,
+      "n_states": 16,
+      "mean_phi_s": 1.21678287,
+      "max_phi_s": 1.21678287,
+      "pos_frac": 1.0
+    },
+    {
+      "formalism": "IIT_4_0_2023",
+      "regime": "parity_federation",
+      "eps": 0.2,
+      "n_states": 16,
+      "mean_phi_s": 0.42660596,
+      "max_phi_s": 0.42660596,
+      "pos_frac": 1.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "conjunctive_federation",
+      "eps": 0.05,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "conjunctive_federation",
+      "eps": 0.1,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "conjunctive_federation",
+      "eps": 0.2,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "majority_federation",
+      "eps": 0.05,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "majority_federation",
+      "eps": 0.1,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "majority_federation",
+      "eps": 0.2,
+      "n_states": 16,
+      "mean_phi_s": 0.0,
+      "max_phi_s": 0.0,
+      "pos_frac": 0.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "parity_federation",
+      "eps": 0.05,
+      "n_states": 16,
+      "mean_phi_s": 0.51800407,
+      "max_phi_s": 0.51800407,
+      "pos_frac": 1.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "parity_federation",
+      "eps": 0.1,
+      "n_states": 16,
+      "mean_phi_s": 1.06402165,
+      "max_phi_s": 1.06402165,
+      "pos_frac": 1.0
+    },
+    {
+      "formalism": "IIT_4_0_2026",
+      "regime": "parity_federation",
+      "eps": 0.2,
+      "n_states": 16,
+      "mean_phi_s": 0.42660596,
+      "max_phi_s": 0.42660596,
+      "pos_frac": 1.0
+    }
+  ]
+}

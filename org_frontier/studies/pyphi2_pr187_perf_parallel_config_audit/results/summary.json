@@ -1,0 +1,15 @@
+{
+  "study": "pyphi2_pr187_perf_parallel_config_audit",
+  "pyphi_version": "2.0.0rc5.dev1307+g7c18c4433",
+  "asym_mc_exact_fraction_stats": {
+    "total_ties": 189,
+    "exact_true": 141,
+    "signed_neg": 141,
+    "far_from_zero_both_dirs": 141
+  },
+  "forced_parallel_mismatches": 0,
+  "pr185_removed_options_tested": 15,
+  "pr185_removed_all_raised": true,
+  "nested_override_exception_restored": true,
+  "elapsed_s": 3.87
+}

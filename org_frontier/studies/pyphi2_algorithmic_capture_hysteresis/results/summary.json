@@ -1,0 +1,359 @@
+{
+  "study": "pyphi2_algorithmic_capture_hysteresis",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "n6_single_link_cut_collapses_whole_phi_s": true,
+    "n6_transparency_and_solidarity_alone_fail_recovery": true,
+    "n6_single_channel_plus_solidarity_recovers_phi_s": true,
+    "large_n_hysteresis_ratios": {
+      "n16_cut_to_collapse_vs_links_to_recover": "1 vs 4 (4:1)",
+      "n20_cut_to_collapse_vs_links_to_recover": "1 vs 5 (5:1)"
+    }
+  },
+  "part_a_n6_trajectory": [
+    {
+      "phase": "capture",
+      "stage": "C0_unified_reciprocal",
+      "phi_s": 0.056431,
+      "mc_units": [
+        3,
+        5
+      ],
+      "mc_phi": 0.166989,
+      "macro_win_phi": 0.374411,
+      "macro_win_groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "macro_tiers_covered": 2,
+      "macro_controller_only": false,
+      "ac_top_down_alpha": 5.7681,
+      "ac_bottom_up_alpha": 4.5372,
+      "ac_asymmetry": 0.1194
+    },
+    {
+      "phase": "capture",
+      "stage": "C1_silence_one_worker_link",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        2
+      ],
+      "mc_phi": 0.169761,
+      "macro_win_phi": 0.374411,
+      "macro_win_groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "macro_tiers_covered": 2,
+      "macro_controller_only": false,
+      "ac_top_down_alpha": 5.9215,
+      "ac_bottom_up_alpha": 3.7929,
+      "ac_asymmetry": 0.2191
+    },
+    {
+      "phase": "capture",
+      "stage": "C2_silence_both_worker_links",
+      "phi_s": 0.0,
+      "mc_units": [
+        1,
+        3
+      ],
+      "mc_phi": 0.169761,
+      "macro_win_phi": 0.374411,
+      "macro_win_groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "macro_tiers_covered": 2,
+      "macro_controller_only": false,
+      "ac_top_down_alpha": 6.0748,
+      "ac_bottom_up_alpha": 3.0487,
+      "ac_asymmetry": 0.3317
+    },
+    {
+      "phase": "capture",
+      "stage": "C3_opaque_algo_override",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi": 0.303206,
+      "macro_win_phi": 0.303206,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "macro_tiers_covered": 1,
+      "macro_controller_only": true,
+      "ac_top_down_alpha": 5.2856,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "phase": "capture",
+      "stage": "C4_blackmail_lockin",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi": 0.303206,
+      "macro_win_phi": 0.303206,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "macro_tiers_covered": 1,
+      "macro_controller_only": true,
+      "ac_top_down_alpha": 3.7087,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "phase": "recovery",
+      "stage": "R1_transparency_no_feedback",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi": 0.303206,
+      "macro_win_phi": 0.303206,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "macro_tiers_covered": 1,
+      "macro_controller_only": true,
+      "ac_top_down_alpha": 5.2856,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "phase": "recovery",
+      "stage": "R2_add_lateral_solidarity",
+      "phi_s": 0.0,
+      "mc_units": [
+        0,
+        1
+      ],
+      "mc_phi": 0.303206,
+      "macro_win_phi": 0.303206,
+      "macro_win_groups": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "macro_tiers_covered": 1,
+      "macro_controller_only": true,
+      "ac_top_down_alpha": 5.7109,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "phase": "recovery",
+      "stage": "R3_restore_one_channel_siloed",
+      "phi_s": 0.0,
+      "mc_units": [
+        2,
+        4
+      ],
+      "mc_phi": 0.164634,
+      "macro_win_phi": 0.282701,
+      "macro_win_groups": [
+        [
+          0,
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "macro_tiers_covered": 3,
+      "macro_controller_only": false,
+      "ac_top_down_alpha": 5.5269,
+      "ac_bottom_up_alpha": 2.2686,
+      "ac_asymmetry": 0.418
+    },
+    {
+      "phase": "recovery",
+      "stage": "R4_restore_one_channel_plus_sol",
+      "phi_s": 0.017079,
+      "mc_units": [
+        1
+      ],
+      "mc_phi": 0.151603,
+      "macro_win_phi": 0.214234,
+      "macro_win_groups": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "macro_tiers_covered": 3,
+      "macro_controller_only": false,
+      "ac_top_down_alpha": 5.9357,
+      "ac_bottom_up_alpha": 2.9165,
+      "ac_asymmetry": 0.3411
+    },
+    {
+      "phase": "recovery",
+      "stage": "R5_full_reciprocal_recovery",
+      "phi_s": 0.056431,
+      "mc_units": [
+        3,
+        5
+      ],
+      "mc_phi": 0.166989,
+      "macro_win_phi": 0.374411,
+      "macro_win_groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "macro_tiers_covered": 2,
+      "macro_controller_only": false,
+      "ac_top_down_alpha": 5.7681,
+      "ac_bottom_up_alpha": 4.5372,
+      "ac_asymmetry": 0.1194
+    }
+  ],
+  "part_b_large_n_hysteresis": [
+    {
+      "n": 16,
+      "m_channels": 4,
+      "k_active": 4,
+      "links_cut_from_full": 0,
+      "phi_s": 0.00197,
+      "specified_state_certified": null,
+      "runtime_s": 0.1342
+    },
+    {
+      "n": 16,
+      "m_channels": 4,
+      "k_active": 3,
+      "links_cut_from_full": 1,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0009
+    },
+    {
+      "n": 16,
+      "m_channels": 4,
+      "k_active": 0,
+      "links_cut_from_full": 4,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 16,
+      "m_channels": 4,
+      "k_active": 1,
+      "links_cut_from_full": 3,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 16,
+      "m_channels": 4,
+      "k_active": 2,
+      "links_cut_from_full": 2,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0002
+    },
+    {
+      "n": 20,
+      "m_channels": 5,
+      "k_active": 5,
+      "links_cut_from_full": 0,
+      "phi_s": 0.000575,
+      "specified_state_certified": null,
+      "runtime_s": 0.4248
+    },
+    {
+      "n": 20,
+      "m_channels": 5,
+      "k_active": 4,
+      "links_cut_from_full": 1,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0023
+    },
+    {
+      "n": 20,
+      "m_channels": 5,
+      "k_active": 0,
+      "links_cut_from_full": 5,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0004
+    },
+    {
+      "n": 20,
+      "m_channels": 5,
+      "k_active": 1,
+      "links_cut_from_full": 4,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    },
+    {
+      "n": 20,
+      "m_channels": 5,
+      "k_active": 2,
+      "links_cut_from_full": 3,
+      "phi_s": 0.0,
+      "specified_state_certified": null,
+      "runtime_s": 0.0003
+    }
+  ],
+  "elapsed_s": 5.276
+}

@@ -1,0 +1,351 @@
+{
+  "study": "pyphi2_content_moderation_appeal_governance",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 15.555,
+  "part_a_n6_regimes": [
+    {
+      "regime": "opaque_shadowbanning",
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.140193,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.152149,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_policy_only": true,
+        "macro_includes_creators": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.503753,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.705907,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_policy_only": true,
+        "macro_includes_creators": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 5.844099,
+      "ac_total_effect_alpha": 6.898393,
+      "ac_top_down_alpha": 6.020821,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 1.0
+    },
+    {
+      "regime": "rubber_stamp_appeal_bot",
+      "iit4_2026": {
+        "phi_all1": 0.0,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.140193,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.152149,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_policy_only": true,
+        "macro_includes_creators": false,
+        "macro_unifies_all_tiers": false
+      },
+      "iit4_2023": {
+        "phi_all1": 0.0,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.503753,
+        "mc_units": [
+          0,
+          1
+        ],
+        "macro_win_phi": 0.705907,
+        "macro_win_groups": [
+          [
+            0,
+            1
+          ]
+        ],
+        "macro_policy_only": true,
+        "macro_includes_creators": false,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 5.904091,
+      "ac_total_effect_alpha": 7.178345,
+      "ac_top_down_alpha": 5.450933,
+      "ac_bottom_up_alpha": 0.757265,
+      "ac_asymmetry_index": 0.756
+    },
+    {
+      "regime": "binding_oversight_board",
+      "iit4_2026": {
+        "phi_all1": 0.046226,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.156899,
+        "mc_units": [
+          1,
+          3,
+          5
+        ],
+        "macro_win_phi": 0.314905,
+        "macro_win_groups": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "macro_policy_only": false,
+        "macro_includes_creators": true,
+        "macro_unifies_all_tiers": true
+      },
+      "iit4_2023": {
+        "phi_all1": 0.046226,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.156899,
+        "mc_units": [
+          1,
+          3,
+          5
+        ],
+        "macro_win_phi": 0.339505,
+        "macro_win_groups": [
+          [
+            2,
+            4
+          ]
+        ],
+        "macro_policy_only": false,
+        "macro_includes_creators": true,
+        "macro_unifies_all_tiers": false
+      },
+      "ac_total_cause_alpha": 6.013592,
+      "ac_total_effect_alpha": 8.368234,
+      "ac_top_down_alpha": 4.784544,
+      "ac_bottom_up_alpha": 4.917724,
+      "ac_asymmetry_index": -0.0137
+    },
+    {
+      "regime": "deliberative_community_notes",
+      "iit4_2026": {
+        "phi_all1": 0.774987,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.774987,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_win_phi": 0.774987,
+        "macro_win_groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "macro_policy_only": false,
+        "macro_includes_creators": true,
+        "macro_unifies_all_tiers": true
+      },
+      "iit4_2023": {
+        "phi_all1": 0.774987,
+        "phi_d1_creator_appeal": 0.0,
+        "mc_phi": 0.774987,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_win_phi": 0.774987,
+        "macro_win_groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "macro_policy_only": false,
+        "macro_includes_creators": true,
+        "macro_unifies_all_tiers": true
+      },
+      "ac_total_cause_alpha": 0.0,
+      "ac_total_effect_alpha": 0.0,
+      "ac_top_down_alpha": 0.0,
+      "ac_bottom_up_alpha": 0.0,
+      "ac_asymmetry_index": 0.0
+    }
+  ],
+  "part_b_large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "opaque_shadowbanning",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.0707
+    },
+    {
+      "n": 16,
+      "regime": "rubber_stamp_appeal_bot",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.0742
+    },
+    {
+      "n": 16,
+      "regime": "binding_oversight_board",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.00503,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.1738
+    },
+    {
+      "n": 16,
+      "regime": "deliberative_community_notes",
+      "tier_sizes": [
+        5,
+        5,
+        6
+      ],
+      "phi_all1": 0.113498,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.113744,
+      "specified_state_certified_d1": false,
+      "time_s": 0.3194
+    },
+    {
+      "n": 20,
+      "regime": "opaque_shadowbanning",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.0,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.7447
+    },
+    {
+      "n": 20,
+      "regime": "rubber_stamp_appeal_bot",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 7e-06,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.6805
+    },
+    {
+      "n": 20,
+      "regime": "binding_oversight_board",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.001596,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.0,
+      "specified_state_certified_d1": false,
+      "time_s": 0.5762
+    },
+    {
+      "n": 20,
+      "regime": "deliberative_community_notes",
+      "tier_sizes": [
+        6,
+        7,
+        7
+      ],
+      "phi_all1": 0.058242,
+      "specified_state_certified_all1": false,
+      "phi_d1_creator_appeal": 0.05871,
+      "specified_state_certified_d1": false,
+      "time_s": 0.8348
+    }
+  ]
+}

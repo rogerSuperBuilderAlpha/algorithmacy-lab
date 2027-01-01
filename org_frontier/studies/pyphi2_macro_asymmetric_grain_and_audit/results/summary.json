@@ -1,0 +1,1107 @@
+{
+  "study": "pyphi2_macro_asymmetric_grain_and_audit",
+  "parameters": {
+    "n": 6,
+    "eps": 0.05,
+    "regimes": [
+      "tiered_reciprocal_cogov",
+      "coercive_capture"
+    ],
+    "formalisms": [
+      "IIT_4_0_2023",
+      "IIT_4_0_2026"
+    ],
+    "mappings": [
+      "coarse_grain_or",
+      "coarse_grain_and",
+      "blackbox_out1"
+    ],
+    "grain_profiles": [
+      "micro_all",
+      "workers_only_macro",
+      "controllers_only_macro",
+      "intermediaries_only_macro",
+      "ctrl_and_inter_macro",
+      "inter_and_work_macro",
+      "full_3tier_symmetric"
+    ]
+  },
+  "headline": {
+    "tiered_2023_cg_or": {
+      "micro_all": 1.995403492,
+      "workers_only_macro": 1.7396478931,
+      "controllers_only_macro": 1.7638431652,
+      "intermediaries_only_macro": 1.3613893266,
+      "ctrl_and_inter_macro": 0.8049076771,
+      "inter_and_work_macro": 0.8049076771,
+      "full_3tier_symmetric": 2.4147230313
+    },
+    "tiered_2026_cg_or": {
+      "micro_all": 0.1748720841,
+      "workers_only_macro": 0.1045939984,
+      "controllers_only_macro": 0.1032257037,
+      "intermediaries_only_macro": 0.1127031155,
+      "ctrl_and_inter_macro": 0.0401932448,
+      "inter_and_work_macro": 0.0401932448,
+      "full_3tier_symmetric": 0.0254795953
+    },
+    "tiered_2023_blackbox": {
+      "micro_all": 1.995403492,
+      "workers_only_macro": 0.0,
+      "controllers_only_macro": 0.0,
+      "intermediaries_only_macro": 0.377116157,
+      "ctrl_and_inter_macro": 0.1946007675,
+      "inter_and_work_macro": 0.0,
+      "full_3tier_symmetric": 0.2156241191
+    },
+    "coercive_capture_max_phi_any_grain": 0.0,
+    "validation_audit_total": 18,
+    "validation_quirks_count": 6,
+    "validation_quirks": [
+      "blackbox_update_grain_0",
+      "blackbox_bool_output",
+      "coarse_grain_n_0",
+      "coarse_grain_empty_counts_const0",
+      "coarse_grain_all_counts_const1",
+      "search_bounds_exhaustive_cap_0"
+    ]
+  },
+  "tier_validity": [
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "tier": "controllers",
+      "constituents": [
+        0,
+        1
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.7336023725,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "tier": "intermediaries",
+      "constituents": [
+        2,
+        3
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.8201451626,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "tier": "workers",
+      "constituents": [
+        4,
+        5
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.8227252363,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "tier": "controllers",
+      "constituents": [
+        0,
+        1
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.1480011629,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "tier": "intermediaries",
+      "constituents": [
+        2,
+        3
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.1480011629,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "tier": "workers",
+      "constituents": [
+        4,
+        5
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.1480011629,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "tier": "controllers",
+      "constituents": [
+        0,
+        1
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 1.6714289505,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "tier": "intermediaries",
+      "constituents": [
+        2,
+        3
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.8342595299,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "tier": "workers",
+      "constituents": [
+        4,
+        5
+      ],
+      "cg_or_valid": false,
+      "cg_or_reason": "NOT_INTEGRATED",
+      "cg_or_internal_phi": 0.0,
+      "bb_out1_valid": false,
+      "bb_out1_reason": "NOT_INTEGRATED"
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "tier": "controllers",
+      "constituents": [
+        0,
+        1
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.0815738011,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "tier": "intermediaries",
+      "constituents": [
+        2,
+        3
+      ],
+      "cg_or_valid": true,
+      "cg_or_reason": "VALID",
+      "cg_or_internal_phi": 0.1480011629,
+      "bb_out1_valid": true,
+      "bb_out1_reason": "VALID"
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "tier": "workers",
+      "constituents": [
+        4,
+        5
+      ],
+      "cg_or_valid": false,
+      "cg_or_reason": "NOT_INTEGRATED",
+      "cg_or_internal_phi": 0.0,
+      "bb_out1_valid": false,
+      "bb_out1_reason": "NOT_INTEGRATED"
+    }
+  ],
+  "rows": [
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 1.995403492,
+      "ratio_vs_micro": 1.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 1.7396478931,
+      "ratio_vs_micro": 0.871828
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 1.7638431652,
+      "ratio_vs_micro": 0.883953
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 1.3613893266,
+      "ratio_vs_micro": 0.682263
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.8049076771,
+      "ratio_vs_micro": 0.403381
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.8049076771,
+      "ratio_vs_micro": 0.403381
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 2.4147230313,
+      "ratio_vs_micro": 1.210143
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 1.995403492,
+      "ratio_vs_micro": 1.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1396381601,
+      "ratio_vs_micro": 0.06998
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1396381601,
+      "ratio_vs_micro": 0.06998
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1396381601,
+      "ratio_vs_micro": 0.06998
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.1210433271,
+      "ratio_vs_micro": 0.060661
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.1210433271,
+      "ratio_vs_micro": 0.060661
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.1794717977,
+      "ratio_vs_micro": 0.089943
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 1.995403492,
+      "ratio_vs_micro": 1.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": 0.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": 0.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.377116157,
+      "ratio_vs_micro": 0.188992
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.1946007675,
+      "ratio_vs_micro": 0.097525
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": 0.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.2156241191,
+      "ratio_vs_micro": 0.10806
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.1748720841,
+      "ratio_vs_micro": 1.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1045939984,
+      "ratio_vs_micro": 0.598117
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1032257037,
+      "ratio_vs_micro": 0.590293
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1127031155,
+      "ratio_vs_micro": 0.644489
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0401932448,
+      "ratio_vs_micro": 0.229844
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0401932448,
+      "ratio_vs_micro": 0.229844
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0254795953,
+      "ratio_vs_micro": 0.145704
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.1748720841,
+      "ratio_vs_micro": 1.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1396381601,
+      "ratio_vs_micro": 0.798516
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1396381601,
+      "ratio_vs_micro": 0.798516
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1396381601,
+      "ratio_vs_micro": 0.798516
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.1210433271,
+      "ratio_vs_micro": 0.692182
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.1210433271,
+      "ratio_vs_micro": 0.692182
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.1794717977,
+      "ratio_vs_micro": 1.026303
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.1748720841,
+      "ratio_vs_micro": 1.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": 0.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": 0.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.1806393172,
+      "ratio_vs_micro": 1.03298
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.1946007675,
+      "ratio_vs_micro": 1.112818
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": 0.0
+    },
+    {
+      "regime": "tiered_reciprocal_cogov",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.2156241191,
+      "ratio_vs_micro": 1.233039
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2023",
+      "mapping": "blackbox_out1",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_or",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "coarse_grain_and",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "micro_all",
+      "n_macro_units": 6,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "workers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "controllers_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "intermediaries_only_macro",
+      "n_macro_units": 5,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "ctrl_and_inter_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "inter_and_work_macro",
+      "n_macro_units": 4,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    },
+    {
+      "regime": "coercive_capture",
+      "formalism": "IIT_4_0_2026",
+      "mapping": "blackbox_out1",
+      "grain_profile": "full_3tier_symmetric",
+      "n_macro_units": 3,
+      "phi_s": 0.0,
+      "ratio_vs_micro": null
+    }
+  ],
+  "validation_audit": [
+    {
+      "case": "blackbox_update_grain_0",
+      "expected": "ValueError",
+      "status": "unexpected_error_type",
+      "actual": "IndexError: tuple index out of range"
+    },
+    {
+      "case": "blackbox_update_grain_neg1",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: number of units must be non-negative; got -2"
+    },
+    {
+      "case": "blackbox_empty_outputs",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: output_constituents must be nonempty and unique; got ()"
+    },
+    {
+      "case": "blackbox_duplicate_outputs",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: output_constituents must be nonempty and unique; got (0, 0)"
+    },
+    {
+      "case": "blackbox_neg_output",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: output_constituents must be local indices in 0..1; got (-1,)"
+    },
+    {
+      "case": "blackbox_oob_output",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: output_constituents must be local indices in 0..1; got (2,)"
+    },
+    {
+      "case": "blackbox_bool_output",
+      "expected": "ValueError_or_TypeError",
+      "status": "silent_accept",
+      "actual": "RETURNED (0, 0, 1, 1)"
+    },
+    {
+      "case": "coarse_grain_n_0",
+      "expected": "ValueError",
+      "status": "silent_accept",
+      "actual": "RETURNED (1,)"
+    },
+    {
+      "case": "coarse_grain_empty_counts_const0",
+      "expected": "ValueError_or_nonconstant",
+      "status": "silent_accept",
+      "actual": "RETURNED (0, 0, 0, 0)"
+    },
+    {
+      "case": "coarse_grain_all_counts_const1",
+      "expected": "ValueError_or_nonconstant",
+      "status": "silent_accept",
+      "actual": "RETURNED (1, 1, 1, 1)"
+    },
+    {
+      "case": "coarse_grain_neg_count",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: on_counts must be counts in 0..2; got [-1]"
+    },
+    {
+      "case": "coarse_grain_oob_count",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: on_counts must be counts in 0..2; got [3]"
+    },
+    {
+      "case": "coarse_grain_float_count",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: on_counts must be counts in 0..2; got [1.5]"
+    },
+    {
+      "case": "macro_unit_constant_zero_map",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: mapping must produce both macro states"
+    },
+    {
+      "case": "macro_unit_nonbinary_val2",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: mapping entries must be 0 or 1"
+    },
+    {
+      "case": "macro_unit_wrong_len",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: mapping must have 4 entries for 2 constituents at update grain 1; got 2"
+    },
+    {
+      "case": "macro_unit_grain_0",
+      "expected": "ValueError",
+      "status": "expected_error",
+      "actual": "ValueError: update_grain must be at least 1, got 0"
+    },
+    {
+      "case": "search_bounds_exhaustive_cap_0",
+      "expected": "ValueError",
+      "status": "silent_accept",
+      "actual": "RETURNED SearchBounds(max_micro_units=4, max_update_grain=1, max_depth=1, mappings='FAMILIES', exhaustive_cap=0, apportionment='NONE', max_background=0, max_systems=1000000)"
+    }
+  ]
+}

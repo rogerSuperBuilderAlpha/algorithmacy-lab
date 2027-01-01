@@ -1,0 +1,79 @@
+{
+  "study": "pyphi2_coalition_defection_resilience_n6",
+  "date": "2026-12-29",
+  "targets": {
+    "main": {
+      "sha": "bffcf18e",
+      "version": "2.0.0rc5.dev338+gbffcf18ea",
+      "elapsed_s": 2.505,
+      "peak_mem_mb": 16.833
+    },
+    "pr185": {
+      "sha": "20f48af6",
+      "version": "2.0.0rc5.dev1306+g20f48af6b",
+      "elapsed_s": 0.861,
+      "peak_mem_mb": 2.638
+    }
+  },
+  "parity": {
+    "n_evals": 96,
+    "diffs_above_1e12": 0,
+    "max_abs_diff": 3.3306690738754696e-16,
+    "n_inv_checks": 16,
+    "max_inv_diff_main": 0,
+    "max_inv_diff_pr185": 0,
+    "speedup_pr185_vs_main": 2.91,
+    "peak_mem_ratio_main_over_pr185": 6.38
+  },
+  "mean_phi_s": {
+    "IIT_4_0_2023": {
+      "0": {
+        "0.2": 0.077876,
+        "0.5": 0.307249,
+        "0.8": 0.745319
+      },
+      "1": {
+        "0.2": 0.00505,
+        "0.5": 0.01285,
+        "0.8": 0.020889
+      },
+      "2": {
+        "0.2": 0.0101,
+        "0.5": 0.023834,
+        "0.8": 0.036157
+      },
+      "3": {
+        "0.2": 0.011115,
+        "0.5": 0.026689,
+        "0.8": 0.038886
+      }
+    },
+    "IIT_4_0_2026": {
+      "0": {
+        "0.2": 0.077876,
+        "0.5": 0.307249,
+        "0.8": 0.722768
+      },
+      "1": {
+        "0.2": 0.00505,
+        "0.5": 0.01285,
+        "0.8": 0.020889
+      },
+      "2": {
+        "0.2": 0.0101,
+        "0.5": 0.023834,
+        "0.8": 0.036157
+      },
+      "3": {
+        "0.2": 0.011115,
+        "0.5": 0.026689,
+        "0.8": 0.038886
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_monotonic_defection_collapse_g05_2026": false,
+    "H2_oversight_buffering_d1_2026": true,
+    "H3_parity_invariance_efficiency": true
+  }
+}

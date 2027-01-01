@@ -1,0 +1,370 @@
+{
+  "study": "pyphi2_mixed_arity_action_asymmetry",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "headlines": {
+    "one_way_all_zero_phi_s": true,
+    "n5_one_way_mc_phi_mixed4_vs_binary": [
+      0.534765,
+      0.201093
+    ],
+    "n5_reciprocal_phi_mixed4_vs_binary": [
+      0.985786,
+      0.718083
+    ],
+    "n6_one_way_mc_phi_mixed33_vs_binary": [
+      0.492962,
+      0.366237
+    ],
+    "n6_reciprocal_phi_mixed33_vs_binary": [
+      0.704171,
+      0.404704
+    ]
+  },
+  "rows": [
+    {
+      "case": "n5_binary_one_way",
+      "n": 5,
+      "state_space": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0
+        ],
+        "mc_phi_s": 0.694963,
+        "mc_controller_only": true
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0
+        ],
+        "mc_phi_s": 0.201093,
+        "mc_controller_only": true
+      },
+      "ac_ctrl_to_lower_alpha": 4.2958,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "case": "n5_mixed4_one_way",
+      "n": 5,
+      "state_space": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0
+        ],
+        "mc_phi_s": 1.01141,
+        "mc_controller_only": true
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0
+        ],
+        "mc_phi_s": 0.534765,
+        "mc_controller_only": true
+      },
+      "ac_ctrl_to_lower_alpha": 4.9621,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "case": "n5_binary_reciprocal",
+      "n": 5,
+      "state_space": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.718083,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mc_phi_s": 0.718083,
+        "mc_controller_only": false
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.718083,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mc_phi_s": 0.718083,
+        "mc_controller_only": false
+      },
+      "ac_ctrl_to_lower_alpha": 0.0,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 0.0
+    },
+    {
+      "case": "n5_mixed4_reciprocal",
+      "n": 5,
+      "state_space": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 1.214778,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mc_phi_s": 1.214778,
+        "mc_controller_only": false
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.985786,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "mc_phi_s": 0.985786,
+        "mc_controller_only": false
+      },
+      "ac_ctrl_to_lower_alpha": 0.0,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 0.0
+    },
+    {
+      "case": "n6_binary_one_way",
+      "n": 6,
+      "state_space": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi_s": 0.802189,
+        "mc_controller_only": true
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi_s": 0.366237,
+        "mc_controller_only": true
+      },
+      "ac_ctrl_to_lower_alpha": 1.7232,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "case": "n6_mixed33_one_way",
+      "n": 6,
+      "state_space": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi_s": 0.797051,
+        "mc_controller_only": true
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.0,
+        "mc_units": [
+          0,
+          1
+        ],
+        "mc_phi_s": 0.492962,
+        "mc_controller_only": true
+      },
+      "ac_ctrl_to_lower_alpha": 1.0282,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 1.0
+    },
+    {
+      "case": "n6_binary_reciprocal",
+      "n": 6,
+      "state_space": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.404704,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.404704,
+        "mc_controller_only": false
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.404704,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.404704,
+        "mc_controller_only": false
+      },
+      "ac_ctrl_to_lower_alpha": 0.0,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 0.0
+    },
+    {
+      "case": "n6_mixed33_reciprocal",
+      "n": 6,
+      "state_space": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "state": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "IIT_4_0_2023": {
+        "phi_s": 0.704171,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.704171,
+        "mc_controller_only": false
+      },
+      "IIT_4_0_2026": {
+        "phi_s": 0.704171,
+        "mc_units": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mc_phi_s": 0.704171,
+        "mc_controller_only": false
+      },
+      "ac_ctrl_to_lower_alpha": 0.0,
+      "ac_lower_to_ctrl_alpha": 0.0,
+      "ac_asymmetry": 0.0
+    }
+  ],
+  "elapsed_s": 1.121
+}

@@ -1,0 +1,445 @@
+{
+  "study": "pyphi2_smart_city_participatory_governance",
+  "regimes": [
+    "technocratic_sensor_control",
+    "consultative_public_comment",
+    "participatory_budgeting_binding"
+  ],
+  "n6_exact": [
+    {
+      "regime": "technocratic_sensor_control",
+      "tiers": {
+        "city_hall": [
+          0,
+          1
+        ],
+        "agencies": [
+          2,
+          3
+        ],
+        "citizens": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.383119,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.590187,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_citizens": true,
+            "city_hall_only": false,
+            "tier_respecting_win_phi": 0.010957,
+            "tier_respecting_win_groups": [
+              [
+                4
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.0,
+          "phi_d1": 0.0,
+          "mc_phi": 0.259056,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "macro": {
+            "win_phi": 0.585628,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_citizens": true,
+            "city_hall_only": false,
+            "tier_respecting_win_phi": 0.010957,
+            "tier_respecting_win_groups": [
+              [
+                4
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.940327,
+        "total_effect_alpha": 7.514884,
+        "city_hall_to_citizens_alpha": 4.15828,
+        "citizens_to_city_hall_alpha": 0.0,
+        "hc_asymmetry_index": 1.0,
+        "top_down_alpha": 6.845013,
+        "bottom_up_alpha": 2.686734,
+        "td_asymmetry_index": 0.4363
+      }
+    },
+    {
+      "regime": "consultative_public_comment",
+      "tiers": {
+        "city_hall": [
+          0,
+          1
+        ],
+        "agencies": [
+          2,
+          3
+        ],
+        "citizens": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.003084,
+          "phi_d1": 0.0,
+          "mc_phi": 0.38747,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.590187,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_citizens": true,
+            "city_hall_only": false,
+            "tier_respecting_win_phi": 0.096863,
+            "tier_respecting_win_groups": [
+              [
+                4,
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.003084,
+          "phi_d1": 0.0,
+          "mc_phi": 0.225576,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "macro": {
+            "win_phi": 0.585628,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false,
+            "excludes_citizens": true,
+            "city_hall_only": false,
+            "tier_respecting_win_phi": 0.085842,
+            "tier_respecting_win_groups": [
+              [
+                4,
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.13675,
+        "total_effect_alpha": 8.139883,
+        "city_hall_to_citizens_alpha": 4.068248,
+        "citizens_to_city_hall_alpha": 0.0,
+        "hc_asymmetry_index": 1.0,
+        "top_down_alpha": 6.625475,
+        "bottom_up_alpha": 3.37683,
+        "td_asymmetry_index": 0.3248
+      }
+    },
+    {
+      "regime": "participatory_budgeting_binding",
+      "tiers": {
+        "city_hall": [
+          0,
+          1
+        ],
+        "agencies": [
+          2,
+          3
+        ],
+        "citizens": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_d0": 0.372129,
+          "phi_d1": 0.0,
+          "mc_phi": 0.372129,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.372129,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_citizens": false,
+            "city_hall_only": false,
+            "tier_respecting_win_phi": 0.372129,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_d0": 0.372129,
+          "phi_d1": 0.0,
+          "mc_phi": 0.372129,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.372129,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true,
+            "excludes_citizens": false,
+            "city_hall_only": false,
+            "tier_respecting_win_phi": 0.372129,
+            "tier_respecting_win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "tier_respecting_unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 7.340179,
+        "total_effect_alpha": 0.634068,
+        "city_hall_to_citizens_alpha": 0.0,
+        "citizens_to_city_hall_alpha": 0.0,
+        "hc_asymmetry_index": 0.0,
+        "top_down_alpha": 0.0,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 0.0
+      }
+    }
+  ],
+  "large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "technocratic_sensor_control",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "consultative_public_comment",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_d0": 0.000486,
+      "pscore_d0": 8e-06,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 16,
+      "regime": "participatory_budgeting_binding",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        4,
+        4,
+        8
+      ],
+      "phi_d0": 0.344828,
+      "pscore_d0": 0.003448,
+      "certified_d0": false,
+      "phi_d1": 0.205828,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "technocratic_sensor_control",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_d0": 0.0,
+      "pscore_d0": 0.0,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "consultative_public_comment",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_d0": 0.000178,
+      "pscore_d0": 2e-06,
+      "certified_d0": false,
+      "phi_d1": 0.0,
+      "certified_d1": false
+    },
+    {
+      "n": 20,
+      "regime": "participatory_budgeting_binding",
+      "formalism": "IIT_4_0_2026",
+      "tier_sizes": [
+        5,
+        5,
+        10
+      ],
+      "phi_d0": 0.36691,
+      "pscore_d0": 0.001522,
+      "certified_d0": false,
+      "phi_d1": 0.112986,
+      "certified_d1": false
+    }
+  ]
+}

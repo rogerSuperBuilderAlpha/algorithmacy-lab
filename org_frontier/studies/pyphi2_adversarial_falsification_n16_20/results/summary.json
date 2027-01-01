@@ -1,0 +1,289 @@
+{
+  "study": "pyphi2_adversarial_falsification_n16_20",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "hypotheses": {
+    "H_C1_subsystem_autonomy_under_cooptation": true,
+    "H_C2_antagonistic_below_cooperative": true,
+    "H_C3_state_space_sparsity_lt_50pct": true
+  },
+  "elapsed_s": 14.66,
+  "autonomy": [
+    {
+      "n": 16,
+      "ring_size": 12,
+      "whole": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "partition_score": null,
+          "mip_search": "None",
+          "time_s": 0.0095
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "partition_score": null,
+          "mip_search": "None",
+          "time_s": 0.0003
+        }
+      },
+      "ring_subsystem": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.005739820453637159,
+          "partition_score": 0.0001639948701039188,
+          "mip_search": "EXACT",
+          "time_s": 0.0513
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.005739820453637159,
+          "partition_score": 0.0001639948701039188,
+          "mip_search": "EXACT",
+          "time_s": 0.0326
+        }
+      }
+    },
+    {
+      "n": 18,
+      "ring_size": 14,
+      "whole": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "partition_score": null,
+          "mip_search": "None",
+          "time_s": 0.0003
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "partition_score": null,
+          "mip_search": "None",
+          "time_s": 0.0002
+        }
+      },
+      "ring_subsystem": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0032874198749635736,
+          "partition_score": 6.848791406174112e-05,
+          "mip_search": "UPPER_BOUND",
+          "time_s": 0.0868
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0032874198749635736,
+          "partition_score": 6.848791406174112e-05,
+          "mip_search": "UPPER_BOUND",
+          "time_s": 0.0837
+        }
+      }
+    },
+    {
+      "n": 20,
+      "ring_size": 16,
+      "whole": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0,
+          "partition_score": null,
+          "mip_search": "None",
+          "time_s": 0.0003
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0,
+          "partition_score": null,
+          "mip_search": "None",
+          "time_s": 0.0002
+        }
+      },
+      "ring_subsystem": {
+        "IIT_4_0_2023": {
+          "phi_s": 0.0018769561659009466,
+          "partition_score": 2.9792955014300736e-05,
+          "mip_search": "UPPER_BOUND",
+          "time_s": 0.092
+        },
+        "IIT_4_0_2026": {
+          "phi_s": 0.0018769561659009466,
+          "partition_score": 2.9792955014300736e-05,
+          "mip_search": "UPPER_BOUND",
+          "time_s": 0.0904
+        }
+      }
+    }
+  ],
+  "frustration": [
+    {
+      "n": 16,
+      "variants": {
+        "cooperative_pos_pos": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0026909073865677697,
+            "partition_score": 4.892558884668672e-05,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0856
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0026909073865677697,
+            "partition_score": 4.892558884668672e-05,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0854
+          }
+        },
+        "frustrated_pos_neg": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0117
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0115
+          }
+        },
+        "antagonistic_neg_neg": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0145
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.045
+          }
+        }
+      }
+    },
+    {
+      "n": 18,
+      "variants": {
+        "cooperative_pos_pos": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0010300560047036005,
+            "partition_score": 1.584701545697847e-05,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.1312
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0010300560047036005,
+            "partition_score": 1.584701545697847e-05,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.128
+          }
+        },
+        "frustrated_pos_neg": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.034
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.033
+          }
+        },
+        "antagonistic_neg_neg": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0324
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.0325
+          }
+        }
+      }
+    },
+    {
+      "n": 20,
+      "variants": {
+        "cooperative_pos_pos": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.00049749494281416,
+            "partition_score": 5.922558843025714e-06,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.5202
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.00049749494281416,
+            "partition_score": 5.922558843025714e-06,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.3281
+          }
+        },
+        "frustrated_pos_neg": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.2072
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.1607
+          }
+        },
+        "antagonistic_neg_neg": {
+          "IIT_4_0_2023": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.1782
+          },
+          "IIT_4_0_2026": {
+            "phi_s": 0.0,
+            "partition_score": 0.0,
+            "mip_search": "UPPER_BOUND",
+            "time_s": 0.1527
+          }
+        }
+      }
+    }
+  ],
+  "sparsity": [
+    {
+      "n": 16,
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "max_phi": 0.0,
+          "mean_phi_positive": 0.0
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "max_phi": 0.0,
+          "mean_phi_positive": 0.0
+        }
+      }
+    },
+    {
+      "n": 20,
+      "n_states": 32,
+      "by_formalism": {
+        "IIT_4_0_2023": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "max_phi": 0.0,
+          "mean_phi_positive": 0.0
+        },
+        "IIT_4_0_2026": {
+          "n_positive": 0,
+          "frac_positive": 0.0,
+          "max_phi": 0.0,
+          "mean_phi_positive": 0.0
+        }
+      }
+    }
+  ]
+}

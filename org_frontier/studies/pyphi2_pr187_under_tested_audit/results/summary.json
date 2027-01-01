@@ -1,0 +1,30 @@
+{
+  "study": "pyphi2_pr187_under_tested_audit",
+  "pyphi_version": "2.0.0rc5.dev1307+g7c18c4433",
+  "iit3_symmetric": {
+    "tested": 35,
+    "mismatches": 0,
+    "max_err": 0.0
+  },
+  "iit3_sum_small_phi": {
+    "will_2u_or_xor_phi": 0.08333333333333337,
+    "will_2u_or_xor_bool": true,
+    "det_n3_tested": 28,
+    "oracle_mismatches": 0,
+    "neg_signed_min_count": 6,
+    "different_mip_vs_signed_min": 5
+  },
+  "actual_causation_2019": {
+    "binary_pairs": 1960,
+    "binary_mismatches": 0,
+    "binary_max_err": 8.326672684688674e-16,
+    "nonbinary_3x2_pairs": 90,
+    "nonbinary_3x2_mismatches": 0,
+    "nonbinary_3x2_max_err": 3.885780586188048e-16
+  },
+  "serialization": {
+    "objects_tested": 7,
+    "objects_passed_all_3_formats": 7
+  },
+  "elapsed_s": 52.14
+}

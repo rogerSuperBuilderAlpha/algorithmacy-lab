@@ -1,0 +1,423 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 1.025,
+  "peak_mem_mb": 11.787,
+  "rows": [
+    {
+      "mode": "threat",
+      "grain": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "threat",
+      "grain": 2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "blackmail",
+      "grain": 2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "grain": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.04343756320283253
+    },
+    {
+      "mode": "inspiration",
+      "grain": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.027414292720412205
+    },
+    {
+      "mode": "inspiration",
+      "grain": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.027414292720412205
+    },
+    {
+      "mode": "inspiration",
+      "grain": 1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "inspiration",
+      "grain": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.013196286659195913
+    },
+    {
+      "mode": "inspiration",
+      "grain": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.013484224437109664
+    },
+    {
+      "mode": "inspiration",
+      "grain": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.013484224437109664
+    },
+    {
+      "mode": "inspiration",
+      "grain": 2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "reason",
+      "grain": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.07775719917557555
+    },
+    {
+      "mode": "reason",
+      "grain": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.04142966376762315
+    },
+    {
+      "mode": "reason",
+      "grain": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.04142966376762315
+    },
+    {
+      "mode": "reason",
+      "grain": 1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    },
+    {
+      "mode": "reason",
+      "grain": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "macro_phi": 0.02012127742964725
+    },
+    {
+      "mode": "reason",
+      "grain": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "macro_phi": 0.0190522598194849
+    },
+    {
+      "mode": "reason",
+      "grain": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "macro_phi": 0.0190522598194849
+    },
+    {
+      "mode": "reason",
+      "grain": 2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_phi": 0.0
+    }
+  ]
+}

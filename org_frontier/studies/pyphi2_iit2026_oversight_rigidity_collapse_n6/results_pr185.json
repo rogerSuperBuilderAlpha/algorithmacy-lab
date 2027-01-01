@@ -1,0 +1,1797 @@
+{
+  "study": "pyphi2_iit2026_oversight_rigidity_collapse_n6",
+  "pyphi_version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_s": 49.59978724498069,
+  "peak_memory_mb": 10.71468734741211,
+  "n_evaluations": 64,
+  "n_inv_checks": 8,
+  "inv_failures": 0,
+  "inv_checks": [
+    {
+      "profile": "all_deterministic",
+      "phi1": 0.0,
+      "phi2": 0.0,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "all_stochastic_008",
+      "phi1": 0.7217654023062707,
+      "phi2": 0.7217654023062707,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "platform_rigid",
+      "phi1": 0.6014711685885589,
+      "phi2": 0.6014711685885589,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "overseer_rigid",
+      "phi1": 0.6014711685885589,
+      "phi2": 0.6014711685885589,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "phi1": 0.12029423371771177,
+      "phi2": 0.12029423371771177,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "phi1": 0.028291764183183757,
+      "phi2": 0.028291764183183757,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "phi1": 0.12029423371771177,
+      "phi2": 0.12029423371771177,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "phi1": 0.5492940751749591,
+      "phi2": 0.5492940751749591,
+      "diff": 0.0,
+      "pass": true
+    }
+  ],
+  "grid": [
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 2.0,
+      "effect_phi": 4.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 2.0,
+      "effect_phi": 4.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 2.0,
+      "effect_phi": 4.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 2.0,
+      "normalized_phi": 0.08333333333333333,
+      "cause_phi": 2.0,
+      "effect_phi": 4.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 2.0,
+      "normalized_phi": 0.08333333333333333,
+      "cause_phi": 2.0,
+      "effect_phi": 4.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 2.0,
+      "normalized_phi": 0.08333333333333333,
+      "cause_phi": 2.0,
+      "effect_phi": 4.0,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.0
+    },
+    {
+      "profile": "all_deterministic",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "StateUnreachableForwardsError",
+      "phi_s": null,
+      "normalized_phi": null,
+      "cause_phi": null,
+      "effect_phi": null,
+      "i_diff_c": null,
+      "i_diff_e": null
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.7217654023062707,
+      "normalized_phi": 0.030073558429427945,
+      "cause_phi": 1.504469043445622,
+      "effect_phi": 2.133655964385686,
+      "i_diff_c": 1.225838552232624,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.7217654023062707,
+      "normalized_phi": 0.030073558429427945,
+      "cause_phi": 1.5044690434456218,
+      "effect_phi": 2.133655964385686,
+      "i_diff_c": 1.2258385522326243,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.7217654023062707,
+      "normalized_phi": 0.030073558429427945,
+      "cause_phi": 1.5044690434456223,
+      "effect_phi": 2.133655964385686,
+      "i_diff_c": 1.2258385522326238,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.6002419732892645,
+      "i_diff_c": 3.4638929459263643,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.504469043445622,
+      "normalized_phi": 0.06268621014356758,
+      "cause_phi": 1.504469043445622,
+      "effect_phi": 2.133655964385686,
+      "i_diff_c": 1.225838552232624,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.5044690434456218,
+      "normalized_phi": 0.06268621014356757,
+      "cause_phi": 1.5044690434456218,
+      "effect_phi": 2.133655964385686,
+      "i_diff_c": 1.2258385522326243,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.5044690434456223,
+      "normalized_phi": 0.0626862101435676,
+      "cause_phi": 1.5044690434456223,
+      "effect_phi": 2.133655964385686,
+      "i_diff_c": 1.2258385522326238,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "all_stochastic_008",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.6002419732892645,
+      "i_diff_c": 3.4638929459263643,
+      "i_diff_e": 0.7217654023062707
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.0334150649215866,
+      "cause_phi": 1.161243545792518,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510661,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.0334150649215866,
+      "cause_phi": 1.1612435457925179,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510664,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.0334150649215866,
+      "cause_phi": 1.161243545792518,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510661,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.8186771560183077,
+      "i_diff_c": 3.1311620443628616,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.161243545792518,
+      "normalized_phi": 0.06451353032180655,
+      "cause_phi": 1.161243545792518,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510661,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.1612435457925179,
+      "normalized_phi": 0.06451353032180654,
+      "cause_phi": 1.1612435457925179,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510664,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.161243545792518,
+      "normalized_phi": 0.06451353032180655,
+      "cause_phi": 1.161243545792518,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510661,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "platform_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.8186771560183077,
+      "i_diff_c": 3.1311620443628616,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.0334150649215866,
+      "cause_phi": 1.1612435457925179,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510664,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.0334150649215866,
+      "cause_phi": 1.1612435457925179,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510664,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.0334150649215866,
+      "cause_phi": 1.161243545792518,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510661,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 3.1311620443628616,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.1612435457925179,
+      "normalized_phi": 0.06451353032180654,
+      "cause_phi": 1.1612435457925179,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510664,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.1612435457925179,
+      "normalized_phi": 0.06451353032180654,
+      "cause_phi": 1.1612435457925179,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510664,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.161243545792518,
+      "normalized_phi": 0.06451353032180655,
+      "cause_phi": 1.161243545792518,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 1.1843848963510661,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "overseer_rigid",
+      "eps_vec": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 1.7393934492274616,
+      "i_diff_c": 3.1311620443628616,
+      "i_diff_e": 0.6014711685885589
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.12029423371771177,
+      "normalized_phi": 0.00668301298431732,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.12029423371771177,
+      "normalized_phi": 0.00668301298431732,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.12029423371771177,
+      "normalized_phi": 0.00668301298431732,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.4398528831411441,
+      "normalized_phi": 0.07999182684117467,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.4398528831411441,
+      "normalized_phi": 0.07999182684117467,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.4398528831411441,
+      "normalized_phi": 0.07999182684117467,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_platform_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.028291764183183757,
+      "normalized_phi": 0.005658352836636751,
+      "cause_phi": 0.028291764183183757,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.028291764183183757,
+      "normalized_phi": 0.005658352836636751,
+      "cause_phi": 0.028291764183183757,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.028291764183183757,
+      "normalized_phi": 0.005658352836636751,
+      "cause_phi": 0.028291764183183757,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.028291764183183757,
+      "normalized_phi": 0.005658352836636751,
+      "cause_phi": 0.028291764183183757,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.028291764183183757,
+      "normalized_phi": 0.005658352836636751,
+      "cause_phi": 0.028291764183183757,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.028291764183183757,
+      "normalized_phi": 0.005658352836636751,
+      "cause_phi": 0.028291764183183757,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "concentrated_platform_048",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48,
+        0.0
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.029423434750511106,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.9434164716336325
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.12029423371771177,
+      "normalized_phi": 0.00668301298431732,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.12029423371771177,
+      "normalized_phi": 0.00668301298431732,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.12029423371771177,
+      "normalized_phi": 0.00668301298431732,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.4398528831411441,
+      "normalized_phi": 0.07999182684117467,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.4398528831411441,
+      "normalized_phi": 0.07999182684117467,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.4398528831411441,
+      "normalized_phi": 0.07999182684117467,
+      "cause_phi": 1.4398528831411441,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "only_overseer_stochastic_008",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 2.6493293049797053,
+      "i_diff_c": 1.0,
+      "i_diff_e": 0.12029423371771177
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5492940751749591,
+      "normalized_phi": 0.054929407517495914,
+      "cause_phi": 0.5492940751749591,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 1.1371401702557866,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5492940751749591,
+      "normalized_phi": 0.054929407517495914,
+      "cause_phi": 0.5492940751749591,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 1.1371401702557866,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5492940751749591,
+      "normalized_phi": 0.054929407517495914,
+      "cause_phi": 0.5492940751749591,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 1.1371401702557866,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 2.0,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5492940751749591,
+      "normalized_phi": 0.054929407517495914,
+      "cause_phi": 0.5492940751749591,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 1.1371401702557866,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5492940751749591,
+      "normalized_phi": 0.054929407517495914,
+      "cause_phi": 0.5492940751749591,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 1.1371401702557866,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5492940751749591,
+      "normalized_phi": 0.054929407517495914,
+      "cause_phi": 0.5492940751749591,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 1.1371401702557866,
+      "i_diff_e": 0.7918573526622784
+    },
+    {
+      "profile": "agents_rigid_governance_noisy",
+      "eps_vec": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24,
+        0.24
+      ],
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0,
+      "cause_phi": 0.0,
+      "effect_phi": 0.697823193102268,
+      "i_diff_c": 2.0,
+      "i_diff_e": 0.7918573526622784
+    }
+  ]
+}

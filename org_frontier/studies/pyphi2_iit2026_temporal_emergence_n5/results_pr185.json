@@ -1,0 +1,4675 @@
+{
+  "study": "pyphi2_iit2026_temporal_emergence_n5",
+  "pyphi_version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_s": 17.05565174901858,
+  "peak_memory_mb": 16.18769931793213,
+  "n_evaluations": 288,
+  "n_inv_checks": 9,
+  "inv_failures": 0,
+  "inv_checks": [
+    {
+      "regime": "shift_deliberation",
+      "t": 1,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "shift_deliberation",
+      "t": 2,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "shift_deliberation",
+      "t": 3,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "inspiration_reason",
+      "t": 1,
+      "diff": 1.942890293094024e-16,
+      "pass": true
+    },
+    {
+      "regime": "inspiration_reason",
+      "t": 2,
+      "diff": 2.220446049250313e-16,
+      "pass": true
+    },
+    {
+      "regime": "inspiration_reason",
+      "t": 3,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_threat",
+      "t": 1,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_threat",
+      "t": 2,
+      "diff": 0.0,
+      "pass": true
+    },
+    {
+      "regime": "pure_threat",
+      "t": 3,
+      "diff": 0.0,
+      "pass": true
+    }
+  ],
+  "grid": [
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.005178417748255394
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557535,
+      "normalized_phi": 0.0051784177482553815
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.005178417748255394
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557535,
+      "normalized_phi": 0.0051784177482553815
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.8744022067842272,
+      "normalized_phi": 0.13388587191315907
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.8744022067842276,
+      "normalized_phi": 0.13388587191315912
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.8744022067842276,
+      "normalized_phi": 0.13388587191315912
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.8744022067842276,
+      "normalized_phi": 0.13388587191315912
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.14440110288990568,
+      "normalized_phi": 0.01031436449213612
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.17266729301978825,
+      "normalized_phi": 0.012333378072842018
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.14440110288990568,
+      "normalized_phi": 0.01031436449213612
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.1583222260293042,
+      "normalized_phi": 0.011308730430664585
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.7571739897074166,
+      "normalized_phi": 0.12551242783624403
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.69800361335745,
+      "normalized_phi": 0.121285972382675
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.727825628089136,
+      "normalized_phi": 0.12341611629208113
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.69800361335745,
+      "normalized_phi": 0.121285972382675
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.21597437144972031,
+      "normalized_phi": 0.015426740817837164
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.27080817039911126,
+      "normalized_phi": 0.04513469506651854
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2439464662959293,
+      "normalized_phi": 0.01742474759256638
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2566130690786326,
+      "normalized_phi": 0.018329504934188043
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.647194811468641,
+      "normalized_phi": 0.11765677224776007
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.7394420557233574,
+      "normalized_phi": 0.12324034262055956
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.5919447969655407,
+      "normalized_phi": 0.11371034264039576
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.567426397886845,
+      "normalized_phi": 0.11195902842048892
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.015694052709856087
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798505,
+      "normalized_phi": 0.015694052709856073
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.015694052709856087
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.015694052709856087
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.6419967558467368,
+      "normalized_phi": 0.11728548256048119
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.6419967558467368,
+      "normalized_phi": 0.11728548256048119
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.6419967558467368,
+      "normalized_phi": 0.11728548256048119
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.6419967558467368,
+      "normalized_phi": 0.11728548256048119
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4337555631531882,
+      "normalized_phi": 0.030982540225227728
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5148344634273821,
+      "normalized_phi": 0.03677389024481301
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4337555631531882,
+      "normalized_phi": 0.030982540225227728
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4724725895798413,
+      "normalized_phi": 0.0337480421128458
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.3516735381029144,
+      "normalized_phi": 0.09654810986449387
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.221060187618263,
+      "normalized_phi": 0.08721858482987592
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.2879771768578177,
+      "normalized_phi": 0.09199836977555839
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.221060187618263,
+      "normalized_phi": 0.08721858482987592
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6441001870425964,
+      "normalized_phi": 0.046007156217328316
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4019939487480561,
+      "normalized_phi": 0.06699899145800935
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4019939487480561,
+      "normalized_phi": 0.06699899145800935
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.750694977530354,
+      "normalized_phi": 0.05362106982359671
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.1127640329104858,
+      "normalized_phi": 0.07948314520789183
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4019939487480561,
+      "normalized_phi": 0.06699899145800935
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4019939487480561,
+      "normalized_phi": 0.06699899145800935
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.9701592816523114,
+      "normalized_phi": 0.06929709154659366
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885585,
+      "normalized_phi": 0.04296222632775418
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.042962226327754205
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.042962226327754205
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6014711685885589,
+      "normalized_phi": 0.042962226327754205
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 1.1595956328183077,
+      "normalized_phi": 0.08282825948702198
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.1595956328183075,
+      "normalized_phi": 0.08282825948702195
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.1595956328183075,
+      "normalized_phi": 0.08282825948702195
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.1595956328183077,
+      "normalized_phi": 0.08282825948702198
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6877706339355393,
+      "normalized_phi": 0.049126473852538516
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22607947131367115,
+      "normalized_phi": 0.03767991188561186
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.614175226062558,
+      "normalized_phi": 0.04386965900446843
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2260794713136712,
+      "normalized_phi": 0.037679911885611865
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6877706339355393,
+      "normalized_phi": 0.049126473852538516
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22607947131367115,
+      "normalized_phi": 0.03767991188561186
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.614175226062558,
+      "normalized_phi": 0.04386965900446843
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2260794713136712,
+      "normalized_phi": 0.037679911885611865
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4116492050132244,
+      "normalized_phi": 0.02940351464380174
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.08303766346717334,
+      "normalized_phi": 0.013839610577862222
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.08303766346717333,
+      "normalized_phi": 0.01383961057786222
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.127637400476378,
+      "normalized_phi": 0.021272900079396334
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4116492050132244,
+      "normalized_phi": 0.02940351464380174
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.08303766346717334,
+      "normalized_phi": 0.013839610577862222
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.08303766346717333,
+      "normalized_phi": 0.01383961057786222
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.127637400476378,
+      "normalized_phi": 0.021272900079396334
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314331,
+      "normalized_phi": 0.0447164894379595
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314332,
+      "normalized_phi": 0.04471648943795951
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314332,
+      "normalized_phi": 0.04471648943795951
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314332,
+      "normalized_phi": 0.04471648943795951
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314331,
+      "normalized_phi": 0.0447164894379595
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314332,
+      "normalized_phi": 0.04471648943795951
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314332,
+      "normalized_phi": 0.04471648943795951
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6260308521314332,
+      "normalized_phi": 0.04471648943795951
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.2206705995248194,
+      "normalized_phi": 0.01576218568034424
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.042717995152920726,
+      "normalized_phi": 0.007119665858820121
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.18523336346579988,
+      "normalized_phi": 0.01323095453327142
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.04271799515292072,
+      "normalized_phi": 0.00711966585882012
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.2206705995248194,
+      "normalized_phi": 0.01576218568034424
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.042717995152920726,
+      "normalized_phi": 0.007119665858820121
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.18523336346579988,
+      "normalized_phi": 0.01323095453327142
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.04271799515292072,
+      "normalized_phi": 0.00711966585882012
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.08422703910302247,
+      "normalized_phi": 0.006016217078787319
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0027738897718950556,
+      "normalized_phi": 0.00046231496198250924
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.002773889771895055,
+      "normalized_phi": 0.0004623149619825092
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.016741908850602973,
+      "normalized_phi": 0.002790318141767162
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.08422703910302247,
+      "normalized_phi": 0.006016217078787319
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0027738897718950556,
+      "normalized_phi": 0.00046231496198250924
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.002773889771895055,
+      "normalized_phi": 0.0004623149619825092
+    },
+    {
+      "regime": "shift_deliberation",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.016741908850602973,
+      "normalized_phi": 0.002790318141767162
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.00906223105944694
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.00906223105944694
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0587151346609056,
+      "normalized_phi": 0.0097858557768176
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.07249784847557551,
+      "normalized_phi": 0.00906223105944694
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.48277282097308655,
+      "normalized_phi": 0.06034660262163582
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.9372011033921138,
+      "normalized_phi": 0.11715013792401423
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.7801696026471663,
+      "normalized_phi": 0.13002826710786103
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.48277282097308655,
+      "normalized_phi": 0.06034660262163582
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.17308012808277964,
+      "normalized_phi": 0.012362866291627117
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22905856913821118,
+      "normalized_phi": 0.022905856913821118
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.19834438285468106,
+      "normalized_phi": 0.019834438285468107
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.20106934861049544,
+      "normalized_phi": 0.02513366857631193
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.6343139865153062,
+      "normalized_phi": 0.045308141893950445
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.1451986814416788,
+      "normalized_phi": 0.11451986814416788
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.1503036675821248,
+      "normalized_phi": 0.11503036675821249
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.45453888782492374,
+      "normalized_phi": 0.05681736097811547
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.006145554203452779,
+      "normalized_phi": 0.0010242590339087964
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.004706779254445072,
+      "normalized_phi": 0.001176694813611268
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.39986117474585453,
+      "normalized_phi": 0.06664352912430908
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2910462342138786,
+      "normalized_phi": 0.07276155855346965
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.006145554203452779,
+      "normalized_phi": 0.0010242590339087964
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.004706779254445072,
+      "normalized_phi": 0.001176694813611268
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5314624581203389,
+      "normalized_phi": 0.08857707635338981
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2910462342138786,
+      "normalized_phi": 0.07276155855346965
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.027464592242248155
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.027464592242248155
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.18213581436310938,
+      "normalized_phi": 0.03035596906051823
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21971673793798524,
+      "normalized_phi": 0.027464592242248155
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.4482951209621489,
+      "normalized_phi": 0.05603689012026861
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.8209983779233683,
+      "normalized_phi": 0.10262479724042103
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.687400267076382,
+      "normalized_phi": 0.114566711179397
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.4482951209621489,
+      "normalized_phi": 0.05603689012026861
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5182027132436987,
+      "normalized_phi": 0.03701447951740705
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6757941012360501,
+      "normalized_phi": 0.04827100723114643
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.578940447306656,
+      "normalized_phi": 0.057894044730665596
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3721842985144524,
+      "normalized_phi": 0.04652303731430655
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.5614181340830398,
+      "normalized_phi": 0.040101295291645696
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.0353070565018223,
+      "normalized_phi": 0.07395050403584445
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.7624464796250723,
+      "normalized_phi": 0.07624464796250724
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3721842985144524,
+      "normalized_phi": 0.04652303731430655
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.013213124884623745,
+      "normalized_phi": 0.0022021874807706242
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0060028115259479105,
+      "normalized_phi": 0.0015007028814869776
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22161414043416505,
+      "normalized_phi": 0.03693569007236084
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.19776959035261002,
+      "normalized_phi": 0.049442397588152505
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.013213124884623745,
+      "normalized_phi": 0.0022021874807706242
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0060028115259479105,
+      "normalized_phi": 0.0015007028814869776
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.22161414043416505,
+      "normalized_phi": 0.03693569007236084
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.19776959035261002,
+      "normalized_phi": 0.049442397588152505
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.363004391686716,
+      "normalized_phi": 0.0453755489608395
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5797978164091538,
+      "normalized_phi": 0.07247472705114423
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.49274890373933866,
+      "normalized_phi": 0.08212481728988977
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.36300439168671594,
+      "normalized_phi": 0.04537554896083949
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.363004391686716,
+      "normalized_phi": 0.0453755489608395
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.5797978164091538,
+      "normalized_phi": 0.07247472705114423
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.49274890373933866,
+      "normalized_phi": 0.08212481728988977
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.36300439168671594,
+      "normalized_phi": 0.04537554896083949
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.36261178880392164,
+      "normalized_phi": 0.025900842057422973
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3454732584417517,
+      "normalized_phi": 0.02467666131726798
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.27878930793735335,
+      "normalized_phi": 0.027878930793735338
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21333522964702858,
+      "normalized_phi": 0.026666903705878573
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.36261178880392164,
+      "normalized_phi": 0.025900842057422973
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3454732584417517,
+      "normalized_phi": 0.02467666131726798
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.27878930793735335,
+      "normalized_phi": 0.027878930793735338
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.21333522964702858,
+      "normalized_phi": 0.026666903705878573
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.014025215415626669,
+      "normalized_phi": 0.0023375359026044447
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0014685297580423586,
+      "normalized_phi": 0.00036713243951058965
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.026066028005274522,
+      "normalized_phi": 0.004344338000879086
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0905254428017727,
+      "normalized_phi": 0.007543786900147725
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.014025215415626669,
+      "normalized_phi": 0.0023375359026044447
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0014685297580423586,
+      "normalized_phi": 0.00036713243951058965
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.026066028005274522,
+      "normalized_phi": 0.004344338000879086
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0905254428017727,
+      "normalized_phi": 0.007543786900147725
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.23601194193671288,
+      "normalized_phi": 0.02950149274208911
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3130154260657166,
+      "normalized_phi": 0.03912692825821457
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.27286508540935756,
+      "normalized_phi": 0.04547751423489292
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.23601194193671285,
+      "normalized_phi": 0.029501492742089106
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.23601194193671288,
+      "normalized_phi": 0.02950149274208911
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.3130154260657166,
+      "normalized_phi": 0.03912692825821457
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.27286508540935756,
+      "normalized_phi": 0.04547751423489292
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.23601194193671285,
+      "normalized_phi": 0.029501492742089106
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.13214343252461735,
+      "normalized_phi": 0.00943881660890124
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0162110691713488,
+      "normalized_phi": 0.0040527672928372
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.060381302358224656,
+      "normalized_phi": 0.006038130235822466
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.09139108279552005,
+      "normalized_phi": 0.008308280254138187
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.13214343252461735,
+      "normalized_phi": 0.00943881660890124
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0162110691713488,
+      "normalized_phi": 0.0040527672928372
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.060381302358224656,
+      "normalized_phi": 0.006038130235822466
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.09139108279552005,
+      "normalized_phi": 0.008308280254138187
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.003537940005808784,
+      "normalized_phi": 0.000884485001452196
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.003537940005808784,
+      "normalized_phi": 0.000884485001452196
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration_reason",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0005976698791535771,
+      "normalized_phi": 5.4333625377597916e-05
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 4.659245451029926,
+      "normalized_phi": 0.4235677682754478
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 2.1206773146889115e-08,
+      "normalized_phi": 5.301693286722279e-09
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 3.1557136769332272,
+      "normalized_phi": 0.7889284192333068
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 7.211273143249088e-09,
+      "normalized_phi": 1.802818285812272e-09
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 2.4917290038272966,
+      "normalized_phi": 0.6229322509568241
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.01,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.005771701753624849,
+      "normalized_phi": 0.0005247001594204408
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 4.03608549613147,
+      "normalized_phi": 0.3669168632846791
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 6.789320479978047e-06,
+      "normalized_phi": 1.6973301199945117e-06
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.9775301476325093,
+      "normalized_phi": 0.49438253690812733
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 4.386600288102544e-06,
+      "normalized_phi": 1.096650072025636e-06
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.9766253362356382,
+      "normalized_phi": 0.24415633405890955
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.03,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.04901211477809233,
+      "normalized_phi": 0.004084342898174361
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 3.002151291943986,
+      "normalized_phi": 0.2501792743286655
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.001794182618259584,
+      "normalized_phi": 0.000448545654564896
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.6306795145790708,
+      "normalized_phi": 0.1576698786447677
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.08,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.2596427278017248,
+      "normalized_phi": 0.021636893983477068
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 1.4843972385180757,
+      "normalized_phi": 0.1236997698765063
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 1,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.1085910423709768,
+      "normalized_phi": 0.0271477605927442
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.1085910423709768,
+      "normalized_phi": 0.0271477605927442
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 2,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2026",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "pure_threat",
+      "eps": 0.16,
+      "t": 3,
+      "formalism": "IIT_4_0_2023",
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": "ok",
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    }
+  ]
+}

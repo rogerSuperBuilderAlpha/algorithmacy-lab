@@ -1,0 +1,295 @@
+{
+  "version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_sec": 415.133,
+  "peak_mem_mb": 33.719,
+  "rows": [
+    {
+      "regime": "oracy",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 3.6605898096432004,
+      "sum_effect": 3.3919876262198
+    },
+    {
+      "regime": "oracy",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.8302949048216002,
+      "sum_effect": 1.6959938131099
+    },
+    {
+      "regime": "oracy",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.8302949048216002,
+      "sum_effect": 1.6959938131099
+    },
+    {
+      "regime": "oracy",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.69599381311,
+      "sum_effect": 1.69599381311
+    },
+    {
+      "regime": "literacy",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 8.4799690655499,
+      "sum_cause": 12.719953598325,
+      "sum_effect": 7.6319721589949
+    },
+    {
+      "regime": "literacy",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.847996906555,
+      "sum_effect": 0.847996906555
+    },
+    {
+      "regime": "literacy",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.543990719665,
+      "sum_effect": 2.543990719665
+    },
+    {
+      "regime": "literacy",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 5.935978345885,
+      "sum_effect": 5.935978345885
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 3.6605898096432004,
+      "sum_effect": 3.3919876262198
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.69599381311,
+      "sum_effect": 1.69599381311
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.69599381311,
+      "sum_effect": 1.69599381311
+    },
+    {
+      "regime": "algorithmacy_opaque",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 1.69599381311,
+      "sum_effect": 1.69599381311
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ac_alpha": 8.47996906555,
+      "sum_cause": 12.719953598325,
+      "sum_effect": 5.9359783458849
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "before": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "before": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "after": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 0.0,
+      "sum_effect": 0.0
+    },
+    {
+      "regime": "algorithmacy_audited",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "ac_alpha": 0.0,
+      "sum_cause": 2.543990719665,
+      "sum_effect": 2.543990719665
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 2.203,
+  "peak_mem_mb": 11.476,
+  "rows": [
+    {
+      "mode": "independent_mediator",
+      "k": 0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.00354153396759794,
+      "norm_phi": 0.00022134587297487125
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.004037912584470053,
+      "norm_phi": 0.00025236953652937833
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.004416876433039988,
+      "norm_phi": 0.0002944584288693325
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.004682323911358593,
+      "norm_phi": 0.00039019365927988274
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0021230211767096652,
+      "norm_phi": 0.00030328873952995217
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 5,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0014047414843906638,
+      "norm_phi": 0.00020067735491295196
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "independent_mediator",
+      "k": 6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 1,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 1,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 2,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 2,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 3,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 3,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 3,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 3,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 5,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 5,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 6,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 6,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 6,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    },
+    {
+      "mode": "coopted_mediator",
+      "k": 6,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "norm_phi": 0.0
+    }
+  ]
+}

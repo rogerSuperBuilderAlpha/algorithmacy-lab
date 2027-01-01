@@ -1,0 +1,487 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 7.142,
+  "peak_mem_mb": 7.291,
+  "rows": [
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "big_phi": 2948.7477891679123,
+      "n_dist": 16,
+      "n_rel": 28863
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 10.37184972459427,
+      "n_dist": 6,
+      "n_rel": 60
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "big_phi": 2214.166944798252,
+      "n_dist": 16,
+      "n_rel": 28860
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 9.629695503344369,
+      "n_dist": 6,
+      "n_rel": 57
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.616788718770238,
+      "big_phi": 1782.6193333818699,
+      "n_dist": 16,
+      "n_rel": 28863
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 6.700853579680375,
+      "n_dist": 6,
+      "n_rel": 60
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.616788718770238,
+      "big_phi": 1340.6672506351822,
+      "n_dist": 16,
+      "n_rel": 28860
+    },
+    {
+      "arch": "dyadic_oracy",
+      "eps": 0.14,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 6.227138296205505,
+      "n_dist": 6,
+      "n_rel": 57
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "big_phi": 6968.018442857162,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 12.782770315117519,
+      "n_dist": 7,
+      "n_rel": 124
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.4463366904854371,
+      "big_phi": 6968.018442857162,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 13.438665854057456,
+      "n_dist": 7,
+      "n_rel": 126
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.9251830781553569,
+      "big_phi": 4961.231621310783,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 8.995558718031763,
+      "n_dist": 7,
+      "n_rel": 124
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.9251830781553569,
+      "big_phi": 4961.231621310783,
+      "n_dist": 16,
+      "n_rel": 65535
+    },
+    {
+      "arch": "moderated_literacy",
+      "eps": 0.14,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 9.449130796132945,
+      "n_dist": 7,
+      "n_rel": 126
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.137762060578899,
+      "n_dist": 3,
+      "n_rel": 5
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.282903205836634,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.282903205836634,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.282903205836634,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.2522116015481144,
+      "n_dist": 3,
+      "n_rel": 5
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.7943236422334425,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.7943236422334425,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_opaque",
+      "eps": 0.14,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.7943236422334425,
+      "n_dist": 2,
+      "n_rel": 2
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.06,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.24976918141277987,
+      "big_phi": 2.543713172211885,
+      "n_dist": 4,
+      "n_rel": 15
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.06,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 0,
+      "n_rel": 0
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.06,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 0,
+      "n_rel": 0
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.06,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.24976918141277987,
+      "big_phi": 2.298487853548055,
+      "n_dist": 4,
+      "n_rel": 15
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.14,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.24602960417944172,
+      "big_phi": 2.038574429885091,
+      "n_dist": 4,
+      "n_rel": 15
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.14,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 0,
+      "n_rel": 0
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.14,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 0,
+      "n_rel": 0
+    },
+    {
+      "arch": "triadic_reciprocal",
+      "eps": 0.14,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.24602960417944172,
+      "big_phi": 1.8406211904079832,
+      "n_dist": 4,
+      "n_rel": 15
+    }
+  ]
+}

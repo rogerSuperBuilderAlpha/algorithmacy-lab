@@ -1,0 +1,83 @@
+{
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 0.152,
+  "all_ok": true,
+  "checks": [
+    {
+      "check": "macro_nonbinary_ternary_n3",
+      "ok": true,
+      "detail": {
+        "expected_binary_validation_error": "each history entry must be a binary universe state of length 3; got (0, 1, 2)"
+      }
+    },
+    {
+      "check": "macro_degenerate_constant_mappings",
+      "ok": true,
+      "detail": {
+        "m_zero": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "m_one": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "check": "macro_spatiotemporal_grain2",
+      "ok": true,
+      "detail": {
+        "n_records": 80,
+        "n_complexes": 4,
+        "max_phi": 0.286304
+      }
+    },
+    {
+      "check": "macro_search_bounds",
+      "ok": true,
+      "detail": {
+        "r1_complexes": 2,
+        "rcap_records": 3
+      }
+    },
+    {
+      "check": "actual_nonbinary_ternary_n3",
+      "ok": true,
+      "detail": {
+        "n_causes": 3,
+        "n_effects": 6
+      }
+    },
+    {
+      "check": "actual_multistep_transition",
+      "ok": true,
+      "detail": {
+        "n_causes": 3,
+        "n_effects": 3
+      }
+    },
+    {
+      "check": "actual_empty_purview_occurrence",
+      "ok": true,
+      "detail": {
+        "empty_cause_links": 0,
+        "empty_effect_links": 0
+      }
+    },
+    {
+      "check": "actual_direction_consistency",
+      "ok": true,
+      "detail": {
+        "c_diff": 0,
+        "e_diff": 0,
+        "n_c": 0,
+        "n_e": 0
+      }
+    }
+  ]
+}

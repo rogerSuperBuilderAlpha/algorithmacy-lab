@@ -1,0 +1,642 @@
+{
+  "study": "pyphi2_org_scale_governance_cooptation_n14_20",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "hypotheses": {
+    "H1_one_way_cooptation_zero": true,
+    "H2_reciprocal_return_positive": true,
+    "H3_captured_auditor_zero": true,
+    "H4_federated_resilient_positive": true,
+    "H4_iit2026_le_iit2023": true,
+    "H4_resilient_beats_reciprocal_score": true,
+    "all_searched_recorded_UPPER_BOUND": true
+  },
+  "elapsed_s": 6.8,
+  "matrix": [
+    {
+      "n": 14,
+      "regime": "one_way_cooptation",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0125
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0004
+        }
+      }
+    },
+    {
+      "n": 14,
+      "regime": "captured_auditor",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0003
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0003
+        }
+      }
+    },
+    {
+      "n": 14,
+      "regime": "reciprocal_return",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.001578427335263405,
+          "partition_score": 6.57678056359752e-05,
+          "normalized_phi": 6.57678056359752e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1185
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.001578427335263405,
+          "partition_score": 6.57678056359752e-05,
+          "normalized_phi": 6.57678056359752e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.0805
+        }
+      }
+    },
+    {
+      "n": 14,
+      "regime": "federated_resilient",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.004846446796822422,
+          "partition_score": 0.00010096764160046713,
+          "normalized_phi": 0.00010096764160046713,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.0822
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.004846446796822422,
+          "partition_score": 0.00010096764160046713,
+          "normalized_phi": 0.00010096764160046713,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.0813
+        }
+      }
+    },
+    {
+      "n": 16,
+      "regime": "one_way_cooptation",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0004
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 16,
+      "regime": "captured_auditor",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 16,
+      "regime": "reciprocal_return",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0018004805052482795,
+          "partition_score": 2.857905563886158e-05,
+          "normalized_phi": 2.857905563886158e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.0942
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0018004805052482795,
+          "partition_score": 2.857905563886158e-05,
+          "normalized_phi": 2.857905563886158e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.0896
+        }
+      }
+    },
+    {
+      "n": 16,
+      "regime": "federated_resilient",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0020930489245306345,
+          "partition_score": 4.360518592772155e-05,
+          "normalized_phi": 4.360518592772155e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.101
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0020930489245306345,
+          "partition_score": 4.360518592772155e-05,
+          "normalized_phi": 4.360518592772155e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1159
+        }
+      }
+    },
+    {
+      "n": 18,
+      "regime": "one_way_cooptation",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0003
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 18,
+      "regime": "captured_auditor",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 18,
+      "regime": "reciprocal_return",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0009291230525981004,
+          "partition_score": 1.1614038157476256e-05,
+          "normalized_phi": 1.1614038157476256e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1196
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0009291230525981004,
+          "partition_score": 1.1614038157476256e-05,
+          "normalized_phi": 1.1614038157476256e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1467
+        }
+      }
+    },
+    {
+      "n": 18,
+      "regime": "federated_resilient",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.001009679117324335,
+          "partition_score": 1.5533524881912848e-05,
+          "normalized_phi": 1.5533524881912848e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.141
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.001009679117324335,
+          "partition_score": 1.5533524881912848e-05,
+          "normalized_phi": 1.5533524881912848e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1356
+        }
+      }
+    },
+    {
+      "n": 20,
+      "regime": "one_way_cooptation",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0003
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 20,
+      "regime": "captured_auditor",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 20,
+      "regime": "reciprocal_return",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0005321133265381698,
+          "partition_score": 5.37488208624414e-06,
+          "normalized_phi": 5.37488208624414e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.397
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0005321133265381698,
+          "partition_score": 5.37488208624414e-06,
+          "normalized_phi": 5.37488208624414e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.3147
+        }
+      }
+    },
+    {
+      "n": 20,
+      "regime": "federated_resilient",
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0006514820293372732,
+          "partition_score": 7.755738444491347e-06,
+          "normalized_phi": 7.755738444491347e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.348
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0006514820293372732,
+          "partition_score": 7.755738444491347e-06,
+          "normalized_phi": 7.755738444491347e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.3419
+        }
+      }
+    }
+  ],
+  "return_strength_sweep": [
+    {
+      "n": 16,
+      "w_return": 0.0,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0004
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 16,
+      "w_return": 0.2,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.00048334025940968684,
+          "partition_score": 1.726215212177453e-05,
+          "normalized_phi": 1.726215212177453e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1189
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.00048334025940968684,
+          "partition_score": 1.726215212177453e-05,
+          "normalized_phi": 1.726215212177453e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1069
+        }
+      }
+    },
+    {
+      "n": 16,
+      "w_return": 0.5,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.002448355812307184,
+          "partition_score": 3.88627906715426e-05,
+          "normalized_phi": 3.88627906715426e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.002448355812307184,
+          "partition_score": 3.88627906715426e-05,
+          "normalized_phi": 3.88627906715426e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1003
+        }
+      }
+    },
+    {
+      "n": 16,
+      "w_return": 0.8,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0020930489245306345,
+          "partition_score": 4.360518592772155e-05,
+          "normalized_phi": 4.360518592772155e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1155
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0020930489245306345,
+          "partition_score": 4.360518592772155e-05,
+          "normalized_phi": 4.360518592772155e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1032
+        }
+      }
+    },
+    {
+      "n": 16,
+      "w_return": 1.2,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0018803993871452684,
+          "partition_score": 3.917498723219309e-05,
+          "normalized_phi": 3.917498723219309e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.1231
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0018803993871452684,
+          "partition_score": 3.917498723219309e-05,
+          "normalized_phi": 3.917498723219309e-05,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.098
+        }
+      }
+    },
+    {
+      "n": 20,
+      "w_return": 0.0,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0003
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0,
+          "partition_score": null,
+          "normalized_phi": 0.0,
+          "mip_search": "None",
+          "specified_state_certified": null,
+          "time_s": 0.0002
+        }
+      }
+    },
+    {
+      "n": 20,
+      "w_return": 0.2,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0001529121036154499,
+          "partition_score": 4.2475584337624975e-06,
+          "normalized_phi": 4.2475584337624975e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.4238
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0001529121036154499,
+          "partition_score": 4.2475584337624975e-06,
+          "normalized_phi": 4.2475584337624975e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.409
+        }
+      }
+    },
+    {
+      "n": 20,
+      "w_return": 0.5,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0007418873514247157,
+          "partition_score": 7.493811630552685e-06,
+          "normalized_phi": 7.493811630552685e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.4161
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0007418873514247157,
+          "partition_score": 7.493811630552685e-06,
+          "normalized_phi": 7.493811630552685e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.4246
+        }
+      }
+    },
+    {
+      "n": 20,
+      "w_return": 0.8,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0006514820293372732,
+          "partition_score": 7.755738444491347e-06,
+          "normalized_phi": 7.755738444491347e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.4033
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0006514820293372732,
+          "partition_score": 7.755738444491347e-06,
+          "normalized_phi": 7.755738444491347e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.3563
+        }
+      }
+    },
+    {
+      "n": 20,
+      "w_return": 1.2,
+      "results": {
+        "IIT_4_0_2023": {
+          "formalism": "IIT_4_0_2023",
+          "phi_s": 0.0005898139277447818,
+          "partition_score": 7.021594377914069e-06,
+          "normalized_phi": 7.021594377914069e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.3531
+        },
+        "IIT_4_0_2026": {
+          "formalism": "IIT_4_0_2026",
+          "phi_s": 0.0005898139277447818,
+          "partition_score": 7.021594377914069e-06,
+          "normalized_phi": 7.021594377914069e-06,
+          "mip_search": "UPPER_BOUND",
+          "specified_state_certified": null,
+          "time_s": 0.3415
+        }
+      }
+    }
+  ]
+}

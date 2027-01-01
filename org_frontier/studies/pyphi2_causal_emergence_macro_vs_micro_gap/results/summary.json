@@ -1,0 +1,5125 @@
+{
+  "study": "pyphi2_causal_emergence_macro_vs_micro_gap",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "pyphi_commit": "404a74b810f2932712740ac0c82c6d6b4fb93b7a",
+  "formalism": "IIT_4_0_2026",
+  "mip_search": "EXACT",
+  "background_conditioning": "CAUSAL_MARGINALIZATION",
+  "macro_api": "pyphi.macro.MacroUnit(pair, update_grain=1, mapping=coarse_grain(2, on_counts)); pyphi.macro.MacroSystem.from_micro(substrate, units, micro_state)",
+  "design": {
+    "n_micro": [
+      4,
+      6
+    ],
+    "blocks": {
+      "4": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "6": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "eps": [
+      0.05,
+      0.15,
+      0.25,
+      0.35
+    ],
+    "families": [
+      "redundant_deliberative_pairs",
+      "coercive_one_way_micro",
+      "conformist_ising_micro"
+    ],
+    "coarse_grain_on_counts": {
+      "OR": [
+        1,
+        2
+      ],
+      "AND": [
+        2
+      ],
+      "XOR": [
+        1
+      ]
+    },
+    "block_readout_inside_micro_rules": "OR",
+    "states": {
+      "0": "all micro units 1",
+      "1": "macro block 0 flipped to (0, 0), all other micro units 1"
+    },
+    "partition_score_none_handling": "partition_score is None when PyPhi returns a null analysis without a partition; delta_ce_score treats None as 0.0",
+    "ratio_handling": "phi_s_macro_over_micro is null when phi_s_micro is 0"
+  },
+  "summary": {
+    "rows": 144,
+    "redundant_deliberative_pairs": {
+      "cases": 48,
+      "micro_phi_s_positive_cases": 0,
+      "macro_phi_s_positive_cases": 16,
+      "causal_emergence_cases": 16,
+      "max_delta_ce_phi_s": 0.5117630792,
+      "max_at": {
+        "n_micro": 6,
+        "coarse_grain_rule": "AND",
+        "eps": 0.15,
+        "d": 0
+      },
+      "by_rule": {
+        "OR": {
+          "macro_phi_s_positive_cases": 8,
+          "max_phi_s_macro": 0.410968196
+        },
+        "AND": {
+          "macro_phi_s_positive_cases": 8,
+          "max_phi_s_macro": 0.5117630792
+        },
+        "XOR": {
+          "macro_phi_s_positive_cases": 0,
+          "max_phi_s_macro": 0.0
+        }
+      },
+      "by_eps": [
+        {
+          "eps": 0.05,
+          "max_delta_ce_phi_s": 0.4440034887,
+          "max_at": {
+            "n_micro": 6,
+            "coarse_grain_rule": "AND",
+            "d": 0
+          },
+          "max_finite_ratio": null,
+          "micro_phi_s_positive_cases": 0,
+          "causal_emergence_cases": 4,
+          "cases": 12
+        },
+        {
+          "eps": 0.15,
+          "max_delta_ce_phi_s": 0.5117630792,
+          "max_at": {
+            "n_micro": 6,
+            "coarse_grain_rule": "AND",
+            "d": 0
+          },
+          "max_finite_ratio": null,
+          "micro_phi_s_positive_cases": 0,
+          "causal_emergence_cases": 4,
+          "cases": 12
+        },
+        {
+          "eps": 0.25,
+          "max_delta_ce_phi_s": 0.2938750901,
+          "max_at": {
+            "n_micro": 4,
+            "coarse_grain_rule": "OR",
+            "d": 0
+          },
+          "max_finite_ratio": null,
+          "micro_phi_s_positive_cases": 0,
+          "causal_emergence_cases": 4,
+          "cases": 12
+        },
+        {
+          "eps": 0.35,
+          "max_delta_ce_phi_s": 0.1577188093,
+          "max_at": {
+            "n_micro": 4,
+            "coarse_grain_rule": "OR",
+            "d": 0
+          },
+          "max_finite_ratio": null,
+          "micro_phi_s_positive_cases": 0,
+          "causal_emergence_cases": 4,
+          "cases": 12
+        }
+      ],
+      "by_rule_detail": [
+        {
+          "coarse_grain_rule": "OR",
+          "max_delta_ce_phi_s": 0.410968196,
+          "causal_emergence_cases": 8,
+          "cases": 16
+        },
+        {
+          "coarse_grain_rule": "AND",
+          "max_delta_ce_phi_s": 0.5117630792,
+          "causal_emergence_cases": 8,
+          "cases": 16
+        },
+        {
+          "coarse_grain_rule": "XOR",
+          "max_delta_ce_phi_s": 0.0,
+          "causal_emergence_cases": 0,
+          "cases": 16
+        }
+      ]
+    },
+    "coercive_one_way_micro": {
+      "cases": 48,
+      "micro_phi_s_positive_cases": 0,
+      "macro_phi_s_positive_cases": 0,
+      "causal_emergence_cases": 0,
+      "max_delta_ce_phi_s": 0.0,
+      "max_at": {
+        "n_micro": 4,
+        "coarse_grain_rule": "OR",
+        "eps": 0.05,
+        "d": 0
+      },
+      "by_rule": {
+        "OR": {
+          "macro_phi_s_positive_cases": 0,
+          "max_phi_s_macro": 0.0
+        },
+        "AND": {
+          "macro_phi_s_positive_cases": 0,
+          "max_phi_s_macro": 0.0
+        },
+        "XOR": {
+          "macro_phi_s_positive_cases": 0,
+          "max_phi_s_macro": 0.0
+        }
+      },
+      "no_coercive_emergence_holds": true
+    },
+    "conformist_ising_micro": {
+      "cases": 48,
+      "micro_phi_s_positive_cases": 0,
+      "macro_phi_s_positive_cases": 14,
+      "causal_emergence_cases": 14,
+      "max_delta_ce_phi_s": 0.637712608,
+      "max_at": {
+        "n_micro": 6,
+        "coarse_grain_rule": "OR",
+        "eps": 0.25,
+        "d": 0
+      },
+      "by_rule": {
+        "OR": {
+          "macro_phi_s_positive_cases": 8,
+          "max_phi_s_macro": 0.637712608
+        },
+        "AND": {
+          "macro_phi_s_positive_cases": 6,
+          "max_phi_s_macro": 0.2772981051
+        },
+        "XOR": {
+          "macro_phi_s_positive_cases": 0,
+          "max_phi_s_macro": 0.0
+        }
+      }
+    },
+    "warnings": []
+  },
+  "structures": [
+    {
+      "n_micro": 4,
+      "family": "redundant_deliberative_pairs",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "reverse_links_from_blocks_1_to_block_0": 4
+    },
+    {
+      "n_micro": 4,
+      "family": "coercive_one_way_micro",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "reverse_links_from_blocks_1_to_block_0": 0
+    },
+    {
+      "n_micro": 4,
+      "family": "conformist_ising_micro",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "reverse_links_from_blocks_1_to_block_0": 4
+    },
+    {
+      "n_micro": 6,
+      "family": "redundant_deliberative_pairs",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "reverse_links_from_blocks_1_to_block_0": 8
+    },
+    {
+      "n_micro": 6,
+      "family": "coercive_one_way_micro",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "reverse_links_from_blocks_1_to_block_0": 0
+    },
+    {
+      "n_micro": 6,
+      "family": "conformist_ising_micro",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "cm": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "reverse_links_from_blocks_1_to_block_0": 8
+    }
+  ],
+  "rows": [
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2960023258,
+      "partition_score_macro": 0.4286337882,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2960023258,
+      "delta_ce_score": 0.4286337882,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0072225071,
+      "partition_score_macro": 0.0898555502,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0072225071,
+      "delta_ce_score": 0.0898555502,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.410968196,
+      "partition_score_macro": 0.2958939116,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.410968196,
+      "delta_ce_score": 0.2958939116,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0656627849,
+      "partition_score_macro": 0.0819972884,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0656627849,
+      "delta_ce_score": 0.0819972884,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2938750901,
+      "partition_score_macro": 0.1837194705,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2938750901,
+      "delta_ce_score": 0.1837194705,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1263724935,
+      "partition_score_macro": 0.0631862467,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1263724935,
+      "delta_ce_score": 0.0631862467,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1577188093,
+      "partition_score_macro": 0.0943576244,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1577188093,
+      "delta_ce_score": 0.0943576244,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0708869055,
+      "partition_score_macro": 0.0354434527,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0708869055,
+      "delta_ce_score": 0.0354434527,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1108750858,
+      "partition_score_macro": 0.2791523745,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1108750858,
+      "delta_ce_score": 0.2791523745,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2772981051,
+      "partition_score_macro": 0.1386490525,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2772981051,
+      "delta_ce_score": 0.1386490525,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.1637002852,
+      "partition_score_macro": 0.1637002852,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1637002852,
+      "delta_ce_score": 0.1637002852,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.4420734241,
+      "partition_score_macro": 0.221036712,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.4420734241,
+      "delta_ce_score": 0.221036712,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2649728591,
+      "partition_score_macro": 0.1324864295,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2649728591,
+      "delta_ce_score": 0.1324864295,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.093467824,
+      "partition_score_macro": 0.093467824,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.093467824,
+      "delta_ce_score": 0.093467824,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2935060193,
+      "partition_score_macro": 0.1467530097,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2935060193,
+      "delta_ce_score": 0.1467530097,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1463856971,
+      "partition_score_macro": 0.0731928486,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1463856971,
+      "delta_ce_score": 0.0731928486,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1220932938,
+      "partition_score_macro": 0.0610466469,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1220932938,
+      "delta_ce_score": 0.0610466469,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0648730683,
+      "partition_score_macro": 0.0324365342,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0648730683,
+      "delta_ce_score": 0.0324365342,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 4,
+      "n_macro": 2,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_CAUSE"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0108337607,
+      "partition_score_macro": 0.1080813033,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0108337607,
+      "delta_ce_score": 0.1080813033,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.4440034887,
+      "partition_score_macro": 0.0917221101,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.4440034887,
+      "delta_ce_score": 0.0917221101,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0984941774,
+      "partition_score_macro": 0.0781472185,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0984941774,
+      "delta_ce_score": 0.0781472185,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.5117630792,
+      "partition_score_macro": 0.0852938465,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.5117630792,
+      "delta_ce_score": 0.0852938465,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1952472748,
+      "partition_score_macro": 0.0507723927,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1952472748,
+      "delta_ce_score": 0.0507723927,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2184397947,
+      "partition_score_macro": 0.0364066324,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2184397947,
+      "delta_ce_score": 0.0364066324,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.1241551625,
+      "partition_score_macro": 0.0263076115,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.1241551625,
+      "delta_ce_score": 0.0263076115,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0717136253,
+      "partition_score_macro": 0.0119522709,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0717136253,
+      "delta_ce_score": 0.0119522709,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "redundant_deliberative_pairs",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "coercive_one_way_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": null,
+      "micro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0958622588,
+      "partition_score_macro": 0.2452957962,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0958622588,
+      "delta_ce_score": 0.2452957962,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.05,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_CAUSE",
+        "NO_EFFECT"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.5672908601,
+      "partition_score_macro": 0.1847449994,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.5672908601,
+      "delta_ce_score": 0.1847449994,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.15,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.637712608,
+      "partition_score_macro": 0.1062854347,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.637712608,
+      "delta_ce_score": 0.1062854347,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.25,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.2161484247,
+      "partition_score_macro": 0.0360247374,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.2161484247,
+      "delta_ce_score": 0.0360247374,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": true
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        1,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 0,
+      "micro_state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "OR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "AND",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        1,
+        1
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": 0.0,
+      "macro_null_reasons": [],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    },
+    {
+      "n_micro": 6,
+      "n_macro": 3,
+      "family": "conformist_ising_micro",
+      "coarse_grain_rule": "XOR",
+      "eps": 0.35,
+      "d": 1,
+      "micro_state": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "macro_state": [
+        0,
+        0,
+        0
+      ],
+      "phi_s_micro": 0.0,
+      "partition_score_micro": 0.0,
+      "micro_null_reasons": [],
+      "phi_s_macro": 0.0,
+      "partition_score_macro": null,
+      "macro_null_reasons": [
+        "NO_STRONG_CONNECTIVITY"
+      ],
+      "delta_ce_phi_s": 0.0,
+      "delta_ce_score": 0.0,
+      "phi_s_macro_over_micro": null,
+      "causal_emergence": false
+    }
+  ]
+}

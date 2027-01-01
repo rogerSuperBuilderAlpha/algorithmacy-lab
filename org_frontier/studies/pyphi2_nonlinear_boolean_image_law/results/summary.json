@@ -1,0 +1,684 @@
+{
+  "study": "pyphi2_nonlinear_boolean_image_law",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "headlines": {
+    "n_maps": 18,
+    "total_states": 384,
+    "tp": 173,
+    "fp": 2,
+    "tn": 101,
+    "fn": 108,
+    "precision": 0.988571,
+    "recall": 0.615658,
+    "accuracy": 0.713542,
+    "necessity_exact_zero_fp": false,
+    "maps_with_zero_fp": 16,
+    "maps_with_100pct_acc": 5
+  },
+  "rows": [
+    {
+      "name": "n4_feistel_bijective_a",
+      "family": "bijective_and_xor",
+      "n": 4,
+      "image_size": 11,
+      "n_states": 16,
+      "tp": 5,
+      "fp": 0,
+      "tn": 5,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.454545,
+      "accuracy": 0.625,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_nlfsr_bijective_b",
+      "family": "bijective_and_xor",
+      "n": 4,
+      "image_size": 12,
+      "n_states": 16,
+      "tp": 12,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "fp_examples": [],
+      "fn_examples": []
+    },
+    {
+      "name": "n4_shift_and_xor_a",
+      "family": "deg2_and_xor",
+      "n": 4,
+      "image_size": 11,
+      "n_states": 16,
+      "tp": 5,
+      "fp": 0,
+      "tn": 5,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.454545,
+      "accuracy": 0.625,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_shift_and_xor_b",
+      "family": "deg2_and_xor",
+      "n": 4,
+      "image_size": 14,
+      "n_states": 16,
+      "tp": 14,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "fp_examples": [],
+      "fn_examples": []
+    },
+    {
+      "name": "n4_mixed_and_or_xor_a",
+      "family": "mixed_and_or_xor",
+      "n": 4,
+      "image_size": 12,
+      "n_states": 16,
+      "tp": 10,
+      "fp": 0,
+      "tn": 4,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.833333,
+      "accuracy": 0.875,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "preimages": 2
+        },
+        {
+          "state": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_mixed_and_or_xor_b",
+      "family": "mixed_and_or_xor",
+      "n": 4,
+      "image_size": 11,
+      "n_states": 16,
+      "tp": 7,
+      "fp": 0,
+      "tn": 5,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.636364,
+      "accuracy": 0.75,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 3
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_pure_and_ring",
+      "family": "monotone_and",
+      "n": 4,
+      "image_size": 10,
+      "n_states": 16,
+      "tp": 3,
+      "fp": 1,
+      "tn": 5,
+      "fn": 7,
+      "precision": 0.75,
+      "recall": 0.3,
+      "accuracy": 0.5,
+      "fp_examples": [
+        {
+          "state": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "phi_s": 0.000334
+        }
+      ],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "preimages": 7
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_pure_nand_ring",
+      "family": "nonmonotone_nand",
+      "n": 4,
+      "image_size": 10,
+      "n_states": 16,
+      "tp": 0,
+      "fp": 1,
+      "tn": 5,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.3125,
+      "fp_examples": [
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phi_s": 0.000725
+        }
+      ],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_bent_like_quad_a",
+      "family": "quadratic_anf",
+      "n": 4,
+      "image_size": 10,
+      "n_states": 16,
+      "tp": 8,
+      "fp": 0,
+      "tn": 6,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.8,
+      "accuracy": 0.875,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 2
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_asymmetric_deg2_a",
+      "family": "deg2_and_xor",
+      "n": 4,
+      "image_size": 13,
+      "n_states": 16,
+      "tp": 5,
+      "fp": 0,
+      "tn": 3,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.384615,
+      "accuracy": 0.5,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 2
+        }
+      ]
+    },
+    {
+      "name": "n4_triad_and_xor_a",
+      "family": "deg2_and_xor",
+      "n": 4,
+      "image_size": 12,
+      "n_states": 16,
+      "tp": 1,
+      "fp": 0,
+      "tn": 4,
+      "fn": 11,
+      "precision": 1.0,
+      "recall": 0.083333,
+      "accuracy": 0.3125,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n4_hybrid_and_or",
+      "family": "mixed_and_or_xor",
+      "n": 4,
+      "image_size": 10,
+      "n_states": 16,
+      "tp": 3,
+      "fp": 0,
+      "tn": 6,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.3,
+      "accuracy": 0.5625,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 3
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "preimages": 2
+        }
+      ]
+    },
+    {
+      "name": "n5_shift_and_xor_cycle",
+      "family": "deg2_and_xor",
+      "n": 5,
+      "image_size": 26,
+      "n_states": 32,
+      "tp": 26,
+      "fp": 0,
+      "tn": 6,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "fp_examples": [],
+      "fn_examples": []
+    },
+    {
+      "name": "n5_feistel_and_xor",
+      "family": "deg2_and_xor",
+      "n": 5,
+      "image_size": 26,
+      "n_states": 32,
+      "tp": 9,
+      "fp": 0,
+      "tn": 6,
+      "fn": 17,
+      "precision": 1.0,
+      "recall": 0.346154,
+      "accuracy": 0.46875,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n5_nand_cycle",
+      "family": "nonmonotone_nand",
+      "n": 5,
+      "image_size": 17,
+      "n_states": 32,
+      "tp": 2,
+      "fp": 0,
+      "tn": 15,
+      "fn": 15,
+      "precision": 1.0,
+      "recall": 0.117647,
+      "accuracy": 0.53125,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n5_mixed_and_or_xor",
+      "family": "mixed_and_or_xor",
+      "n": 5,
+      "image_size": 28,
+      "n_states": 32,
+      "tp": 28,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "fp_examples": [],
+      "fn_examples": []
+    },
+    {
+      "name": "n5_double_quad_ring",
+      "family": "quadratic_anf",
+      "n": 5,
+      "image_size": 22,
+      "n_states": 32,
+      "tp": 9,
+      "fp": 0,
+      "tn": 10,
+      "fn": 13,
+      "precision": 1.0,
+      "recall": 0.409091,
+      "accuracy": 0.59375,
+      "fp_examples": [],
+      "fn_examples": [
+        {
+          "state": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "preimages": 1
+        },
+        {
+          "state": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "preimages": 1
+        }
+      ]
+    },
+    {
+      "name": "n5_mobius_and_xor",
+      "family": "deg2_and_xor",
+      "n": 5,
+      "image_size": 26,
+      "n_states": 32,
+      "tp": 26,
+      "fp": 0,
+      "tn": 6,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "fp_examples": [],
+      "fn_examples": []
+    }
+  ]
+}

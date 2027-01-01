@@ -1,0 +1,28 @@
+{
+  "elapsed_s": 0.9529,
+  "checks": {
+    "analyze_n5_IIT_4_0_2023": {
+      "phi": 0.085753917,
+      "n_dist": 31
+    },
+    "analyze_n5_IIT_4_0_2026": {
+      "phi": 0.085753917,
+      "n_dist": 31
+    },
+    "sia_n7_EXACT": 0.1080324317,
+    "sia_n7_UPPER_BOUND": 0.1080324317,
+    "ac_account_n4": {
+      "n_events": 12,
+      "sum_alpha": 7.4242477242
+    },
+    "macro_n4": {
+      "n_complexes": 3,
+      "top_phi": 0.2499925645
+    },
+    "relations_n4_parity": {
+      "num": 10333,
+      "sum_phi": 980.453813099
+    },
+    "sg_random_n8_ok": true
+  }
+}

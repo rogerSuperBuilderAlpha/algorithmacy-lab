@@ -1,0 +1,477 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 0.936,
+  "peak_mem_mb": 18.687,
+  "rows": [
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.010606025165995028
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.25,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.02417047644661259
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.5,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.5,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.03947968612609369
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.75,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.75,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "symbolic_bidirectional",
+      "bridge": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.25,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.25,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.25,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.25,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.5,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.5,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.5,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.5,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.75,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.75,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "mode": "opaque_unilateral",
+      "bridge": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    }
+  ],
+  "invariance": [
+    {
+      "bidir": true,
+      "bridge": 0.25,
+      "diff": 0.0
+    },
+    {
+      "bidir": true,
+      "bridge": 0.75,
+      "diff": 0.0
+    },
+    {
+      "bidir": false,
+      "bridge": 0.25,
+      "diff": 0.0
+    },
+    {
+      "bidir": false,
+      "bridge": 0.75,
+      "diff": 0.0
+    }
+  ]
+}

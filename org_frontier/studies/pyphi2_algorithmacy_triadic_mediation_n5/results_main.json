@@ -1,0 +1,855 @@
+{
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 49.62,
+  "peak_mem_mb": 38.514,
+  "rows": [
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.05,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3700029072188845,
+      "big_phi": 510.96655828827045,
+      "n_dist": 12,
+      "n_rel": 3455,
+      "m_dist_share": 0.6922616993570392
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 5.277049411074189,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.894083252792256,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.323255444762092,
+      "n_dist": 4,
+      "n_rel": 14,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7542987667986751,
+      "big_phi": 378.16565614981914,
+      "n_dist": 12,
+      "n_rel": 3455,
+      "m_dist_share": 0.6894439148395296
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 4.037236952386528,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.7844660344806282,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.3376522244322926,
+      "n_dist": 4,
+      "n_rel": 14,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.15,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.5815949966433397,
+      "big_phi": 272.5674611168482,
+      "n_dist": 12,
+      "n_rel": 3455,
+      "m_dist_share": 0.6828825392498568
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.017937806628937,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.863484951580392,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.52109371501575,
+      "n_dist": 4,
+      "n_rel": 14,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.4123192582157609,
+      "big_phi": 190.1489685695089,
+      "n_dist": 12,
+      "n_rel": 3455,
+      "m_dist_share": 0.672388363570556
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.1918177080035606,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.1084962323033194,
+      "n_dist": 4,
+      "n_rel": 15,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "dyadic_oracy",
+      "eps": 0.2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 1.8530349022918164,
+      "n_dist": 4,
+      "n_rel": 14,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.05,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.3700029072188845,
+      "big_phi": 7245.290996288214,
+      "n_dist": 16,
+      "n_rel": 65535,
+      "m_dist_share": 0.9142008622981831
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 15.382996345871371,
+      "n_dist": 7,
+      "n_rel": 127,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 13.995431745469617,
+      "n_dist": 7,
+      "n_rel": 126,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.3771161569552048,
+      "n_dist": 1,
+      "n_rel": 0,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.7600154672252495,
+      "big_phi": 5918.2733941481965,
+      "n_dist": 16,
+      "n_rel": 65535,
+      "m_dist_share": 0.9185627828362685
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 12.462018379257433,
+      "n_dist": 7,
+      "n_rel": 127,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 11.342637022697703,
+      "n_dist": 7,
+      "n_rel": 126,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.2781853851953514,
+      "n_dist": 1,
+      "n_rel": 0,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.15,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.8723924949650096,
+      "big_phi": 4736.102408919163,
+      "n_dist": 16,
+      "n_rel": 65535,
+      "m_dist_share": 0.9220229083248791
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 9.891066810503586,
+      "n_dist": 7,
+      "n_rel": 127,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 9.006293009992735,
+      "n_dist": 7,
+      "n_rel": 126,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.19980696109681936,
+      "n_dist": 1,
+      "n_rel": 0,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.6184788873236413,
+      "big_phi": 3692.856510308652,
+      "n_dist": 16,
+      "n_rel": 65535,
+      "m_dist_share": 0.9247079863633824
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 7.649519021709101,
+      "n_dist": 7,
+      "n_rel": 127,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 6.968047716112164,
+      "n_dist": 7,
+      "n_rel": 126,
+      "m_dist_share": 1.0
+    },
+    {
+      "regime": "moderated_literacy",
+      "eps": 0.2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.1388691261670682,
+      "n_dist": 1,
+      "n_rel": 0,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.05,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 302160.81344944914,
+      "n_dist": 21,
+      "n_rel": 2097151,
+      "m_dist_share": 0.8280915728192654
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 5002.519453761536,
+      "n_dist": 19,
+      "n_rel": 524287,
+      "m_dist_share": 0.8090586627711538
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.05,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.9463818711409793,
+      "n_dist": 2,
+      "n_rel": 2,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.05,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 3.262688802054683,
+      "n_dist": 5,
+      "n_rel": 11,
+      "m_dist_share": 0.2885059923636225
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.1,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 249364.274017784,
+      "n_dist": 21,
+      "n_rel": 2097148,
+      "m_dist_share": 0.8270997496809858
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 326.8940160258798,
+      "n_dist": 11,
+      "n_rel": 2046,
+      "m_dist_share": 0.8048738784297427
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.830157170008383,
+      "n_dist": 2,
+      "n_rel": 2,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.1,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 2.735642739681385,
+      "n_dist": 5,
+      "n_rel": 10,
+      "m_dist_share": 0.28625169975262454
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.15,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 203647.85469420036,
+      "n_dist": 21,
+      "n_rel": 2097148,
+      "m_dist_share": 0.8296306371210599
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 277.25502113193784,
+      "n_dist": 11,
+      "n_rel": 2046,
+      "m_dist_share": 0.8088107604089658
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.15,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.3140989313598223,
+      "n_dist": 1,
+      "n_rel": 1,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.15,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 25.0534174375793,
+      "n_dist": 8,
+      "n_rel": 253,
+      "m_dist_share": 0.41946838883101295
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 163734.52069188148,
+      "n_dist": 21,
+      "n_rel": 2097149,
+      "m_dist_share": 0.833196014550917
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.2,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "big_phi": 230.27586677215749,
+      "n_dist": 11,
+      "n_rel": 2046,
+      "m_dist_share": 0.8134869897128524
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.2,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 0.0,
+      "n_dist": 0,
+      "n_rel": 0,
+      "m_dist_share": 0.0
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "eps": 0.2,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "big_phi": 23.32816466271015,
+      "n_dist": 8,
+      "n_rel": 253,
+      "m_dist_share": 0.40025160624138256
+    }
+  ],
+  "inv_checks": [
+    {
+      "regime": "dyadic_oracy",
+      "perm": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0,
+      "n_dist_match": true
+    },
+    {
+      "regime": "dyadic_oracy",
+      "perm": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0,
+      "n_dist_match": true
+    },
+    {
+      "regime": "moderated_literacy",
+      "perm": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 1.7763568394002505e-15,
+      "n_dist_match": true
+    },
+    {
+      "regime": "moderated_literacy",
+      "perm": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0,
+      "n_dist_match": true
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "perm": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0,
+      "n_dist_match": true
+    },
+    {
+      "regime": "cooptive_algorithmacy",
+      "perm": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "phi_s_diff": 0.0,
+      "big_phi_diff": 0.0,
+      "n_dist_match": true
+    }
+  ]
+}

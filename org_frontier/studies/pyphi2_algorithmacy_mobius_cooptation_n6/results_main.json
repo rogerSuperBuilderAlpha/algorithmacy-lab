@@ -1,0 +1,1378 @@
+{
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 2.288820270972792,
+  "peak_mem_mb": 10.354595184326172,
+  "n_evals": 96,
+  "rows": [
+    {
+      "regime": "threat",
+      "T": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.7,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.7,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "threat",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.009184196449874407,
+      "normalized_phi": 0.001148024556234301
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.7,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.011672937151265422,
+      "normalized_phi": 0.0014591171439081777
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.7,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.010060511688314965,
+      "normalized_phi": 0.0012575639610393707
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.00761190606766913,
+      "normalized_phi": 0.0009514882584586412
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.04134485117646151,
+      "normalized_phi": 0.005168106397057688
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.046452100890534025,
+      "normalized_phi": 0.005806512611316753
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.046452100890534115,
+      "normalized_phi": 0.005806512611316764
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.046452100890534025,
+      "normalized_phi": 0.005806512611316753
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.1225918774317156,
+      "normalized_phi": 0.009430144417824277
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.7,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.08188550901039923,
+      "normalized_phi": 0.010235688626299904
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.7,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.004418873732983565,
+      "normalized_phi": 0.0005523592166229456
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.004418873732983565,
+      "normalized_phi": 0.0005523592166229456
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.004418873732983565,
+      "normalized_phi": 0.0005523592166229456
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.001574223382797744,
+      "normalized_phi": 0.00012109410636905724
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.08520927718873217,
+      "normalized_phi": 0.010651159648591521
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0685700012205109,
+      "normalized_phi": 0.008571250152563863
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 0.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2945770468497924,
+      "normalized_phi": 0.016365391491655133
+    },
+    {
+      "regime": "reason",
+      "T": 0.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.29457704684979263,
+      "normalized_phi": 0.032730782983310294
+    },
+    {
+      "regime": "reason",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.29457704684979263,
+      "normalized_phi": 0.032730782983310294
+    },
+    {
+      "regime": "reason",
+      "T": 0.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 0.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 0.7,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.2024816134939526,
+      "normalized_phi": 0.01124897852744181
+    },
+    {
+      "regime": "reason",
+      "T": 0.7,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.10124080674697622,
+      "normalized_phi": 0.011248978527441802
+    },
+    {
+      "regime": "reason",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.10124080674697622,
+      "normalized_phi": 0.011248978527441802
+    },
+    {
+      "regime": "reason",
+      "T": 0.7,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 0.7,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 1.0,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.05274336419926407,
+      "normalized_phi": 0.002930186899959115
+    },
+    {
+      "regime": "reason",
+      "T": 1.0,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.05274336419926407,
+      "normalized_phi": 0.002930186899959115
+    },
+    {
+      "regime": "reason",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.05274336419926407,
+      "normalized_phi": 0.002930186899959115
+    },
+    {
+      "regime": "reason",
+      "T": 1.0,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 1.0,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 1.4,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.00995396061499974,
+      "normalized_phi": 0.0005529978119444299
+    },
+    {
+      "regime": "reason",
+      "T": 1.4,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.004976980307499876,
+      "normalized_phi": 0.0005529978119444306
+    },
+    {
+      "regime": "reason",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.004976980307499854,
+      "normalized_phi": 0.0005529978119444282
+    },
+    {
+      "regime": "reason",
+      "T": 1.4,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    },
+    {
+      "regime": "reason",
+      "T": 1.4,
+      "state": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "phi_s": 0.0,
+      "normalized_phi": 0.0
+    }
+  ],
+  "inv_checks": [
+    {
+      "regime": "threat",
+      "phi_orig": 0.0,
+      "phi_perm": 0.0,
+      "abs_diff": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "phi_orig": 0.0,
+      "phi_perm": 0.0,
+      "abs_diff": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "phi_orig": 0.0,
+      "phi_perm": 0.0,
+      "abs_diff": 0.0
+    },
+    {
+      "regime": "reason",
+      "phi_orig": 0.05274336419926407,
+      "phi_perm": 0.05274336419926413,
+      "abs_diff": 5.551115123125783e-17
+    }
+  ]
+}

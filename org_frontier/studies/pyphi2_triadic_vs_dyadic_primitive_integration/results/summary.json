@@ -1,0 +1,5047 @@
+{
+  "study": "pyphi2_triadic_vs_dyadic_primitive_integration",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "formalism": "IIT_4_0_2026",
+  "epsilon": 0.05,
+  "architectures": [
+    "dyadic_ring",
+    "dyadic_mobius_alternating",
+    "triadic_ring",
+    "triadic_mobius",
+    "tetradic_mobius"
+  ],
+  "mechanisms": [
+    "deliberative_parity",
+    "conformist_majority"
+  ],
+  "states": {
+    "d0": "all-1",
+    "d1": "unit 0 flipped to 0"
+  },
+  "tie_rule_self_absent": "P(next = 1) = 0.5 on an even-k majority tie when u is not a parent of itself",
+  "headlines": {
+    "n_sia_evaluations": 96,
+    "n_big_phi_evaluations": 30,
+    "n_bonus_evaluations": 6,
+    "large_n_certified_or_exhaustive": 36,
+    "large_n_evaluations": 36,
+    "all_evaluated_architectures_strongly_connected": true,
+    "alternating_primary_rule_strongly_connected": {
+      "n4": false,
+      "n5": false,
+      "n6": true,
+      "n16": false,
+      "n20": false
+    },
+    "n20_scope": {
+      "excluded_architectures": [
+        "tetradic_mobius"
+      ],
+      "reason": "n = 20 tetradic_mobius (k = 4) UPPER_BOUND sia() did not finish within a 200 s timing probe; n = 20 is scoped to k <= 3."
+    },
+    "tables": {
+      "phi_s__deliberative_parity__d0": {
+        "n4": {
+          "dyadic_ring": 0.29600233,
+          "dyadic_mobius_alternating": 0.29600233,
+          "triadic_ring": 0.29600233,
+          "triadic_mobius": 0.29600233,
+          "tetradic_mobius": 0.12499766
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.37000291,
+          "triadic_ring": 0.37000291,
+          "triadic_mobius": 0.37000291,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.44400349,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.44400349,
+          "triadic_mobius": 0.44400349,
+          "tetradic_mobius": 0.44400349
+        },
+        "n16": {
+          "dyadic_ring": 0.68768471,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.81511408,
+          "triadic_mobius": 1.1840093,
+          "tetradic_mobius": 0.79669589
+        },
+        "n20": {
+          "dyadic_ring": 0.5919484,
+          "dyadic_mobius_alternating": 0.73000525,
+          "triadic_ring": 0.66391551,
+          "triadic_mobius": 1.32783102,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s_per_edge__deliberative_parity__d0": {
+        "n4": {
+          "dyadic_ring": 0.0370002912,
+          "dyadic_mobius_alternating": 0.0370002912,
+          "triadic_ring": 0.0246668608,
+          "triadic_mobius": 0.0246668608,
+          "tetradic_mobius": 0.0078123537
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.037000291,
+          "triadic_ring": 0.0246668607,
+          "triadic_mobius": 0.0246668607,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.0370002908,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0246668606,
+          "triadic_mobius": 0.0246668606,
+          "tetradic_mobius": 0.0185001454
+        },
+        "n16": {
+          "dyadic_ring": 0.0214901472,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0169815433,
+          "triadic_mobius": 0.0246668604,
+          "tetradic_mobius": 0.0124483733
+        },
+        "n20": {
+          "dyadic_ring": 0.01479871,
+          "dyadic_mobius_alternating": 0.0182501313,
+          "triadic_ring": 0.0110652585,
+          "triadic_mobius": 0.022130517,
+          "tetradic_mobius": null
+        }
+      },
+      "partition_score__deliberative_parity__d0": {
+        "n4": {
+          "dyadic_ring": 0.1012059543,
+          "dyadic_mobius_alternating": 0.0511605814,
+          "triadic_ring": 0.1885580785,
+          "triadic_mobius": 0.2262696942,
+          "tetradic_mobius": 0.038583013
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.031244498,
+          "triadic_ring": 0.1194201164,
+          "triadic_mobius": 0.1535401496,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.0444479848,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0254801537,
+          "triadic_mobius": 0.0972420948,
+          "tetradic_mobius": 0.0634971212
+        },
+        "n16": {
+          "dyadic_ring": 0.0047101693,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0064691594,
+          "triadic_mobius": 0.0113210289,
+          "tetradic_mobius": 0.0061284299
+        },
+        "n20": {
+          "dyadic_ring": 0.0025962649,
+          "dyadic_mobius_alternating": 0.0032017774,
+          "triadic_ring": 0.0034578933,
+          "triadic_mobius": 0.0058238203,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s__deliberative_parity__d1": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.29600233,
+          "triadic_mobius": 0.29600233,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.37000291,
+          "dyadic_mobius_alternating": 0.37000291,
+          "triadic_ring": 0.37000291,
+          "triadic_mobius": 0.37000291,
+          "tetradic_mobius": 0.37000291
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.44400349,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.81511408,
+          "triadic_mobius": 1.1840093,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.66391551,
+          "triadic_mobius": 1.32783102,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s_per_edge__deliberative_parity__d1": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0246668608,
+          "triadic_mobius": 0.0246668608,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.037000291,
+          "dyadic_mobius_alternating": 0.037000291,
+          "triadic_ring": 0.0246668607,
+          "triadic_mobius": 0.0246668607,
+          "tetradic_mobius": 0.0185001455
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0246668606,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0169815433,
+          "triadic_mobius": 0.0246668604,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0110652585,
+          "triadic_mobius": 0.022130517,
+          "tetradic_mobius": null
+        }
+      },
+      "partition_score__deliberative_parity__d1": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.1885580785,
+          "triadic_mobius": 0.2262696942,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.0643575878,
+          "dyadic_mobius_alternating": 0.031244498,
+          "triadic_ring": 0.1194201164,
+          "triadic_mobius": 0.1535401496,
+          "tetradic_mobius": 0.1060007328
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0972420948,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0064691594,
+          "triadic_mobius": 0.0113210289,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0034578933,
+          "triadic_mobius": 0.0058238203,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s__conformist_majority__d0": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s_per_edge__conformist_majority__d0": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": null
+        }
+      },
+      "partition_score__conformist_majority__d0": {
+        "n4": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s__conformist_majority__d1": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": null
+        }
+      },
+      "phi_s_per_edge__conformist_majority__d1": {
+        "n4": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": 0.0,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": null
+        }
+      },
+      "partition_score__conformist_majority__d1": {
+        "n4": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n5": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n6": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n16": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": 0.0
+        },
+        "n20": {
+          "dyadic_ring": null,
+          "dyadic_mobius_alternating": null,
+          "triadic_ring": 0.0,
+          "triadic_mobius": 0.0,
+          "tetradic_mobius": null
+        }
+      }
+    },
+    "big_phi_tables": {
+      "big_phi__deliberative_parity__d0": {
+        "n4": {
+          "dyadic_ring": 86.758205,
+          "dyadic_mobius_alternating": 0.0,
+          "triadic_ring": 29.137185,
+          "triadic_mobius": 29.137185,
+          "tetradic_mobius": 0.740794
+        },
+        "n5": {
+          "dyadic_ring": 12.111244,
+          "dyadic_mobius_alternating": 0.522322,
+          "triadic_ring": 446.557135,
+          "triadic_mobius": 446.557135,
+          "tetradic_mobius": 1.055639
+        },
+        "n6": {
+          "dyadic_ring": 141713.143152,
+          "dyadic_mobius_alternating": 1.321702,
+          "triadic_ring": 63612.899808,
+          "triadic_mobius": 6449.016955,
+          "tetradic_mobius": 2743.365923
+        }
+      },
+      "n_distinctions__deliberative_parity__d0": {
+        "n4": {
+          "dyadic_ring": 9,
+          "dyadic_mobius_alternating": 0,
+          "triadic_ring": 5,
+          "triadic_mobius": 5,
+          "tetradic_mobius": 1
+        },
+        "n5": {
+          "dyadic_ring": 6,
+          "dyadic_mobius_alternating": 1,
+          "triadic_ring": 11,
+          "triadic_mobius": 11,
+          "tetradic_mobius": 1
+        },
+        "n6": {
+          "dyadic_ring": 25,
+          "dyadic_mobius_alternating": 2,
+          "triadic_ring": 19,
+          "triadic_mobius": 16,
+          "tetradic_mobius": 13
+        }
+      },
+      "n_relations__deliberative_parity__d0": {
+        "n4": {
+          "dyadic_ring": 477,
+          "dyadic_mobius_alternating": 0,
+          "triadic_ring": 31,
+          "triadic_mobius": 31,
+          "tetradic_mobius": 1
+        },
+        "n5": {
+          "dyadic_ring": 62,
+          "dyadic_mobius_alternating": 1,
+          "triadic_ring": 2047,
+          "triadic_mobius": 2047,
+          "tetradic_mobius": 1
+        },
+        "n6": {
+          "dyadic_ring": 2696060,
+          "dyadic_mobius_alternating": 3,
+          "triadic_ring": 516095,
+          "triadic_mobius": 64511,
+          "tetradic_mobius": 8185
+        }
+      },
+      "big_phi__conformist_majority__d0": {
+        "n4": {
+          "dyadic_ring": 7.037596,
+          "dyadic_mobius_alternating": 4.58229,
+          "triadic_ring": 618.85154,
+          "triadic_mobius": 1200.791459,
+          "tetradic_mobius": 115.328407
+        },
+        "n5": {
+          "dyadic_ring": 8.796994,
+          "dyadic_mobius_alternating": 5.175774,
+          "triadic_ring": 89219.471775,
+          "triadic_mobius": 1048997.322343,
+          "tetradic_mobius": 43987.071926
+        },
+        "n6": {
+          "dyadic_ring": 10.556393,
+          "dyadic_mobius_alternating": 4.398497,
+          "triadic_ring": 6091505.047761,
+          "triadic_mobius": 360160617.175555,
+          "tetradic_mobius": 33448058046.205948
+        }
+      },
+      "n_distinctions__conformist_majority__d0": {
+        "n4": {
+          "dyadic_ring": 4,
+          "dyadic_mobius_alternating": 4,
+          "triadic_ring": 14,
+          "triadic_mobius": 14,
+          "tetradic_mobius": 14
+        },
+        "n5": {
+          "dyadic_ring": 5,
+          "dyadic_mobius_alternating": 4,
+          "triadic_ring": 30,
+          "triadic_mobius": 30,
+          "tetradic_mobius": 30
+        },
+        "n6": {
+          "dyadic_ring": 6,
+          "dyadic_mobius_alternating": 3,
+          "triadic_ring": 47,
+          "triadic_mobius": 47,
+          "tetradic_mobius": 56
+        }
+      },
+      "n_relations__conformist_majority__d0": {
+        "n4": {
+          "dyadic_ring": 4,
+          "dyadic_mobius_alternating": 8,
+          "triadic_ring": 3435,
+          "triadic_mobius": 7339,
+          "tetradic_mobius": 831
+        },
+        "n5": {
+          "dyadic_ring": 5,
+          "dyadic_mobius_alternating": 7,
+          "triadic_ring": 1267541,
+          "triadic_mobius": 12199915,
+          "tetradic_mobius": 643145
+        },
+        "n6": {
+          "dyadic_ring": 6,
+          "dyadic_mobius_alternating": 4,
+          "triadic_ring": 100251889,
+          "triadic_mobius": 6420975015,
+          "tetradic_mobius": 957608517113
+        }
+      }
+    },
+    "winners": {
+      "n4__deliberative_parity__d0": {
+        "max_phi_s": 0.29600233,
+        "argmax_phi_s": [
+          "dyadic_ring",
+          "dyadic_mobius_alternating",
+          "triadic_ring",
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.0370002912,
+        "argmax_phi_s_per_edge": [
+          "dyadic_ring",
+          "dyadic_mobius_alternating"
+        ]
+      },
+      "n5__deliberative_parity__d0": {
+        "max_phi_s": 0.37000291,
+        "argmax_phi_s": [
+          "dyadic_mobius_alternating",
+          "triadic_ring",
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.037000291,
+        "argmax_phi_s_per_edge": [
+          "dyadic_mobius_alternating"
+        ]
+      },
+      "n6__deliberative_parity__d0": {
+        "max_phi_s": 0.44400349,
+        "argmax_phi_s": [
+          "dyadic_ring",
+          "triadic_ring",
+          "triadic_mobius",
+          "tetradic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.0370002908,
+        "argmax_phi_s_per_edge": [
+          "dyadic_ring"
+        ]
+      },
+      "n16__deliberative_parity__d0": {
+        "max_phi_s": 1.1840093,
+        "argmax_phi_s": [
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.0246668604,
+        "argmax_phi_s_per_edge": [
+          "triadic_mobius"
+        ]
+      },
+      "n20__deliberative_parity__d0": {
+        "max_phi_s": 1.32783102,
+        "argmax_phi_s": [
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.022130517,
+        "argmax_phi_s_per_edge": [
+          "triadic_mobius"
+        ]
+      },
+      "n4__deliberative_parity__d1": {
+        "max_phi_s": 0.29600233,
+        "argmax_phi_s": [
+          "triadic_ring",
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.0246668608,
+        "argmax_phi_s_per_edge": [
+          "triadic_ring",
+          "triadic_mobius"
+        ]
+      },
+      "n5__deliberative_parity__d1": {
+        "max_phi_s": 0.37000291,
+        "argmax_phi_s": [
+          "dyadic_ring",
+          "dyadic_mobius_alternating",
+          "triadic_ring",
+          "triadic_mobius",
+          "tetradic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.037000291,
+        "argmax_phi_s_per_edge": [
+          "dyadic_ring",
+          "dyadic_mobius_alternating"
+        ]
+      },
+      "n6__deliberative_parity__d1": {
+        "max_phi_s": 0.44400349,
+        "argmax_phi_s": [
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.0246668606,
+        "argmax_phi_s_per_edge": [
+          "triadic_mobius"
+        ]
+      },
+      "n16__deliberative_parity__d1": {
+        "max_phi_s": 1.1840093,
+        "argmax_phi_s": [
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.0246668604,
+        "argmax_phi_s_per_edge": [
+          "triadic_mobius"
+        ]
+      },
+      "n20__deliberative_parity__d1": {
+        "max_phi_s": 1.32783102,
+        "argmax_phi_s": [
+          "triadic_mobius"
+        ],
+        "max_phi_s_per_edge": 0.022130517,
+        "argmax_phi_s_per_edge": [
+          "triadic_mobius"
+        ]
+      },
+      "n4__conformist_majority__d0": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n5__conformist_majority__d0": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n6__conformist_majority__d0": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n16__conformist_majority__d0": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n20__conformist_majority__d0": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n4__conformist_majority__d1": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n5__conformist_majority__d1": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n6__conformist_majority__d1": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n16__conformist_majority__d1": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      },
+      "n20__conformist_majority__d1": {
+        "max_phi_s": 0.0,
+        "argmax_phi_s": [],
+        "max_phi_s_per_edge": 0.0,
+        "argmax_phi_s_per_edge": []
+      }
+    },
+    "bonus_n5_triadic_mobius": {
+      "parity_3way__d0": {
+        "phi_s": 0.37000291,
+        "partition_score": 0.1535401496,
+        "big_phi": 446.557135,
+        "n_distinctions": 11,
+        "n_relations": 2047
+      },
+      "parity_3way__d1": {
+        "phi_s": 0.37000291,
+        "partition_score": 0.1535401496,
+        "big_phi": 385.765633,
+        "n_distinctions": 11,
+        "n_relations": 2044
+      },
+      "majority_3way__d0": {
+        "phi_s": 0.0,
+        "partition_score": 0.0,
+        "big_phi": 1048997.322343,
+        "n_distinctions": 30,
+        "n_relations": 12199915
+      },
+      "majority_3way__d1": {
+        "phi_s": 0.0,
+        "partition_score": 0.0,
+        "big_phi": 1246.543695,
+        "n_distinctions": 15,
+        "n_relations": 10806
+      },
+      "and_xor__d0": {
+        "phi_s": 0.0,
+        "partition_score": 0.0,
+        "big_phi": 1.063915,
+        "n_distinctions": 2,
+        "n_relations": 2
+      },
+      "and_xor__d1": {
+        "phi_s": 0.37000291,
+        "partition_score": 0.1154232962,
+        "big_phi": 63.30925,
+        "n_distinctions": 9,
+        "n_relations": 506
+      }
+    }
+  },
+  "architecture_records": [
+    {
+      "n": 4,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 8,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 4,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 8,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [
+        1,
+        3
+      ],
+      "evaluated": true,
+      "primary_rule_parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "primary_rule_is_strongly_connected": false,
+      "wiring_rule_used": "fallback_odd_u_forward_and_antipodal"
+    },
+    {
+      "n": 4,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 12,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 4,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 12,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 4,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "parents": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "fan_in_per_unit": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_edges": 16,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 5,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 10,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 5,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 10,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [
+        1,
+        3
+      ],
+      "evaluated": true,
+      "primary_rule_parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "primary_rule_is_strongly_connected": false,
+      "wiring_rule_used": "fallback_odd_u_forward_and_antipodal"
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 15,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 15,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 5,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "parents": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ]
+      ],
+      "fan_in_per_unit": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_edges": 20,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 6,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 12,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 6,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 12,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [
+        1,
+        3,
+        5
+      ],
+      "evaluated": true,
+      "primary_rule_parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "primary_rule_is_strongly_connected": true,
+      "wiring_rule_used": "fallback_odd_u_forward_and_antipodal"
+    },
+    {
+      "n": 6,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 18,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 6,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 18,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 6,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "parents": [
+        [
+          0,
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          4,
+          5
+        ]
+      ],
+      "fan_in_per_unit": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_edges": 24,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 16,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 32,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 16,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 32,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "evaluated": true,
+      "primary_rule_parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          7,
+          15
+        ]
+      ],
+      "primary_rule_is_strongly_connected": false,
+      "wiring_rule_used": "fallback_odd_u_forward_and_antipodal"
+    },
+    {
+      "n": 16,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          15
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          11,
+          12,
+          13
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          0,
+          14,
+          15
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 48,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 16,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          4,
+          11
+        ],
+        [
+          4,
+          5,
+          12
+        ],
+        [
+          5,
+          6,
+          13
+        ],
+        [
+          6,
+          7,
+          14
+        ],
+        [
+          7,
+          8,
+          15
+        ],
+        [
+          0,
+          8,
+          9
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          2,
+          10,
+          11
+        ],
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          4,
+          12,
+          13
+        ],
+        [
+          5,
+          13,
+          14
+        ],
+        [
+          6,
+          14,
+          15
+        ],
+        [
+          0,
+          7,
+          15
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 48,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 16,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "parents": [
+        [
+          0,
+          1,
+          8,
+          15
+        ],
+        [
+          0,
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          10
+        ],
+        [
+          2,
+          3,
+          4,
+          11
+        ],
+        [
+          3,
+          4,
+          5,
+          12
+        ],
+        [
+          4,
+          5,
+          6,
+          13
+        ],
+        [
+          5,
+          6,
+          7,
+          14
+        ],
+        [
+          6,
+          7,
+          8,
+          15
+        ],
+        [
+          0,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          8,
+          9,
+          10
+        ],
+        [
+          2,
+          9,
+          10,
+          11
+        ],
+        [
+          3,
+          10,
+          11,
+          12
+        ],
+        [
+          4,
+          11,
+          12,
+          13
+        ],
+        [
+          5,
+          12,
+          13,
+          14
+        ],
+        [
+          6,
+          13,
+          14,
+          15
+        ],
+        [
+          0,
+          7,
+          14,
+          15
+        ]
+      ],
+      "fan_in_per_unit": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_edges": 64,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 20,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          0,
+          19
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 40,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 20,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "parents": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "fan_in_per_unit": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "n_edges": 40,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "evaluated": true,
+      "primary_rule_parents": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          9,
+          19
+        ]
+      ],
+      "primary_rule_is_strongly_connected": false,
+      "wiring_rule_used": "fallback_odd_u_forward_and_antipodal"
+    },
+    {
+      "n": 20,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          19
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          11,
+          12,
+          13
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          15,
+          16,
+          17
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          18,
+          19
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 60,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 20,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "parents": [
+        [
+          0,
+          1,
+          10
+        ],
+        [
+          1,
+          2,
+          11
+        ],
+        [
+          2,
+          3,
+          12
+        ],
+        [
+          3,
+          4,
+          13
+        ],
+        [
+          4,
+          5,
+          14
+        ],
+        [
+          5,
+          6,
+          15
+        ],
+        [
+          6,
+          7,
+          16
+        ],
+        [
+          7,
+          8,
+          17
+        ],
+        [
+          8,
+          9,
+          18
+        ],
+        [
+          9,
+          10,
+          19
+        ],
+        [
+          0,
+          10,
+          11
+        ],
+        [
+          1,
+          11,
+          12
+        ],
+        [
+          2,
+          12,
+          13
+        ],
+        [
+          3,
+          13,
+          14
+        ],
+        [
+          4,
+          14,
+          15
+        ],
+        [
+          5,
+          15,
+          16
+        ],
+        [
+          6,
+          16,
+          17
+        ],
+        [
+          7,
+          17,
+          18
+        ],
+        [
+          8,
+          18,
+          19
+        ],
+        [
+          0,
+          9,
+          19
+        ]
+      ],
+      "fan_in_per_unit": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_edges": 60,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": true
+    },
+    {
+      "n": 20,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "parents": [
+        [
+          0,
+          1,
+          10,
+          19
+        ],
+        [
+          0,
+          1,
+          2,
+          11
+        ],
+        [
+          1,
+          2,
+          3,
+          12
+        ],
+        [
+          2,
+          3,
+          4,
+          13
+        ],
+        [
+          3,
+          4,
+          5,
+          14
+        ],
+        [
+          4,
+          5,
+          6,
+          15
+        ],
+        [
+          5,
+          6,
+          7,
+          16
+        ],
+        [
+          6,
+          7,
+          8,
+          17
+        ],
+        [
+          7,
+          8,
+          9,
+          18
+        ],
+        [
+          8,
+          9,
+          10,
+          19
+        ],
+        [
+          0,
+          9,
+          10,
+          11
+        ],
+        [
+          1,
+          10,
+          11,
+          12
+        ],
+        [
+          2,
+          11,
+          12,
+          13
+        ],
+        [
+          3,
+          12,
+          13,
+          14
+        ],
+        [
+          4,
+          13,
+          14,
+          15
+        ],
+        [
+          5,
+          14,
+          15,
+          16
+        ],
+        [
+          6,
+          15,
+          16,
+          17
+        ],
+        [
+          7,
+          16,
+          17,
+          18
+        ],
+        [
+          8,
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          9,
+          18,
+          19
+        ]
+      ],
+      "fan_in_per_unit": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "n_edges": 80,
+      "is_strongly_connected": true,
+      "units_without_self_parent": [],
+      "evaluated": false
+    }
+  ],
+  "rows": [
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "phi_s_per_edge": 0.0370002912,
+      "partition_score": 0.1012059543,
+      "null_partition": false,
+      "cut_connections": 9,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 8,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "phi_s_per_edge": 0.0370002912,
+      "partition_score": 0.0511605814,
+      "null_partition": false,
+      "cut_connections": 9,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "phi_s_per_edge": 0.0246668608,
+      "partition_score": 0.1885580785,
+      "null_partition": false,
+      "cut_connections": 8,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.29600233,
+      "phi_s_per_edge": 0.0246668608,
+      "partition_score": 0.1885580785,
+      "null_partition": false,
+      "cut_connections": 8,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 3,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "phi_s_per_edge": 0.0246668608,
+      "partition_score": 0.2262696942,
+      "null_partition": false,
+      "cut_connections": 10,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.29600233,
+      "phi_s_per_edge": 0.0246668608,
+      "partition_score": 0.2262696942,
+      "null_partition": false,
+      "cut_connections": 10,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 3,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 16,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.12499766,
+      "phi_s_per_edge": 0.0078123537,
+      "partition_score": 0.038583013,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 16,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 16,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 3,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 4,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 16,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 8,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.037000291,
+      "partition_score": 0.0643575878,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.037000291,
+      "partition_score": 0.031244498,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.037000291,
+      "partition_score": 0.031244498,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1194201164,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1194201164,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1535401496,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1535401496,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 20,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 6,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 20,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0185001455,
+      "partition_score": 0.1060007328,
+      "null_partition": false,
+      "cut_connections": 17,
+      "partition_parts": 5,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 20,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 5,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 20,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "phi_s_per_edge": 0.0370002908,
+      "partition_score": 0.0444479848,
+      "null_partition": false,
+      "cut_connections": 20,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 16,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 10,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 10,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "phi_s_per_edge": 0.0246668606,
+      "partition_score": 0.0254801537,
+      "null_partition": false,
+      "cut_connections": 18,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 18,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "phi_s_per_edge": 0.0246668606,
+      "partition_score": 0.0972420948,
+      "null_partition": false,
+      "cut_connections": 21,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.44400349,
+      "phi_s_per_edge": 0.0246668606,
+      "partition_score": 0.0972420948,
+      "null_partition": false,
+      "cut_connections": 21,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 24,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "phi_s_per_edge": 0.0185001454,
+      "partition_score": 0.0634971212,
+      "null_partition": false,
+      "cut_connections": 21,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 24,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 10,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 24,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 5,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 6,
+      "solver": "EXACT",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 24,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 10,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.68768471,
+      "phi_s_per_edge": 0.0214901472,
+      "partition_score": 0.0047101693,
+      "null_partition": false,
+      "cut_connections": 146,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 32,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.81511408,
+      "phi_s_per_edge": 0.0169815433,
+      "partition_score": 0.0064691594,
+      "null_partition": false,
+      "cut_connections": 126,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.81511408,
+      "phi_s_per_edge": 0.0169815433,
+      "partition_score": 0.0064691594,
+      "null_partition": false,
+      "cut_connections": 126,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 28,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 1.1840093,
+      "phi_s_per_edge": 0.0246668604,
+      "partition_score": 0.0113210289,
+      "null_partition": false,
+      "cut_connections": 144,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 1.1840093,
+      "phi_s_per_edge": 0.0246668604,
+      "partition_score": 0.0113210289,
+      "null_partition": false,
+      "cut_connections": 144,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 48,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 48,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 28,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 64,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.79669589,
+      "phi_s_per_edge": 0.0124483733,
+      "partition_score": 0.0061284299,
+      "null_partition": false,
+      "cut_connections": 130,
+      "partition_parts": 6,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 64,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 64,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 16,
+      "solver": "UPPER_BOUND",
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 64,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 15,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.5919484,
+      "phi_s_per_edge": 0.01479871,
+      "partition_score": 0.0025962649,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.73000525,
+      "phi_s_per_edge": 0.0182501313,
+      "partition_score": 0.0032017774,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 40,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": null,
+      "null_partition": true,
+      "cut_connections": 0,
+      "partition_parts": null,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.66391551,
+      "phi_s_per_edge": 0.0110652585,
+      "partition_score": 0.0034578933,
+      "null_partition": false,
+      "cut_connections": 192,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 0.66391551,
+      "phi_s_per_edge": 0.0110652585,
+      "partition_score": 0.0034578933,
+      "null_partition": false,
+      "cut_connections": 192,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 36,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 1.32783102,
+      "phi_s_per_edge": 0.022130517,
+      "partition_score": 0.0058238203,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "deliberative_parity",
+      "state": "d1",
+      "phi_s": 1.32783102,
+      "phi_s_per_edge": 0.022130517,
+      "partition_score": 0.0058238203,
+      "null_partition": false,
+      "cut_connections": 228,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    },
+    {
+      "n": 20,
+      "solver": "UPPER_BOUND",
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 60,
+      "mechanism": "conformist_majority",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 19,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true
+    }
+  ],
+  "big_phi_rows": [
+    {
+      "n": 4,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "big_phi": 86.758205,
+      "n_distinctions": 9,
+      "n_relations": 477,
+      "big_phi_per_edge": 10.844776
+    },
+    {
+      "n": 4,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 7.037596,
+      "n_distinctions": 4,
+      "n_relations": 4,
+      "big_phi_per_edge": 0.879699
+    },
+    {
+      "n": 4,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "big_phi": 0.0,
+      "n_distinctions": 0,
+      "n_relations": 0,
+      "big_phi_per_edge": 0.0
+    },
+    {
+      "n": 4,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 8,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 4.58229,
+      "n_distinctions": 4,
+      "n_relations": 8,
+      "big_phi_per_edge": 0.572786
+    },
+    {
+      "n": 4,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "big_phi": 29.137185,
+      "n_distinctions": 5,
+      "n_relations": 31,
+      "big_phi_per_edge": 2.428099
+    },
+    {
+      "n": 4,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 618.85154,
+      "n_distinctions": 14,
+      "n_relations": 3435,
+      "big_phi_per_edge": 51.570962
+    },
+    {
+      "n": 4,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.29600233,
+      "big_phi": 29.137185,
+      "n_distinctions": 5,
+      "n_relations": 31,
+      "big_phi_per_edge": 2.428099
+    },
+    {
+      "n": 4,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 1200.791459,
+      "n_distinctions": 14,
+      "n_relations": 7339,
+      "big_phi_per_edge": 100.065955
+    },
+    {
+      "n": 4,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 16,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.12499766,
+      "big_phi": 0.740794,
+      "n_distinctions": 1,
+      "n_relations": 1,
+      "big_phi_per_edge": 0.0463
+    },
+    {
+      "n": 4,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 16,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 115.328407,
+      "n_distinctions": 14,
+      "n_relations": 831,
+      "big_phi_per_edge": 7.208025
+    },
+    {
+      "n": 5,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 12.111244,
+      "n_distinctions": 6,
+      "n_relations": 62,
+      "big_phi_per_edge": 1.211124
+    },
+    {
+      "n": 5,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 8.796994,
+      "n_distinctions": 5,
+      "n_relations": 5,
+      "big_phi_per_edge": 0.879699
+    },
+    {
+      "n": 5,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "big_phi": 0.522322,
+      "n_distinctions": 1,
+      "n_relations": 1,
+      "big_phi_per_edge": 0.052232
+    },
+    {
+      "n": 5,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 10,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 5.175774,
+      "n_distinctions": 4,
+      "n_relations": 7,
+      "big_phi_per_edge": 0.517577
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "big_phi": 446.557135,
+      "n_distinctions": 11,
+      "n_relations": 2047,
+      "big_phi_per_edge": 29.770476
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 89219.471775,
+      "n_distinctions": 30,
+      "n_relations": 1267541,
+      "big_phi_per_edge": 5947.964785
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "big_phi": 446.557135,
+      "n_distinctions": 11,
+      "n_relations": 2047,
+      "big_phi_per_edge": 29.770476
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 15,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 1048997.322343,
+      "n_distinctions": 30,
+      "n_relations": 12199915,
+      "big_phi_per_edge": 69933.154823
+    },
+    {
+      "n": 5,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 20,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 1.055639,
+      "n_distinctions": 1,
+      "n_relations": 1,
+      "big_phi_per_edge": 0.052782
+    },
+    {
+      "n": 5,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 20,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 43987.071926,
+      "n_distinctions": 30,
+      "n_relations": 643145,
+      "big_phi_per_edge": 2199.353596
+    },
+    {
+      "n": 6,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "big_phi": 141713.143152,
+      "n_distinctions": 25,
+      "n_relations": 2696060,
+      "big_phi_per_edge": 11809.428596
+    },
+    {
+      "n": 6,
+      "architecture": "dyadic_ring",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 10.556393,
+      "n_distinctions": 6,
+      "n_relations": 6,
+      "big_phi_per_edge": 0.879699
+    },
+    {
+      "n": 6,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 1.321702,
+      "n_distinctions": 2,
+      "n_relations": 3,
+      "big_phi_per_edge": 0.110142
+    },
+    {
+      "n": 6,
+      "architecture": "dyadic_mobius_alternating",
+      "fan_in_k": 2,
+      "n_edges": 12,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 4.398497,
+      "n_distinctions": 3,
+      "n_relations": 4,
+      "big_phi_per_edge": 0.366541
+    },
+    {
+      "n": 6,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "big_phi": 63612.899808,
+      "n_distinctions": 19,
+      "n_relations": 516095,
+      "big_phi_per_edge": 3534.049989
+    },
+    {
+      "n": 6,
+      "architecture": "triadic_ring",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 6091505.047761,
+      "n_distinctions": 47,
+      "n_relations": 100251889,
+      "big_phi_per_edge": 338416.947098
+    },
+    {
+      "n": 6,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "big_phi": 6449.016955,
+      "n_distinctions": 16,
+      "n_relations": 64511,
+      "big_phi_per_edge": 358.27872
+    },
+    {
+      "n": 6,
+      "architecture": "triadic_mobius",
+      "fan_in_k": 3,
+      "n_edges": 18,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 360160617.175555,
+      "n_distinctions": 47,
+      "n_relations": 6420975015,
+      "big_phi_per_edge": 20008923.17642
+    },
+    {
+      "n": 6,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 24,
+      "mechanism": "deliberative_parity",
+      "state": "d0",
+      "phi_s": 0.44400349,
+      "big_phi": 2743.365923,
+      "n_distinctions": 13,
+      "n_relations": 8185,
+      "big_phi_per_edge": 114.306913
+    },
+    {
+      "n": 6,
+      "architecture": "tetradic_mobius",
+      "fan_in_k": 4,
+      "n_edges": 24,
+      "mechanism": "conformist_majority",
+      "state": "d0",
+      "phi_s": 0.0,
+      "big_phi": 33448058046.205948,
+      "n_distinctions": 56,
+      "n_relations": 957608517113,
+      "big_phi_per_edge": 1393669085.258581
+    }
+  ],
+  "bonus_rows": [
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "function": "parity_3way",
+      "state": "d0",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1535401496,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "big_phi": 446.557135,
+      "n_distinctions": 11,
+      "n_relations": 2047,
+      "big_phi_per_edge": 29.770476
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "function": "parity_3way",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1535401496,
+      "null_partition": false,
+      "cut_connections": 14,
+      "partition_parts": 4,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "big_phi": 385.765633,
+      "n_distinctions": 11,
+      "n_relations": 2044,
+      "big_phi_per_edge": 25.717709
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "function": "majority_3way",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "big_phi": 1048997.322343,
+      "n_distinctions": 30,
+      "n_relations": 12199915,
+      "big_phi_per_edge": 69933.154823
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "function": "majority_3way",
+      "state": "d1",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 4,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "big_phi": 1246.543695,
+      "n_distinctions": 15,
+      "n_relations": 10806,
+      "big_phi_per_edge": 83.102913
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "function": "and_xor",
+      "state": "d0",
+      "phi_s": 0.0,
+      "phi_s_per_edge": 0.0,
+      "partition_score": 0.0,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 2,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "big_phi": 1.063915,
+      "n_distinctions": 2,
+      "n_relations": 2,
+      "big_phi_per_edge": 0.070928
+    },
+    {
+      "n": 5,
+      "architecture": "triadic_mobius",
+      "function": "and_xor",
+      "state": "d1",
+      "phi_s": 0.37000291,
+      "phi_s_per_edge": 0.0246668607,
+      "partition_score": 0.1154232962,
+      "null_partition": false,
+      "cut_connections": 12,
+      "partition_parts": 3,
+      "specified_state_certified": null,
+      "certified_or_exhaustive": true,
+      "big_phi": 63.30925,
+      "n_distinctions": 9,
+      "n_relations": 506,
+      "big_phi_per_edge": 4.220617
+    }
+  ]
+}

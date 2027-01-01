@@ -1,0 +1,391 @@
+{
+  "study": "pyphi2_oss_maintainer_bus_factor",
+  "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+  "elapsed_s": 15.544,
+  "part_a_n6_regimes": [
+    {
+      "regime": "corporate_captured_oss",
+      "tiers": {
+        "maintainers": [
+          0,
+          1
+        ],
+        "reviewers": [
+          2,
+          3
+        ],
+        "contributors": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.0,
+          "mc_phi": 1.052653,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 1.052653,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.0,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.0,
+          "mc_phi": 0.206723,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.206723,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.047324,
+        "total_effect_alpha": 6.773455,
+        "maintainers_to_contributors_alpha": 2.87388,
+        "contributors_to_maintainers_alpha": 0.0,
+        "top_down_alpha": 6.197257,
+        "bottom_up_alpha": 0.0,
+        "td_asymmetry_index": 1.0
+      }
+    },
+    {
+      "regime": "bdfl_bottleneck",
+      "tiers": {
+        "maintainers": [
+          0,
+          1
+        ],
+        "reviewers": [
+          2,
+          3
+        ],
+        "contributors": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.003868,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.0,
+          "mc_phi": 0.079177,
+          "mc_units": [
+            0
+          ],
+          "macro": {
+            "win_phi": 0.079177,
+            "win_groups": [
+              [
+                0
+              ]
+            ],
+            "unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.003868,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.0,
+          "mc_phi": 0.079177,
+          "mc_units": [
+            0
+          ],
+          "macro": {
+            "win_phi": 0.079177,
+            "win_groups": [
+              [
+                0
+              ]
+            ],
+            "unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.774138,
+        "total_effect_alpha": 6.769899,
+        "maintainers_to_contributors_alpha": 4.277003,
+        "contributors_to_maintainers_alpha": 0.927094,
+        "top_down_alpha": 4.277003,
+        "bottom_up_alpha": 1.854189,
+        "td_asymmetry_index": 0.3952
+      }
+    },
+    {
+      "regime": "maintainer_council",
+      "tiers": {
+        "maintainers": [
+          0,
+          1
+        ],
+        "reviewers": [
+          2,
+          3
+        ],
+        "contributors": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.054515,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.028832,
+          "mc_phi": 0.174321,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.516834,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.054515,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.028832,
+          "mc_phi": 0.174321,
+          "mc_units": [
+            0,
+            1
+          ],
+          "macro": {
+            "win_phi": 0.516834,
+            "win_groups": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "unifies_all_tiers": false
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 6.19327,
+        "total_effect_alpha": 8.4515,
+        "maintainers_to_contributors_alpha": 1.834281,
+        "contributors_to_maintainers_alpha": 0.0,
+        "top_down_alpha": 5.714143,
+        "bottom_up_alpha": 4.392704,
+        "td_asymmetry_index": 0.1307
+      }
+    },
+    {
+      "regime": "federated_rfc_governance",
+      "tiers": {
+        "maintainers": [
+          0,
+          1
+        ],
+        "reviewers": [
+          2,
+          3
+        ],
+        "contributors": [
+          4,
+          5
+        ]
+      },
+      "formalisms": {
+        "IIT_4_0_2023": {
+          "phi_all1": 0.736736,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.184661,
+          "mc_phi": 0.736736,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 1.50462,
+            "win_groups": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "unifies_all_tiers": true
+          }
+        },
+        "IIT_4_0_2026": {
+          "phi_all1": 0.736736,
+          "phi_d1": 0.0,
+          "phi_bus_factor_1_surviving": 0.184661,
+          "mc_phi": 0.736736,
+          "mc_units": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "macro": {
+            "win_phi": 0.736736,
+            "win_groups": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "unifies_all_tiers": true
+          }
+        }
+      },
+      "actual_causation": {
+        "total_cause_alpha": 5.209601,
+        "total_effect_alpha": 2.108926,
+        "maintainers_to_contributors_alpha": 0.591506,
+        "contributors_to_maintainers_alpha": 0.591506,
+        "top_down_alpha": 1.183013,
+        "bottom_up_alpha": 1.183013,
+        "td_asymmetry_index": 0.0
+      }
+    }
+  ],
+  "part_b_large_n_scaling": [
+    {
+      "n": 16,
+      "regime": "corporate_captured_oss",
+      "phi_all1": 0.0,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.0,
+      "certified_bf1": false,
+      "time_s": 0.0009
+    },
+    {
+      "n": 16,
+      "regime": "bdfl_bottleneck",
+      "phi_all1": 0.000511,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.0,
+      "certified_bf1": false,
+      "time_s": 0.103
+    },
+    {
+      "n": 16,
+      "regime": "maintainer_council",
+      "phi_all1": 0.001651,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.001746,
+      "certified_bf1": false,
+      "time_s": 0.3933
+    },
+    {
+      "n": 16,
+      "regime": "federated_rfc_governance",
+      "phi_all1": 0.045822,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.043116,
+      "certified_bf1": false,
+      "time_s": 0.3115
+    },
+    {
+      "n": 20,
+      "regime": "corporate_captured_oss",
+      "phi_all1": 0.0,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.0,
+      "certified_bf1": false,
+      "time_s": 0.0012
+    },
+    {
+      "n": 20,
+      "regime": "bdfl_bottleneck",
+      "phi_all1": 0.0,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.0,
+      "certified_bf1": false,
+      "time_s": 0.0006
+    },
+    {
+      "n": 20,
+      "regime": "maintainer_council",
+      "phi_all1": 0.000512,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.000541,
+      "certified_bf1": false,
+      "time_s": 0.9667
+    },
+    {
+      "n": 20,
+      "regime": "federated_rfc_governance",
+      "phi_all1": 0.023669,
+      "certified_all1": false,
+      "phi_bus_factor_1_surviving": 0.022238,
+      "certified_bf1": false,
+      "time_s": 0.6123
+    }
+  ]
+}

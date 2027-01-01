@@ -1,0 +1,30 @@
+{
+  "study": "pyphi2_pr187_macro_rel6_nonbin_iit3_audit",
+  "pyphi_version": "2.0.0rc5.dev1307+g7c18c4433",
+  "macro": {
+    "tpm_oracle_checked": 10,
+    "tpm_oracle_mismatches": 0,
+    "tpm_oracle_max_err": 3.3306690738754696e-16,
+    "impossible_history_raised_TransitionUnreachableError": true,
+    "depth2_is_intrinsic_unit_reason": "NOT_INTEGRATED"
+  },
+  "n6_relations_iit4_2026": {
+    "cases_tested": 8,
+    "analytical_vs_concrete_checked": 5,
+    "analytical_vs_concrete_mismatches": 0,
+    "analytical_vs_concrete_max_err": 0.0,
+    "brute_force_oracle_checked": 5,
+    "brute_force_oracle_mismatches": 0,
+    "brute_force_oracle_max_err": 4.902744876744691e-13,
+    "max_analytical_relations_computed": 139162999
+  },
+  "nonbinary_iit3": {
+    "tested": 20,
+    "emd_perm_fails": 0,
+    "emd_relabel_fails": 0,
+    "sum_oracle_fails": 0,
+    "sum_perm_fails": 0,
+    "sum_relabel_fails": 0
+  },
+  "elapsed_s": 20.45
+}

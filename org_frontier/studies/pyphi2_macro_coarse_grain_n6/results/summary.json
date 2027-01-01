@@ -1,0 +1,72 @@
+{
+  "study": "pyphi2_macro_coarse_grain_n6",
+  "date": "2026-12-29",
+  "targets": {
+    "main": {
+      "version": "2.0.0rc5.dev338+gbffcf18ea",
+      "elapsed_s": 17.549,
+      "peak_mb": 23.208,
+      "n_records": 192
+    },
+    "pr185": {
+      "version": "2.0.0rc5.dev1306+g20f48af6b",
+      "elapsed_s": 12.891,
+      "peak_mb": 5.65,
+      "n_records": 192
+    }
+  },
+  "cross_version_parity": {
+    "n_pairs": 192,
+    "diffs_above_1e10": 0,
+    "max_micro_diff": 8.88e-16,
+    "max_macro_diff": 2.22e-16,
+    "speedup_pr185_vs_main": 1.36,
+    "memory_reduction_pr185_vs_main": 4.11
+  },
+  "summary_or_macro": {
+    "IIT_4_0_2023": {
+      "threat_and": {
+        "mean_micro_phi_s": 0,
+        "mean_macro_phi_s": 0.227924,
+        "emergence_rate": 0.25
+      },
+      "blackmail_asym": {
+        "mean_micro_phi_s": 0,
+        "mean_macro_phi_s": 0.310162,
+        "emergence_rate": 0.5
+      },
+      "inspiration_or": {
+        "mean_micro_phi_s": 0.952678,
+        "mean_macro_phi_s": 0.206053,
+        "emergence_rate": 0
+      },
+      "reason_parity": {
+        "mean_micro_phi_s": 0.009387,
+        "mean_macro_phi_s": 0.09446,
+        "emergence_rate": 0.5
+      }
+    },
+    "IIT_4_0_2026": {
+      "threat_and": {
+        "mean_micro_phi_s": 0,
+        "mean_macro_phi_s": 0.027914,
+        "emergence_rate": 0.25
+      },
+      "blackmail_asym": {
+        "mean_micro_phi_s": 0,
+        "mean_macro_phi_s": 0.085609,
+        "emergence_rate": 0.5
+      },
+      "inspiration_or": {
+        "mean_micro_phi_s": 0.014048,
+        "mean_macro_phi_s": 0.003575,
+        "emergence_rate": 0
+      },
+      "reason_parity": {
+        "mean_micro_phi_s": 0.009294,
+        "mean_macro_phi_s": 0.07202,
+        "emergence_rate": 0.5
+      }
+    }
+  }
+}

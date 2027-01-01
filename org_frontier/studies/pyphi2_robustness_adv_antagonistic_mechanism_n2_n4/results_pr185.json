@@ -1,0 +1,187 @@
+{
+  "version": "2.0.0rc5.dev1306+g20f48af6b",
+  "elapsed_sec": 2.937,
+  "peak_mem_mb": 12.047,
+  "rows": [
+    {
+      "label": "n2_ising_excit",
+      "n": 2,
+      "form": "IIT_4_0_2026",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.5430494942344712,
+      "max": 0.5430494942344712
+    },
+    {
+      "label": "n2_ising_antag",
+      "n": 2,
+      "form": "IIT_4_0_2026",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.5430494942344712,
+      "max": 0.5430494942344712
+    },
+    {
+      "label": "n2_ising_antiferro",
+      "n": 2,
+      "form": "IIT_4_0_2026",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.5430494942344712,
+      "max": 0.5430494942344712
+    },
+    {
+      "label": "n2_bool_antag_osc",
+      "n": 2,
+      "form": "IIT_4_0_2026",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.3040061868900999,
+      "max": 0.3040061868900999
+    },
+    {
+      "label": "n3_ising_excit",
+      "n": 3,
+      "form": "IIT_4_0_2026",
+      "pos": 8,
+      "total": 8,
+      "mean": 0.3189327514966391,
+      "max": 0.3189327514966391
+    },
+    {
+      "label": "n3_ising_antag_cycle",
+      "n": 3,
+      "form": "IIT_4_0_2026",
+      "pos": 8,
+      "total": 8,
+      "mean": 0.3189327514966391,
+      "max": 0.3189327514966391
+    },
+    {
+      "label": "n3_ising_antag_bidir",
+      "n": 3,
+      "form": "IIT_4_0_2026",
+      "pos": 0,
+      "total": 8,
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "label": "n3_ising_antiferro",
+      "n": 3,
+      "form": "IIT_4_0_2026",
+      "pos": 2,
+      "total": 8,
+      "mean": 0.07134898723507142,
+      "max": 0.2853959489402857
+    },
+    {
+      "label": "n4_ising_triad_antag",
+      "n": 4,
+      "form": "IIT_4_0_2026",
+      "pos": 2,
+      "total": 16,
+      "mean": 2.5841349405590804e-05,
+      "max": 0.00020673079524472643
+    },
+    {
+      "label": "n4_ising_triad_antiferro",
+      "n": 4,
+      "form": "IIT_4_0_2026",
+      "pos": 2,
+      "total": 16,
+      "mean": 0.007000718609432728,
+      "max": 0.05600574887546182
+    },
+    {
+      "label": "n2_ising_excit",
+      "n": 2,
+      "form": "IIT_4_0_2023",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.5430494942344712,
+      "max": 0.5430494942344712
+    },
+    {
+      "label": "n2_ising_antag",
+      "n": 2,
+      "form": "IIT_4_0_2023",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.5430494942344712,
+      "max": 0.5430494942344712
+    },
+    {
+      "label": "n2_ising_antiferro",
+      "n": 2,
+      "form": "IIT_4_0_2023",
+      "pos": 4,
+      "total": 4,
+      "mean": 0.5430494942344712,
+      "max": 0.5430494942344712
+    },
+    {
+      "label": "n2_bool_antag_osc",
+      "n": 2,
+      "form": "IIT_4_0_2023",
+      "pos": 4,
+      "total": 4,
+      "mean": 1.373754988619019,
+      "max": 1.3737549886190192
+    },
+    {
+      "label": "n3_ising_excit",
+      "n": 3,
+      "form": "IIT_4_0_2023",
+      "pos": 8,
+      "total": 8,
+      "mean": 0.3189327514966391,
+      "max": 0.3189327514966391
+    },
+    {
+      "label": "n3_ising_antag_cycle",
+      "n": 3,
+      "form": "IIT_4_0_2023",
+      "pos": 8,
+      "total": 8,
+      "mean": 0.3189327514966391,
+      "max": 0.3189327514966391
+    },
+    {
+      "label": "n3_ising_antag_bidir",
+      "n": 3,
+      "form": "IIT_4_0_2023",
+      "pos": 0,
+      "total": 8,
+      "mean": 0.0,
+      "max": 0.0
+    },
+    {
+      "label": "n3_ising_antiferro",
+      "n": 3,
+      "form": "IIT_4_0_2023",
+      "pos": 2,
+      "total": 8,
+      "mean": 0.07134898723507142,
+      "max": 0.2853959489402857
+    },
+    {
+      "label": "n4_ising_triad_antag",
+      "n": 4,
+      "form": "IIT_4_0_2023",
+      "pos": 2,
+      "total": 16,
+      "mean": 2.5841349405590804e-05,
+      "max": 0.00020673079524472643
+    },
+    {
+      "label": "n4_ising_triad_antiferro",
+      "n": 4,
+      "form": "IIT_4_0_2023",
+      "pos": 2,
+      "total": 16,
+      "mean": 0.007000718609432728,
+      "max": 0.05600574887546182
+    }
+  ]
+}

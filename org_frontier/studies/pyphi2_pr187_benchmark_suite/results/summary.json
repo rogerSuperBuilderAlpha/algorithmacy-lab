@@ -1,0 +1,395 @@
+{
+  "elapsed_s": 28.44,
+  "rows": [
+    {
+      "workload": "mc_asym_n5",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.14545407,
+        "time_s": 0.1722,
+        "peak_rss_mb": 56.8
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.14545407,
+        "time_s": 0.06,
+        "peak_rss_mb": 52.0
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.14545407,
+        "time_s": 0.0561,
+        "peak_rss_mb": 52.3
+      },
+      "speedup_pr187_vs_main": 2.87,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 1.07,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "mc_asym_n6",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.23189161,
+        "time_s": 0.2471,
+        "peak_rss_mb": 57.9
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.23189161,
+        "time_s": 0.0826,
+        "peak_rss_mb": 52.7
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.23189161,
+        "time_s": 0.0827,
+        "peak_rss_mb": 53.0
+      },
+      "speedup_pr187_vs_main": 2.99,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 1.0,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "mc_asym_n7",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.15677212,
+        "time_s": 0.6066,
+        "peak_rss_mb": 62.9
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.15677212,
+        "time_s": 0.1426,
+        "peak_rss_mb": 62.1
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.15677212,
+        "time_s": 0.1465,
+        "peak_rss_mb": 61.7
+      },
+      "speedup_pr187_vs_main": 4.25,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 0.97,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "mc_asym_n8",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.15070743,
+        "time_s": 1.9843,
+        "peak_rss_mb": 108.3
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.15070743,
+        "time_s": 0.2169,
+        "peak_rss_mb": 62.9
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.15070743,
+        "time_s": 0.2303,
+        "peak_rss_mb": 62.7
+      },
+      "speedup_pr187_vs_main": 9.15,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 0.94,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "mc_sym_n6",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.13883501,
+        "time_s": 0.3654,
+        "peak_rss_mb": 58.7
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.13883501,
+        "time_s": 0.0498,
+        "peak_rss_mb": 52.8
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.13883501,
+        "time_s": 0.05,
+        "peak_rss_mb": 52.7
+      },
+      "speedup_pr187_vs_main": 7.34,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 1.0,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "mc_sym_n8",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.09383802,
+        "time_s": 2.991,
+        "peak_rss_mb": 108.3
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.09383802,
+        "time_s": 0.1134,
+        "peak_rss_mb": 62.6
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.09383802,
+        "time_s": 0.12,
+        "peak_rss_mb": 62.6
+      },
+      "speedup_pr187_vs_main": 26.38,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 0.95,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "analyze_n4",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.05938918,
+        "time_s": 0.1721,
+        "peak_rss_mb": 58.1
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.05938918,
+        "time_s": 0.094,
+        "peak_rss_mb": 52.5
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.05938918,
+        "time_s": 0.0873,
+        "peak_rss_mb": 52.6
+      },
+      "speedup_pr187_vs_main": 1.83,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 1.08,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "analyze_n5",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 0.08388487,
+        "time_s": 0.4666,
+        "peak_rss_mb": 64.0
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.08388487,
+        "time_s": 0.2228,
+        "peak_rss_mb": 56.9
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.08388487,
+        "time_s": 0.236,
+        "peak_rss_mb": 56.7
+      },
+      "speedup_pr187_vs_main": 2.09,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 0.94,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "ub_n14",
+      "main": {
+        "status": "unsupported",
+        "reason": "no FactoredTPM/UPPER_BOUND on main"
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.15576212,
+        "time_s": 0.0961,
+        "peak_rss_mb": 54.5
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.15576212,
+        "time_s": 0.0901,
+        "peak_rss_mb": 54.4
+      },
+      "speedup_pw16_vs_pr187": 1.07,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "ub_n16",
+      "main": {
+        "status": "unsupported",
+        "reason": "no FactoredTPM/UPPER_BOUND on main"
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.11236102,
+        "time_s": 0.1015,
+        "peak_rss_mb": 56.9
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.11236102,
+        "time_s": 0.1001,
+        "peak_rss_mb": 56.8
+      },
+      "speedup_pw16_vs_pr187": 1.01,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "ub_n20",
+      "main": {
+        "status": "unsupported",
+        "reason": "no FactoredTPM/UPPER_BOUND on main"
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.05787305,
+        "time_s": 0.5192,
+        "peak_rss_mb": 130.5
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.05787305,
+        "time_s": 0.3366,
+        "peak_rss_mb": 130.5
+      },
+      "speedup_pw16_vs_pr187": 1.54,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "ub_n24",
+      "main": {
+        "status": "unsupported",
+        "reason": "no FactoredTPM/UPPER_BOUND on main"
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.03121217,
+        "time_s": 0.1266,
+        "peak_rss_mb": 53.8
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.03121217,
+        "time_s": 0.1538,
+        "peak_rss_mb": 53.9
+      },
+      "speedup_pw16_vs_pr187": 0.82,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "macro_n4",
+      "main": {
+        "status": "error",
+        "reason": "TypeError: SearchBounds.__init__() got an unexpected keyword argument 'max_micro_units'"
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.24057685,
+        "time_s": 0.1581,
+        "peak_rss_mb": 53.5
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.24057685,
+        "time_s": 0.1496,
+        "peak_rss_mb": 53.5
+      },
+      "speedup_pw16_vs_pr187": 1.06,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "macro_n6",
+      "main": {
+        "status": "error",
+        "reason": "TypeError: SearchBounds.__init__() got an unexpected keyword argument 'max_micro_units'"
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.13883501,
+        "time_s": 2.2405,
+        "peak_rss_mb": 78.1
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 0.13883501,
+        "time_s": 2.379,
+        "peak_rss_mb": 77.8
+      },
+      "speedup_pw16_vs_pr187": 0.94,
+      "phi_diff_pw16_vs_pr187": 0.0
+    },
+    {
+      "workload": "actual_n4",
+      "main": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+        "phi": 16.67982841,
+        "time_s": 0.5503,
+        "peak_rss_mb": 53.5
+      },
+      "pr187": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 16.67982841,
+        "time_s": 0.4986,
+        "peak_rss_mb": 50.1
+      },
+      "pr187_pw16": {
+        "status": "ok",
+        "pyphi_version": "2.0.0rc5.dev1374+g404a74b81",
+        "phi": 16.67982841,
+        "time_s": 0.4704,
+        "peak_rss_mb": 50.2
+      },
+      "speedup_pr187_vs_main": 1.1,
+      "phi_diff_pr187_vs_main": 0.0,
+      "speedup_pw16_vs_pr187": 1.06,
+      "phi_diff_pw16_vs_pr187": 0.0
+    }
+  ]
+}

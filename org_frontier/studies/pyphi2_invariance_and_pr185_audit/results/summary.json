@@ -1,0 +1,37 @@
+{
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18e",
+  "elapsed_sec": 1.36,
+  "checks": {
+    "controls_28_lines": {
+      "total": 28,
+      "diffs": 0
+    },
+    "and_ring_n3_relabel_2023": {
+      "base_phi_s": 3.4663129890771693,
+      "flip_phi_s": 2.3108753260514456,
+      "base_big_phi": 19.95072637147274,
+      "flip_big_phi": 17.11624331698733,
+      "pass": false
+    },
+    "mixed_2x3x2_perm_and_concrete": {
+      "phi_s": 0.0,
+      "perm_phi_s_diff": 0.0,
+      "perm_big_phi_diff": 0.0,
+      "analytical_vs_concrete_diff": 0.0,
+      "pass": true
+    },
+    "timescale_validation": {
+      "dense_neg_rejected": false,
+      "dense_bool_rejected": false,
+      "sparse_bool_rejected": false,
+      "pass": false
+    },
+    "api_surface": {
+      "has_JointTPM": true,
+      "has_estimate": true,
+      "has_weight_axis": true,
+      "has_inference": false,
+      "has_find_complexes": false
+    }
+  }
+}

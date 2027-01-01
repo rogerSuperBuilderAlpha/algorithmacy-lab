@@ -1,0 +1,3596 @@
+{
+  "study": "pyphi2_cooptation_four_modes_n6",
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 51.692,
+  "peak_memory_mb": 26.621,
+  "n_evaluations": 480,
+  "invariance": {
+    "checked": 20,
+    "failed": 0,
+    "max_diff": 0.0
+  },
+  "summary": {
+    "threat": {
+      "0.05": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.1": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.2": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      }
+    },
+    "blackmail": {
+      "0.05": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.1": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.2": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      }
+    },
+    "inspiration": {
+      "0.05": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.1": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.2": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      }
+    },
+    "reason": {
+      "0.05": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.17199103779203873,
+          "max_phi_s": 0.6879641511681549,
+          "min_phi_s": 0.0,
+          "n_positive": 4
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.11100087216566538,
+          "max_phi_s": 0.44400348866266154,
+          "min_phi_s": 0.0,
+          "n_positive": 4
+        }
+      },
+      "0.1": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.1516489783795549,
+          "max_phi_s": 0.6065959135182196,
+          "min_phi_s": 0.0,
+          "n_positive": 4
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.1516489783795549,
+          "max_phi_s": 0.6065959135182196,
+          "min_phi_s": 0.0,
+          "n_positive": 4
+        }
+      },
+      "0.2": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.09599248352562322,
+          "max_phi_s": 0.38396993410249286,
+          "min_phi_s": 0.0,
+          "n_positive": 4
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.09599248352562322,
+          "max_phi_s": 0.38396993410249286,
+          "min_phi_s": 0.0,
+          "n_positive": 4
+        }
+      }
+    },
+    "hybrid_cooptation": {
+      "0.05": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.1": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      },
+      "0.2": {
+        "IIT_4_0_2023": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        },
+        "IIT_4_0_2026": {
+          "mean_phi_s": 0.0,
+          "max_phi_s": 0.0,
+          "min_phi_s": 0.0,
+          "n_positive": 0
+        }
+      }
+    }
+  },
+  "grid": [
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "threat",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "blackmail",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "inspiration",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.6879641511681549
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.6879641511681549
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.6879641511681549
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.6879641511681549
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.44400348866266154
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.44400348866266154
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.44400348866266154
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.44400348866266154
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.6065959135182196
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "reason",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.38396993410249286
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.05,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.1,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2023",
+      "state_idx": 60,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 0,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 4,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 8,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 12,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 16,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 20,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 24,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 28,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 32,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 36,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 40,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 44,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 48,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 52,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 56,
+      "phi_s": 0.0
+    },
+    {
+      "regime": "hybrid_cooptation",
+      "eps": 0.2,
+      "formalism": "IIT_4_0_2026",
+      "state_idx": 60,
+      "phi_s": 0.0
+    }
+  ]
+}

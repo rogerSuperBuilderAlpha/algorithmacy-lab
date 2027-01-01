@@ -1,0 +1,609 @@
+{
+  "pyphi_version": "2.0.0rc5.dev338+gbffcf18ea",
+  "elapsed_s": 2.766,
+  "peak_mem_mb": 16.076,
+  "rows": [
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "frustrated_ring_federation",
+      "T": 1.15,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.06679605186699775
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.06679605186699775
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.026759508850537805
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.026759508850537805
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "T": 1.15,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.00027088569004188106
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 0.75,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.001817537842540709
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.00044778220931019204
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "phi_s": 0.0
+    },
+    {
+      "arch": "captured_platform_star",
+      "T": 1.15,
+      "state": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "phi_s": 0.001352058082072951
+    }
+  ],
+  "inv_checks": [
+    {
+      "arch": "frustrated_ring_federation",
+      "phi_s_diff": 0.0
+    },
+    {
+      "arch": "brokered_coalitions",
+      "phi_s_diff": 2.7755575615628914e-17
+    },
+    {
+      "arch": "captured_platform_star",
+      "phi_s_diff": 0.0
+    }
+  ]
+}
