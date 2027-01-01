@@ -8,7 +8,7 @@ Hult does not permit extra credit points or assignments. All absences still coun
 
 | Grading parameter | Policy / value |
 |---|---|
-| Correct board and extension problems |  No extra credit; a missed class is not covered by board or extension problems. |
+| Correct board and extension problems | No extra credit; a missed class is not covered by board or extension problems. |
 | Effect of an absence on the grade | You score 0 for that class's effort. |
 | Late arrival / early departure | Lowers that class's effort score. |
 | Applied Exploration Assignments | Three assignments, each worth 2% of the final grade (6% in total). |
