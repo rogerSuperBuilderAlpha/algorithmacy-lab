@@ -1,8 +1,9 @@
 """PR #187 (404a74b81) Round 31 audit: disk cache keys, MCP server parity,
 mip_search under formalism=, and macro analysis with non-binary units.
 
-Writes results/summary.json. Runs in under a minute. The MCP part runs only when
-the optional pyphi[mcp] dependencies are installed.
+Writes results/summary.json. Runs in under a minute. The MCP part runs on older
+PyPhi commits when the optional pyphi[mcp] dependencies are installed. On commits
+without the server, the study computes the same system's values through the Python API.
 """
 from __future__ import annotations
 
@@ -180,7 +181,34 @@ async def _mcp_parity() -> dict:
     return out
 
 
+def _mcp_server_available() -> bool:
+    # Updating a checkout can leave cached bytecode in the removed package.
+    return (Path(pyphi.__file__).resolve().parent / "mcp" / "__init__.py").is_file()
+
+
+def _removed_mcp_parity() -> dict:
+    w = np.zeros((3, 3))
+    for i in range(3):
+        w[i, (i + 1) % 3] = 1.1
+        w[(i + 1) % 3, i] = 0.6
+        w[i, i] = 0.7
+    sub = sg.build_substrate("ising", w)
+    jt = np.asarray(sub.joint_tpm())
+    sbn = jt[..., 1].reshape(-1, 3, order="F").tolist()
+    sub2 = pyphi.Substrate(pyphi.convert.to_multidimensional(np.asarray(sbn))) if hasattr(pyphi, "convert") else sub
+    state = (1, 0, 1)
+    return {
+        "skipped": "PyPhi no longer provides the MCP server",
+        "direct_phi_s": {
+            f: float(pyphi.System(sub2, state).sia(formalism=f).phi)
+            for f in ("IIT_4_0_2026", "IIT_4_0_2023")
+        },
+    }
+
+
 def mcp_parity() -> dict:
+    if not _mcp_server_available():
+        return _removed_mcp_parity()
     try:
         import mcp  # noqa: F401
     except ModuleNotFoundError:

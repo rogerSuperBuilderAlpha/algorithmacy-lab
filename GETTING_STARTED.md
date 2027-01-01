@@ -46,10 +46,10 @@ prebuilt wheel there; it fails with `x86_64-linux-gnu-g++: No such file or direc
 3.10 to 3.12 install from prebuilt wheels.
 
 New studies install PyPhi 2.0 from `requirements-pyphi2.txt` on Python ≥ 3.13, in its own
-environment. That file pins `wmayner/pyphi` `main` at `bffcf18ead745db4f426e7589983766f750c9760`
-(version `2.0.0rc5.dev338+gbffcf18e`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()`
+environment. That file pins `wmayner/pyphi` `main` at `00b5adaf4f7520ea19333448cc9076f7f73bf366`
+(version `2.0.0rc5.dev1415+g00b5adaf4`): `Substrate`, `System`, and `analyze()`, with `pyphi.iit4_2023()`
 reproducing the published controls and `pyphi.iit4_2026()` the Mayner, Marshall, and Tononi (2026)
-default. The control table is unchanged from `0b1f8d5f` (`2.0.0rc5.dev335`), from `a52dde98` (`2.0.0rc5.dev334`), from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (16 October 2026; tag
+default. The control table is unchanged from `4abcfc99` (`2.0.0rc5.dev1400`), from `bffcf18e` (`2.0.0rc5.dev338`), from `0b1f8d5f` (`2.0.0rc5.dev335`), from `a52dde98` (`2.0.0rc5.dev334`), from `f796ecdd` (`2.0.0rc5.dev333`), from `ce6ca31e` (`2.0.0rc5.dev332`), from `edbc1750` (`2.0.0rc5.dev311`), from `07793e66` (`2.0.0rc5.dev246`), from `929093f0` (`2.0.0rc5.dev206`), from `bfaef1f1` (`2.0.0rc5.dev191`), from `e2085e6e` (`2.0.0rc5.dev170`), from `799c4e67`, and from `134a8f31` (16 October 2026; tag
 `v2.0.0rc4`). The archived corpus still installs from `requirements.txt`, which pulls PyPhi's
 IIT-4.0 line and `phyid` from git and needs network access. That line is `wmayner/pyphi`
 `feature/iit-4.0` at `b78d0e342d37175cbd55cf35a6d52ae035b4c50f` (`1.2.1.dev1470+gb78d0e342`,

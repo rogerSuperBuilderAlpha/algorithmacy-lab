@@ -690,7 +690,7 @@ def run() -> dict[str, Any]:
     return {
         "study": "pyphi2_modular_community_density_vs_bridges",
         "pyphi_version": pyphi.__version__,
-        "pyphi_commit": PYPHI_COMMIT,
+        "pyphi_commit": ("00b5adaf4f7520ea19333448cc9076f7f73bf366" if str(pyphi.__version__).partition("+")[2] in ("g00b5adaf4", "g00b5adaf") else ("4abcfc99e42f031baabc8cd5a02ba70f744b9402" if str(pyphi.__version__).partition("+")[2] in ("g4abcfc99e", "g4abcfc99") else PYPHI_COMMIT)),
         "formalism": "IIT_4_0_2026",
         "comparison_formalism": "IIT_4_0_2023",
         "mip_search": {f"n{n}": "EXACT" if n <= 8 else "UPPER_BOUND" for n in NS},
