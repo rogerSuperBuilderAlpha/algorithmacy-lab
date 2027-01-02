@@ -42,7 +42,7 @@
 
 The original intake tables above are retained unchanged. This record supersedes their pending states.
 
-Current state: Stage 6b line corrections confirmed; repository packaging in progress.
+Current state: Stage 6b line corrections confirmed; packaging complete, awaiting Roger's review.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), January 2, 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ Current state: Stage 6b line corrections confirmed; repository packaging in prog
 | 6a | Research Writer | pipeline/06_FINAL.md | 878a0742 | PASS: revision written directly to 06_FINAL.md (0617a0cb); current file 878a0742 includes three swaps confirmed after Stage 6b; 6,967 words before References, 27:27 APA 7 references, 38 quoted spans | 5:17 AM ET |
 | 6b | Manuscript Auditor | pipeline/06b_RECHECK.md | a1d14843 | REVISE: 0 CRITICAL, 0 MAJOR, 3 MINOR on 0617a0cb; all earlier findings resolved; three swaps applied in place at L25, L33 and L35; 878a0742 confirmed by Academia Pipeline Coordinator and accepted | 5:16 AM ET |
 | Final manuscript | Research Writer | pipeline/06_FINAL.md | 878a0742 | PASS: accepted revision of 04_MANUSCRIPT.md | 5:17 AM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | 878a0742 | PASS | 5:19 AM ET |
 
 | Artifact | State |
 | --- | --- |
@@ -64,9 +65,9 @@ Current state: Stage 6b line corrections confirmed; repository packaging in prog
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib at 808445da9a11e3b0f81833453717709f86b1af07 |
 | Branch | submissions/liu-platos-medicinal-politics-review off contrib at 808445da9a11e3b0f81833453717709f86b1af07 |
 | Repository path | submissions/liu-platos-medicinal-politics-review/ |
-| Commit | Initial packaging commit in progress |
-| Byte verification | Pending initial push |
-| Pull request number and state | Pending initial push |
+| Commit | Initial packaging commit: 50e86b19dfb4aaaa4cd62fd2a825028850bd66ad. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 10 of 10 files matched local git hash-object blob SHAs through list_pull_request_files on PR #1937; this status update is verified against the PR files after pushing |
+| Pull request number and state | #1937, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1937, into contrib, OPEN, unmerged |
 | Disclosure | Roger's review statement on L149, exact match, with no AI assistance prefix |
 | Not pushed | source/, HANDOFF_*, packaging/, scratch/; source kept local because the work is not open access and quotations are limited fair-use citations; dissertation/ untouched |
 | Merged | no |
@@ -77,5 +78,6 @@ Current state: Stage 6b line corrections confirmed; repository packaging in prog
 - January 2, 2027, 5:16 AM ET: Stage 6b returned REVISE (0 CRITICAL, 0 MAJOR, 3 MINOR) on 0617a0cb.
 - January 2, 2027, 5:17 AM ET: Three swaps applied in place in 06_FINAL.md; Academia Pipeline Coordinator confirmed 878a0742.
 - January 2, 2027, 5:18 AM ET: Google Doc created and read back successfully.
+- January 2, 2027, 5:19 AM ET: Completing packaging. 10 files pushed and verified 10/10; PR #1937 opened into contrib, open and unmerged.
 
 Final pass, figures and publishing by Review Desk.
