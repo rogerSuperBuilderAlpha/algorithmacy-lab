@@ -43,7 +43,7 @@
 
 The original intake tables above are retained unchanged. This record supersedes their pending states.
 
-Current state: Stage 6b line correction confirmed; repository packaging in progress.
+Current state: Stage 6b line correction confirmed; packaging complete, awaiting Roger's review.
 
 | Stage | Bot | File | SHA-256 prefix | Gate result | File time (ET), January 1, 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -56,6 +56,7 @@ Current state: Stage 6b line correction confirmed; repository packaging in progr
 | 6a | Research Writer | pipeline/04_MANUSCRIPT_REV1.md | ea1ef022 | PASS: original revision d99ec0f8; current file ea1ef022 includes the final swap applied in place after Stage 6b; 6,794 words before References, 33:33 APA 7 references, 53 quotations | 9:58 PM ET |
 | 6b | Manuscript Auditor | pipeline/05b_RECHECK.md | e515ce11 | REVISE: 0 CRITICAL, 0 MAJOR, 1 MINOR on d99ec0f8; all earlier findings resolved; the auditor's refined swap applied in place at L137; ea1ef022 confirmed by Academia Pipeline Coordinator and accepted | 9:57 PM ET |
 | Final manuscript | Academia Pipeline Coordinator | pipeline/06_FINAL.md | ea1ef022 | PASS: exact copy of corrected 04_MANUSCRIPT_REV1.md | 9:58 PM ET |
+| Packaging | Academia Pipeline Coordinator | pipeline/06_FINAL.md, Google Doc, GitHub PR | ea1ef022 | PASS | 9:59 PM ET |
 
 | Artifact | State |
 | --- | --- |
@@ -65,9 +66,9 @@ Current state: Stage 6b line correction confirmed; repository packaging in progr
 | Repository and base | rogerSuperBuilderAlpha/algorithmacy-lab, contrib at 808445da9a11e3b0f81833453717709f86b1af07 |
 | Branch | submissions/tanaka-body-of-wisdom-review off contrib at 808445da9a11e3b0f81833453717709f86b1af07 |
 | Repository path | submissions/tanaka-body-of-wisdom-review/ |
-| Commit | Initial packaging commit in progress |
-| Byte verification | Pending initial push |
-| Pull request number and state | Pending initial push |
+| Commit | Initial packaging commit: 09d9879f9863de92482a9990d8b13b02c5f3ad29. A committed file cannot contain its own commit SHA; the branch history records the current head including this status update. |
+| Byte verification | 11 of 11 files matched local git hash-object blob SHAs through list_pull_request_files on PR #1935; this status update is verified against the PR files after pushing |
+| Pull request number and state | #1935, https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab/pull/1935, into contrib, OPEN, unmerged |
 | Disclosure | Roger's review statement on L143, exact match, with no AI assistance prefix |
 | Not pushed | source/, HANDOFF_*, packaging/, scratch/; source kept local under CC BY-NC-ND 4.0; dissertation/ untouched |
 | Merged | no |
@@ -79,5 +80,6 @@ Current state: Stage 6b line correction confirmed; repository packaging in progr
 - January 1, 2027, 9:58 PM ET: The auditor's refined swap was applied in place at L137; Academia Pipeline Coordinator confirmed ea1ef022.
 - January 1, 2027, 9:58 PM ET: 06_FINAL.md copied from the corrected 04_MANUSCRIPT_REV1.md (ea1ef022).
 - January 1, 2027, 9:59 PM ET: Google Doc created and read back successfully.
+- January 1, 2027, 9:59 PM ET: Completing packaging. 11 files pushed and verified 11/11; PR #1935 opened into contrib, open and unmerged.
 
 Final pass, figures and publishing by Review Desk.
